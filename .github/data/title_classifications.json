@@ -154632,5 +154632,17 @@
     "c": "high",
     "v": "cs-is-v4",
     "a": 0
+  },
+  "junior technician - mechanical alignment": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "junior technician - digital (payload)": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
   }
 }
