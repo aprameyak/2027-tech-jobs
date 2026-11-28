@@ -154619,5 +154619,18 @@
     "v": "cs-is-v4",
     "a": 1,
     "b": "s"
+  },
+  "mid-level software engineer (l2-l3)": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "s"
+  },
+  "senior software engineer (full stack)": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
   }
 }
