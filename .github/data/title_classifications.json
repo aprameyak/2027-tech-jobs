@@ -154644,5 +154644,12 @@
     "c": "high",
     "v": "cs-is-v4",
     "a": 0
+  },
+  "automation engineer, dealership integrations (software engineer)": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "s"
   }
 }
