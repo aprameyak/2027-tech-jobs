@@ -1,11 +1,20 @@
 # ☀️ Summer 2027 Internships
 
-4872 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+4881 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
+| Anduril | 2027 Business Systems Engineer Intern - AES | Costa Mesa, CA | Masters | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007&utm_source=aprameyak) | Nov 30 |
+| Cantor Fitzgerald | Cantor 2027 US Technology Summer Internship Program – Development | New York, NY | Undergrad | [Apply](https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250649?utm_source=aprameyak) | Nov 30 |
+| Dell Technologies | User Research Intern, Qualitative Insights | Austin, TX | Undergrad | [Apply](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/302688?utm_source=aprameyak) | Nov 30 |
+| Enterprise | Product Management Internship - Summer 2027 | St. Louis, MO | Undergrad | [Apply](https://us-erac.icims.com/jobs/592871/product-management-internship---summer-2027/job?utm_source=aprameyak) | Nov 30 |
+| Gusto | Software Engineer Internship (Summer 2027) | <details><summary>**2 locations**</summary>New York, NY</br>San Francisco, CA</details> | Undergrad | [Apply](https://job-boards.greenhouse.io/gusto/jobs/8415853?utm_source=aprameyak) | Nov 30 |
+| MITRE | Economic Research & Data Analytics Intern | Bedford, MA | Undergrad | [Apply](https://mitre.wd5.myworkdayjobs.com/MITRE/job/Bedford-MA/Economic-Research---Data-Analytics-Intern_R118139-1/apply?utm_source=aprameyak) | Nov 30 |
+| Panasonic | Security & Risk Intern | De Soto, KS | Undergrad | [Apply](https://careers.na.panasonic.com/jobs/51294?lang=en-us) | Nov 30 |
+| Stand Insurance | Applied Science Software Engineering Intern, Summer 2027 | San Francisco, CA | Undergrad | [Apply](https://jobs.ashbyhq.com/StandInsurance/3b895f53-9bb3-4b0f-a6da-6745a7736f58/application?utm_source=aprameyak) | Nov 30 |
+| Waymo | 2027 Summer Intern, PhD, Research, Multimodal LLM | Mountain View, CA | PhD | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8418200) | Nov 30 |
 | Amazon | Associate Delivery Consultant Intern – AIML, AWS Professional Services | Toronto, ON | Undergrad | [Apply](https://www.amazon.jobs/en/jobs/10601560/associate-delivery-consultant-intern-aiml-aws-professional-services) | Nov 28 |
 | ↳ | Stagiaire consultant associé en livraison – AIML, Associate Delivery Consultant Intern – AIML, AWS Professional Services | Montreal, QC | Undergrad | [Apply](https://www.amazon.jobs/en/jobs/10602927/stagiaire-consultant-associe-en-livraison-aiml-associate-delivery-consultant-intern-aiml-aws-professional-services) | Nov 28 |
 | Atoms | Software Engineering Intern - 2027 Summer Term | San Francisco, CA | Undergrad | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8963704002?utm_source=aprameyak) | Nov 27 |

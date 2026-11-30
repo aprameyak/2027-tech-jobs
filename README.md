@@ -4,9 +4,9 @@ Tech internships, off-cycle roles, and new grad positions for 2027 in the US, Ca
 
 **Browse the searchable site:** [2027techjobs.aprameyakannan.com](https://2027techjobs.aprameyakannan.com/)
 
-- [☀️ Summer 2027 Internships](./SUMMER.md) (4872)
+- [☀️ Summer 2027 Internships](./SUMMER.md) (4881)
 - [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1224)
-- [🎓 New Grad 2027](./NEWGRAD.md) (1684)
+- [🎓 New Grad 2027](./NEWGRAD.md) (1686)
 
 ## Legend
 
@@ -20,12 +20,21 @@ Found a role we're missing? [Open an issue](https://github.com/aprameyak/2027-te
 
 ## ☀️ Summer 2027 Internships
 
-Showing newest **75** of **4872** listings · [View full table](./SUMMER.md)
+Showing newest **75** of **4881** listings · [View full table](./SUMMER.md)
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
+| Anduril | 2027 Business Systems Engineer Intern - AES | Costa Mesa, CA | Masters | <a href="https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007&utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
+| Cantor Fitzgerald | Cantor 2027 US Technology Summer Internship Program – Development | New York, NY | Undergrad | <a href="https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250649?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
+| Dell Technologies | User Research Intern, Qualitative Insights | Austin, TX | Undergrad | <a href="https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/302688?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
+| Enterprise | Product Management Internship - Summer 2027 | St. Louis, MO | Undergrad | <a href="https://us-erac.icims.com/jobs/592871/product-management-internship---summer-2027/job?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
+| Gusto | Software Engineer Internship (Summer 2027) | <details><summary>**2 locations**</summary>New York, NY</br>San Francisco, CA</details> | Undergrad | <a href="https://job-boards.greenhouse.io/gusto/jobs/8415853?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
+| MITRE | Economic Research & Data Analytics Intern | Bedford, MA | Undergrad | <a href="https://mitre.wd5.myworkdayjobs.com/MITRE/job/Bedford-MA/Economic-Research---Data-Analytics-Intern_R118139-1/apply?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
+| Panasonic | Security & Risk Intern | De Soto, KS | Undergrad | <a href="https://careers.na.panasonic.com/jobs/51294?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
+| Stand Insurance | Applied Science Software Engineering Intern, Summer 2027 | San Francisco, CA | Undergrad | <a href="https://jobs.ashbyhq.com/StandInsurance/3b895f53-9bb3-4b0f-a6da-6745a7736f58/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
+| Waymo | 2027 Summer Intern, PhD, Research, Multimodal LLM | Mountain View, CA | PhD | <a href="https://careers.withwaymo.com/jobs?gh_jid=8418200"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | Amazon | Associate Delivery Consultant Intern – AIML, AWS Professional Services | Toronto, ON | Undergrad | <a href="https://www.amazon.jobs/en/jobs/10601560/associate-delivery-consultant-intern-aiml-aws-professional-services"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 28 |
 | ↳ | Stagiaire consultant associé en livraison – AIML, Associate Delivery Consultant Intern – AIML, AWS Professional Services | Montreal, QC | Undergrad | <a href="https://www.amazon.jobs/en/jobs/10602927/stagiaire-consultant-associe-en-livraison-aiml-associate-delivery-consultant-intern-aiml-aws-professional-services"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 28 |
 | Atoms | Software Engineering Intern - 2027 Summer Term | San Francisco, CA | Undergrad | <a href="https://job-boards.greenhouse.io/cssmerge/jobs/8963704002?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 27 |
@@ -92,15 +101,6 @@ Showing newest **75** of **4872** listings · [View full table](./SUMMER.md)
 | ↳ | Platform Software Diagnostics Intern | San Jose, CA | Undergrad | <a href="https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4724492005?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
 | ↳ | Platform Solutions Engineer Intern (CE) | Cary, NC | Undergrad | <a href="https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731587005?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
 | ↳ | Platform Solutions Product Management Intern | Cary, NC | Undergrad | <a href="https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731590005?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
-| Astro Mechanica | Software Engineering Intern | San Francisco, CA | Undergrad | <a href="https://jobs.ashbyhq.com/Astro-Mechanica/740cedb6-3c69-49c2-8662-7997799b8c87/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
-| ↳ | GNC Engineering Intern | San Francisco, CA | Undergrad | <a href="https://jobs.ashbyhq.com/Astro-Mechanica/6ee33f39-7a07-4b46-8caf-5f6f7b62eb40/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
-| Atalanta | Software Understanding Researcher (PhD Internship) | Washington, DC | PhD | <a href="https://jobs.ashbyhq.com/atalanta/c65215c6-9f9e-4521-895a-0a00f73d3e9b/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
-| ↳ | Software Engineer Intern | Washington, DC | Undergrad | <a href="https://jobs.ashbyhq.com/atalanta/52011b21-df9a-4304-81a9-005a79f55335/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
-| ↳ | Forward Deployed Engineer Intern | Washington, DC | Undergrad | <a href="https://jobs.ashbyhq.com/atalanta/f7625af9-5408-44bd-a707-7f4519ca41d8/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
-| Atoms AI | AI Research Intern (BS/MS) | Mountain View, CA | Undergrad | <a href="https://job-boards.greenhouse.io/atoms/jobs/8919596002?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
-| ↳ | MBA Technical Strategy and Operations Intern | San Francisco, CA | Undergrad | <a href="https://job-boards.greenhouse.io/atoms/jobs/8868464002?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
-| Attain Partners | Summer 2027 Data Analytics Intern | McLean, VA | Undergrad | <a href="https://job-boards.greenhouse.io/attainpartners/jobs/5485427008?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
-| Basis Research | Research Intern, Summer 2027 | New York, NY | Undergrad | <a href="https://jobs.ashbyhq.com/basis-research/efc50ca5-c190-4ef7-ab8a-6b7310b5dd0c/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
 <!-- TABLE_END summer -->
 
 ## 🔄 Off-Cycle Internships & Co-ops
@@ -190,12 +190,14 @@ Showing newest **75** of **1224** listings · [View full table](./OFFCYCLE.md)
 
 ## 🎓 New Grad 2027
 
-Showing newest **75** of **1684** listings · [View full table](./NEWGRAD.md)
+Showing newest **75** of **1686** listings · [View full table](./NEWGRAD.md)
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| Bestgate Engineering | Cleared Junior DevOps Engineer – Operations Support | Remote (US) |  | Undergrad | <a href="https://bestgateengineering.applytojob.com/apply/15wqcRArG1/Cleared-Junior-DevOps-Engineer-Operations-Support?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
+| Shield AI | Engineer I, Software Test and Automation - New Grad - 6218 | San Diego, CA |  | Undergrad | <a href="https://jobs.ashbyhq.com/shield/976ac0eb-06e7-498d-aa19-065ae4b6225d/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 30 |
 | ManTech | Junior Data Analyst | Remote (US) |  | Undergrad | <a href="https://careers.mantech.com/en_US/careers/JobDetail/Junior-Data-Analyst/67285"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 26 |
 | Parallel Web Systems | Early Career Software Engineer, Developer Experience | San Francisco, CA |  | Undergrad | <a href="https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 26 |
 | SAS | Technical Support Engineer - Rotational Program (Emerging Career) | Cary, NC |  | Undergrad | <a href="https://careers-sas.icims.com/jobs/45908/technical-support-engineer---rotational-program-%28emerging-career%29/job?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 26 |
@@ -269,8 +271,6 @@ Showing newest **75** of **1684** listings · [View full table](./NEWGRAD.md)
 | ↳ | Engineer I, Software - Autonomous Pilot Integration - New Grad - 6125 | Arlington, VA |  | Undergrad | <a href="https://jobs.ashbyhq.com/shield/29917792-e504-4cb5-9e70-9d74212d3b1f/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
 | ↳ | Engineer II, Software - Autonomy Capabilities - New Grad - 6131 | Arlington, VA |  | Undergrad | <a href="https://jobs.ashbyhq.com/shield/24de5a65-86ce-4269-ad26-0a3e85b42eec/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
 | ↳ | Engineer I, Software - Autonomy Capabilities - New Grad - 6129 | Arlington, VA |  | Undergrad | <a href="https://jobs.ashbyhq.com/shield/955d48ad-9380-4621-91f4-51f3f093ac10/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
-| ↳ | Engineer II, Software - Autonomous Pilot Integration - New Grad - 6127 | Arlington, VA |  | Undergrad | <a href="https://jobs.ashbyhq.com/shield/a97fe80e-3ff6-427c-8789-2a7480326bc3/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
-| ↳ | Engineer I, Software - New Grad - 6531 | Arlington, VA |  | Undergrad | <a href="https://jobs.ashbyhq.com/shield/7e0ae8a3-4872-431c-a04a-2f2b8988b527/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
 <!-- TABLE_END newgrad -->
 
 ## License

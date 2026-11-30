@@ -1,11 +1,13 @@
 # 🎓 New Grad 2027
 
-1684 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1686 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| Bestgate Engineering | Cleared Junior DevOps Engineer – Operations Support | Remote (US) |  | Undergrad | [Apply](https://bestgateengineering.applytojob.com/apply/15wqcRArG1/Cleared-Junior-DevOps-Engineer-Operations-Support?utm_source=aprameyak) | Nov 30 |
+| Shield AI | Engineer I, Software Test and Automation - New Grad - 6218 | San Diego, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/shield/976ac0eb-06e7-498d-aa19-065ae4b6225d/application?utm_source=aprameyak) | Nov 30 |
 | ManTech | Junior Data Analyst | Remote (US) |  | Undergrad | [Apply](https://careers.mantech.com/en_US/careers/JobDetail/Junior-Data-Analyst/67285) | Nov 26 |
 | Parallel Web Systems | Early Career Software Engineer, Developer Experience | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c/application?utm_source=aprameyak) | Nov 26 |
 | SAS | Technical Support Engineer - Rotational Program (Emerging Career) | Cary, NC |  | Undergrad | [Apply](https://careers-sas.icims.com/jobs/45908/technical-support-engineer---rotational-program-%28emerging-career%29/job?utm_source=aprameyak) | Nov 26 |
