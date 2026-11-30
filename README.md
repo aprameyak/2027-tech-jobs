@@ -5,7 +5,7 @@ Tech internships, off-cycle roles, and new grad positions for 2027 in the US, Ca
 **Browse the searchable site:** [2027techjobs.aprameyakannan.com](https://2027techjobs.aprameyakannan.com/)
 
 - [☀️ Summer 2027 Internships](./SUMMER.md) (4872)
-- [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1223)
+- [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1224)
 - [🎓 New Grad 2027](./NEWGRAD.md) (1684)
 
 ## Legend
@@ -105,12 +105,13 @@ Showing newest **75** of **4872** listings · [View full table](./SUMMER.md)
 
 ## 🔄 Off-Cycle Internships & Co-ops
 
-Showing newest **75** of **1223** listings · [View full table](./OFFCYCLE.md)
+Showing newest **75** of **1224** listings · [View full table](./OFFCYCLE.md)
 
 <!-- TABLE_START offcycle -->
 
 | Company | Role | Location | Season / Term | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | ------------- | --------- | ---------------- | ----------- |
+| Rivet Industries | Intern, XR Team (Winter/Spring 2027) | Bellevue, WA | Spring 2027 | Undergrad | <a href="https://jobs.ashbyhq.com/rivet/79f78265-b0ef-4945-89be-82adbeb6ccdf/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 29 |
 | MDA | Junior Test Engineer - Digital (evening shift) | Sainte-Anne-de-Bellevue, QC | Co-op | Undergrad | <a href="https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=cf598591-bacb-4360-b1ff-2cb5699e57c6&utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 26 |
 | ↳ | Junior Test Engineer - Digital (evening shift) | Sainte-Anne-de-Bellevue, QC | Co-op | Undergrad | <a href="https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=faaeb0c3-6bdd-4b14-8d01-bb0896eedfb3&utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 26 |
 | Rubrik | Product Management Intern (MSP), Winter 2027 | Palo Alto, CA | Winter 2027 | Undergrad | <a href="https://www.rubrik.com/company/careers/departments/job.8412766?gh_jid=8412766"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 25 |
@@ -185,7 +186,6 @@ Showing newest **75** of **1223** listings · [View full table](./OFFCYCLE.md)
 | Manulife | Spring Co-op 2027 - Software Engineering Intern | Boston, MA | Co-op | Undergrad | <a href="https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Boston-Massachusetts/Spring-Co-op-2027---Software-Engineering-Intern_JR26110405?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 13 |
 | SharkNinja | Spring 2027: Early Talent Access CO-OP (January to June) | Needham, MA | Co-op | Undergrad | <a href="https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726471006?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 13 |
 | ↳ | Spring 2027: Talent Acceleration Co-op (January to June) | Needham, MA | Co-op | Undergrad | <a href="https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726515006?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 13 |
-| Alexion | Co-Op, Development Operations AI & Automation Enablement Intern | Mississauga, ON | Co-op | Undergrad | <a href="https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/Canada---Mississauga/Co-Op--Development-Operations-AI---Automation-Enablement-Intern_R-260415?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 12 |
 <!-- TABLE_END offcycle -->
 
 ## 🎓 New Grad 2027

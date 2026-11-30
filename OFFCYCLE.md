@@ -1,11 +1,12 @@
 # 🔄 Off-Cycle Internships & Co-ops
 
-1223 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1224 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START offcycle -->
 
 | Company | Role | Location | Season / Term | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | ------------- | --------- | ---------------- | ----------- |
+| Rivet Industries | Intern, XR Team (Winter/Spring 2027) | Bellevue, WA | Spring 2027 | Undergrad | [Apply](https://jobs.ashbyhq.com/rivet/79f78265-b0ef-4945-89be-82adbeb6ccdf/application?utm_source=aprameyak) | Nov 29 |
 | MDA | Junior Test Engineer - Digital (evening shift) | Sainte-Anne-de-Bellevue, QC | Co-op | Undergrad | [Apply](https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=cf598591-bacb-4360-b1ff-2cb5699e57c6&utm_source=aprameyak) | Nov 26 |
 | ↳ | Junior Test Engineer - Digital (evening shift) | Sainte-Anne-de-Bellevue, QC | Co-op | Undergrad | [Apply](https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=faaeb0c3-6bdd-4b14-8d01-bb0896eedfb3&utm_source=aprameyak) | Nov 26 |
 | Rubrik | Product Management Intern (MSP), Winter 2027 | Palo Alto, CA | Winter 2027 | Undergrad | [Apply](https://www.rubrik.com/company/careers/departments/job.8412766?gh_jid=8412766) | Nov 25 |
