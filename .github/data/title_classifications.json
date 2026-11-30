@@ -21892,9 +21892,10 @@
     "b": "s"
   },
   "reliability test technician": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
     "b": "s"
   },
   "representative, voice ordering accessibility": {
@@ -76799,10 +76800,10 @@
     "b": "n"
   },
   "research science intern (phd)": {
-    "t": true,
-    "c": "stale",
-    "v": "",
-    "a": 1,
+    "t": false,
+    "c": "medium",
+    "v": "cs-is-v4",
+    "a": 0,
     "b": "s"
   },
   "associate product manager, intern": {
