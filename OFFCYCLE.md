@@ -1,11 +1,15 @@
 # 🔄 Off-Cycle Internships & Co-ops
 
-1224 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1228 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START offcycle -->
 
 | Company | Role | Location | Season / Term | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | ------------- | --------- | ---------------- | ----------- |
+| Clean Harbors | MIS Project Manager Co-Op | Norwell, MA | Co-op | Undergrad | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/162173?utm_source=aprameyak) | Dec 2 |
+| fgf brands | Quality Assurance Co-Op (Winter 2027) | Remote (US) | Co-op | Undergrad | [Apply](https://careerscoopinternen-fgfbrands.icims.com/jobs/30462/quality-assurance-co-op-%28winter-2027%29/job?utm_source=aprameyak) | Dec 2 |
+| ITT | QA Engineering Co-op (Spring/Summer 2027) | Remote (US) | Co-op | Undergrad | [Apply](https://careersenus-itt-inc.icims.com/jobs/18441/qa-engineering-co-op-%28spring-summer-2027%29/job?utm_source=aprameyak) | Dec 2 |
+| Tenstorrent | IT Systems Administrator Co-Op | Toronto, ON | Co-op | Masters | [Apply](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5273589007?utm_source=aprameyak) | Dec 2 |
 | Rivet Industries | Intern, XR Team (Winter/Spring 2027) | Bellevue, WA | Spring 2027 | Undergrad | [Apply](https://jobs.ashbyhq.com/rivet/79f78265-b0ef-4945-89be-82adbeb6ccdf/application?utm_source=aprameyak) | Nov 29 |
 | MDA | Junior Test Engineer - Digital (evening shift) | Sainte-Anne-de-Bellevue, QC | Co-op | Undergrad | [Apply](https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=cf598591-bacb-4360-b1ff-2cb5699e57c6&utm_source=aprameyak) | Nov 26 |
 | ↳ | Junior Test Engineer - Digital (evening shift) | Sainte-Anne-de-Bellevue, QC | Co-op | Undergrad | [Apply](https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=faaeb0c3-6bdd-4b14-8d01-bb0896eedfb3&utm_source=aprameyak) | Nov 26 |

@@ -1,11 +1,54 @@
 # ☀️ Summer 2027 Internships
 
-4881 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+4924 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
+| Bandwidth | Data Platform Engineer Intern - Summer 2027 | Raleigh, NC | Undergrad | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8432223?utm_source=aprameyak) | Dec 2 |
+| By Light Professional IT Services | AI Intern | Orlando, FL | Undergrad | [Apply](https://jobs-vincir.icims.com/jobs/11365/ai-intern/job?utm_source=aprameyak) | Dec 2 |
+| Formlabs | Business Systems Engineer Intern (Summer 2027) | Somerville, MA | Masters | [Apply](https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896) | Dec 2 |
+| ↳ | Technology Operations Intern (Summer 2027) | Somerville, MA | Undergrad | [Apply](https://careers.formlabs.com/job/8434614/apply/?gh_jid=8434614) | Dec 2 |
+| Four Hands | Digital Asset Management Intern | Austin, TX | Undergrad | [Apply](https://job-boards.greenhouse.io/fourhands/jobs/4526916009?utm_source=aprameyak) | Dec 2 |
+| General Atlantic | 2027 Summer Analyst, Class of 2028, Wavebreak | Park Avenue, NY | Undergrad | [Apply](https://job-boards.greenhouse.io/generalatlantic/jobs/6274493004?utm_source=aprameyak) | Dec 2 |
+| GoFundMe | Data Science Intern, Summer 2027 | San Francisco, CA | Undergrad | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380488?utm_source=aprameyak) | Dec 2 |
+| Honeywell | Intern Software Engineer (Summer 2027) | Des Moines, IA | Undergrad | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158336?utm_source=aprameyak) | Dec 2 |
+| Intuitive | Data Science & Analytics Engineering Intern | Sunnyvale, CA | Undergrad | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164668224?utm_source=aprameyak) | Dec 2 |
+| ↳ | AI Solutions Engineering Intern, Global Operations | Sunnyvale, CA | Undergrad | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164668000?utm_source=aprameyak) | Dec 2 |
+| ↳ | Software Engineering Intern | Sunnyvale, CA | Undergrad | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164668929?utm_source=aprameyak) | Dec 2 |
+| ↳ | Product Analytics & Data Science Intern | Sunnyvale, CA | Undergrad | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164650119?utm_source=aprameyak) | Dec 2 |
+| ↳ | AI/ML Engineer Intern | Sunnyvale, CA | Undergrad | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164381059?utm_source=aprameyak) | Dec 2 |
+| Lennox | Product Management Intern | Richardson, TX | Undergrad | [Apply](https://uscareers-lennox.icims.com/jobs/59838/product-management-intern/job?utm_source=aprameyak) | Dec 2 |
+| Lucid Motors | Intern, IT Infrastructure, Summer 2027 | Newark, CA | Undergrad | [Apply](https://lucidmotors.com/careers/search/5290758007?gh_jid=5290758007) | Dec 2 |
+| Moloco | Machine Learning Engineer Intern (2027 Summer U.S.) | <details><summary>**2 locations**</summary>Menlo Park, CA</br>Seattle, WA</details> | Undergrad | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8220103003?utm_source=aprameyak) | Dec 2 |
+| ↳ | Software Engineer Intern (2027 Summer U.S.) | <details><summary>**2 locations**</summary>Menlo Park, CA</br>Seattle, WA</details> | Undergrad | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8220100003?utm_source=aprameyak) | Dec 2 |
+| National Information Solutions Cooperative | Intern - Technical Application Analyst (Financials Software, SQL) | Mandan, ND | Undergrad | [Apply](https://job-boards.greenhouse.io/nisc/jobs/8430969?utm_source=aprameyak) | Dec 2 |
+| Netic | Software Engineer, Intern | San Francisco, CA | Undergrad | [Apply](https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1/application?utm_source=aprameyak) | Dec 2 |
+| Northwell Health | Strategic Planning and Analytics Intern | Lake Success, Nassau, United States | Undergrad | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/201092?utm_source=aprameyak) | Dec 2 |
+| OpenSesame | AI Internship - Summer 2027 | Remote (US) | Undergrad | [Apply](https://boards.greenhouse.io/opensesame/jobs/8435502?gh_jid=8435502&utm_source=aprameyak) | Dec 2 |
+| Podium | Product Intern | Lehi, UT | Undergrad | [Apply](https://job-boards.greenhouse.io/podium81/jobs/8395930?utm_source=aprameyak) | Dec 2 |
+| Ralliant | Software Architecture Intern (Summer 2027) | Beaverton, OR | Undergrad | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11150?utm_source=aprameyak) | Dec 2 |
+| ↳ | Applications Engineering Intern (Summer 2027) | Beaverton, OR | Undergrad | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11313?utm_source=aprameyak) | Dec 2 |
+| ↳ | Software Engineering Intern (Summer 2027) | Beaverton, OR | Undergrad | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11320?utm_source=aprameyak) | Dec 2 |
+| ↳ | Software Platform Engineering Intern (Summer 2027) | Beaverton, OR | Undergrad | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11321?utm_source=aprameyak) | Dec 2 |
+| Rivian and Volkswagen Group Technologies | Technical Program Management Intern (Summer 2027) | Palo Alto, CA | Undergrad | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/7dabfc30-b9b7-4227-a6f8-38f169f599aa/application?utm_source=aprameyak) | Dec 2 |
+| Robinhood | Corporate Systems Intern (Summer 2027) | Menlo Park, CA | Masters | [Apply](https://boards.greenhouse.io/robinhood/jobs/8383411?gh_jid=8383411&utm_source=aprameyak) | Dec 2 |
+| ↳ | Enterprise Security Intern (Summer 2027) | Menlo Park, CA | Undergrad | [Apply](https://boards.greenhouse.io/robinhood/jobs/8383312?gh_jid=8383312&utm_source=aprameyak) | Dec 2 |
+| ↳ | Product Design Intern (Summer 2027) | New York, NY | Undergrad | [Apply](https://boards.greenhouse.io/robinhood/jobs/8406644?gh_jid=8406644&utm_source=aprameyak) | Dec 2 |
+| ↳ | Software Engineering Intern, iOS (Summer 2027) | Menlo Park, CA | Undergrad | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417735?gh_jid=8417735&utm_source=aprameyak) | Dec 2 |
+| SharkNinja | Applied AI & Analytics Intern | Needham, MA | Undergrad | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006?utm_source=aprameyak) | Dec 2 |
+| Snorkel AI | Research Internship — Frontier Benchmarks & Environments | San Francisco, CA | Undergrad | [Apply](https://job-boards.greenhouse.io/snorkelai/jobs/6275583004?utm_source=aprameyak) | Dec 2 |
+| ↳ | Research Internship — Human AI Systems | San Francisco, CA | Undergrad | [Apply](https://job-boards.greenhouse.io/snorkelai/jobs/6275141004?utm_source=aprameyak) | Dec 2 |
+| ↳ | Research Internship — Open Benchmarks Red Team | San Francisco, CA | Undergrad | [Apply](https://job-boards.greenhouse.io/snorkelai/jobs/6275128004?utm_source=aprameyak) | Dec 2 |
+| ↳ | Research Internship — RL | San Francisco, CA | Undergrad | [Apply](https://job-boards.greenhouse.io/snorkelai/jobs/6277005004?utm_source=aprameyak) | Dec 2 |
+| Solidigm | AI Software Engineer Intern | San Jose, CA | Undergrad | [Apply](https://jobs.smartrecruiters.com/Solidigm/744000164417609?utm_source=aprameyak) | Dec 2 |
+| Sundt | Support Group Intern - Data Engineering | Tempe, AZ | Undergrad | [Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12007?utm_source=aprameyak) | Dec 2 |
+| Texas Instruments | Machine Learning Research Engineering Intern - Kilby Labs | Dallas, TX | Undergrad | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020328?utm_source=aprameyak) | Dec 2 |
+| Vanderbilt University | Student Systems Analyst | Nashville, TN | Masters | [Apply](https://ecsr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10009171?utm_source=aprameyak) | Dec 2 |
+| Waste Management | Data Science Intern | Franklin, TN | Undergrad | [Apply](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356471?utm_source=aprameyak) | Dec 2 |
+| West Bend Insurance | Summer 2027 Intern - IT Software Engineer | West Bend, WI | Undergrad | [Apply](https://careers-thesilverlining.icims.com/jobs/3752/summer-2027-intern---it-software-engineer/job?utm_source=aprameyak) | Dec 2 |
+| Zoox | PhD Data Scientist Intern [Summer 2027] | Foster City, CA | PhD | [Apply](https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d?utm_source=aprameyak) | Dec 2 |
 | Anduril | 2027 Business Systems Engineer Intern - AES | Costa Mesa, CA | Masters | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007&utm_source=aprameyak) | Nov 30 |
 | Cantor Fitzgerald | Cantor 2027 US Technology Summer Internship Program – Development | New York, NY | Undergrad | [Apply](https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250649?utm_source=aprameyak) | Nov 30 |
 | Dell Technologies | User Research Intern, Qualitative Insights | Austin, TX | Undergrad | [Apply](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/302688?utm_source=aprameyak) | Nov 30 |

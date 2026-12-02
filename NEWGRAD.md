@@ -1,11 +1,19 @@
 # 🎓 New Grad 2027
 
-1686 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1694 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| Bestgate Engineering | Cleared Junior Software Engineer – Linux Applications | Remote (US) |  | Undergrad | [Apply](https://bestgateengineering.applytojob.com/apply/c7Tw7vxjdb/Cleared-Junior-Software-Engineer-Linux-Applications?utm_source=aprameyak) | Dec 2 |
+| IMC Trading | 2027 Launchpad Quant Trading Program | Chicago, IL | Spring 2027 | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/5040483101?utm_source=aprameyak) | Dec 2 |
+| JPMorgan Chase | Payments Product - United States - 2027 ReEntry Program | Jersey City, NJ |  | Undergrad | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810633?utm_source=aprameyak) | Dec 2 |
+| NewsBreak | Data Infra Engineer, New Grad | Mountain View, CA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/newsbreak/jobs/4728809006?utm_source=aprameyak) | Dec 2 |
+| PowerSchool Group | Associate Software Engineer | Plano, TX |  | Undergrad | [Apply](https://careers-powerschool.icims.com/jobs/53182/associate-software-engineer/job?utm_source=aprameyak) | Dec 2 |
+| Resultant | Junior Data Engineer - Databricks | Indianapolis, IN |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/Resultant/744000164646320?utm_source=aprameyak) | Dec 2 |
+| Rivet Industries | Software Engineer, XR Team (New Grads) | Bellevue, WA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df/application?utm_source=aprameyak) | Dec 2 |
+| Scout AI | Software Engineer, Agent Harnessing (New Grad, 2027) | Sunnyvale, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e/application?utm_source=aprameyak) | Dec 2 |
 | Bestgate Engineering | Cleared Junior DevOps Engineer – Operations Support | Remote (US) |  | Undergrad | [Apply](https://bestgateengineering.applytojob.com/apply/15wqcRArG1/Cleared-Junior-DevOps-Engineer-Operations-Support?utm_source=aprameyak) | Nov 30 |
 | Shield AI | Engineer I, Software Test and Automation - New Grad - 6218 | San Diego, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/shield/976ac0eb-06e7-498d-aa19-065ae4b6225d/application?utm_source=aprameyak) | Nov 30 |
 | ManTech | Junior Data Analyst | Remote (US) |  | Undergrad | [Apply](https://careers.mantech.com/en_US/careers/JobDetail/Junior-Data-Analyst/67285) | Nov 26 |
