@@ -11319,8 +11319,9 @@
   },
   "research engineer, code rl (reinforcement learning)": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
+    "a": 0,
     "b": "s"
   },
   "research engineer, computer use": {
@@ -17014,8 +17015,9 @@
   },
   "manager, forward deployed engineering": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
+    "a": 0,
     "b": "s"
   },
   "manager, forward deployed engineering - cmeg": {
@@ -18003,14 +18005,16 @@
   },
   "sr forward deployed engineer": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
+    "a": 0,
     "b": "s"
   },
   "sr. forward deployed engineer": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
+    "a": 0,
     "b": "s"
   },
   "sr. forward deployed engineer - communications, media, entertainment & games": {
@@ -18033,8 +18037,9 @@
   },
   "sr. forward deployed engineer (fde) - healthcare & life sciences": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
+    "a": 0,
     "b": "s"
   },
   "sr. forward deployed engineer (fde)- healthcare & life sciences": {
@@ -18045,8 +18050,9 @@
   },
   "sr. forward deployed engineer (fde) - manufacturing": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
+    "a": 0,
     "b": "s"
   },
   "sr. forward deployed engineer (fde)- manufacturing": {
@@ -18075,8 +18081,9 @@
   },
   "sr. forward deployed engineer - public sector": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
+    "a": 0,
     "b": "s"
   },
   "sr. geo core account executive": {
@@ -33591,8 +33598,9 @@
   },
   "director, forward deployed engineering": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
+    "a": 0,
     "b": "s"
   },
   "director of product management, forward deployed & strategy": {
@@ -35251,8 +35259,9 @@
   },
   "forward deployed engineer, privy": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
+    "a": 0,
     "b": "s"
   },
   "forward deployed integration engineer, professional services": {
@@ -36575,7 +36584,7 @@
   },
   "analyste en s\u00e9curit\u00e9 de l\u2019information / information security analyst": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -48633,8 +48642,9 @@
   },
   "sr. staff forward deployed engineer": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
+    "a": 0,
     "b": "s"
   },
   "strategic account executive - consumer goods industry ": {
@@ -52025,8 +52035,9 @@
   },
   "cnc programmer (starship components) - level 4/5 (2nd shift)": {
     "t": false,
-    "c": "stale",
-    "v": ""
+    "c": "low",
+    "v": "",
+    "a": 0
   },
   "commercial counsel, starlink": {
     "t": false,
@@ -52270,8 +52281,9 @@
   },
   "data center specialist (starlink)": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
+    "a": 0,
     "b": "s"
   },
   "data & control systems engineer": {
@@ -57064,8 +57076,9 @@
   },
   "sr. cyber assurance analyst, starlink": {
     "t": false,
-    "c": "stale",
-    "v": ""
+    "c": "low",
+    "v": "",
+    "a": 0
   },
   "sr. database reliability engineer": {
     "t": true,
@@ -65928,8 +65941,9 @@
   },
   "data analytics engineer intern": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
+    "a": 0,
     "b": "s"
   },
   "principal research scientist ii central core function operations leader": {
@@ -70250,8 +70264,9 @@
   },
   "cybersecurity intern (summer 2027)": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
     "b": "s"
   },
   "environmental intern (summer 2027)": {
@@ -78667,9 +78682,9 @@
   },
   "research engineer intern": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
-    "a": 1,
+    "a": 0,
     "b": "s"
   },
   "naval architecture intern": {
