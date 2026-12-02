@@ -39896,7 +39896,7 @@
   },
   "cyber incident response lead": {
     "t": false,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0
   },
@@ -62222,7 +62222,7 @@
   },
   "public policy intern": {
     "t": false,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0
   },
@@ -79472,7 +79472,7 @@
   },
   "research scientist intern": {
     "t": false,
-    "c": "low",
+    "c": "stale",
     "v": "cs-is-v2",
     "a": 0,
     "b": "s"
@@ -156899,6 +156899,13 @@
     "b": "s"
   },
   "data science & analytics internship - summer 2027": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "s"
+  },
+  "software engineering internship 2027": {
     "t": true,
     "c": "high",
     "v": "cs-is-v4",
