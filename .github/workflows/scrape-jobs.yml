@@ -115,13 +115,13 @@ jobs:
           python-version: '3.11'
       - run: pip install requests pyyaml
       - name: Scrape Workday shard ${{ matrix.shard }}
-        timeout-minutes: 45
+        timeout-minutes: 50
         env:
           BOARD_GROUP: workday
           WORKDAY_MAX_WORKERS: '2'
           WORKDAY_SHARD: ${{ matrix.shard }}
           WORKDAY_SHARD_COUNT: '3'
-          WORKDAY_TIME_BUDGET_SEC: '1500'
+          WORKDAY_TIME_BUDGET_SEC: '2100'
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           PRIORITY_ALERT_WEBHOOK_URL: ${{ secrets.PRIORITY_ALERT_WEBHOOK_URL }}
         run: python .github/scripts/scrape_jobs.py
@@ -130,14 +130,18 @@ jobs:
         run: |
           git config user.name "baldmeya"
           git config user.email "akannan8@umd.edu"
-          git add \
+          shopt -s nullglob
+          for f in \
             .github/data/seen_jobs_workday.json \
             .github/data/seen_jobs_workday_*.json \
             .github/data/title_classifications.json \
             .github/data/claude_usage_workday.json \
             .github/data/pending_workday.json \
             .github/data/pending_workday_*.json \
-            2>/dev/null || true
+            .github/data/workday_cursor_*.json
+          do
+            [ -e "$f" ] && git add "$f"
+          done
           if ! git diff --staged --quiet; then
             git commit -m "scraper data: workday shard ${{ matrix.shard }}"
             for i in 1 2 3 4 5; do git pull --rebase -X ours && git push && break; sleep $((i*5)); done
