@@ -6,7 +6,7 @@ Tech internships, off-cycle roles, and new grad positions for 2027 in the US, Ca
 
 - [☀️ Summer 2027 Internships](./SUMMER.md) (5213)
 - [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1281)
-- [🎓 New Grad 2027](./NEWGRAD.md) (1746)
+- [🎓 New Grad 2027](./NEWGRAD.md) (1742)
 
 ## Legend
 
@@ -190,7 +190,7 @@ Showing newest **75** of **1281** listings · [View full table](./OFFCYCLE.md)
 
 ## 🎓 New Grad 2027
 
-Showing newest **75** of **1746** listings · [View full table](./NEWGRAD.md)
+Showing newest **75** of **1742** listings · [View full table](./NEWGRAD.md)
 
 <!-- TABLE_START newgrad -->
 
@@ -215,11 +215,9 @@ Showing newest **75** of **1746** listings · [View full table](./NEWGRAD.md)
 | ↳ | Information Systems, Cyber Engineer & Data Science Full Time Employee - Recent Grad 2027 | Remote (US) |  | Undergrad | <a href="https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120511?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | ↳ | Software Engineering Full Time Employee - Recent Grad 2027 (U.S. Person Required) | Remote (US) |  | Undergrad | <a href="https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120265?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | ↳ | Information Systems & Data Science Full Time Employee - Recent Grad 2027 (U.S. Person Required) | Remote (US) |  | Masters | <a href="https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120249?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
-| IMC Trading | 2027 Launchpad Quant Trading Program | Chicago, IL | Spring 2027 | Undergrad | <a href="https://job-boards.eu.greenhouse.io/imc/jobs/5040483101?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | Integration Innovation (i3) | Junior Machine Learning Engineer | Arlington, VA |  | Undergrad | <a href="https://i3-corps.jibeapply.com/jobs/5417?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | ↳ | Data Analyst (Junior-Associate) | Huntsville, AL |  | Undergrad | <a href="https://i3-corps.jibeapply.com/jobs/5307?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | ↳ | Software Engineer (Associate-Mid) | Huntsville, AL |  | Undergrad | <a href="https://i3-corps.jibeapply.com/jobs/5282?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
-| JPMorgan Chase | Payments Product - United States - 2027 ReEntry Program | Jersey City, NJ |  | Undergrad | <a href="https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810633?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | Medpace | Junior Clinical Data Analyst | Cincinnati, OH |  | Undergrad | <a href="https://careers.medpace.com/jobs/12986?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | ↳ | Junior Software Engineer | Cincinnati, OH |  | Undergrad | <a href="https://careers.medpace.com/jobs/12385?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | ↳ | Junior Data Engineer | Cincinnati, OH |  | Undergrad | <a href="https://careers.medpace.com/jobs/12454?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
@@ -271,6 +269,8 @@ Showing newest **75** of **1746** listings · [View full table](./NEWGRAD.md)
 | Freedom Technology Solutions Group | Junior Software Engineer 817 | Annapolis Junction, MD |  | Undergrad | <a href="https://job-boards.greenhouse.io/freedomconsulting/jobs/5308625007?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 25 |
 | Johns Hopkins Applied Physics Laboratory | 2027 Graduate - Algorithm Development Engineer | Laurel, MD | Spring 2027 | Undergrad | <a href="https://careers.jhuapl.edu/jobs/60916?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 25 |
 | ↳ | 2027 Graduate - Software Systems Engineer | Laurel, MD | Spring 2027 | Masters | <a href="https://careers.jhuapl.edu/jobs/60601?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 25 |
+| ↳ | 2027 Graduate - Cyber Engineer/Scientist - Resilient Military Systems | Laurel, MD | Spring 2027 | Undergrad | <a href="https://careers.jhuapl.edu/jobs/59353?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 25 |
+| ↳ | 2027 PhD Graduate – Engineer or Scientist - Critical Infrastructure Protection | Laurel, MD | Spring 2027 | PhD | <a href="https://careers.jhuapl.edu/jobs/60567?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 25 |
 <!-- TABLE_END newgrad -->
 
 ## License

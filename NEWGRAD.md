@@ -1,6 +1,6 @@
 # 🎓 New Grad 2027
 
-1746 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1742 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
@@ -25,11 +25,9 @@
 | ↳ | Information Systems, Cyber Engineer & Data Science Full Time Employee - Recent Grad 2027 | Remote (US) |  | Undergrad | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120511?utm_source=aprameyak) | Dec 2 |
 | ↳ | Software Engineering Full Time Employee - Recent Grad 2027 (U.S. Person Required) | Remote (US) |  | Undergrad | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120265?utm_source=aprameyak) | Dec 2 |
 | ↳ | Information Systems & Data Science Full Time Employee - Recent Grad 2027 (U.S. Person Required) | Remote (US) |  | Masters | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120249?utm_source=aprameyak) | Dec 2 |
-| IMC Trading | 2027 Launchpad Quant Trading Program | Chicago, IL | Spring 2027 | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/5040483101?utm_source=aprameyak) | Dec 2 |
 | Integration Innovation (i3) | Junior Machine Learning Engineer | Arlington, VA |  | Undergrad | [Apply](https://i3-corps.jibeapply.com/jobs/5417?lang=en-us) | Dec 2 |
 | ↳ | Data Analyst (Junior-Associate) | Huntsville, AL |  | Undergrad | [Apply](https://i3-corps.jibeapply.com/jobs/5307?lang=en-us) | Dec 2 |
 | ↳ | Software Engineer (Associate-Mid) | Huntsville, AL |  | Undergrad | [Apply](https://i3-corps.jibeapply.com/jobs/5282?lang=en-us) | Dec 2 |
-| JPMorgan Chase | Payments Product - United States - 2027 ReEntry Program | Jersey City, NJ |  | Undergrad | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810633?utm_source=aprameyak) | Dec 2 |
 | Medpace | Junior Clinical Data Analyst | Cincinnati, OH |  | Undergrad | [Apply](https://careers.medpace.com/jobs/12986?lang=en-us) | Dec 2 |
 | ↳ | Junior Software Engineer | Cincinnati, OH |  | Undergrad | [Apply](https://careers.medpace.com/jobs/12385?lang=en-us) | Dec 2 |
 | ↳ | Junior Data Engineer | Cincinnati, OH |  | Undergrad | [Apply](https://careers.medpace.com/jobs/12454?lang=en-us) | Dec 2 |
@@ -209,7 +207,6 @@
 | City and County of San Francisco | Cyber Defense Associate Engineer (1041) - Department of Technology | San Francisco, CA |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017013773?utm_source=aprameyak) | Nov 20 |
 | Fortive | 2027 GLDP Associate- Commercial Track | Irvine, CA | Spring 2027 | Undergrad | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/10880?utm_source=aprameyak) | Nov 20 |
 | Jerry | Associate Data Scientist | New York, NY |  | Undergrad | [Apply](https://jobs.ashbyhq.com/Jerry.ai/67b832c4-8d9f-4953-ba43-ba892d06fe8a/application?utm_source=aprameyak) | Nov 20 |
-| JPMorgan Chase | Quantitative Trading & Research - United States - 2027 ReEntry Program | New York, NY |  | Undergrad | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810432?utm_source=aprameyak) | Nov 20 |
 | Konrad Group | Associate Consultant | New York, NY |  | Undergrad | [Apply](https://www.konrad.com/careers/job/8210600003?gh_jid=8210600003) | Nov 20 |
 | Mach Industries 🛂 | Help Desk Technician, Entry Level | Huntington Beach, CA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/machindustries/jobs/4483648009?utm_source=aprameyak) | Nov 20 |
 | Sanofi | 2027 Digital Graduate Program, Product Analyst | Toronto, ON | Spring 2027 | Undergrad | [Apply](https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Toronto-ON/XMLNAME-2027-Digital-Graduate-Program--Product-Analyst-_R2879279-1?utm_source=aprameyak) | Nov 20 |
@@ -236,7 +233,6 @@
 | Addepar 🛂 | Addegrad - Client Solutions Analyst (NYC) - 2027 | New York, NY |  | Undergrad | [Apply](https://job-boards.greenhouse.io/addepar1/jobs/8925407002?utm_source=aprameyak) | Nov 17 |
 | Fortinet | Early Careers: Software Engineer | Sunnyvale, CA |  | Undergrad | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24960?utm_source=aprameyak) | Nov 17 |
 | GHD | Graduate Developer | FARMINGTON HILLS, MI |  | Undergrad | [Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29481?utm_source=aprameyak) | Nov 17 |
-| JPMorgan Chase | Technology, Data and Product - United States - 2027 ReEntry Program | Plano, TX |  | Undergrad | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809152?utm_source=aprameyak) | Nov 17 |
 | Momentum | 2027 Launch Graduate Program: Associate Cybersecurity Analyst | Dallas, TX | Spring 2027 | Undergrad | [Apply](https://job-boards.greenhouse.io/momentumcompany3/jobs/8614696002?utm_source=aprameyak) | Nov 17 |
 | ↳ | 2027 Launch Graduate Program: Associate Enterprise Systems Analyst | Dallas, TX | Spring 2027 | Masters | [Apply](https://job-boards.greenhouse.io/momentumcompany3/jobs/8606824002?utm_source=aprameyak) | Nov 17 |
 | Peraton | Software Engineering (Ignite Innovator Pgm), Associate- Blacksburg, VA | Herndon, VA |  | Undergrad | [Apply](https://careers-peraton.icims.com/jobs/173920/software-engineering-%28ignite-innovator-pgm%29%2c-associate--blacksburg%2c-va/job?utm_source=aprameyak) | Nov 17 |
