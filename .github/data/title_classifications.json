@@ -67409,8 +67409,9 @@
   },
   "intern, data analytics": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "medium",
+    "v": "cs-is-v4",
+    "a": 1,
     "b": "s"
   },
   "research scientist, applied science": {
