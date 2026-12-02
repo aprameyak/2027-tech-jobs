@@ -2108,8 +2108,9 @@ def scrape_oracle(company, host, site_number, keywords=None):
     return jobs
 
 _workday_rate_limited = set()
-MAX_WORKDAY_PAGES_HARD = 6
-MAX_WORKDAY_DETAIL_FETCHES = 12
+MAX_WORKDAY_PAGES_HARD = 3
+MAX_WORKDAY_DETAIL_FETCHES = 4
+_WORKDAY_RETRY_CAP = 150
 
 def _workday_detail_location(base_url, tenant, board, external_path, headers):
     path = f'/wday/cxs/{tenant}/{board}{external_path}' if board else f'/wday/cxs/{tenant}{external_path}'
@@ -3169,18 +3170,19 @@ def _load_workday_cursor():
             data = json.load(f)
         return {
             'next': int(data.get('next', 0)),
-            'retry': [str(x) for x in data.get('retry', [])][:25],
+            'retry': [str(x) for x in data.get('retry', [])][:_WORKDAY_RETRY_CAP],
         }
     except (OSError, ValueError, TypeError):
         return {'next': 0, 'retry': []}
 
 def _save_workday_cursor(next_index, retry):
-    previous = set(_load_workday_cursor()['retry'])
-    retry = [k for k in retry if k not in previous]
     path = _workday_cursor_file()
     path.parent.mkdir(parents=True, exist_ok=True)
     with open(path, 'w') as f:
-        json.dump({'next': int(next_index), 'retry': retry}, f)
+        json.dump(
+            {'next': int(next_index), 'retry': list(retry)[:_WORKDAY_RETRY_CAP]},
+            f,
+        )
         f.write('\n')
 
 def main():
@@ -3389,11 +3391,19 @@ def main():
             print(f'  [{company}] Scraper crashed: {e}')
             return []
 
+    candidate_jobs = []
+    max_workers = WORKDAY_MAX_WORKERS if BOARD_GROUP == 'workday' else SCRAPER_MAX_WORKERS
+    print(f'Scraping {len(scrape_tasks)} sources concurrently (max {max_workers} workers)...')
+    scrape_ok = scrape_fail = scrape_empty = 0
+    scrape_skipped_budget = 0
+    workday_attempted = set()
+
     def _run_workday_task(task):
         _, company, tenant, instance, board_name, _label = task
         if _workday_deadline is not None and time.monotonic() >= _workday_deadline:
             return []
         print(f'Checking {company} (workday/{tenant}/{board_name})...')
+        workday_attempted.add(_workday_key({'tenant': tenant, 'board': board_name}))
         try:
             return scrape_workday(company, tenant, instance, board_name)
         except Exception as e:
@@ -3424,12 +3434,6 @@ def main():
         except Exception as e:
             print(f'  [Google] Scraper crashed: {e}')
             return []
-
-    candidate_jobs = []
-    max_workers = WORKDAY_MAX_WORKERS if BOARD_GROUP == 'workday' else SCRAPER_MAX_WORKERS
-    print(f'Scraping {len(scrape_tasks)} sources concurrently (max {max_workers} workers)...')
-    scrape_ok = scrape_fail = scrape_empty = 0
-    scrape_skipped_budget = 0
 
     def _consume_result(result):
         nonlocal scrape_ok, scrape_empty
@@ -3509,16 +3513,25 @@ def main():
 
     if BOARD_GROUP == 'workday' and workday_total:
         completed = scrape_ok + scrape_empty + scrape_fail
-        advanced = max(0, completed - workday_retry_count)
+        rate_limited = len(_workday_rate_limited)
+        advanced = max(0, completed - rate_limited - workday_retry_count)
+        prev_retry = _load_workday_cursor()['retry']
+        cleared = workday_attempted - _workday_rate_limited
+        retry = [
+            k for k in dict.fromkeys(
+                sorted(_workday_rate_limited) + list(prev_retry)
+            )
+            if k not in cleared
+        ][:_WORKDAY_RETRY_CAP]
         _save_workday_cursor(
             (workday_cursor_start + advanced) % workday_total,
-            sorted(_workday_rate_limited)[:25],
+            retry,
         )
         print(
             f'  [workday] cursor {workday_cursor_start} -> '
             f'{(workday_cursor_start + advanced) % workday_total} '
             f'({completed} board(s) completed, {advanced} advanced, '
-            f'{len(_workday_rate_limited)} rate limited)'
+            f'{rate_limited} rate limited, {len(retry)} retry queued)'
         )
 
     print(

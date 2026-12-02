@@ -100,11 +100,11 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
-      max-parallel: 3
+      max-parallel: 1
       matrix:
         shard: [0, 1, 2]
     concurrency:
-      group: scrape-workday-shard-${{ matrix.shard }}
+      group: scrape-workday-cxs
       cancel-in-progress: false
     permissions:
       contents: write
