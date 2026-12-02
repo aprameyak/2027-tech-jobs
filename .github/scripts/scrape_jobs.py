@@ -446,6 +446,50 @@ CA_PROVINCE_ABBRS = {
     'prince edward island': 'PE', 'quebec': 'QC', 'saskatchewan': 'SK', 'yukon': 'YT',
 }
 
+US_CITY_STATE = {
+    'sunnyvale': 'CA', 'san mateo': 'CA', 'san jose': 'CA', 'santa clara': 'CA', 'cupertino': 'CA',
+    'redwood city': 'CA', 'emeryville': 'CA', 'oakland': 'CA', 'south san francisco': 'CA',
+    'fremont': 'CA', 'berkeley': 'CA', 'palo alto': 'CA', 'menlo park': 'CA', 'mountain view': 'CA',
+    'los altos': 'CA', 'foster city': 'CA', 'burlingame': 'CA', 'milpitas': 'CA', 'santa monica': 'CA',
+    'san diego': 'CA', 'irvine': 'CA', 'el segundo': 'CA', 'culver city': 'CA', 'pasadena': 'CA',
+    'sacramento': 'CA', 'los angeles': 'CA', 'san francisco': 'CA', 'santa barbara': 'CA',
+    'santa cruz': 'CA', 'san carlos': 'CA', 'newport beach': 'CA', 'costa mesa': 'CA', 'carlsbad': 'CA',
+    'brooklyn': 'NY', 'new york city': 'NY', 'new york': 'NY', 'pittsburgh': 'PA', 'philadelphia': 'PA',
+    'houston': 'TX', 'dallas': 'TX', 'plano': 'TX', 'irving': 'TX', 'frisco': 'TX', 'san antonio': 'TX',
+    'austin': 'TX', 'raleigh': 'NC', 'durham': 'NC', 'charlotte': 'NC', 'cary': 'NC', 'nashville': 'TN',
+    'memphis': 'TN', 'salt lake city': 'UT', 'lehi': 'UT', 'provo': 'UT', 'phoenix': 'AZ', 'tempe': 'AZ',
+    'scottsdale': 'AZ', 'tucson': 'AZ', 'chandler': 'AZ', 'las vegas': 'NV', 'boulder': 'CO', 'denver': 'CO',
+    'minneapolis': 'MN', 'saint paul': 'MN', 'st. paul': 'MN', 'detroit': 'MI', 'ann arbor': 'MI',
+    'columbus': 'OH', 'cleveland': 'OH', 'cincinnati': 'OH', 'indianapolis': 'IN', 'madison': 'WI',
+    'milwaukee': 'WI', 'kansas city': 'MO', 'st. louis': 'MO', 'saint louis': 'MO', 'orlando': 'FL',
+    'tampa': 'FL', 'jacksonville': 'FL', 'miami': 'FL', 'fort lauderdale': 'FL', 'boca raton': 'FL',
+    'baltimore': 'MD', 'bethesda': 'MD', 'rockville': 'MD', 'reston': 'VA', 'mclean': 'VA',
+    'somerville': 'MA', 'waltham': 'MA', 'providence': 'RI', 'hartford': 'CT', 'stamford': 'CT',
+    'new haven': 'CT', 'princeton': 'NJ', 'jersey city': 'NJ', 'hoboken': 'NJ', 'boston': 'MA',
+    'seattle': 'WA', 'bellevue': 'WA', 'redmond': 'WA', 'kirkland': 'WA', 'portland': 'OR',
+    'atlanta': 'GA', 'chicago': 'IL', 'honolulu': 'HI', 'boise': 'ID', 'albuquerque': 'NM',
+    'omaha': 'NE', 'des moines': 'IA', 'louisville': 'KY', 'new orleans': 'LA', 'oklahoma city': 'OK',
+    'tulsa': 'OK', 'huntsville': 'AL', 'wilmington': 'DE',
+}
+US_LOCATION_ALIASES = {
+    'sf': 'San Francisco, CA', 'sfo': 'San Francisco, CA', 'sf bay area': 'San Francisco Bay Area',
+    'bay area': 'San Francisco Bay Area', 'san francisco bay area': 'San Francisco Bay Area',
+    'nyc': 'New York, NY', 'ny': 'New York, NY', 'new york city': 'New York, NY', 'la': 'Los Angeles, CA',
+    'dc': 'Washington, DC', 'd.c.': 'Washington, DC', 'washington dc': 'Washington, DC',
+    'washington d.c.': 'Washington, DC', 'washington, d.c.': 'Washington, DC', 'washington, dc': 'Washington, DC',
+    'us': 'United States', 'u.s.': 'United States', 'u.s.a.': 'United States', 'usa': 'United States',
+}
+_LOCATION_DECORATION_RE = re.compile(
+    r'\s*(?:[-–—,(]\s*)?\b(?:hq|headquarters|head office|main office|office)\b\)?\s*$|^\s*(?:hq|headquarters)\s*[-–—:]\s*',
+    re.I,
+)
+_REMOTE_FILLER_RE = re.compile(
+    r'\b(?:remote|multiple locations?|multi-?location|various(?: locations)?|anywhere|flexible|nationwide|home[- ]based|us|usa|u\.s\.a?\.?|united states)\b',
+    re.I,
+)
+US_COUNTRY_NAMES = {'us', 'usa', 'u.s.', 'u.s.a.', 'united states', 'united states of america'}
+CA_COUNTRY_NAMES = {'ca', 'can', 'canada'}
+
 def normalize_location(location):
     if not location:
         return location
@@ -519,6 +563,15 @@ def normalize_location(location):
 
         if pl in CITY_DEFAULTS:
             return CITY_DEFAULTS[pl]
+        if pl in US_LOCATION_ALIASES:
+            return US_LOCATION_ALIASES[pl]
+        stripped = _LOCATION_DECORATION_RE.sub('', part).strip(' -–—,')
+        if stripped and stripped != part:
+            return _normalize_part(stripped)
+        if pl in US_CITY_STATE:
+            return f'{part}, {US_CITY_STATE[pl]}'
+        if _REMOTE_FILLER_RE.search(part) and not _REMOTE_FILLER_RE.sub('', part).strip(' -–—,/()&'):
+            return 'Remote (US)'
         return part
 
     location = location.replace('•', ';')
@@ -1154,9 +1207,19 @@ def is_us_location(location):
     if not location or location.strip() == '':
         return False
 
-                                                          
     location = normalize_location(location)
+    segments = [normalize_location(x.strip()) for x in re.split(r'\s*;\s*|\s*\|\s*|\s+/\s+', location) if x.strip()]
+    if len(segments) > 1:
+        flags = [_is_us_segment(x) for x in segments]
+        concrete = any(f and x.lower() not in ('remote (us)', 'remote') for f, x in zip(flags, segments))
+        return concrete or all(flags)
+    return _is_us_segment(location)
+
+def _is_us_segment(location):
     loc = location.lower()
+
+    if '[non-us:' in loc:
+        return False
 
     if any(s in loc for s in NON_US_SIGNALS):
         return False
@@ -1179,6 +1242,23 @@ def is_us_location(location):
         return True
 
     return False
+
+def location_from_structured(location, country, region='', city=''):
+    country_l = (country or '').strip().lower()
+    if country_l and country_l not in US_COUNTRY_NAMES and country_l not in CA_COUNTRY_NAMES:
+        return f'{location} [non-US:{country}]'
+    if is_us_location(location):
+        return location
+    if country_l in US_COUNTRY_NAMES or country_l in CA_COUNTRY_NAMES:
+        base = (location or city or '').strip()
+        region_abbr = US_STATE_ABBRS.get((region or '').strip().lower()) or CA_PROVINCE_ABBRS.get((region or '').strip().lower())
+        if city and region_abbr:
+            return f'{city.strip()}, {region_abbr}'
+        if base:
+            suffix = 'Canada' if country_l in CA_COUNTRY_NAMES else 'USA'
+            return normalize_location(f'{base}, {suffix}') if suffix == 'USA' else f'{base}, Canada'
+        return 'Remote (US)' if country_l in US_COUNTRY_NAMES else 'Remote (Canada)'
+    return location
 
 OFFCYCLE_SEASONS = (
     'Co-op', 'Fall 2027', 'Spring 2027', 'Winter 2027',
@@ -1585,6 +1665,7 @@ def scrape_lever(company, slug):
         for job in resp.json():
             title = job.get('text', '')
             location = job.get('categories', {}).get('location', '')
+            location = location_from_structured(location, job.get('country', ''))
             relevant = is_candidate_title(title)
             if relevant and is_us_location(location):
                 jobs.append({
@@ -1615,6 +1696,13 @@ def scrape_ashby(company, slug):
         for job in postings:
             title = job.get('title', '')
             location = job.get('locationName', '') or job.get('location', '')
+            postal = (job.get('address') or {}).get('postalAddress') or {}
+            location = location_from_structured(
+                location,
+                postal.get('addressCountry', ''),
+                postal.get('addressRegion', ''),
+                postal.get('addressLocality', ''),
+            )
             relevant = is_candidate_title(title)
             if relevant and is_us_location(location):
                 apply_url = (
