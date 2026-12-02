@@ -79,7 +79,7 @@ _llm_next_ok = 0.0
 _LLM_MIN_INTERVAL = float(os.environ.get('LLM_MIN_INTERVAL', '1.25'))
 
 
-_WORKDAY_POST_ATTEMPTS = 5
+_WORKDAY_POST_ATTEMPTS = 2
 
 def _workday_post(api_url, payload, headers, timeout=(8, 20)):
     global _workday_next_ok, _workday_interval
@@ -107,7 +107,7 @@ def _workday_post(api_url, payload, headers, timeout=(8, 20)):
                 retry_after = float(resp.headers.get('Retry-After', ''))
             except (TypeError, ValueError):
                 retry_after = 0.0
-            pause = min(45.0, max(retry_after, 2.0 * (2 ** attempt)))
+            pause = min(8.0, max(retry_after, min(2.0, 1.0 * (2 ** attempt))))
             with _workday_gate:
                 _workday_interval = min(
                     _WORKDAY_INTERVAL_MAX, max(_workday_interval * 1.6, 1.0),
@@ -2090,8 +2090,8 @@ def scrape_oracle(company, host, site_number, keywords=None):
     return jobs
 
 _workday_rate_limited = set()
-MAX_WORKDAY_PAGES_HARD = 6
-MAX_WORKDAY_DETAIL_FETCHES = 12
+MAX_WORKDAY_PAGES_HARD = 3
+MAX_WORKDAY_DETAIL_FETCHES = 4
 
 def _workday_detail_location(base_url, tenant, board, external_path, headers):
     path = f'/wday/cxs/{tenant}/{board}{external_path}' if board else f'/wday/cxs/{tenant}{external_path}'
@@ -2196,10 +2196,7 @@ def scrape_workday(company, tenant, instance, board):
                         if (
                             not external_path
                             or detail_fetches >= MAX_WORKDAY_DETAIL_FETCHES
-                            or not (
-                                re.match(r'^\d+ locations?$', raw_location.strip(), re.I)
-                                or _workday_location_unknown(location)
-                            )
+                            or not re.match(r'^\d+ locations?$', raw_location.strip(), re.I)
                         ):
                             continue
                         detail_fetches += 1
@@ -3440,7 +3437,7 @@ def main():
 
         if BOARD_GROUP == 'workday':
             pending_tasks = list(scrape_tasks)
-            reserve_sec = 180.0
+            reserve_sec = 90.0
             while pending_tasks or futures:
                 if (
                     _workday_deadline is not None
@@ -3490,15 +3487,17 @@ def main():
                     print(f'  [task] Future error: {e}')
 
     if BOARD_GROUP == 'workday' and workday_total:
-        processed = max(0, workday_total - workday_retry_count - scrape_skipped_budget)
+        completed = scrape_ok + scrape_empty + scrape_fail
+        advanced = max(0, completed - workday_retry_count)
         _save_workday_cursor(
-            (workday_cursor_start + processed) % workday_total,
+            (workday_cursor_start + advanced) % workday_total,
             sorted(_workday_rate_limited)[:25],
         )
         print(
             f'  [workday] cursor {workday_cursor_start} -> '
-            f'{(workday_cursor_start + processed) % workday_total} '
-            f'({processed} board(s) processed, {len(_workday_rate_limited)} rate limited)'
+            f'{(workday_cursor_start + advanced) % workday_total} '
+            f'({completed} board(s) completed, {advanced} advanced, '
+            f'{len(_workday_rate_limited)} rate limited)'
         )
 
     print(
