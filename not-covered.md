@@ -8,13 +8,13 @@ This file is the source of truth for gaps. Companies listed under `companies.yml
 
 | Source | Mechanism | Config |
 | --- | --- | --- |
-| Greenhouse | public boards API | `companies.yml` → `greenhouse` (943 boards) |
-| Lever | public postings API | `lever` (347) |
-| Ashby | posting API | `ashby` (826) |
-| Workday | CXS jobs API | `workday` (1550) |
+| Greenhouse | public boards API | `companies.yml` → `greenhouse` (960 boards) |
+| Lever | public postings API | `lever` (349) |
+| Ashby | posting API | `ashby` (827) |
+| Workday | CXS jobs API | `workday` (1592) |
 | SmartRecruiters | public postings API | `smartrecruiters` (235) |
-| iCIMS | search API | `icims` (328) |
-| Oracle HCM | CE recruit API | `oracle` (193) |
+| iCIMS | search API | `icims` (330) |
+| Oracle HCM | CE recruit API | `oracle` (195) |
 | Workable | public accounts API | `workable` (230) |
 | UKG / UltiPro | LoadSearchResults | `ukg` (75) |
 | BambooHR | `/careers/list` | `bamboohr` (81) |

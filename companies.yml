@@ -137,6 +137,8 @@ greenhouse:
   slug: "applovin"
 - name: Apptronik
   slug: "apptronik"
+- name: AQR Capital Management
+  slug: "joblinks"
 - name: Aquatic
   slug: "aquaticcapitalmanagement"
 - name: Arc
@@ -159,6 +161,10 @@ greenhouse:
   slug: "armada"
 - name: Armadin
   slug: "armadin"
+- name: Artefact
+  slug: "artefactlinkedin"
+- name: Artefact
+  slug: "artefactnoram"
 - name: Arvinas
   slug: "arvinas"
 - name: Asana
@@ -359,6 +365,8 @@ greenhouse:
   slug: "carefeed"
 - name: CarGurus
   slug: "cargurus"
+- name: CarGurus
+  slug: "ecjobb"
 - name: Carta
   slug: "carta"
 - name: Cartesian Systems
@@ -569,6 +577,8 @@ greenhouse:
   slug: "dvtrading"
 - name: dv01
   slug: "dv01"
+- name: Dymon Asia Capital
+  slug: "dymonasiacapitalsingaporepteltd"
 - name: EarnIn
   slug: "earnin"
 - name: Echodyne
@@ -587,8 +597,12 @@ greenhouse:
   slug: "emergentlabsinc"
 - name: Energy Solutions
   slug: "energysolutions"
+- name: Energy Solutions
+  slug: "energysolutionsinternships"
 - name: EnergyHub
   slug: "energyhub"
+- name: Engelhart
+  slug: "engelhart"
 - name: Engineers Gate
   slug: "engineersgate"
 - name: Enigma
@@ -611,6 +625,8 @@ greenhouse:
   slug: "eqtcorporation"
 - name: Esri
   slug: "esri"
+- name: Esri
+  slug: "studentprogram"
 - name: Eudia
   slug: "eudia"
 - name: Eulerity
@@ -663,6 +679,8 @@ greenhouse:
   slug: "fiveringsllc"
 - name: Flagship Pioneering
   slug: "fspco-op012325"
+- name: Flagship Pioneering
+  slug: "flagshippioneeringinc"
 - name: Flexport
   slug: "flexport"
 - name: FlightHub
@@ -779,6 +797,8 @@ greenhouse:
   slug: "growthloop"
 - name: GRVTY
   slug: "grvty"
+- name: GSA Capital
+  slug: "gsacapital"
 - name: Guidepoint
   slug: "guidepoint"
 - name: GuidePoint Security
@@ -801,6 +821,8 @@ greenhouse:
   slug: "hawkeye360"
 - name: Headlands Technologies
   slug: "headlandstechnologiesllc"
+- name: Hearst
+  slug: "hearst"
 - name: HeartFlow
   slug: "heartflowinc"
 - name: HELLBENDER
@@ -849,6 +871,8 @@ greenhouse:
   slug: "icapitalnetwork"
 - name: ICONIQ Capital
   slug: "iconiq"
+- name: ICONIQ Capital
+  slug: "iconiqhandshake"
 - name: ID.me
   slug: "idmeuniversityrecruiting"
 - name: IEM
@@ -927,6 +951,8 @@ greenhouse:
   slug: "a3c41b8b71eff8c4"
 - name: IXL Learning
   slug: "ixllearning"
+- name: Jane Street
+  slug: "janestreet"
 - name: Jencap
   slug: "jencapinc"
 - name: Jomboy Media
@@ -1125,10 +1151,14 @@ greenhouse:
   slug: "murj"
 - name: Nanopath
   slug: "nanopathinc"
+- name: Nasdaq
+  slug: "nasdaq"
 - name: Natera
   slug: "natera"
 - name: National Information Solutions Cooperative
   slug: "nisc"
+- name: National Information Solutions Cooperative
+  slug: "testnisc"
 - name: National Life
   slug: "nationallifeinsurancecompany"
 - name: Neo4j
@@ -1263,6 +1293,8 @@ greenhouse:
   slug: "pathward"
 - name: PatientPoint
   slug: "patientpoint"
+- name: PatientPoint
+  slug: "patientpointinviteonly"
 - name: Pattern Data
   slug: "patterndata"
 - name: Payoneer
@@ -1886,6 +1918,8 @@ greenhouse:
 - name: Zynga
   slug: "zyngacareers"
 
+- name: Zynga
+  slug: "zyngaearlycareers"
 lever:
 - name: Acceldata
   slug: "acceldata"
@@ -2011,6 +2045,8 @@ lever:
   slug: "cgsfederal"
 - name: CIM Group
   slug: "cimgroup"
+- name: Cirrus Logic
+  slug: "cirrus"
 - name: Civitech
   slug: "civitech"
 - name: Cloudforce
@@ -2297,6 +2333,8 @@ lever:
   slug: "palantir"
 - name: Parallel Wireless
   slug: "parallelwireless"
+- name: Parkdepot
+  slug: "salesdemo-jr"
 - name: Patch My PC
   slug: "patchmypc"
 - name: Pattern
@@ -3268,6 +3306,10 @@ workday:
   tenant: "allegion"
   instance: "wd5"
   board: "careers"
+- name: Allegion
+  tenant: "allegion"
+  instance: "wd5"
+  board: "EarlyTalent_Careers"
 - name: Allegro MicroSystems
   tenant: "allegromicro"
   instance: "wd5"
@@ -3384,6 +3426,10 @@ workday:
   tenant: "amfam"
   instance: "wd1"
   board: "AmFamGroupInternCareers"
+- name: American Family Insurance Group
+  tenant: "amfam"
+  instance: "wd1"
+  board: "Careers"
 - name: American Fidelity
   tenant: "americanfidelity"
   instance: "wd5"
@@ -3528,6 +3574,14 @@ workday:
   tenant: "asu"
   instance: "wd1"
   board: "ASUStaffCareers"
+- name: Arizona State University
+  tenant: "asuep"
+  instance: "wd5"
+  board: "ASUFoundation"
+- name: Arizona State University
+  tenant: "asuep"
+  instance: "wd5"
+  board: "ASUEP"
 - name: Arkansas Blue Cross
   tenant: "arkbluecross"
   instance: "wd1"
@@ -3604,6 +3658,10 @@ workday:
   tenant: "assurant"
   instance: "wd1"
   board: "External_Limited_Posting"
+- name: Assurant
+  tenant: "assurant"
+  instance: "wd1"
+  board: "Assurant_Careers"
 - name: Astemo
   tenant: "astemo"
   instance: "wd102"
@@ -3684,6 +3742,10 @@ workday:
   tenant: "availity"
   instance: "wd1"
   board: "availity_careers_us"
+- name: Avanade
+  tenant: "accenture"
+  instance: "wd103"
+  board: "AvanadeCareers"
 - name: AVEVA
   tenant: "aveva"
   instance: "wd3"
@@ -3912,6 +3974,10 @@ workday:
   tenant: "blackrock"
   instance: "wd1"
   board: "BlackRock_Professional"
+- name: BlackRock
+  tenant: "blackrock"
+  instance: "wd1"
+  board: "BlackRock_Early_Careers_Program"
 - name: Blackstone
   tenant: "blackstone"
   instance: "wd1"
@@ -4012,6 +4078,10 @@ workday:
   tenant: "bostondynamics"
   instance: "wd1"
   board: "Boston_Dynamics_Career"
+- name: Boston Dynamics
+  tenant: "bostondynamics"
+  instance: "wd1"
+  board: "Boston_Dynamics"
 - name: Boston Medical Center
   tenant: "bmc"
   instance: "wd1"
@@ -4112,6 +4182,10 @@ workday:
   tenant: "brownhealth"
   instance: "wd12"
   board: "External_Careers"
+- name: Bruce Power
+  tenant: "brucepower"
+  instance: "wd3"
+  board: "BrucePower"
 - name: Brunswick
   tenant: "brunswick"
   instance: "wd1"
@@ -4152,6 +4226,18 @@ workday:
   tenant: "cadence"
   instance: "wd1"
   board: "External_Careers"
+- name: Cadence Design Systems
+  tenant: "cadence"
+  instance: "wd1"
+  board: "University_Talent"
+- name: Cadence Design Systems
+  tenant: "cadence"
+  instance: "wd1"
+  board: "University_Talent_Intern"
+- name: Cadence Design Systems
+  tenant: "cadence"
+  instance: "wd1"
+  board: "Univ_Careers"
 - name: CAE
   tenant: "cae"
   instance: "wd3"
@@ -4492,6 +4578,10 @@ workday:
   tenant: "cityofvancouver"
   instance: "wd5"
   board: "COV"
+- name: City Utilities of Springfield
+  tenant: "cityutilities"
+  instance: "wd5"
+  board: "Careers"
 - name: Clairo
   tenant: "clarioclinical"
   instance: "wd1"
@@ -4560,10 +4650,18 @@ workday:
   tenant: "cognex"
   instance: "wd1"
   board: "External_Career_Site"
+- name: Cohesity
+  tenant: "cohesity"
+  instance: "wd5"
+  board: "Cohesity_Careers"
 - name: Collectors
   tenant: "collectorsuniverse"
   instance: "wd1"
   board: "collectors"
+- name: Colliers
+  tenant: "colliers"
+  instance: "wd3"
+  board: "Colliers-External-Career-Site"
 - name: Colonial Pipeline Company
   tenant: "colpipe"
   instance: "wd1"
@@ -4656,6 +4754,10 @@ workday:
   tenant: "cornell"
   instance: "wd1"
   board: "cornellpositions"
+- name: Corpay
+  tenant: "corpay"
+  instance: "wd103"
+  board: "ext_001"
 - name: Corteva
   tenant: "corteva"
   instance: "wd5"
@@ -4932,6 +5034,10 @@ workday:
   tenant: "doterra"
   instance: "wd1"
   board: "doTERRACareers"
+- name: Dover
+  tenant: "dover"
+  instance: "wd103"
+  board: "Dover"
 - name: Dow Chemical Company
   tenant: "dow"
   instance: "wd1"
@@ -4948,6 +5054,10 @@ workday:
   tenant: "draftkings"
   instance: "wd1"
   board: "DraftKings"
+- name: DraftKings
+  tenant: "draftkings"
+  instance: "wd1"
+  board: "Campus_Career_Portal"
 - name: Draper
   tenant: "draper"
   instance: "wd5"
@@ -5236,6 +5346,10 @@ workday:
   tenant: "farmerfocus"
   instance: "wd5"
   board: "FarmerFocus"
+- name: Federal Home Loan Bank of Dallas
+  tenant: "fhlb"
+  instance: "wd1"
+  board: "FHLB_Careers"
 - name: Federal Home Loan Bank of Indianapolis
   tenant: "fhlbi"
   instance: "wd1"
@@ -5344,6 +5458,10 @@ workday:
   tenant: "fiserv"
   instance: "wd5"
   board: "ext"
+- name: Fiskars Group
+  tenant: "fiskars"
+  instance: "wd3"
+  board: "FiskarsGroup"
 - name: Flex
   tenant: "flextronics"
   instance: "wd1"
@@ -5516,6 +5634,10 @@ workday:
   tenant: "gdit"
   instance: "wd5"
   board: "external_career_site"
+- name: General Dynamics Information Technology
+  tenant: "gdit"
+  instance: "wd5"
+  board: "gdit_earlytalent"
 - name: General Motors
   tenant: "generalmotors"
   instance: "wd5"
@@ -5608,6 +5730,10 @@ workday:
   tenant: "graco"
   instance: "wd501"
   board: "Graco_Careers"
+- name: Grand Canyon Education
+  tenant: "gcu"
+  instance: "wd1"
+  board: "GCEC"
 - name: Grand Canyon University
   tenant: "gcu"
   instance: "wd1"
@@ -5788,6 +5914,10 @@ workday:
   tenant: "hntb"
   instance: "wd5"
   board: "hntb_university_careers"
+- name: HNTB
+  tenant: "hntb"
+  instance: "wd5"
+  board: "hntb_careers"
 - name: Home Depot
   tenant: "homedepot"
   instance: "wd5"
@@ -5920,6 +6050,10 @@ workday:
   tenant: "iko"
   instance: "wd3"
   board: "iko_careers"
+- name: Illinois Tool Works
+  tenant: "itw"
+  instance: "wd5"
+  board: "external"
 - name: Illumina
   tenant: "illumina"
   instance: "wd1"
@@ -5972,6 +6106,10 @@ workday:
   tenant: "insperity"
   instance: "wd12"
   board: "NSP"
+- name: Inspire Brands
+  tenant: "inspirebrands"
+  instance: "wd5"
+  board: "InspireCareers"
 - name: Insulet Corporation
   tenant: "insulet"
   instance: "wd5"
@@ -6016,6 +6154,10 @@ workday:
   tenant: "interdigital"
   instance: "wd5"
   board: "InterDigital_Career"
+- name: Interdigital
+  tenant: "interdigital"
+  instance: "wd5"
+  board: "InterDigital_Intern"
 - name: Interface
   tenant: "interface"
   instance: "wd1"
@@ -6264,6 +6406,10 @@ workday:
   tenant: "kiongroup"
   instance: "wd3"
   board: "kiongroup"
+- name: KION Group
+  tenant: "kiongroup"
+  instance: "wd3"
+  board: "KION_SCS"
 - name: Kiss Products
   tenant: "kissusa"
   instance: "wd12"
@@ -6484,6 +6630,10 @@ workday:
   tenant: "lseg"
   instance: "wd3"
   board: "Careers"
+- name: LSEG
+  tenant: "lseg"
+  instance: "wd3"
+  board: "Graduate_Careers"
 - name: Lumentum
   tenant: "lumentum"
   instance: "wd5"
@@ -6576,6 +6726,10 @@ workday:
   tenant: "marmon"
   instance: "wd501"
   board: "Marmon_MSIP_Internships"
+- name: Marmon Holdings
+  tenant: "marmon"
+  instance: "wd501"
+  board: "Marmon_Careers"
 - name: Marriott Vacations Worldwide
   tenant: "mymvw"
   instance: "wd5"
@@ -6588,6 +6742,10 @@ workday:
   tenant: "mmc"
   instance: "wd1"
   board: "MMC"
+- name: Martin Marietta
+  tenant: "martinmarietta"
+  instance: "wd5"
+  board: "Martin_Marietta_Careers"
 - name: Marvell Technology
   tenant: "marvell"
   instance: "wd1"
@@ -6956,6 +7114,10 @@ workday:
   tenant: "ncratleos"
   instance: "wd1"
   board: "ext_intern"
+- name: NCR Atleos
+  tenant: "ncratleos"
+  instance: "wd1"
+  board: "ext_non_usalteos"
 - name: NCR Voyix
   tenant: "ncr"
   instance: "wd1"
@@ -7008,6 +7170,10 @@ workday:
   tenant: "newrez"
   instance: "wd1"
   board: "NewrezCareers"
+- name: Newrez
+  tenant: "newrez"
+  instance: "wd1"
+  board: "NRZ"
 - name: NewYork-Presbyterian
   tenant: "nyp"
   instance: "wd1"
@@ -7176,6 +7342,10 @@ workday:
   tenant: "interpublic"
   instance: "wd5"
   board: "omc"
+- name: Omya
+  tenant: "omya"
+  instance: "wd3"
+  board: "Omya"
 - name: OneMain Financial
   tenant: "myhrhome"
   instance: "wd1"
@@ -7424,6 +7594,10 @@ workday:
   tenant: "polaris"
   instance: "wd5"
   board: "PolarisJobs"
+- name: Postman
+  tenant: "postman"
+  instance: "wd108"
+  board: "careers"
 - name: Power Design, Inc
   tenant: "powerdesigninc"
   instance: "wd5"
@@ -7688,6 +7862,10 @@ workday:
   tenant: "revantage"
   instance: "wd1"
   board: "Revantage"
+- name: Revelyst
+  tenant: "revelyst"
+  instance: "wd1"
+  board: "EXTERNAL_REVELYST"
 - name: Revvity
   tenant: "revvity"
   instance: "wd103"
@@ -7752,6 +7930,10 @@ workday:
   tenant: "rockwellautomation"
   instance: "wd1"
   board: "external_rockwell_automation"
+- name: Rockwell Automation
+  tenant: "rockwellautomation"
+  instance: "wd1"
+  board: "External-Rockwell-Automation-Early-Careers"
 - name: ROCKWOOL Group
   tenant: "rockwoolgroup"
   instance: "wd3"
@@ -7792,6 +7974,10 @@ workday:
   tenant: "ryan"
   instance: "wd1"
   board: "Students-Graduates"
+- name: Ryan
+  tenant: "ryan"
+  instance: "wd1"
+  board: "RyanCareers"
 - name: Ryan Companies
   tenant: "ryancompanies"
   instance: "wd5"
@@ -7840,6 +8026,10 @@ workday:
   tenant: "salesforce"
   instance: "wd12"
   board: "External_Career_Site"
+- name: Salesforce
+  tenant: "salesforce"
+  instance: "wd12"
+  board: "Futureforce_Internships"
 - name: Sallie Mae
   tenant: "sallie-mae"
   instance: "wd5"
@@ -8256,6 +8446,10 @@ workday:
   tenant: "sunlife"
   instance: "wd3"
   board: "Campus"
+- name: Sun Life
+  tenant: "sunlife"
+  instance: "wd3"
+  board: "Experienced-Jobs"
 - name: Suncor
   tenant: "suncor"
   instance: "wd1"
@@ -8380,6 +8574,10 @@ workday:
   tenant: "tencent"
   instance: "wd1"
   board: "tencent_careers"
+- name: Tencent
+  tenant: "tencent"
+  instance: "wd1"
+  board: "Lightspeed"
 - name: Terex
   tenant: "terex"
   instance: "wd1"
@@ -9040,6 +9238,10 @@ workday:
   tenant: "wattswater"
   instance: "wd5"
   board: "Intern-External"
+- name: Watts Water
+  tenant: "wattswater"
+  instance: "wd5"
+  board: "external"
 - name: Wawa
   tenant: "wawa"
   instance: "wd1"
@@ -9240,6 +9442,10 @@ workday:
   tenant: "zoetis"
   instance: "wd5"
   board: "zoetis"
+- name: ZOLL Medical
+  tenant: "zoll"
+  instance: "wd5"
+  board: "ZOLLMedicalCorp"
 - name: Zoom
   tenant: "zoom"
   instance: "wd5"
@@ -9843,6 +10049,8 @@ icims:
   - "Early Career"
   - "co-op"
   - "Associate"
+- name: By Light Professional IT Services
+  host: "jobs-vincir.icims.com"
 - name: Cadmus
   host: "careers-cadmusgroup.icims.com"
   keywords:
@@ -11130,6 +11338,8 @@ icims:
   - "Early Career"
   - "co-op"
   - "Associate"
+- name: Harvard Companies
+  host: "corporate-harvard.icims.com"
 - name: HealthEdge
   host: "careers-healthedge.icims.com"
   keywords:
@@ -15114,6 +15324,8 @@ ashby:
   slug: "varick-agents"
 - name: Veeda AI
   slug: "veeda-labs"
+- name: Veeda AI
+  slug: "veeda-ai"
 - name: Vega Investment Technologies
   slug: "vega"
 - name: Vendelux
@@ -15402,6 +15614,9 @@ oracle:
 - name: Emergent Holdings
   host: "ejko.fa.us2.oraclecloud.com"
   site: "CX_5"
+- name: Emergent Holdings
+  host: "ejko.fa.us2.oraclecloud.com"
+  site: "CX_2"
 - name: Emerson Electric
   host: "hdjq.fa.us2.oraclecloud.com"
   site: "CX_1"
@@ -15474,6 +15689,9 @@ oracle:
 - name: Honeywell
   host: "ibqbjb.fa.ocs.oraclecloud.com"
   site: "Honeywell"
+- name: Honeywell Aerospace
+  host: "icfcjb.fa.ocs.oraclecloud.com"
+  site: "Aerospace"
 - name: Hormel Foods
   host: "ekkh.fa.us2.oraclecloud.com"
   site: "CX_2002"
