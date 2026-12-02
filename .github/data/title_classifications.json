@@ -39896,8 +39896,9 @@
   },
   "cyber incident response lead": {
     "t": false,
-    "c": "stale",
-    "v": ""
+    "c": "low",
+    "v": "",
+    "a": 0
   },
   "sr manager, machine learning engineering": {
     "t": true,
@@ -62221,8 +62222,9 @@
   },
   "public policy intern": {
     "t": false,
-    "c": "stale",
-    "v": ""
+    "c": "low",
+    "v": "",
+    "a": 0
   },
   "program manager intern": {
     "t": true,
@@ -79470,7 +79472,7 @@
   },
   "research scientist intern": {
     "t": false,
-    "c": "stale",
+    "c": "low",
     "v": "cs-is-v2",
     "a": 0,
     "b": "s"
