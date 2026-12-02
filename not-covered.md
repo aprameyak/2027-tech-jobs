@@ -8,7 +8,7 @@ This file is the source of truth for gaps. Companies listed under `companies.yml
 
 | Source | Mechanism | Config |
 | --- | --- | --- |
-| Greenhouse | public boards API | `companies.yml` → `greenhouse` (960 boards) |
+| Greenhouse | public boards API | `companies.yml` → `greenhouse` (982 boards) |
 | Lever | public postings API | `lever` (349) |
 | Ashby | posting API | `ashby` (827) |
 | Workday | CXS jobs API | `workday` (1592) |

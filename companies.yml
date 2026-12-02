@@ -211,8 +211,12 @@ greenhouse:
   slug: "authenticbrandsgroup"
 - name: Authentic Insurance
   slug: "authenticinsurance"
+- name: Autura
+  slug: "autura"
 - name: Avante
   slug: "avante"
+- name: Avathon
+  slug: "avathon"
 - name: AvePoint
   slug: "avepoint"
 - name: AvidXchange
@@ -273,6 +277,8 @@ greenhouse:
   slug: "birdygrey"
 - name: BitGo
   slug: "bitgo"
+- name: Bitmovin
+  slug: "bitmovin"
 - name: BlackEdge Capital
   slug: "blackedgecapital"
 - name: BlackSky
@@ -353,6 +359,8 @@ greenhouse:
   slug: "canonical"
 - name: Capco
   slug: "capco"
+- name: Capital de Recherche Tower
+  slug: "capitalderecherchetower"
 - name: Capital on Tap
   slug: "capitalontap"
 - name: Capital Technology Group
@@ -371,6 +379,8 @@ greenhouse:
   slug: "carta"
 - name: Cartesian Systems
   slug: "cartesiansystems"
+- name: Carvana
+  slug: "carvana"
 - name: CaseGuard
   slug: "caseguard"
 - name: Castelion
@@ -413,6 +423,8 @@ greenhouse:
   slug: "chime"
 - name: ChowBus
   slug: "chowbus"
+- name: ChukMedia
+  slug: "chukmedia"
 - name: Civis Analytics
   slug: "civisanalytics"
 - name: Clarity Innovations
@@ -511,6 +523,8 @@ greenhouse:
   slug: "5364856uhdfnvbkldfnbhrpkdfgbdvtyhro"
 - name: DB E.C.O. North America
   slug: "dbeconorthamerica"
+- name: DeciBio Consulting
+  slug: "decibio"
 - name: DeepLocal
   slug: "deeplocal"
 - name: Defense Unicorns
@@ -529,6 +543,8 @@ greenhouse:
   slug: "devtechnology"
 - name: DevRev
   slug: "devrev"
+- name: Dexis Consulting Group
+  slug: "dexisconsultinggroup"
 - name: DH Pace
   slug: "dhpace"
 - name: DiDi Global
@@ -551,6 +567,8 @@ greenhouse:
   slug: "msfcareers"
 - name: Docugami
   slug: "docugami"
+- name: Domino Data Lab
+  slug: "dominodatalab"
 - name: DoorDash
   slug: "doordashusa"
 - name: DoorDash
@@ -613,6 +631,8 @@ greenhouse:
   slug: "enova"
 - name: EoS Fitness
   slug: "eosfitness"
+- name: EOS IT Solutions
+  slug: "eositsolutions"
 - name: Epic Games
   slug: "epicgames"
 - name: EPIC Insurance Brokers & Consultants
@@ -641,6 +661,8 @@ greenhouse:
   slug: "evolver"
 - name: Excel Sports Management
   slug: "excelsportsmanagement"
+- name: Exiger
+  slug: "exiger"
 - name: ExodusPoint
   slug: "exoduspoint"
 - name: F. Schumacher & Co.
@@ -827,6 +849,8 @@ greenhouse:
   slug: "heartflowinc"
 - name: HELLBENDER
   slug: "hellbenderinc"
+- name: Helsing
+  slug: "helsing"
 - name: Herald
   slug: "heraldapi"
 - name: Heven AeroTech
@@ -1069,6 +1093,8 @@ greenhouse:
   slug: "marqeta"
 - name: Marshall Wace
   slug: "mwinternshipprogram"
+- name: MasterControl
+  slug: "mastercontrol"
 - name: Maven Clinic
   slug: "mavenclinic"
 - name: Maven Securities
@@ -1231,6 +1257,8 @@ greenhouse:
   slug: "olsson"
 - name: Omada Health
   slug: "omadahealth"
+- name: Omen AI
+  slug: "omenai"
 - name: Omnicom Health
   slug: "omnicomhealth"
 - name: Onapsis
@@ -1361,6 +1389,8 @@ greenhouse:
   slug: "postman"
 - name: Postscript
   slug: "postscript"
+- name: PQShield
+  slug: "pqshield"
 - name: Practising Law Institute
   slug: "practisinglawinstitute"
 - name: Precisely
@@ -1373,6 +1403,8 @@ greenhouse:
   slug: "presencelearning"
 - name: Pretium
   slug: "pretiuminternships2027"
+- name: ProCogia
+  slug: "procogia"
 - name: Proconex
   slug: "proconex"
 - name: Profluent
@@ -1429,6 +1461,8 @@ greenhouse:
   slug: "realchemistry"
 - name: Recidiviz
   slug: "recidiviz"
+- name: Red Ventures
+  slug: "redventures"
 - name: Reddit
   slug: "reddit"
 - name: Redwood Materials
@@ -1485,6 +1519,8 @@ greenhouse:
   slug: "ruggedrobotics"
 - name: Sage
   slug: "sage49"
+- name: SageSure
+  slug: "sagesure"
 - name: Samaya AI
   slug: "samayaai"
 - name: SambaNova Systems
@@ -1633,6 +1669,8 @@ greenhouse:
   slug: "stockx"
 - name: Stoke Space
   slug: "stokespacetechnologies"
+- name: Storable
+  slug: "storable"
 - name: STR
   slug: "systemstechnologyresearch"
 - name: Strand Therapeutics
@@ -1653,6 +1691,8 @@ greenhouse:
   slug: "synack"
 - name: Syska Hennessy Group
   slug: "syskahennessy"
+- name: T-Rex Solutions
+  slug: "trexsolutions"
 - name: Tailscale
   slug: "tailscale"
 - name: Take-Two Interactive
@@ -1777,6 +1817,8 @@ greenhouse:
   slug: "uareai"
 - name: Uber Freight
   slug: "uberfreight"
+- name: Udig
+  slug: "udig"
 - name: UJET
   slug: "ujet"
 - name: Ultima Genomics
@@ -1863,6 +1905,8 @@ greenhouse:
   slug: "whitewatermidstream"
 - name: Wikimedia Foundation
   slug: "wikimedia"
+- name: William Blair
+  slug: "williamblair"
 - name: Wilson Elser
   slug: "wilsonelser"
 - name: Winton
@@ -1920,6 +1964,7 @@ greenhouse:
 
 - name: Zynga
   slug: "zyngaearlycareers"
+
 lever:
 - name: Acceldata
   slug: "acceldata"
