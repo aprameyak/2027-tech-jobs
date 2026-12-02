@@ -79679,8 +79679,8 @@
   },
   "post-training research scientist": {
     "t": false,
-    "c": "stale",
-    "v": "cs-is-v2",
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0
   },
   "research scientist, speech technologies (senior, staff, senior staff)": {
