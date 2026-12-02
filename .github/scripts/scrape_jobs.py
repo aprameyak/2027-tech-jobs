@@ -79,15 +79,19 @@ _llm_next_ok = 0.0
 _LLM_MIN_INTERVAL = float(os.environ.get('LLM_MIN_INTERVAL', '1.25'))
 
 
+_WORKDAY_POST_ATTEMPTS = 5
+
 def _workday_post(api_url, payload, headers, timeout=(8, 20)):
     global _workday_next_ok, _workday_interval
     last_resp = None
-    for attempt in range(2):
+    for attempt in range(_WORKDAY_POST_ATTEMPTS):
         with _workday_gate:
             now = time.monotonic()
             wait = max(0.0, _workday_next_ok - now)
             _workday_next_ok = now + wait + _workday_interval
         if wait > 0:
+            if _workday_deadline is not None and time.monotonic() + wait >= _workday_deadline:
+                return last_resp
             time.sleep(wait)
         try:
             resp = _workday_session.post(
@@ -99,17 +103,23 @@ def _workday_post(api_url, payload, headers, timeout=(8, 20)):
             raise
         last_resp = resp
         if resp.status_code == 429:
+            try:
+                retry_after = float(resp.headers.get('Retry-After', ''))
+            except (TypeError, ValueError):
+                retry_after = 0.0
+            pause = min(45.0, max(retry_after, 2.0 * (2 ** attempt)))
             with _workday_gate:
                 _workday_interval = min(
                     _WORKDAY_INTERVAL_MAX, max(_workday_interval * 1.6, 1.0),
                 )
                 _workday_next_ok = max(
-                    _workday_next_ok, time.monotonic() + _workday_interval,
+                    _workday_next_ok, time.monotonic() + pause,
                 )
-            if attempt == 0:
-                time.sleep(min(2.0, _workday_interval))
-                continue
-            return resp
+            if attempt == _WORKDAY_POST_ATTEMPTS - 1:
+                return resp
+            if _workday_deadline is not None and time.monotonic() + pause >= _workday_deadline:
+                return resp
+            continue
         if resp.status_code == 200:
             with _workday_gate:
                 _workday_interval = max(_WORKDAY_INTERVAL_MIN, _workday_interval * 0.9)
@@ -334,6 +344,7 @@ TECH_KEYWORDS = [
     'digital', 'technology', 'technology associate', 'technology analyst',
     'information technology', 'information systems', 'business technology',
     'mis', 'informatics',
+    'programmer', 'cyber', 'computing', 'technologist',
 ]
 
 HIGH_CONFIDENCE_TECH_SIGNALS = [
@@ -391,6 +402,9 @@ NON_US_SIGNALS = [
     'riyadh', 'saudi arabia',
     'costa rica',
 ]
+_CITY_STATE_RE = re.compile(
+    r"[A-Za-z.'\-]\s(?:" + '|'.join(sorted(a.upper() for a in _US_STATE_ABBRS)) + r")(?:\s*;|\s*$)"
+)
 _NON_US_COUNTRY_PREFIX = re.compile(
     r'(?:^|;\s*)(?:za|sa|cr|gb|de|fr|nl|ie|au|sg|in|jp|cn|il|mx|br),\s',
     re.I,
@@ -1147,6 +1161,9 @@ def is_us_location(location):
            for abbr in _US_STATE_ABBRS):
         return True
 
+    if _CITY_STATE_RE.search(location):
+        return True
+
     return False
 
 OFFCYCLE_SEASONS = (
@@ -1542,6 +1559,11 @@ def scrape_lever(company, slug):
     url = f'https://api.lever.co/v0/postings/{slug}?mode=json'
     try:
         resp = requests.get(url, timeout=(10, 30), headers=HEADERS)
+        if resp.status_code == 404:
+            resp = requests.get(
+                f'https://api.eu.lever.co/v0/postings/{slug}?mode=json',
+                timeout=(10, 30), headers=HEADERS,
+            )
         if resp.status_code != 200:
             print(f'  [{company}] Lever HTTP {resp.status_code}')
             return []
@@ -2061,6 +2083,48 @@ def scrape_oracle(company, host, site_number, keywords=None):
 
     return jobs
 
+_workday_rate_limited = set()
+MAX_WORKDAY_PAGES_HARD = 6
+MAX_WORKDAY_DETAIL_FETCHES = 12
+
+def _workday_detail_location(base_url, tenant, board, external_path, headers):
+    path = f'/wday/cxs/{tenant}/{board}{external_path}' if board else f'/wday/cxs/{tenant}{external_path}'
+    try:
+        resp = requests.get(f'{base_url}{path}', headers=headers, timeout=(8, 20))
+    except Exception:
+        return None
+    if resp.status_code != 200:
+        return None
+    try:
+        info = resp.json().get('jobPostingInfo') or {}
+    except ValueError:
+        return None
+    places = [info.get('location') or '']
+    places += [p for p in (info.get('additionalLocations') or []) if p]
+    country = ((info.get('country') or {}).get('descriptor') or '').strip()
+    return [p for p in places if p], country
+
+def _workday_pick_location(places, country):
+    country_l = country.lower()
+    in_na = country_l in ('united states of america', 'united states', 'canada')
+    us_places = [normalize_location(p) for p in places if is_us_location(p)]
+    if us_places:
+        return '; '.join(dict.fromkeys(us_places))
+    if in_na and places:
+        suffix = 'Canada' if country_l == 'canada' else 'United States'
+        return '; '.join(dict.fromkeys(f'{p}, {suffix}' for p in places))
+    return None
+
+def _workday_location_unknown(location):
+    if not location or not location.strip():
+        return False
+    if is_us_location(location):
+        return False
+    loc = location.lower()
+    if any(s in loc for s in NON_US_SIGNALS) or _NON_US_COUNTRY_PREFIX.search(loc):
+        return False
+    return True
+
 def scrape_workday(company, tenant, instance, board):
     if _workday_deadline is not None and time.monotonic() >= _workday_deadline:
         return []
@@ -2079,6 +2143,7 @@ def scrape_workday(company, tenant, instance, board):
 
     jobs = []
     seen_paths = set()
+    detail_fetches = 0
 
     for search_term in WORKDAY_SEARCH_TERMS:
         if _workday_deadline is not None and time.monotonic() >= _workday_deadline:
@@ -2092,12 +2157,14 @@ def scrape_workday(company, tenant, instance, board):
                 'offset': offset,
                 'searchText': search_term,
             }
+            page_candidates = 0
             try:
                 resp = _workday_post(api_url, payload, wd_headers)
                 if resp is None:
                     break
                 if resp.status_code == 429:
                     print(f'  [{company}] Workday HTTP 429')
+                    _workday_rate_limited.add(f'{tenant}/{board}')
                     return jobs
                 if resp.status_code != 200:
                     print(f'  [{company}] Workday HTTP {resp.status_code} for "{search_term}"')
@@ -2112,26 +2179,55 @@ def scrape_workday(company, tenant, instance, board):
                         continue
                     seen_paths.add(external_path)
                     title = job.get('title', '')
-                    location = normalize_location(job.get('locationsText', '') or '')
+                    raw_location = job.get('locationsText', '') or ''
+                    location = normalize_location(raw_location)
                     relevant = is_candidate_title(title)
-                    if relevant and is_us_location(location):
-                        jobs.append({
-                            'id': f'workday_{tenant}_{external_path}',
-                            'company': company,
-                            'title': title,
-                            'location': location,
-                            'url': _workday_job_url(base_url, board, external_path),
-                            'board': 'Workday',
-                        })
+                    if relevant:
+                        page_candidates += 1
+                    if not relevant:
+                        continue
+                    if not is_us_location(location):
+                        if (
+                            not external_path
+                            or detail_fetches >= MAX_WORKDAY_DETAIL_FETCHES
+                            or not (
+                                re.match(r'^\d+ locations?$', raw_location.strip(), re.I)
+                                or _workday_location_unknown(location)
+                            )
+                        ):
+                            continue
+                        detail_fetches += 1
+                        detail = _workday_detail_location(
+                            base_url, tenant, board, external_path, wd_headers,
+                        )
+                        if not detail:
+                            continue
+                        picked = _workday_pick_location(*detail)
+                        if not picked:
+                            continue
+                        location = picked
+                    jobs.append({
+                        'id': f'workday_{tenant}_{external_path}',
+                        'company': company,
+                        'title': title,
+                        'location': location,
+                        'url': _workday_job_url(base_url, board, external_path),
+                        'board': 'Workday',
+                    })
                 total = data.get('total', 0)
                 offset += len(postings)
                 pages_fetched += 1
-                if offset >= total or pages_fetched >= MAX_WORKDAY_PAGES_PER_TERM:
+                if offset >= total:
+                    break
+                if pages_fetched >= MAX_WORKDAY_PAGES_HARD:
+                    break
+                if pages_fetched >= MAX_WORKDAY_PAGES_PER_TERM and page_candidates == 0:
                     break
             except Exception as e:
                 err = str(e)
                 print(f'  [{company}] Workday error for "{search_term}": {e}')
                 if '429' in err:
+                    _workday_rate_limited.add(f'{tenant}/{board}')
                     return jobs
                 break
 
@@ -2959,6 +3055,32 @@ _BOARD_GROUP_BOARDS = {
     },
 }
 
+def _workday_key(entry):
+    return f"{entry['tenant']}/{entry.get('board', '')}"
+
+def _workday_cursor_file():
+    return Path(f'.github/data/workday_cursor_{WORKDAY_SHARD}.json')
+
+def _load_workday_cursor():
+    try:
+        with open(_workday_cursor_file()) as f:
+            data = json.load(f)
+        return {
+            'next': int(data.get('next', 0)),
+            'retry': [str(x) for x in data.get('retry', [])][:25],
+        }
+    except (OSError, ValueError, TypeError):
+        return {'next': 0, 'retry': []}
+
+def _save_workday_cursor(next_index, retry):
+    previous = set(_load_workday_cursor()['retry'])
+    retry = [k for k in retry if k not in previous]
+    path = _workday_cursor_file()
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with open(path, 'w') as f:
+        json.dump({'next': int(next_index), 'retry': retry}, f)
+        f.write('\n')
+
 def main():
     load_claude_usage()
 
@@ -3035,6 +3157,9 @@ def main():
                 'oracle',
             ))
 
+    workday_cursor_start = 0
+    workday_retry_count = 0
+    workday_total = 0
     if included_boards is None or 'workday' in included_boards:
         workday_entries = list(config.get('workday', []))
         if WORKDAY_SHARD_COUNT > 1:
@@ -3043,8 +3168,18 @@ def main():
                 if i % WORKDAY_SHARD_COUNT == WORKDAY_SHARD
             ]
         if workday_entries:
-            rot = int(time.time() // 86400) % len(workday_entries)
+            cursor = _load_workday_cursor()
+            rot = cursor['next'] % len(workday_entries)
             workday_entries = workday_entries[rot:] + workday_entries[:rot]
+            retry_keys = set(cursor['retry'])
+            if retry_keys:
+                retried = [e for e in workday_entries if _workday_key(e) in retry_keys]
+                workday_entries = retried + [
+                    e for e in workday_entries if _workday_key(e) not in retry_keys
+                ]
+            workday_cursor_start = rot
+            workday_retry_count = len(retried) if retry_keys else 0
+            workday_total = len(workday_entries)
         print(f'Workday shard {WORKDAY_SHARD}/{WORKDAY_SHARD_COUNT}: {len(workday_entries)} board(s)')
         for entry in workday_entries:
             scrape_tasks.append((
@@ -3258,6 +3393,18 @@ def main():
                 except Exception as e:
                     scrape_fail += 1
                     print(f'  [task] Future error: {e}')
+
+    if BOARD_GROUP == 'workday' and workday_total:
+        processed = max(0, workday_total - workday_retry_count - scrape_skipped_budget)
+        _save_workday_cursor(
+            (workday_cursor_start + processed) % workday_total,
+            sorted(_workday_rate_limited)[:25],
+        )
+        print(
+            f'  [workday] cursor {workday_cursor_start} -> '
+            f'{(workday_cursor_start + processed) % workday_total} '
+            f'({processed} board(s) processed, {len(_workday_rate_limited)} rate limited)'
+        )
 
     print(
         f'\nPass 1 complete: {len(candidate_jobs)} candidate job(s) to classify '
