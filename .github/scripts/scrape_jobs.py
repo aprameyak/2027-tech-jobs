@@ -2111,6 +2111,9 @@ _workday_rate_limited = set()
 MAX_WORKDAY_PAGES_HARD = 3
 MAX_WORKDAY_DETAIL_FETCHES = 4
 _WORKDAY_RETRY_CAP = 150
+_WORKDAY_SWEEPS = 3
+_WORKDAY_SWEEP_PAUSE_SEC = 45.0
+_WORKDAY_SWEEP_MIN_SEC = 240.0
 
 def _workday_detail_location(base_url, tenant, board, external_path, headers):
     path = f'/wday/cxs/{tenant}/{board}{external_path}' if board else f'/wday/cxs/{tenant}{external_path}'
@@ -3463,44 +3466,69 @@ def main():
         if BOARD_GROUP == 'workday':
             pending_tasks = list(scrape_tasks)
             reserve_sec = 90.0
-            while pending_tasks or futures:
+            workday_first_pass_done = None
+            for sweep in range(_WORKDAY_SWEEPS + 1):
+                while pending_tasks or futures:
+                    if (
+                        _workday_deadline is not None
+                        and time.monotonic() >= _workday_deadline
+                    ):
+                        scrape_skipped_budget += len(pending_tasks) + len(futures)
+                        print(
+                            f'  [workday] Soft deadline hit — abandoning '
+                            f'{len(pending_tasks)} queued + {len(futures)} in-flight'
+                        )
+                        pending_tasks.clear()
+                        for future in list(futures):
+                            future.cancel()
+                        futures.clear()
+                        break
+                    while (
+                        pending_tasks
+                        and len(futures) < max_workers
+                        and (
+                            _workday_deadline is None
+                            or time.monotonic() < (_workday_deadline - reserve_sec)
+                        )
+                    ):
+                        task = pending_tasks.pop(0)
+                        futures[_submit(task)] = task
+                    if not futures:
+                        scrape_skipped_budget += len(pending_tasks)
+                        break
+                    done, _ = wait(futures, timeout=1.0, return_when=FIRST_COMPLETED)
+                    if not done:
+                        continue
+                    for future in done:
+                        futures.pop(future, None)
+                        try:
+                            _consume_result(future.result())
+                        except Exception as e:
+                            scrape_fail += 1
+                            print(f'  [task] Future error: {e}')
+                if workday_first_pass_done is None:
+                    workday_first_pass_done = scrape_ok + scrape_empty + scrape_fail
+                if sweep >= _WORKDAY_SWEEPS or not _workday_rate_limited:
+                    break
                 if (
                     _workday_deadline is not None
-                    and time.monotonic() >= _workday_deadline
+                    and time.monotonic() + _WORKDAY_SWEEP_MIN_SEC >= _workday_deadline
                 ):
-                    scrape_skipped_budget += len(pending_tasks) + len(futures)
-                    print(
-                        f'  [workday] Soft deadline hit — abandoning '
-                        f'{len(pending_tasks)} queued + {len(futures)} in-flight'
-                    )
-                    pending_tasks.clear()
-                    for future in list(futures):
-                        future.cancel()
-                    futures.clear()
                     break
-                while (
-                    pending_tasks
-                    and len(futures) < max_workers
-                    and (
-                        _workday_deadline is None
-                        or time.monotonic() < (_workday_deadline - reserve_sec)
-                    )
-                ):
-                    task = pending_tasks.pop(0)
-                    futures[_submit(task)] = task
-                if not futures:
-                    scrape_skipped_budget += len(pending_tasks)
+                limited = set(_workday_rate_limited)
+                pending_tasks = [
+                    t for t in scrape_tasks
+                    if t[0] is scrape_workday
+                    and _workday_key({'tenant': t[2], 'board': t[4]}) in limited
+                ]
+                if not pending_tasks:
                     break
-                done, _ = wait(futures, timeout=1.0, return_when=FIRST_COMPLETED)
-                if not done:
-                    continue
-                for future in done:
-                    futures.pop(future, None)
-                    try:
-                        _consume_result(future.result())
-                    except Exception as e:
-                        scrape_fail += 1
-                        print(f'  [task] Future error: {e}')
+                _workday_rate_limited.difference_update(limited)
+                print(
+                    f'  [workday] sweep {sweep + 1}: retrying '
+                    f'{len(pending_tasks)} rate-limited board(s) after a pause'
+                )
+                time.sleep(_WORKDAY_SWEEP_PAUSE_SEC)
         else:
             for task in scrape_tasks:
                 futures[_submit(task)] = task
@@ -3512,7 +3540,7 @@ def main():
                     print(f'  [task] Future error: {e}')
 
     if BOARD_GROUP == 'workday' and workday_total:
-        completed = scrape_ok + scrape_empty + scrape_fail
+        completed = workday_first_pass_done or (scrape_ok + scrape_empty + scrape_fail)
         rate_limited = len(_workday_rate_limited)
         advanced = max(0, completed - rate_limited - workday_retry_count)
         prev_retry = _load_workday_cursor()['retry']
