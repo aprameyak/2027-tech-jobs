@@ -1731,9 +1731,10 @@
     "b": "s"
   },
   "engineering: senior customer forward deployed engineer": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
     "b": "s"
   },
   "global startup and venture program lead": {
@@ -14749,8 +14750,9 @@
   },
   "forward deployed engineer (fde)": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "medium",
+    "v": "cs-is-v4",
+    "a": 0,
     "b": "s"
   },
   "forward deployed engineer, professional services": {
@@ -15051,9 +15053,10 @@
     "b": "s"
   },
   "senior forward deployed engineer": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
     "b": "s"
   },
   "senior global physical security specialist": {
@@ -18686,9 +18689,10 @@
     "v": ""
   },
   "staff forward deployed engineer": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
     "b": "s"
   },
   "staff forward deployment engineer": {
@@ -29519,9 +29523,10 @@
     "v": ""
   },
   "principal forward deployed engineer": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
     "b": "s"
   },
   "principal forward deployed engineer - okta for ai agents": {
@@ -59807,9 +59812,9 @@
     "b": "s"
   },
   "product manager, growth": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -61774,8 +61779,9 @@
   },
   "system software engineer": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
     "b": "s"
   },
   "senior pcb library engineer": {
@@ -65079,9 +65085,11 @@
     "v": ""
   },
   "qa intern": {
-    "t": false,
-    "c": "stale",
-    "v": ""
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "s"
   },
   "ge vernova nuclear - field services spring internship 2027": {
     "t": false,
