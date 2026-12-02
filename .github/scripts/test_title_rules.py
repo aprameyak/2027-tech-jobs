@@ -7,10 +7,30 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from scope_rules import is_out_of_scope_title
 from scrape_jobs import is_auto_addable, is_candidate_title
 
 
 class CandidateTitleTests(unittest.TestCase):
+    def test_reentry_and_launchpad_quant_programs_are_out_of_scope(self):
+        for title in (
+            'Payments Product - United States - 2027 ReEntry Program',
+            'Technology, Data and Product - United States - 2027 Re-Entry Program',
+            '2027 Launchpad Quant Trading Program',
+            'Software Engineering Returnship',
+        ):
+            self.assertTrue(is_out_of_scope_title(title), title)
+            self.assertFalse(is_candidate_title(title), title)
+
+    def test_similar_campus_titles_stay_in_scope(self):
+        for title in (
+            'Software Engineer, New Grad',
+            'Launchpad Software Engineer Program - 2027 New Grad',
+            'Quantitative Researcher, New Grad',
+        ):
+            self.assertFalse(is_out_of_scope_title(title), title)
+
+
     def test_campus_titles_with_a_domain_word_pass(self):
         for title in (
             'Supply Chain Data Science Intern',
