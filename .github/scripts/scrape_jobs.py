@@ -157,6 +157,7 @@ from scope_rules import (
     HARD_REJECT_SIGNALS,
     is_out_of_scope_title,
     is_campus_role_title,
+    has_campus_marker,
 )
 from sponsorship_classifier import (
     build_sponsorship_prompt, extract_visa_snippets, html_to_text, parse_sponsorship_response,
@@ -345,6 +346,9 @@ TECH_KEYWORDS = [
     'information technology', 'information systems', 'business technology',
     'mis', 'informatics',
     'programmer', 'cyber', 'computing', 'technologist',
+    ' llm', 'llm ', 'deep learning', 'reinforcement learning', 'nlp',
+    'computer vision', 'natural language', 'generative ai', 'forward deployed',
+    'application development', 'application developer', 'applications developer',
 ]
 
 HIGH_CONFIDENCE_TECH_SIGNALS = [
@@ -1126,7 +1130,9 @@ def classify_title(title, allow_claude=True):
 def is_candidate_title(title):
     """Wide intake for campus / tech titles — Claude decides discipline."""
     t = title.lower()
-    if any(s in t for s in HARD_REJECT_SIGNALS) or is_out_of_scope_title(title):
+    if is_out_of_scope_title(title):
+        return False
+    if any(s in t for s in HARD_REJECT_SIGNALS) and not has_campus_marker(title):
         return False
     if any(re.search(kw, t) for kw in BOUNDARY_KEYWORDS):
         return True

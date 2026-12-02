@@ -209,6 +209,11 @@ _EXPERIENCED_CAMPUS_OK = re.compile(
 )
 
 
+def has_campus_marker(title):
+    tl = (title or '').lower()
+    return bool(_INTERN_COOP.search(tl) or _NEWGRAD_MARKERS.search(tl))
+
+
 def is_campus_role_title(title, table=None):
     """True only for intern, co-op, or new-grad / early-career style roles."""
     t = (title or '').strip()
