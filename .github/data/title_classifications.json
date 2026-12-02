@@ -55,9 +55,10 @@
     "b": "s"
   },
   "analytics manager, full stack": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
     "b": "s"
   },
   "analytics manager, full stack (fraud analytics)": {
@@ -18530,9 +18531,10 @@
     "b": "s"
   },
   "sr. staff product security engineer": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
     "b": "s"
   },
   "sr. staff security assurance engineer ": {
@@ -35641,9 +35643,10 @@
     "v": ""
   },
   "partner development manager, global networks": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
     "b": "s"
   },
   "partner development manager, netherlands (dutch fluency)": {
@@ -48910,9 +48913,10 @@
     "b": "s"
   },
   "senior software engineer, privacy": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
     "b": "s"
   },
   "senior staff technical program manager, rider loyalty": {
@@ -50688,9 +50692,9 @@
     "b": "s"
   },
   "senior frontend software engineer - marketplace": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -75624,8 +75628,10 @@
   },
   "internal audit intern (summer 2027)": {
     "t": false,
-    "c": "stale",
-    "v": ""
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "s"
   },
   "protein fortification applications intern": {
     "t": false,
