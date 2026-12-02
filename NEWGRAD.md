@@ -1,6 +1,6 @@
 # 🎓 New Grad 2027
 
-1745 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1746 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
@@ -53,6 +53,7 @@
 | Udig | Associate Consultant, Software Engineering | <details><summary>**2 locations**</summary>Nashville, TN</br>Richmond, VA</details> |  | Undergrad | [Apply](https://udig.com/careers/job-listing/?gh_jid=7725140003) | Dec 2 |
 | USAN | Application Developer - Recent Graduate - Hybrid - Norcross, GA | Norcross, GA |  | Undergrad | [Apply](https://usan.bamboohr.com/careers/204?utm_source=aprameyak) | Dec 2 |
 | Valitana | Client Onboarding Software Engineer - Associate | Remote (US) |  | Undergrad | [Apply](https://valitanallc.applytojob.com/apply/4EdhoPT683/Client-Onboarding-Software-Engineer-Associate?utm_source=aprameyak) | Dec 2 |
+| Veradigm | Associate Software Engineer | Raleigh, NC |  | Undergrad | [Apply](https://veradigm.wd12.myworkdayjobs.com/en-US/VR/job/Raleigh-NC/Associate-Software-Engineer_JR11219?utm_source=aprameyak) | Dec 2 |
 | Vertex Service Partners | Junior AI Engineer | Charlotte, NC |  | Undergrad | [Apply](https://job-boards.greenhouse.io/vertexservicepartners/jobs/4517555009?utm_source=aprameyak) | Dec 2 |
 | VTG | Associate DevOps Engineer | Manassas, VA |  | Undergrad | [Apply](https://careers.vtgdefense.com/jobs/9712?lang=en-us) | Dec 2 |
 | ↳ | Junior Systems Engineer | Fort Meade, MD |  | Masters | [Apply](https://careers.vtgdefense.com/jobs/9674?lang=en-us) | Dec 2 |

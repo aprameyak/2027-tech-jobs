@@ -1,12 +1,14 @@
 # 🔄 Off-Cycle Internships & Co-ops
 
-1277 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1281 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START offcycle -->
 
 | Company | Role | Location | Season / Term | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | ------------- | --------- | ---------------- | ----------- |
+| Amentum | Spring 2027 Internship - Cybersecurity | Houston, TX | Spring 2027 | Undergrad | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TX-Houston/Spring-2027-Internship---Cybersecurity_R0176150?utm_source=aprameyak) | Dec 2 |
 | Angel Host | AI Product Engineer Internship - Co-op / Work Placement | Montreal, QC | Co-op | Undergrad | [Apply](https://angelhost.bamboohr.com/careers/123?utm_source=aprameyak) | Dec 2 |
+| Bose | Data Science Co-Op (NLP & GenAI) | <details><summary>**2 locations**</summary>Framingham, MA</br>Atlanta, GA</details> | Co-op | Undergrad | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers/job/US-MA---Framingham/Data-Science-Co-Op--NLP---GenAI-_R29251?utm_source=aprameyak) | Dec 2 |
 | Clean Harbors | MIS Project Manager Co-Op | Norwell, MA | Co-op | Undergrad | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/162173?utm_source=aprameyak) | Dec 2 |
 | Critical Environment Technologies | Application Engineering Co-op | Delta, BC | Co-op | Undergrad | [Apply](https://cetci.bamboohr.com/careers/88?utm_source=aprameyak) | Dec 2 |
 | ↳ | Computer Science Co-Op | Delta, BC | Co-op | Undergrad | [Apply](https://cetci.bamboohr.com/careers/92?utm_source=aprameyak) | Dec 2 |
@@ -15,6 +17,8 @@
 | ↳ | Data Science Intern (Spring 2027) | Perrysburg, OH | Spring 2027 | Undergrad | [Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026043?utm_source=aprameyak) | Dec 2 |
 | ↳ | Software Engineer Intern (1st Shift) - Spring 2027 | Perrysburg, OH | Spring 2027 | Undergrad | [Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1025352?utm_source=aprameyak) | Dec 2 |
 | ↳ | Data Science Intern – Device Characterization (Spring 2027) | Perrysburg, OH | Spring 2027 | Undergrad | [Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026161?utm_source=aprameyak) | Dec 2 |
+| GIRO | Winter 2027 - Software Development and Artificial Intelligence Intern | Montreal, Rosemont | Winter 2027 | Undergrad | [Apply](https://giro.wd10.myworkdayjobs.com/en-US/GIRO/job/Montreal-Rosemont/Hiver-2027---Stagiaire-en-dveloppement-logiciel-et-intelligence-artificielle_R-100000321?utm_source=aprameyak) | Dec 2 |
+| ↳ | Winter 2027 - Software Development Intern (Algorithms and Operations Research) | Montreal, Rosemont | Winter 2027 | Masters | [Apply](https://giro.wd10.myworkdayjobs.com/en-US/GIRO/job/Montreal-Rosemont/Hiver-2027---Stagiaire-en-dveloppement-logiciel--Algorithmes-et-recherche-oprationnelle-_R-100000314?utm_source=aprameyak) | Dec 2 |
 | Huawei | Co-op Engineer - Computer Network for AI | Markham, ON | Co-op | Undergrad | [Apply](https://huaweicanada.recruitee.com/o/co-op-engineer-computer-network-for-ai) | Dec 2 |
 | ↳ | Co-op Researcher – Agentic AI | Markham, ON | Co-op | Undergrad | [Apply](https://huaweicanada.recruitee.com/o/co-op-researcher-agentic-ai) | Dec 2 |
 | ↳ | Co-op Researcher - LLMs & Computer Vision | Markham, ON | Co-op | Masters | [Apply](https://huaweicanada.recruitee.com/o/co-op-researcher-llms-computer-vision-1) | Dec 2 |
