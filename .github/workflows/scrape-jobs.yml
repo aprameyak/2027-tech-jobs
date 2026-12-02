@@ -16,6 +16,9 @@ concurrency:
   group: scrape-jobs-${{ github.event.inputs.board_group || 'all' }}
   cancel-in-progress: false
 
+env:
+  PYTHONUNBUFFERED: '1'
+
 jobs:
   scrape-greenhouse:
     if: ${{ github.event_name != 'workflow_dispatch' || github.event.inputs.board_group == '' || github.event.inputs.board_group == 'greenhouse' }}
@@ -97,11 +100,11 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
-      max-parallel: 1
+      max-parallel: 3
       matrix:
         shard: [0, 1, 2]
     concurrency:
-      group: scrape-workday-cxs
+      group: scrape-workday-shard-${{ matrix.shard }}
       cancel-in-progress: false
     permissions:
       contents: write
