@@ -1,15 +1,59 @@
 # 🔄 Off-Cycle Internships & Co-ops
 
-1228 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1272 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START offcycle -->
 
 | Company | Role | Location | Season / Term | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | ------------- | --------- | ---------------- | ----------- |
+| Angel Host | AI Product Engineer Internship - Co-op / Work Placement | Montreal, QC | Co-op | Undergrad | [Apply](https://angelhost.bamboohr.com/careers/123?utm_source=aprameyak) | Dec 2 |
 | Clean Harbors | MIS Project Manager Co-Op | Norwell, MA | Co-op | Undergrad | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/162173?utm_source=aprameyak) | Dec 2 |
+| Critical Environment Technologies | Application Engineering Co-op | Delta, BC | Co-op | Undergrad | [Apply](https://cetci.bamboohr.com/careers/88?utm_source=aprameyak) | Dec 2 |
+| ↳ | Computer Science Co-Op | Delta, BC | Co-op | Undergrad | [Apply](https://cetci.bamboohr.com/careers/92?utm_source=aprameyak) | Dec 2 |
 | fgf brands | Quality Assurance Co-Op (Winter 2027) | Remote (US) | Co-op | Undergrad | [Apply](https://careerscoopinternen-fgfbrands.icims.com/jobs/30462/quality-assurance-co-op-%28winter-2027%29/job?utm_source=aprameyak) | Dec 2 |
+| Huawei | Co-op Engineer - Computer Network for AI | Markham, ON | Co-op | Undergrad | [Apply](https://huaweicanada.recruitee.com/o/co-op-engineer-computer-network-for-ai) | Dec 2 |
+| ↳ | Co-op Researcher – Agentic AI | Markham, ON | Co-op | Undergrad | [Apply](https://huaweicanada.recruitee.com/o/co-op-researcher-agentic-ai) | Dec 2 |
+| ↳ | Co-op Researcher - LLMs & Computer Vision | Markham, ON | Co-op | Masters | [Apply](https://huaweicanada.recruitee.com/o/co-op-researcher-llms-computer-vision-1) | Dec 2 |
+| ↳ | Co-op Researcher – LLM Post-Training & Agentic Coding | Edmonton, AB | Co-op | Undergrad | [Apply](https://huaweicanada.recruitee.com/o/co-op-researcher-llm-post-training-agentic-coding) | Dec 2 |
+| ↳ | Co-op Researcher - Physical AI | Markham, ON | Co-op | Undergrad | [Apply](https://huaweicanada.recruitee.com/o/co-op-researcher-physical-ai) | Dec 2 |
+| ↳ | Co-op Researcher - LLMs & Computer Vision | Markham, ON | Co-op | Masters | [Apply](https://huaweicanada.recruitee.com/o/co-op-researcher-llms-computer-vision) | Dec 2 |
+| ↳ | Co-op Researcher - Video Generation & 3D Computer Vision | Markham, ON | Co-op | Undergrad | [Apply](https://huaweicanada.recruitee.com/o/co-op-researcher-video-generation-3d-computer-vision) | Dec 2 |
+| ↳ | Co-op Researcher - Machine Learning, Speech & Audio AI | Markham, ON | Co-op | Undergrad | [Apply](https://huaweicanada.recruitee.com/o/co-op-researcher-machine-learning-speech-audio-ai) | Dec 2 |
+| ↳ | Co-op Engineer - AI Software Engineering | Markham, ON | Co-op | Undergrad | [Apply](https://huaweicanada.recruitee.com/o/co-op-engineer-ai-software-engineering) | Dec 2 |
+| ↳ | Co-op Researcher – Computer Vision and Machine Learning | Markham, ON | Co-op | Undergrad | [Apply](https://huaweicanada.recruitee.com/o/co-op-researcher-computer-vision-and-machine-learning-2) | Dec 2 |
+| ↳ | Co-op Engineer - Machine Learning and AI Infrastructure | Markham, ON | Co-op | Undergrad | [Apply](https://huaweicanada.recruitee.com/o/co-op-engineer-machine-learning-and-ai-infrastructure) | Dec 2 |
+| ↳ | Co-op Researcher-Computer Vision and Machine Learning | Markham, ON | Co-op | Undergrad | [Apply](https://huaweicanada.recruitee.com/o/co-op-researcher-computer-vision-and-machine-learning) | Dec 2 |
+| ↳ | Co-op Researcher-Computer Vision and Machine Learning | Markham, ON | Co-op | Undergrad | [Apply](https://huaweicanada.recruitee.com/o/co-op-researcher-computer-vision-and-machine-learning-1) | Dec 2 |
+| ↳ | Co-op Researcher - Machine Learning and Computer Vision | Markham, ON | Co-op | Undergrad | [Apply](https://huaweicanada.recruitee.com/o/co-op-researcher-machine-learning-and-computer-vision) | Dec 2 |
+| ↳ | Co-op Software Engineer - AI System & Infrastructure | Vancouver, BC | Co-op | Undergrad | [Apply](https://huaweicanada.recruitee.com/o/co-opsoftware-engineer-ai-system-infrastructure-2-3) | Dec 2 |
+| Intercept | Product Co-op | Remote (US) | Co-op | Undergrad | [Apply](https://intercept.bamboohr.com/careers/48?utm_source=aprameyak) | Dec 2 |
+| ↳ | Solutions Engineering Co-op | Remote (US) | Co-op | Undergrad | [Apply](https://intercept.bamboohr.com/careers/49?utm_source=aprameyak) | Dec 2 |
+| ↳ | Analytics & Intelligence Co-op | Remote (US) | Co-op | Undergrad | [Apply](https://intercept.bamboohr.com/careers/50?utm_source=aprameyak) | Dec 2 |
 | ITT | QA Engineering Co-op (Spring/Summer 2027) | Remote (US) | Co-op | Undergrad | [Apply](https://careersenus-itt-inc.icims.com/jobs/18441/qa-engineering-co-op-%28spring-summer-2027%29/job?utm_source=aprameyak) | Dec 2 |
+| Jomboy Media | Business Intelligence Intern - Spring 2027 | New York, NY | Spring 2027 | Undergrad | [Apply](https://job-boards.greenhouse.io/jomboymedia/jobs/4477954009?utm_source=aprameyak) | Dec 2 |
+| Lutron | Summer 2027 – Data Engineering Intern - Coopersburg, PA | Coopersburg, PA | Co-op | Undergrad | [Apply](https://studentopportunities-lutron.icims.com/jobs/5517/summer-2027-%e2%80%93-data-engineering-intern---coopersburg%2c-pa/job?utm_source=aprameyak) | Dec 2 |
+| Medpace | Software Development Co-Op - Spring 2027 | Cincinnati, OH | Co-op | Undergrad | [Apply](https://careers.medpace.com/jobs/12922?lang=en-us) | Dec 2 |
+| ↳ | Data Engineer Intern - Spring 2027 | Cincinnati, OH | Spring 2027 | Undergrad | [Apply](https://careers.medpace.com/jobs/12921?lang=en-us) | Dec 2 |
+| Nasdaq | Co-op 2026 - Back End Software Developer Intern | Toronto, ON | Co-op | Undergrad | [Apply](https://job-boards.greenhouse.io/nasdaq/jobs/4453620009?utm_source=aprameyak) | Dec 2 |
+| Peripheral | [I] ML Engineering Intern - Infrastructure (Spring 2027) | Toronto, ON | Spring 2027 | Undergrad | [Apply](https://jobs.dover.com/peripheral/4e75327c-7674-4d46-b1d5-81b6b417f8b0?rs=24593217&utm_source=aprameyak) | Dec 2 |
+| ↳ | [I] Software Engineer Intern - Infrastructure (Spring 2027) | Toronto, ON | Spring 2027 | Undergrad | [Apply](https://jobs.dover.com/peripheral/4f4baf30-f659-4172-881e-4497b3808ad0?rs=24593217&utm_source=aprameyak) | Dec 2 |
+| ↳ | [I] ML Engineering Intern - Reconstruction (Spring 2027) | Toronto, ON | Spring 2027 | Undergrad | [Apply](https://jobs.dover.com/peripheral/ad903432-e0aa-4eaf-9219-c175998ff567?rs=24593217&utm_source=aprameyak) | Dec 2 |
+| ↳ | [I] ML Engineering Intern - Motion Capture (Spring 2027) | Toronto, ON | Spring 2027 | Undergrad | [Apply](https://jobs.dover.com/peripheral/3fc01281-55eb-4a4c-a569-4d78c8ac7627?rs=24593217&utm_source=aprameyak) | Dec 2 |
+| ↳ | [I] Software Engineering Intern - Viewer (Spring 2027) | Toronto, ON | Spring 2027 | Undergrad | [Apply](https://jobs.dover.com/peripheral/1ef74a94-ed4a-44b8-a08a-cc662066cf0c?rs=24593217&utm_source=aprameyak) | Dec 2 |
+| Picton Mahoney Asset Management | Intern, Data Engineer (Winter 2027) - 8 Months | Toronto, ON | Winter 2027 | Undergrad | [Apply](https://pictonmahoney.bamboohr.com/careers/387?utm_source=aprameyak) | Dec 2 |
+| Punchcut | Interaction Design Intern - Spring 2027 | Remote (US) | Spring 2027 | Undergrad | [Apply](https://punchcut.bamboohr.com/careers/38?utm_source=aprameyak) | Dec 2 |
+| Qualcomm | FY27 Intern - AI Software Engineering Co-op - Canada (4 months) | Toronto, ON | Co-op | Undergrad | [Apply](https://qualcomm.eightfold.ai/careers/job/446721862429) | Dec 2 |
+| Rivian | Software Engineering Intern - Design Automation (Spring 2027 Co-Op) | Palo Alto, CA | Co-op | Undergrad | [Apply](https://careers.rivian.com/jobs/33748?lang=en-us) | Dec 2 |
+| ↳ | Software Engineering Intern - Enterprise Applications (Spring 2027 Co-Op) | Plymouth, MI | Co-op | Undergrad | [Apply](https://careers.rivian.com/jobs/33804?lang=en-us) | Dec 2 |
+| ↳ | Software Engineering Intern - Product Lifecycle Management (Spring 2027 Co-Op) | Palo Alto, CA | Co-op | Undergrad | [Apply](https://careers.rivian.com/jobs/33746?lang=en-us) | Dec 2 |
+| ↳ | Software Engineering Intern - Enterprise Applications (Spring 2027 Co-Op | Normal, IL | Co-op | Undergrad | [Apply](https://careers.rivian.com/jobs/33803?lang=en-us) | Dec 2 |
+| ↳ | Software Engineering Intern - Machine Learning Research, Perception (Spring 2027 Co-Op) | Palo Alto, CA | Co-op | Undergrad | [Apply](https://careers.rivian.com/jobs/33801?lang=en-us) | Dec 2 |
+| ↳ | Software Engineering Intern - Applied AI (Spring 2027 Co-Op) | Palo Alto, CA | Co-op | Undergrad | [Apply](https://careers.rivian.com/jobs/33984?lang=en-us) | Dec 2 |
+| ↳ | Software Engineering Intern - Product Development Portal (Spring Co-Op) | Palo Alto, CA | Co-op | Undergrad | [Apply](https://careers.rivian.com/jobs/33745?lang=en-us) | Dec 2 |
+| SSI | Software Developer Co-op | Remote (US) | Co-op | Undergrad | [Apply](https://ssicorporate.bamboohr.com/careers/101?utm_source=aprameyak) | Dec 2 |
 | Tenstorrent | IT Systems Administrator Co-Op | Toronto, ON | Co-op | Masters | [Apply](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5273589007?utm_source=aprameyak) | Dec 2 |
+| Tonic | Forward Deployed Engineer, Data De-Identification (Co-op) | Remote (US) | Co-op | Undergrad | [Apply](https://jobs.ashbyhq.com/TonicAI/e632d472-fbd2-475a-9878-536c0eacb5e9/application?utm_source=aprameyak) | Dec 2 |
+| Zingage | 🏴‍☠️ Software Engineer (Intern or Co-Op) | New York, NY | Co-op | Undergrad | [Apply](https://jobs.dover.com/zingage/a55e79fc-1450-4b6b-966b-512c65eeaca3?rs=24593217&utm_source=aprameyak) | Dec 2 |
 | Rivet Industries | Intern, XR Team (Winter/Spring 2027) | Bellevue, WA | Spring 2027 | Undergrad | [Apply](https://jobs.ashbyhq.com/rivet/79f78265-b0ef-4945-89be-82adbeb6ccdf/application?utm_source=aprameyak) | Nov 29 |
 | MDA | Junior Test Engineer - Digital (evening shift) | Sainte-Anne-de-Bellevue, QC | Co-op | Undergrad | [Apply](https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=cf598591-bacb-4360-b1ff-2cb5699e57c6&utm_source=aprameyak) | Nov 26 |
 | ↳ | Junior Test Engineer - Digital (evening shift) | Sainte-Anne-de-Bellevue, QC | Co-op | Undergrad | [Apply](https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=faaeb0c3-6bdd-4b14-8d01-bb0896eedfb3&utm_source=aprameyak) | Nov 26 |

@@ -1,19 +1,66 @@
 # 🎓 New Grad 2027
 
-1694 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1741 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| Aechelon Technology | Junior 3D Graphics Software Engineer | Overland Park, KS |  | Undergrad | [Apply](https://job-boards.greenhouse.io/aechelontechnology/jobs/4831329008?utm_source=aprameyak) | Dec 2 |
+| Akima | Associate Software Programmer (TS clearance, SCI eligibility) | Fort Detrick, MD |  | Undergrad | [Apply](https://careers.akima.com/jobs/26142?lang=en-us) | Dec 2 |
+| AlphaOne Robotics | Junior Robotics Software Engineer | Dallas, TX |  | Undergrad | [Apply](https://jobs.dover.com/alphaone-robotics/7f098d3e-3028-4522-bec7-4d5c16220a92?rs=24593217&utm_source=aprameyak) | Dec 2 |
+| Asure | Associate Software Engineer | Atlanta, GA |  | Undergrad | [Apply](https://asuresoftware.bamboohr.com/careers/1053?utm_source=aprameyak) | Dec 2 |
+| ↳ | Associate Software Engineer (.NET APIs & Terraform) | Addison, TX |  | Undergrad | [Apply](https://asuresoftware.bamboohr.com/careers/1054?utm_source=aprameyak) | Dec 2 |
+| ↳ | Associate AI Software Engineer | Addison, TX |  | Undergrad | [Apply](https://asuresoftware.bamboohr.com/careers/1058?utm_source=aprameyak) | Dec 2 |
 | Bestgate Engineering | Cleared Junior Software Engineer – Linux Applications | Remote (US) |  | Undergrad | [Apply](https://bestgateengineering.applytojob.com/apply/c7Tw7vxjdb/Cleared-Junior-Software-Engineer-Linux-Applications?utm_source=aprameyak) | Dec 2 |
+| Bitmovin | Computer Science Graduate (Engineering/CX/Solutions) | Denver, CO |  | Undergrad | [Apply](https://bitmovin.com/careers/8660599002?gh_jid=8660599002) | Dec 2 |
+| Constructive Dialogue Institute | Software Engineer (Early Career) | Remote (US) |  | Undergrad | [Apply](https://constructivedialogue.org/o/software-engineer-early-career) | Dec 2 |
+| Coreintels | Data Analyst (New Grad) | Remote (US) |  | Undergrad | [Apply](https://jobs.dover.com/coreintels/e665c74e-d18d-4f3d-b568-ea134804953a?rs=24593217&utm_source=aprameyak) | Dec 2 |
+| ↳ | Software Engineer (New Grad) | Remote (US) |  | Undergrad | [Apply](https://jobs.dover.com/coreintels/2d471cb2-d4d8-4e46-8dc8-95be2dcfbb6d?rs=24593217&utm_source=aprameyak) | Dec 2 |
+| DMC Engineering | Entry Level Software Engineer | <details><summary>**2 locations**</summary>Chicago, IL</br>Seattle, WA</details> |  | Undergrad | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5397642008?utm_source=aprameyak) | Dec 2 |
+| ECPI University | Associate Software Developer | Virginia Beach, VA |  | Undergrad | [Apply](https://recruiting.ultipro.com/ecp1000ecpi/JobBoard/e017f5e5-4f5e-4a98-a5d2-83db591e186f/OpportunityDetail?opportunityId=4b69f6b1-0298-4c53-9d7a-5555320c1c56&utm_source=aprameyak) | Dec 2 |
+| Flexspring | AI Model Training and Deployment Developer - New Grad Opportunity | Remote (US) |  | Undergrad | [Apply](https://flexspring.bamboohr.com/careers/71?utm_source=aprameyak) | Dec 2 |
+| Hearst | QGenda Technical Engineer - New Grad | Atlanta, GA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/hearst/jobs/4517400009?utm_source=aprameyak) | Dec 2 |
 | IMC Trading | 2027 Launchpad Quant Trading Program | Chicago, IL | Spring 2027 | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/5040483101?utm_source=aprameyak) | Dec 2 |
+| Integration Innovation (i3) | Junior Machine Learning Engineer | Arlington, VA |  | Undergrad | [Apply](https://i3-corps.jibeapply.com/jobs/5417?lang=en-us) | Dec 2 |
+| ↳ | Data Analyst (Junior-Associate) | Huntsville, AL |  | Undergrad | [Apply](https://i3-corps.jibeapply.com/jobs/5307?lang=en-us) | Dec 2 |
+| ↳ | Software Engineer (Associate-Mid) | Huntsville, AL |  | Undergrad | [Apply](https://i3-corps.jibeapply.com/jobs/5282?lang=en-us) | Dec 2 |
 | JPMorgan Chase | Payments Product - United States - 2027 ReEntry Program | Jersey City, NJ |  | Undergrad | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810633?utm_source=aprameyak) | Dec 2 |
+| Medpace | Junior Clinical Data Analyst | Cincinnati, OH |  | Undergrad | [Apply](https://careers.medpace.com/jobs/12986?lang=en-us) | Dec 2 |
+| ↳ | Junior Software Engineer | Cincinnati, OH |  | Undergrad | [Apply](https://careers.medpace.com/jobs/12385?lang=en-us) | Dec 2 |
+| ↳ | Junior Data Engineer | Cincinnati, OH |  | Undergrad | [Apply](https://careers.medpace.com/jobs/12454?lang=en-us) | Dec 2 |
+| METECS | Junior Simulation Software Engineer | Remote (US) |  | Undergrad | [Apply](https://metecs.applytojob.com/apply/WykvenszhG/Junior-Simulation-Software-Engineer?utm_source=aprameyak) | Dec 2 |
+| ↳ | Junior Software Engineer | Remote (US) |  | Undergrad | [Apply](https://metecs.applytojob.com/apply/csAVnq7Ij4/Junior-Software-Engineer?utm_source=aprameyak) | Dec 2 |
+| Natoma | New Grad Software Engineer (June) | Boston, MA |  | Undergrad | [Apply](https://jobs.dover.com/natoma/3a5f50e6-e2b2-4247-b5de-9ec3fe6b5258?rs=24593217&utm_source=aprameyak) | Dec 2 |
+| ↳ | New Grad Software Engineer (January) | Boston, MA |  | Undergrad | [Apply](https://jobs.dover.com/natoma/9a776960-6ee5-4650-9362-70e37ff01af8?rs=24593217&utm_source=aprameyak) | Dec 2 |
 | NewsBreak | Data Infra Engineer, New Grad | Mountain View, CA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/newsbreak/jobs/4728809006?utm_source=aprameyak) | Dec 2 |
+| Orion Digital | Junior Full Stack AI Engineer | Remote (US) |  | Undergrad | [Apply](https://mogo.applytojob.com/apply/yLhCvCiypq/Junior-Full-Stack-AI-Engineer?utm_source=aprameyak) | Dec 2 |
 | PowerSchool Group | Associate Software Engineer | Plano, TX |  | Undergrad | [Apply](https://careers-powerschool.icims.com/jobs/53182/associate-software-engineer/job?utm_source=aprameyak) | Dec 2 |
+| Qualcomm | Entry level & Senior Software Engineer, Core AI Software (Onsite) | San Diego, CA |  | Undergrad | [Apply](https://qualcomm.eightfold.ai/careers/job/446718018413) | Dec 2 |
+| ↳ | Machine Learning Engineer - College Graduate | San Diego, CA |  | Undergrad | [Apply](https://qualcomm.eightfold.ai/careers/job/446717859953) | Dec 2 |
+| ↳ | Entry Level & Senior Software Engineer, AI Software Platform (Onsite) | San Diego, CA |  | Undergrad | [Apply](https://qualcomm.eightfold.ai/careers/job/446718120116) | Dec 2 |
 | Resultant | Junior Data Engineer - Databricks | Indianapolis, IN |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/Resultant/744000164646320?utm_source=aprameyak) | Dec 2 |
 | Rivet Industries | Software Engineer, XR Team (New Grads) | Bellevue, WA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df/application?utm_source=aprameyak) | Dec 2 |
+| Rivian | Early Career - Cybersecurity Application Security Engineer | Vancouver, BC |  | Undergrad | [Apply](https://careers.rivian.com/jobs/31067?lang=en-us) | Dec 2 |
+| ↳ | Early Career - Cloud Engineer, Cloud Operations | Atlanta, GA |  | Undergrad | [Apply](https://careers.rivian.com/jobs/30776?lang=en-us) | Dec 2 |
 | Scout AI | Software Engineer, Agent Harnessing (New Grad, 2027) | Sunnyvale, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e/application?utm_source=aprameyak) | Dec 2 |
+| SimIS | Junior Software Developer - Modeling &amp; Simulation | Remote (US) |  | Undergrad | [Apply](https://simisinc.applytojob.com/apply/s6iMOEGK1D/Junior-Software-Developer-Modeling-Simulation?utm_source=aprameyak) | Dec 2 |
+| T-Rex Solutions | Junior Software Developer | Hanover, MD |  | Undergrad | [Apply](https://www.trexsolutionsllc.com/current-opportunities-at-trex/?gh_jid=8465330002) | Dec 2 |
+| Udig | Associate Consultant, Software Engineering | <details><summary>**2 locations**</summary>Nashville, TN</br>Richmond, VA</details> |  | Undergrad | [Apply](https://udig.com/careers/job-listing/?gh_jid=7725140003) | Dec 2 |
+| USAN | Application Developer - Recent Graduate - Hybrid - Norcross, GA | Norcross, GA |  | Undergrad | [Apply](https://usan.bamboohr.com/careers/204?utm_source=aprameyak) | Dec 2 |
+| Valitana | Client Onboarding Software Engineer - Associate | Remote (US) |  | Undergrad | [Apply](https://valitanallc.applytojob.com/apply/4EdhoPT683/Client-Onboarding-Software-Engineer-Associate?utm_source=aprameyak) | Dec 2 |
+| Vertex Service Partners | Junior AI Engineer | Charlotte, NC |  | Undergrad | [Apply](https://job-boards.greenhouse.io/vertexservicepartners/jobs/4517555009?utm_source=aprameyak) | Dec 2 |
+| VTG | Associate DevOps Engineer | Manassas, VA |  | Undergrad | [Apply](https://careers.vtgdefense.com/jobs/9712?lang=en-us) | Dec 2 |
+| ↳ | Junior Systems Engineer | Fort Meade, MD |  | Masters | [Apply](https://careers.vtgdefense.com/jobs/9674?lang=en-us) | Dec 2 |
+| ↳ | Junior RF Software Engineer | Hanover, MD |  | Undergrad | [Apply](https://careers.vtgdefense.com/jobs/9670?lang=en-us) | Dec 2 |
+| ↳ | Junior Software Engineer | Hanover, MD |  | Undergrad | [Apply](https://careers.vtgdefense.com/jobs/9669?lang=en-us) | Dec 2 |
+| ↳ | Associate Software Engineer | Manassas, VA |  | Undergrad | [Apply](https://careers.vtgdefense.com/jobs/9316?lang=en-us) | Dec 2 |
+| WELLSTAR Technologies | Junior Software Developer | Remote (US) |  | Undergrad | [Apply](https://wellhealthtechnologiescorp.applytojob.com/apply/5kq5CE1n76/Junior-Software-Developer?utm_source=aprameyak) | Dec 2 |
+| ↳ | Junior Software Developer | Remote (US) |  | Undergrad | [Apply](https://wellhealthtechnologiescorp.applytojob.com/apply/URnVV0S4yQ/Junior-Software-Developer?utm_source=aprameyak) | Dec 2 |
+| Wonderbrands | Fullstack Software Developer (Open to New Graduates) - Hybrid | Etobicoke, ON |  | Undergrad | [Apply](https://careersen-wonderbrands.icims.com/jobs/27702/fullstack-software-developer-%28open-to-new-graduates%29---hybrid/job?utm_source=aprameyak) | Dec 2 |
+| Zingage | 🏴‍☠️ Software Engineer (New Grads) | New York, NY |  | Undergrad | [Apply](https://jobs.dover.com/zingage/9f37d0af-6191-4322-9b25-4b1242a216db?rs=24593217&utm_source=aprameyak) | Dec 2 |
+| ZS | Associate Consultant - Data Engineering | South San Francisco, CA |  | Undergrad | [Apply](https://jobs.zs.com/jobs/70093?lang=en-us) | Dec 2 |
+| ↳ | Advanced Data Science Associate Consultant - Generative AI and Machine Learning | <details><summary>**4 locations**</summary>Princeton, NJ</br>Chicago, IL</br>Thousand Oaks, CA</br>Evanston, IL</details> |  | Undergrad | [Apply](https://jobs.zs.com/jobs/23102?lang=en-us) | Dec 2 |
 | Bestgate Engineering | Cleared Junior DevOps Engineer – Operations Support | Remote (US) |  | Undergrad | [Apply](https://bestgateengineering.applytojob.com/apply/15wqcRArG1/Cleared-Junior-DevOps-Engineer-Operations-Support?utm_source=aprameyak) | Nov 30 |
 | Shield AI | Engineer I, Software Test and Automation - New Grad - 6218 | San Diego, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/shield/976ac0eb-06e7-498d-aa19-065ae4b6225d/application?utm_source=aprameyak) | Nov 30 |
 | ManTech | Junior Data Analyst | Remote (US) |  | Undergrad | [Apply](https://careers.mantech.com/en_US/careers/JobDetail/Junior-Data-Analyst/67285) | Nov 26 |
