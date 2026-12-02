@@ -49,6 +49,8 @@ greenhouse:
   slug: "advancedtechnologyservices"
 - name: Adyen
   slug: "adyen"
+- name: Aechelon Technology
+  slug: "aechelontechnology"
 - name: AEG
   slug: "aegworldwide"
 - name: Aevex Aerospace
@@ -61,6 +63,8 @@ greenhouse:
   slug: "agoda"
 - name: AgWest Farm Credit
   slug: "agwestfarmcredit"
+- name: AI Security Institute
+  slug: "aisi"
 - name: AiDash
   slug: "aidashinc"
 - name: Airbnb
@@ -223,6 +227,8 @@ greenhouse:
   slug: "babelstreet"
 - name: Baidu USA
   slug: "baidu"
+- name: BakerHicks
+  slug: "bakerhicks"
 - name: Baltimore Orioles
   slug: "baltimoreorioles"
 - name: Bandwidth
@@ -237,6 +243,8 @@ greenhouse:
   slug: "bertramcapitalmanagement"
 - name: Beta Technologies
   slug: "betatechnologiesinc"
+- name: BETA Technologies Summer 2027
+  slug: "summer2027"
 - name: BetterHelp
   slug: "betterhelpcom"
 - name: Betterment
@@ -331,6 +339,8 @@ greenhouse:
   slug: "solutions"
 - name: Cadwell
   slug: "cadwell"
+- name: Cambridge Consultants
+  slug: "cambridgeconsultantslimited"
 - name: Cambridge Mobile Telematics
   slug: "cmt"
 - name: Canonical
@@ -339,6 +349,8 @@ greenhouse:
   slug: "capco"
 - name: Capital on Tap
   slug: "capitalontap"
+- name: Capital Technology Group
+  slug: "capitaltg"
 - name: Capstone Investment Advisors
   slug: "capstoneinvestmentadvisors"
 - name: Captivation
@@ -363,6 +375,8 @@ greenhouse:
   slug: "celonis"
 - name: Censys
   slug: "censys"
+- name: Center for AI Safety (CAIS)
+  slug: "centerforartificialintelligencesafetyinc"
 - name: Center for Strategic and International Studies
   slug: "centerforstrategicandinternationalstudiesinc"
 - name: CGS Immersive
@@ -463,6 +477,8 @@ greenhouse:
   slug: "cpisecurity"
 - name: Cresta
   slug: "cresta"
+- name: Critical Mass
+  slug: "criticalmass"
 - name: Crystal Dynamics
   slug: "crystaldynamics"
 - name: Custom Computer Specialists
@@ -483,6 +499,8 @@ greenhouse:
   slug: "ddome"
 - name: Dataiku
   slug: "dataiku"
+- name: Davidson Kempner
+  slug: "5364856uhdfnvbkldfnbhrpkdfgbdvtyhro"
 - name: DB E.C.O. North America
   slug: "dbeconorthamerica"
 - name: DeepLocal
@@ -493,6 +511,8 @@ greenhouse:
   slug: "deliveroo"
 - name: DensityAI
   slug: "densityai"
+- name: DEPT
+  slug: "dept"
 - name: Descript
   slug: "descript"
 - name: Detroit Lions
@@ -517,6 +537,8 @@ greenhouse:
   slug: "divergehealth"
 - name: Divergent Technologies
   slug: "divergent"
+- name: DMC Engineering
+  slug: "dmcengineering_campus"
 - name: Doctors Without Borders
   slug: "msfcareers"
 - name: Docugami
@@ -593,6 +615,8 @@ greenhouse:
   slug: "eudia"
 - name: Eulerity
   slug: "eulerity"
+- name: euNetworks
+  slug: "eunetworks"
 - name: Everlaw
   slug: "everlaw"
 - name: EvolutionIQ
@@ -623,6 +647,8 @@ greenhouse:
   slug: "fashionnova"
 - name: Federato
   slug: "federato"
+- name: Fervo Energy
+  slug: "fervoenergy"
 - name: FGS Global
   slug: "fgsglobal"
 - name: Figma
@@ -709,6 +735,8 @@ greenhouse:
   slug: "gitlab"
 - name: Glean
   slug: "gleanwork"
+- name: Glencore
+  slug: "glencoreuk"
 - name: Global Web Index
   slug: "globalwebindex"
 - name: Globalization Partners
@@ -799,6 +827,8 @@ greenhouse:
   slug: "horizonindustrieslimited"
 - name: Horizon Surgical Systems
   slug: "horizonsurgicalsystems"
+- name: Horizon Trading Solutions
+  slug: "horizontradingsolutions"
 - name: HP IQ
   slug: "hpiq"
 - name: HPR
@@ -839,6 +869,8 @@ greenhouse:
   slug: "impiricus"
 - name: Incident IQ
   slug: "incidentiq"
+- name: Indeed Flex
+  slug: "indeedflex"
 - name: Infinitum
   slug: "infinitumelectric"
 - name: Inflection
@@ -865,6 +897,8 @@ greenhouse:
   slug: "integra"
 - name: Integra FEC
   slug: "integrainterns"
+- name: Integrated Biosciences
+  slug: "integratedbiosciencesinc"
 - name: Intercom
   slug: "intercom"
 - name: InterSystems
@@ -881,6 +915,8 @@ greenhouse:
   slug: "iovancebiotherapeutics"
 - name: iSAM
   slug: "isam"
+- name: ISO New England
+  slug: "studentinternships"
 - name: iSpot.tv
   slug: "ispottv"
 - name: ITS Logistics
@@ -893,6 +929,8 @@ greenhouse:
   slug: "ixllearning"
 - name: Jencap
   slug: "jencapinc"
+- name: Jomboy Media
+  slug: "jomboymedia"
 - name: Judi Health
   slug: "judihealth"
 - name: Jumio
@@ -905,6 +943,8 @@ greenhouse:
   slug: "k2spacecorporation"
 - name: Kairos Power
   slug: "kairospower"
+- name: Kasa Living
+  slug: "kasa"
 - name: Katalyst Space Technologies
   slug: "katalyst"
 - name: KAYAK
@@ -937,6 +977,8 @@ greenhouse:
   slug: "krollbondratingagency"
 - name: Labelbox
   slug: "labelbox"
+- name: Langan Engineering & Environmental Services
+  slug: "langanengineeringandenvironmentalservicesllc"
 - name: Lasko Products
   slug: "laskoproducts"
 - name: Later
@@ -967,14 +1009,20 @@ greenhouse:
   slug: "livescore9"
 - name: Locus Robotics
   slug: "locusrobotics"
+- name: Lodestar
+  slug: "lodestarspace"
 - name: LogicGate
   slug: "logicgate"
+- name: Lovelytics
+  slug: "lovelytics"
 - name: Lucid Motors
   slug: "lucidmotors"
 - name: Lucid Software
   slug: "lucidsoftware"
 - name: Ludo Robotics
   slug: "ludorobotics"
+- name: Lumbermen's
+  slug: "lumbermens"
 - name: Lumos
   slug: "lumosfiber"
 - name: Lunar Energy
@@ -1033,6 +1081,8 @@ greenhouse:
   slug: "mettel"
 - name: Mill
   slug: "mill"
+- name: Minitab
+  slug: "minitab"
 - name: MIO Partners
   slug: "miopartners"
 - name: MissionOne Media
@@ -1167,6 +1217,8 @@ greenhouse:
   slug: "opensesame"
 - name: OpenTable
   slug: "opentable"
+- name: Optimove
+  slug: "optimove"
 - name: Optiver
   slug: "optiverprivate"
 - name: Opto Investments
@@ -1201,6 +1253,8 @@ greenhouse:
   slug: "parachutehealth"
 - name: Parallel Systems
   slug: "parallel"
+- name: ParetoHealth
+  slug: "paretocaptiveservicesllc"
 - name: Path Robotics
   slug: "pathrobotics"
 - name: PathAI
@@ -1215,6 +1269,8 @@ greenhouse:
   slug: "payoneer"
 - name: PDT Partners
   slug: "pdtpartners"
+- name: Pendar Technologies
+  slug: "pendartechnologies"
 - name: Penn Interactive
   slug: "penninteractive"
 - name: Per Scholas
@@ -1239,6 +1295,8 @@ greenhouse:
   slug: "philliesbaseballoperations"
 - name: Phoenix Contact
   slug: "phoenixcontact"
+- name: PhysicsX
+  slug: "earlycareers-px"
 - name: Piaggio Fast Forward
   slug: "piaggiofastforward"
 - name: Pico
@@ -1289,10 +1347,14 @@ greenhouse:
   slug: "profluent"
 - name: Prolaio
   slug: "prolaio"
+- name: Prolific
+  slug: "prolificacademicltd"
 - name: Prophet
   slug: "prophet"
 - name: Protagonist
   slug: "protagonist"
+- name: Proton
+  slug: "proton"
 - name: PsiQuantum
   slug: "psiquantum"
 - name: Pure Storage
@@ -1321,6 +1383,8 @@ greenhouse:
   slug: "radar"
 - name: Radix Trading
   slug: "radixuniversity"
+- name: Raft Company Website
+  slug: "raft"
 - name: RapDev
   slug: "rapdev"
 - name: Re:Build Manufacturing
@@ -1331,6 +1395,8 @@ greenhouse:
   slug: "readystate"
 - name: Real Chemistry
   slug: "realchemistry"
+- name: Recidiviz
+  slug: "recidiviz"
 - name: Reddit
   slug: "reddit"
 - name: Redwood Materials
@@ -1375,6 +1441,8 @@ greenhouse:
   slug: "rocketlawyer"
 - name: Roku
   slug: "roku"
+- name: Rothera
+  slug: "rotheramarketsllc"
 - name: Rothesay
   slug: "rothesaygraduates"
 - name: RTW Investments
@@ -1393,6 +1461,8 @@ greenhouse:
   slug: "samsara"
 - name: Samsung Research America
   slug: "samsungresearchamericainternship"
+- name: Samsung Semiconductor
+  slug: "samsungsemiconductor"
 - name: Sandstone Care
   slug: "sandstonecare"
 - name: SanMar
@@ -1499,6 +1569,8 @@ greenhouse:
   slug: "specterops"
 - name: Speechify
   slug: "speechify"
+- name: SPLC
+  slug: "southernpovertylawcenter"
 - name: SpyCloud
   slug: "spycloud"
 - name: Squarespace
@@ -1573,6 +1645,8 @@ greenhouse:
   slug: "tenet3"
 - name: Tenon
   slug: "tenon"
+- name: Tensordyne
+  slug: "tensordyne"
 - name: Tenstorrent
   slug: "tenstorrent"
 - name: Tenstorrent
@@ -1601,6 +1675,10 @@ greenhouse:
   slug: "thgingenuity"
 - name: Think Academy International Education
   slug: "thinkacademyus"
+- name: think-cell
+  slug: "thinkcellsoftware"
+- name: Third Bridge Group
+  slug: "thirdbridge"
 - name: ThreatLocker
   slug: "threatlocker"
 - name: Tint
@@ -1681,6 +1759,8 @@ greenhouse:
   slug: "usafacts"
 - name: UVIMCO
   slug: "uvimco"
+- name: Vailexa
+  slug: "vailexa"
 - name: Varda Space
   slug: "vardaspace"
 - name: Vast
@@ -1697,10 +1777,14 @@ greenhouse:
   slug: "verifone"
 - name: Verisign
   slug: "verisign"
+- name: Verition Group
+  slug: "veritiongroupllcinternships"
 - name: Verkada
   slug: "verkada"
 - name: Vermont Information Processing
   slug: "vipvermontinformationprocessing2"
+- name: Vertex Service Partners
+  slug: "vertexservicepartners"
 - name: Vestmark
   slug: "vestmark"
 - name: Vestmark Internship Program
@@ -1749,6 +1833,8 @@ greenhouse:
   slug: "wikimedia"
 - name: Wilson Elser
   slug: "wilsonelser"
+- name: Winton
+  slug: "winton"
 - name: Wonderschool
   slug: "wonderschool"
 - name: Woolpert
@@ -1853,6 +1939,8 @@ lever:
   slug: "aquabyte"
 - name: Arc'teryx Equipment
   slug: "arcteryx.com"
+- name: Arrive Logistics
+  slug: "arrivelogistics"
 - name: Artera
   slug: "artera-2"
 - name: ArteraAI
@@ -1877,6 +1965,8 @@ lever:
   slug: "BestEgg"
 - name: BioAgilytix
   slug: "bioagilytix"
+- name: Biointellisense
+  slug: "biointellisense"
 - name: BIS Safety Software
   slug: "bis"
 - name: Bisnow
@@ -1977,12 +2067,16 @@ lever:
   slug: "eliyan"
 - name: Elk Valley Resources
   slug: "evr"
+- name: Empire State Realty Trust
+  slug: "esrtreit"
 - name: Employ
   slug: "employ"
 - name: Endpoint Clinical
   slug: "endpointclinical"
 - name: Energy Vault
   slug: "EnergyVault"
+- name: EP Wealth Advisors
+  slug: "epwealth"
 - name: Equativ
   slug: "equativ"
 - name: Equitable Bank
@@ -1993,6 +2087,8 @@ lever:
   slug: "exowatt"
 - name: Extreme Networks
   slug: "extremenetworks"
+- name: Fantom
+  slug: "fantom-corporation"
 - name: Farcast
   slug: "Farcast"
 - name: Farfetch
@@ -2021,6 +2117,8 @@ lever:
   slug: "genbio"
 - name: GeoComply
   slug: "geocomply-2"
+- name: German American Bank
+  slug: "germanamerican"
 - name: Girls Who Code
   slug: "girlswhocode"
 - name: Global Lending Services
@@ -2143,6 +2241,8 @@ lever:
   slug: "metergysolutions"
 - name: Mirego
   slug: "mirego"
+- name: Mom's Meals
+  slug: "momsmeals"
 - name: moo
   slug: "moo"
 - name: Moonpig
@@ -2259,6 +2359,8 @@ lever:
   slug: "make-rain"
 - name: RAVL
   slug: "ravl_io"
+- name: Reach Labs
+  slug: "reachpower"
 - name: Redhorse
   slug: "redhorsecorp"
 - name: Redwood Credit Union
@@ -2301,6 +2403,8 @@ lever:
   slug: "seerinteractive"
 - name: SEP
   slug: "sep"
+- name: ServiceRocket
+  slug: "servicerocket"
 - name: SF Giants
   slug: "sfgiants"
 - name: Shield AI
@@ -2341,6 +2445,8 @@ lever:
   slug: "steerbridge"
 - name: Strada Education Foundation
   slug: "stradaeducation"
+- name: Subsense
+  slug: "subsense"
 - name: SunSource
   slug: "sunsrce"
 - name: Sunwater Capital
@@ -2349,6 +2455,8 @@ lever:
   slug: "synergyecp"
 - name: Syntax
   slug: "syntax"
+- name: Syntronic
+  slug: "syntronic"
 - name: Tahoe Therapeutics
   slug: "tahoebio-ai"
 - name: Tangram Interiors
@@ -2407,6 +2515,8 @@ lever:
   slug: "veeva"
 - name: Velo3D
   slug: "velo3d"
+- name: Veris Insights
+  slug: "verisinsights"
 - name: Versapay
   slug: "versapay"
 - name: Very Good Security
@@ -2461,6 +2571,8 @@ lever:
   slug: "Xpansiv%20"
 - name: Xsolla
   slug: "xsolla"
+- name: Z1 Tech
+  slug: "z1tech"
 - name: zaimler
   slug: "zaimler"
 - name: Zoox
@@ -2535,6 +2647,8 @@ smartrecruiters:
   identifier: "Bertelsmann-Jobs"
 - name: bet365
   identifier: "Bet3651"
+- name: BEUMER Group
+  identifier: "BEUMERGroup1"
 - name: blend360
   identifier: "Blend360"
 - name: Bosch
@@ -2553,12 +2667,16 @@ smartrecruiters:
   identifier: "Canva"
 - name: CapTech Consulting
   identifier: "CapTechConsulting"
+- name: Carlisle Companies
+  identifier: "Carlisle"
 - name: Catch22
   identifier: "Catch22"
 - name: Circle Logistics
   identifier: "CircleLogistics1"
 - name: City and County of San Francisco
   identifier: "CityAndCountyOfSanFrancisco1"
+- name: City of Campbell River
+  identifier: "CityOfCampbellRiver"
 - name: City of Philadelphia
   identifier: "CityofPhiladelphia"
 - name: Clinical Ink
@@ -2617,6 +2735,8 @@ smartrecruiters:
   identifier: "Flywire1"
 - name: Fortune Brands
   identifier: "FortuneBrands"
+- name: Frasers Group
+  identifier: "FrasersGroup"
 - name: Freshworks
   identifier: "Freshworks"
 - name: General Dynamics Mission Systems
@@ -2671,6 +2791,8 @@ smartrecruiters:
   identifier: "TrafficCast"
 - name: J.S. Held
   identifier: "JSHeldLLC"
+- name: Jessup University
+  identifier: "WilliamJessupUniversityBayAreaCampus"
 - name: Jobs for Humanity
   identifier: "JobsForHumanity"
 - name: Jobsbridge
@@ -2766,6 +2888,8 @@ smartrecruiters:
   identifier: "PureIntegration"
 - name: Pyrotek
   identifier: "Pyrotek3"
+- name: QSL
+  identifier: "QSL"
 - name: QualityAI
   identifier: "QANALYSTSLLC2"
 - name: Radius Limited
@@ -2778,6 +2902,8 @@ smartrecruiters:
   identifier: "RaytheonTechnologies"
 - name: Red Bull
   identifier: "RedBull"
+- name: Red Wing Shoe Company
+  identifier: "RedWingShoeCompany"
 - name: RegDesk
   identifier: "RegDeskInc"
 - name: Renesas Electronics
@@ -2836,6 +2962,8 @@ smartrecruiters:
   identifier: "SOSi1"
 - name: Sportradar
   identifier: "Sportradar"
+- name: Spring Venture Group
+  identifier: "SpringVentureGroup1"
 - name: STCU
   identifier: "STCU1"
 - name: SteelEye
@@ -3248,6 +3376,10 @@ workday:
   tenant: "aep"
   instance: "wd1"
   board: "AEPCareerSite"
+- name: American Express Global Business Travel
+  tenant: "travelhrportal"
+  instance: "wd1"
+  board: "jobs"
 - name: American Family Insurance Group
   tenant: "amfam"
   instance: "wd1"
@@ -3320,6 +3452,10 @@ workday:
   tenant: "antares"
   instance: "wd5"
   board: "antares"
+- name: Apache Industrial
+  tenant: "apacheip"
+  instance: "wd1"
+  board: "apache_careers"
 - name: Apex Fintech Solutions
   tenant: "peak6group"
   instance: "wd1"
@@ -3688,6 +3824,10 @@ workday:
   tenant: "bdo"
   instance: "wd3"
   board: "BDO"
+- name: Beacon Mobility
+  tenant: "gobeacon"
+  instance: "wd1"
+  board: "beaconmobilitycareers"
 - name: Becton Dickinson
   tenant: "bdx"
   instance: "wd1"
@@ -3776,6 +3916,10 @@ workday:
   tenant: "blackstone"
   instance: "wd1"
   board: "Blackstone_Campus_Careers"
+- name: Blizzard Entertainment
+  tenant: "xboxgaming"
+  instance: "wd1"
+  board: "Blizzard_External_Careers"
 - name: Bloom Energy
   tenant: "bloomenergy"
   instance: "wd1"
@@ -3900,6 +4044,10 @@ workday:
   tenant: "alliancedata"
   instance: "wd5"
   board: "breadfinancial_us"
+- name: Breeze Airways
+  tenant: "flybreeze"
+  instance: "wd503"
+  board: "breeze_airways"
 - name: BRG
   tenant: "thinkbrg"
   instance: "wd5"
@@ -4080,6 +4228,10 @@ workday:
   tenant: "capitalone"
   instance: "wd12"
   board: "Capital_One"
+- name: Capital Power
+  tenant: "capitalpower"
+  instance: "wd10"
+  board: "External"
 - name: Cardinal Health
   tenant: "cardinalhealth"
   instance: "wd1"
@@ -4104,6 +4256,10 @@ workday:
   tenant: "cmu"
   instance: "wd115"
   board: "sei"
+- name: Carpenter Technology
+  tenant: "cartech"
+  instance: "wd5"
+  board: "CTCExternal"
 - name: Carrier Global
   tenant: "carrier"
   instance: "wd5"
@@ -4132,6 +4288,10 @@ workday:
   tenant: "cdk"
   instance: "wd1"
   board: "CDK"
+- name: CDPHP
+  tenant: "lthc"
+  instance: "wd1"
+  board: "CDPHPCareers"
 - name: CDPQ
   tenant: "cdpq"
   instance: "wd10"
@@ -4168,6 +4328,10 @@ workday:
   tenant: "humana"
   instance: "wd5"
   board: "centerwell_external_career_site"
+- name: Centier Bank
+  tenant: "centier"
+  instance: "wd501"
+  board: "centierbankcareers"
 - name: Centific
   tenant: "centific"
   instance: "wd1"
@@ -4208,6 +4372,10 @@ workday:
   tenant: "chartermfg"
   instance: "wd5"
   board: "Charter_Careers"
+- name: Chatham Financial
+  tenant: "chathamfinancial"
+  instance: "wd501"
+  board: "ChathamFinancial"
 - name: Chaucer Group
   tenant: "chaucergroup"
   instance: "wd3"
@@ -4348,6 +4516,10 @@ workday:
   tenant: "clearwateranalytics"
   instance: "wd1"
   board: "Clearwater_Analytics_Careers"
+- name: Clemson University
+  tenant: "clemson"
+  instance: "wd12"
+  board: "Clemson_Careers"
 - name: Cleveland Clinic
   tenant: "ccf"
   instance: "wd1"
@@ -4396,6 +4568,10 @@ workday:
   tenant: "colpipe"
   instance: "wd1"
   board: "Search"
+- name: Colorado State University
+  tenant: "csusystem"
+  instance: "wd12"
+  board: "fortcollins_careers"
 - name: Columbia Sportswear Company
   tenant: "columbiasportswearcompany"
   instance: "wd5"
@@ -4928,6 +5104,14 @@ workday:
   tenant: "envista"
   instance: "wd1"
   board: "envistacareers"
+- name: Envista Forensics
+  tenant: "corpartners"
+  instance: "wd5"
+  board: "Envista"
+- name: Envita Solutions
+  tenant: "thgrp"
+  instance: "wd12"
+  board: "envita"
 - name: Eos Energy Storage
   tenant: "eosenergystorage"
   instance: "wd1"
@@ -5112,6 +5296,10 @@ workday:
   tenant: "finra"
   instance: "wd1"
   board: "FINRA"
+- name: Firefly Aerospace
+  tenant: "fireflyspace"
+  instance: "wd115"
+  board: "firefly"
 - name: First American
   tenant: "firstam"
   instance: "wd1"
@@ -5132,6 +5320,10 @@ workday:
   tenant: "firstorion"
   instance: "wd1"
   board: "first_orion"
+- name: First PREMIER Bank
+  tenant: "firstpremier"
+  instance: "wd503"
+  board: "PREMIER_Careers"
 - name: First Quality
   tenant: "firstquality"
   instance: "wd5"
@@ -5352,6 +5544,10 @@ workday:
   tenant: "gilead"
   instance: "wd1"
   board: "gileadcareers"
+- name: GIRO
+  tenant: "giro"
+  instance: "wd10"
+  board: "GIRO"
 - name: Gladstone Institutes
   tenant: "gladstone"
   instance: "wd503"
@@ -5864,6 +6060,10 @@ workday:
   tenant: "imcoinvest"
   instance: "wd3"
   board: "IMCO"
+- name: Invitation Homes
+  tenant: "invitationhomes"
+  instance: "wd503"
+  board: "INVH"
 - name: Iowa State University
   tenant: "isu"
   instance: "wd1"
@@ -6064,6 +6264,10 @@ workday:
   tenant: "kiongroup"
   instance: "wd3"
   board: "kiongroup"
+- name: Kiss Products
+  tenant: "kissusa"
+  instance: "wd12"
+  board: "KISS_Careers_External"
 - name: Kite Pharma
   tenant: "gilead"
   instance: "wd1"
@@ -6132,6 +6336,10 @@ workday:
   tenant: "landolakes"
   instance: "wd1"
   board: "landolakes"
+- name: Lanteris Space
+  tenant: "intuitivemachines"
+  instance: "wd115"
+  board: "lanterisspace"
 - name: Laticrete
   tenant: "laticrete"
   instance: "wd1"
@@ -6220,6 +6428,10 @@ workday:
   tenant: "livanova"
   instance: "wd5"
   board: "search"
+- name: Live Nation Entertainment
+  tenant: "livenation"
+  instance: "wd503"
+  board: "LNExternalSite"
 - name: Live Oak Bank
   tenant: "liveoakbancshares"
   instance: "wd1"
@@ -6248,6 +6460,10 @@ workday:
   tenant: "bcbsla"
   instance: "wd1"
   board: "Generation_Blue"
+- name: Louisiana State University
+  tenant: "lsu"
+  instance: "wd1"
+  board: "lsuwaiver"
 - name: Louisiana State University (LSU)
   tenant: "lsu"
   instance: "wd1"
@@ -6392,6 +6608,10 @@ workday:
   tenant: "massgeneralbrigham"
   instance: "wd1"
   board: "mgbexternal"
+- name: Massey Services
+  tenant: "masseyservices"
+  instance: "wd5"
+  board: "masseyservices"
 - name: MassMutual Ascend
   tenant: "massmutual"
   instance: "wd1"
@@ -6516,6 +6736,10 @@ workday:
   tenant: "miamioh"
   instance: "wd5"
   board: "miamioh-staff"
+- name: Michaels Stores
+  tenant: "michaels"
+  instance: "wd5"
+  board: "external"
 - name: Michelin
   tenant: "michelinhr"
   instance: "wd3"
@@ -6672,6 +6896,10 @@ workday:
   tenant: "multicare"
   instance: "wd1"
   board: "multicare"
+- name: Multimatic
+  tenant: "multimatic"
+  instance: "wd10"
+  board: "MMEC"
 - name: Multnomah County
   tenant: "multco"
   instance: "wd1"
@@ -6916,6 +7144,10 @@ workday:
   tenant: "oclc"
   instance: "wd1"
   board: "OCLC_Careers"
+- name: ODL
+  tenant: "odl"
+  instance: "wd5"
+  board: "odl"
 - name: Ohio State University
   tenant: "osu"
   instance: "wd1"
@@ -6988,6 +7220,10 @@ workday:
   tenant: "oregon"
   instance: "wd5"
   board: "sor_external_career_site"
+- name: Oregon State University
+  tenant: "oregonstate"
+  instance: "wd501"
+  board: "OSU_Careers_Site"
 - name: Orion
   tenant: "orionadvisor"
   instance: "wd1"
@@ -7716,6 +7952,10 @@ workday:
   tenant: "sentryinsurance"
   instance: "wd1"
   board: "SentryCareers"
+- name: Servco Pacific
+  tenant: "servco"
+  instance: "wd5"
+  board: "Servco_Careers"
 - name: Service Corporation International
   tenant: "sci"
   instance: "wd5"
@@ -7752,6 +7992,10 @@ workday:
   tenant: "sralab"
   instance: "wd1"
   board: "SRAlabCareers"
+- name: Sidley Austin
+  tenant: "sidley"
+  instance: "wd501"
+  board: "US"
 - name: Sierra Nevada Corp
   tenant: "snc"
   instance: "wd1"
@@ -7800,6 +8044,10 @@ workday:
   tenant: "strongtie"
   instance: "wd1"
   board: "external"
+- name: SJI
+  tenant: "sjindustries"
+  instance: "wd1"
+  board: "SJI"
 - name: Skechers
   tenant: "skechers"
   instance: "wd5"
@@ -7852,6 +8100,10 @@ workday:
   tenant: "healthcare"
   instance: "wd1"
   board: "private"
+- name: Somnigroup
+  tenant: "tempurpedic"
+  instance: "wd108"
+  board: "Tempur-Sealy-Careers"
 - name: Sonoco
   tenant: "sonoco"
   instance: "wd1"
@@ -8244,6 +8496,10 @@ workday:
   tenant: "thomsonreuters"
   instance: "wd5"
   board: "External_Career_Site"
+- name: Thornton Tomasetti
+  tenant: "tt"
+  instance: "wd503"
+  board: "thorntontomasetti"
 - name: Thrivent
   tenant: "thrivent"
   instance: "wd5"
@@ -8284,6 +8540,10 @@ workday:
   tenant: "tmhcc"
   instance: "wd108"
   board: "external"
+- name: Tokio Marine North America Services
+  tenant: "tmnas"
+  instance: "wd5"
+  board: "externalcareerstmnas"
 - name: Tokyo Electron
   tenant: "tel"
   instance: "wd3"
@@ -8308,6 +8568,10 @@ workday:
   tenant: "toyota"
   instance: "wd503"
   board: "tmna"
+- name: TP-Link Systems
+  tenant: "tplink"
+  instance: "wd503"
+  board: "External"
 - name: Transamerica
   tenant: "transamerica"
   instance: "wd5"
@@ -8344,6 +8608,10 @@ workday:
   tenant: "tricentis"
   instance: "wd1"
   board: "tricentis_careers"
+- name: TricorBraun
+  tenant: "tricorbraun"
+  instance: "wd115"
+  board: "careers"
 - name: Trimble
   tenant: "trimble"
   instance: "wd1"
@@ -8352,6 +8620,10 @@ workday:
   tenant: "trimedx"
   instance: "wd1"
   board: "TMX"
+- name: Trinzic
+  tenant: "trinzic"
+  instance: "wd115"
+  board: "Trinzic_Careers"
 - name: TRIUMF
   tenant: "triumf"
   instance: "wd10"
@@ -8440,6 +8712,10 @@ workday:
   tenant: "umchealthsystem"
   instance: "wd1"
   board: "External"
+- name: UMG Contingent Worker Company
+  tenant: "umusic"
+  instance: "wd5"
+  board: "umgpp"
 - name: Underwriters Laboratories
   tenant: "ulse"
   instance: "wd5"
@@ -8640,6 +8916,10 @@ workday:
   tenant: "verabradley"
   instance: "wd5"
   board: "vbcareers"
+- name: Veradigm
+  tenant: "veradigm"
+  instance: "wd12"
+  board: "VR"
 - name: Veralto
   tenant: "veralto"
   instance: "wd1"
@@ -8648,6 +8928,10 @@ workday:
   tenant: "verdantas"
   instance: "wd108"
   board: "Verdantas"
+- name: Verily
+  tenant: "verily"
+  instance: "wd1"
+  board: "verily_careers"
 - name: Verizon Communications
   tenant: "verizon"
   instance: "wd12"
@@ -8692,6 +8976,10 @@ workday:
   tenant: "vibrant"
   instance: "wd5"
   board: "VEH_EXTERNAL_CAREER_SITE"
+- name: Vibrantz Technologies
+  tenant: "vibrantz"
+  instance: "wd503"
+  board: "vibrantzcareers"
 - name: Vinik Sports Group
   tenant: "vsg"
   instance: "wd1"
@@ -8776,6 +9064,10 @@ workday:
   tenant: "welocalize"
   instance: "wd1"
   board: "welocalize"
+- name: Western Alliance Bancorporation
+  tenant: "westernalliancebank"
+  instance: "wd5"
+  board: "WAB"
 - name: Western Union
   tenant: "westernunion"
   instance: "wd5"
@@ -9317,6 +9609,19 @@ icims:
   - "Early Career"
   - "co-op"
   - "Associate"
+- name: Bcore
+  host: "careers-bcore.icims.com"
+  keywords:
+  - "2027"
+  - "Intern"
+  - "Internship"
+  - "New Grad"
+  - "Campus"
+  - "Graduate"
+  - "Student"
+  - "Early Career"
+  - "co-op"
+  - "Associate"
 - name: Benjamin Moore
   host: "careers-benjaminmoore.icims.com"
   keywords:
@@ -9564,6 +9869,19 @@ icims:
   - "Early Career"
   - "co-op"
   - "Associate"
+- name: Capital Blue Cross
+  host: "careers-capbluecross.icims.com"
+  keywords:
+  - "2027"
+  - "Intern"
+  - "Internship"
+  - "New Grad"
+  - "Campus"
+  - "Graduate"
+  - "Student"
+  - "Early Career"
+  - "co-op"
+  - "Associate"
 - name: CAPTRUST
   host: "careers-captrust.icims.com"
   keywords:
@@ -9683,6 +10001,32 @@ icims:
   - "Associate"
 - name: Circet USA
   host: "circetusa-kgpco.icims.com"
+  keywords:
+  - "2027"
+  - "Intern"
+  - "Internship"
+  - "New Grad"
+  - "Campus"
+  - "Graduate"
+  - "Student"
+  - "Early Career"
+  - "co-op"
+  - "Associate"
+- name: CIS Secure
+  host: "careers-cis.icims.com"
+  keywords:
+  - "2027"
+  - "Intern"
+  - "Internship"
+  - "New Grad"
+  - "Campus"
+  - "Graduate"
+  - "Student"
+  - "Early Career"
+  - "co-op"
+  - "Associate"
+- name: Citizens Energy Group
+  host: "careers-citizensenergygroup.icims.com"
   keywords:
   - "2027"
   - "Intern"
@@ -10136,6 +10480,19 @@ icims:
   - "Early Career"
   - "co-op"
   - "Associate"
+- name: Eide Bailly
+  host: "eb-eidebailly.icims.com"
+  keywords:
+  - "2027"
+  - "Intern"
+  - "Internship"
+  - "New Grad"
+  - "Campus"
+  - "Graduate"
+  - "Student"
+  - "Early Career"
+  - "co-op"
+  - "Associate"
 - name: Electric Power Engineers
   host: "careers-epeconsulting.icims.com"
   keywords:
@@ -10305,6 +10662,32 @@ icims:
   - "Early Career"
   - "co-op"
   - "Associate"
+- name: ERMCO Distribution Transformers
+  host: "careers-ermcoeci.icims.com"
+  keywords:
+  - "2027"
+  - "Intern"
+  - "Internship"
+  - "New Grad"
+  - "Campus"
+  - "Graduate"
+  - "Student"
+  - "Early Career"
+  - "co-op"
+  - "Associate"
+- name: Everwatch
+  host: "everwatch-everwatchsolutions.icims.com"
+  keywords:
+  - "2027"
+  - "Intern"
+  - "Internship"
+  - "New Grad"
+  - "Campus"
+  - "Graduate"
+  - "Student"
+  - "Early Career"
+  - "co-op"
+  - "Associate"
 - name: Expleo
   host: "expleo-jobs-gb-en.icims.com"
   keywords:
@@ -10372,6 +10755,19 @@ icims:
   - "Associate"
 - name: Federated Insurance
   host: "careers-federatedinsurance.icims.com"
+  keywords:
+  - "2027"
+  - "Intern"
+  - "Internship"
+  - "New Grad"
+  - "Campus"
+  - "Graduate"
+  - "Student"
+  - "Early Career"
+  - "co-op"
+  - "Associate"
+- name: FedWriters
+  host: "careers-fedwriters.icims.com"
   keywords:
   - "2027"
   - "Intern"
@@ -10578,6 +10974,19 @@ icims:
   - "Early Career"
   - "co-op"
   - "Associate"
+- name: Glotech
+  host: "careers-glotech.icims.com"
+  keywords:
+  - "2027"
+  - "Intern"
+  - "Internship"
+  - "New Grad"
+  - "Campus"
+  - "Graduate"
+  - "Student"
+  - "Early Career"
+  - "co-op"
+  - "Associate"
 - name: Goldbelt
   host: "careers-goldbeltapex.icims.com"
   keywords:
@@ -10697,6 +11106,19 @@ icims:
   - "Associate"
 - name: Harbor Foods
   host: "wholesale-harborfoods.icims.com"
+  keywords:
+  - "2027"
+  - "Intern"
+  - "Internship"
+  - "New Grad"
+  - "Campus"
+  - "Graduate"
+  - "Student"
+  - "Early Career"
+  - "co-op"
+  - "Associate"
+- name: Harvard Companies
+  host: "hmi-harvard.icims.com"
   keywords:
   - "2027"
   - "Intern"
@@ -10890,6 +11312,19 @@ icims:
   - "Early Career"
   - "co-op"
   - "Associate"
+- name: Interstate Waste Services
+  host: "careers-interstatewaste.icims.com"
+  keywords:
+  - "2027"
+  - "Intern"
+  - "Internship"
+  - "New Grad"
+  - "Campus"
+  - "Graduate"
+  - "Student"
+  - "Early Career"
+  - "co-op"
+  - "Associate"
 - name: iomart
   host: "careers-iomart.icims.com"
   keywords:
@@ -10970,6 +11405,32 @@ icims:
   - "Associate"
 - name: ITT
   host: "careersenus-itt-inc.icims.com"
+  keywords:
+  - "2027"
+  - "Intern"
+  - "Internship"
+  - "New Grad"
+  - "Campus"
+  - "Graduate"
+  - "Student"
+  - "Early Career"
+  - "co-op"
+  - "Associate"
+- name: JMP Statistical Discovery
+  host: "jmp-sas.icims.com"
+  keywords:
+  - "2027"
+  - "Intern"
+  - "Internship"
+  - "New Grad"
+  - "Campus"
+  - "Graduate"
+  - "Student"
+  - "Early Career"
+  - "co-op"
+  - "Associate"
+- name: Joy Baking Group
+  host: "careers-joybakinggroup.icims.com"
   keywords:
   - "2027"
   - "Intern"
@@ -11072,6 +11533,32 @@ icims:
   - "Early Career"
   - "co-op"
   - "Associate"
+- name: Kingfisher
+  host: "careers-kingfisher2.icims.com"
+  keywords:
+  - "2027"
+  - "Intern"
+  - "Internship"
+  - "New Grad"
+  - "Campus"
+  - "Graduate"
+  - "Student"
+  - "Early Career"
+  - "co-op"
+  - "Associate"
+- name: Kleinfelder
+  host: "careers-kleinfelder.icims.com"
+  keywords:
+  - "2027"
+  - "Intern"
+  - "Internship"
+  - "New Grad"
+  - "Campus"
+  - "Graduate"
+  - "Student"
+  - "Early Career"
+  - "co-op"
+  - "Associate"
 - name: Knowledge Services
   host: "careers-knowledgeservices.icims.com"
   keywords:
@@ -11137,6 +11624,19 @@ icims:
   - "Early Career"
   - "co-op"
   - "Associate"
+- name: Lettuce Entertain You
+  host: "careers-leye.icims.com"
+  keywords:
+  - "2027"
+  - "Intern"
+  - "Internship"
+  - "New Grad"
+  - "Campus"
+  - "Graduate"
+  - "Student"
+  - "Early Career"
+  - "co-op"
+  - "Associate"
 - name: LHB
   host: "careers-lhbcorp.icims.com"
   keywords:
@@ -11152,6 +11652,19 @@ icims:
   - "Associate"
 - name: Liberty Mutual
   host: "campus-libertymutual.icims.com"
+  keywords:
+  - "2027"
+  - "Intern"
+  - "Internship"
+  - "New Grad"
+  - "Campus"
+  - "Graduate"
+  - "Student"
+  - "Early Career"
+  - "co-op"
+  - "Associate"
+- name: Lifeway
+  host: "hq-lifeway.icims.com"
   keywords:
   - "2027"
   - "Intern"
@@ -11191,6 +11704,19 @@ icims:
   - "Associate"
 - name: Lowes Foods Grocery Stores
   host: "careers-lowesfoods.icims.com"
+  keywords:
+  - "2027"
+  - "Intern"
+  - "Internship"
+  - "New Grad"
+  - "Campus"
+  - "Graduate"
+  - "Student"
+  - "Early Career"
+  - "co-op"
+  - "Associate"
+- name: Lutron
+  host: "studentopportunities-lutron.icims.com"
   keywords:
   - "2027"
   - "Intern"
@@ -11243,6 +11769,19 @@ icims:
   - "Associate"
 - name: Magnera
   host: "careers-magnera.icims.com"
+  keywords:
+  - "2027"
+  - "Intern"
+  - "Internship"
+  - "New Grad"
+  - "Campus"
+  - "Graduate"
+  - "Student"
+  - "Early Career"
+  - "co-op"
+  - "Associate"
+- name: Mariner Finance
+  host: "careers-marinerfinance.icims.com"
   keywords:
   - "2027"
   - "Intern"
@@ -11373,6 +11912,19 @@ icims:
   - "Associate"
 - name: Milwaukee Brewers
   host: "careers-brewers.icims.com"
+  keywords:
+  - "2027"
+  - "Intern"
+  - "Internship"
+  - "New Grad"
+  - "Campus"
+  - "Graduate"
+  - "Student"
+  - "Early Career"
+  - "co-op"
+  - "Associate"
+- name: Minerals Technologies
+  host: "careers-mineralstech.icims.com"
   keywords:
   - "2027"
   - "Intern"
@@ -11691,6 +12243,19 @@ icims:
   - "Early Career"
   - "co-op"
   - "Associate"
+- name: Philadelphia Gas Works
+  host: "careers-pgworks.icims.com"
+  keywords:
+  - "2027"
+  - "Intern"
+  - "Internship"
+  - "New Grad"
+  - "Campus"
+  - "Graduate"
+  - "Student"
+  - "Early Career"
+  - "co-op"
+  - "Associate"
 - name: Physicians Mutual
   host: "careers-physiciansmutual.icims.com"
   keywords:
@@ -11784,6 +12349,19 @@ icims:
   - "Associate"
 - name: QinetiQ
   host: "careers-qinetiqus.icims.com"
+  keywords:
+  - "2027"
+  - "Intern"
+  - "Internship"
+  - "New Grad"
+  - "Campus"
+  - "Graduate"
+  - "Student"
+  - "Early Career"
+  - "co-op"
+  - "Associate"
+- name: Quanta Services
+  host: "careers2-quanta.icims.com"
   keywords:
   - "2027"
   - "Intern"
@@ -12510,6 +13088,19 @@ icims:
   - "Early Career"
   - "co-op"
   - "Associate"
+- name: Therapy Partner Solutions
+  host: "careers-therapypartnersolutions.icims.com"
+  keywords:
+  - "2027"
+  - "Intern"
+  - "Internship"
+  - "New Grad"
+  - "Campus"
+  - "Graduate"
+  - "Student"
+  - "Early Career"
+  - "co-op"
+  - "Associate"
 - name: Tierpoint
   host: "careers-tierpoint.icims.com"
   keywords:
@@ -12731,6 +13322,19 @@ icims:
   - "Early Career"
   - "co-op"
   - "Associate"
+- name: ViaPath Technologies
+  host: "careers-viapath.icims.com"
+  keywords:
+  - "2027"
+  - "Intern"
+  - "Internship"
+  - "New Grad"
+  - "Campus"
+  - "Graduate"
+  - "Student"
+  - "Early Career"
+  - "co-op"
+  - "Associate"
 - name: Vista Equity Partners
   host: "careers2-vistaequitypartners.icims.com"
   keywords:
@@ -12874,6 +13478,19 @@ icims:
   - "Early Career"
   - "co-op"
   - "Associate"
+- name: Wonderbrands
+  host: "careersen-wonderbrands.icims.com"
+  keywords:
+  - "2027"
+  - "Intern"
+  - "Internship"
+  - "New Grad"
+  - "Campus"
+  - "Graduate"
+  - "Student"
+  - "Early Career"
+  - "co-op"
+  - "Associate"
 - name: WuXi AppTec
   host: "careers-wuxiapptec.icims.com"
   keywords:
@@ -12888,6 +13505,19 @@ icims:
   - "co-op"
   - "Associate"
 
+- name: Yusen Logistics
+  host: "careers-yusen-logistics.icims.com"
+  keywords:
+  - "2027"
+  - "Intern"
+  - "Internship"
+  - "New Grad"
+  - "Campus"
+  - "Graduate"
+  - "Student"
+  - "Early Career"
+  - "co-op"
+  - "Associate"
 avature:
 - name: Bloomberg
   portal: "bloomberg"
@@ -13012,6 +13642,8 @@ ashby:
   slug: "anthelioncap"
 - name: Anyscale
   slug: "anyscale"
+- name: AnySignal
+  slug: "anysignal"
 - name: Apex
   slug: "apex-technology-inc"
 - name: Apiphany
@@ -13026,6 +13658,8 @@ ashby:
   slug: "architect"
 - name: Archy
   slug: "archy"
+- name: Aries Global
+  slug: "ariesglobal"
 - name: Armadin
   slug: "armadin"
 - name: ARQ
@@ -13082,6 +13716,8 @@ ashby:
   slug: "beaconai"
 - name: Beacon Software
   slug: "beaconsoftware"
+- name: Beamery
+  slug: "beamery"
 - name: Bedrock Robotics
   slug: "bedrock-robotics"
 - name: Benchling
@@ -13094,6 +13730,8 @@ ashby:
   slug: "binance.us"
 - name: Blackbird Labs
   slug: "blackbird-labs-inc"
+- name: Blacksmith
+  slug: "Blacksmith"
 - name: Blackstar Computers
   slug: "blackstar"
 - name: Bland
@@ -13196,6 +13834,8 @@ ashby:
   slug: "Coalesce"
 - name: CoBot
   slug: "cobot"
+- name: Coco Robotics
+  slug: "cocodelivery"
 - name: Coder
   slug: "Coder"
 - name: Cogent Security
@@ -13440,6 +14080,8 @@ ashby:
   slug: "FSH"
 - name: Fuel Cycle
   slug: "fuel-cycle"
+- name: FullStory
+  slug: "fullstory"
 - name: Funding Circle
   slug: "fundingcircle"
 - name: Fundwell
@@ -13570,8 +14212,12 @@ ashby:
   slug: "homebase"
 - name: Hooglee
   slug: "hooglee"
+- name: Hook Music
+  slug: "hookmusic"
 - name: Horizon3.ai
   slug: "horizon3ai"
+- name: HoYoverse
+  slug: "hoyoverse"
 - name: Hubs.is
   slug: "hubs.is"
 - name: Hudson Pacific Properties
@@ -13640,12 +14286,18 @@ ashby:
   slug: "junipersquare"
 - name: k-ID
   slug: "k-id"
+- name: Kalshi
+  slug: "kalshi"
+- name: Karman Industries
+  slug: "Karman%20Industries"
 - name: Kastle
   slug: "kastle"
 - name: Keplar
   slug: "keplar"
 - name: Keyrock
   slug: "keyrock"
+- name: Kin Insurance
+  slug: "kin"
 - name: Kinetic Systems
   slug: "kineticsystems"
 - name: Kira
@@ -13658,6 +14310,8 @@ ashby:
   slug: "klue"
 - name: Koah
   slug: "koahlabs"
+- name: Kobalt Labs
+  slug: "kobalt%20labs"
 - name: Kognitos
   slug: "kognitos"
 - name: Kong
@@ -13684,6 +14338,10 @@ ashby:
   slug: "lawdepot"
 - name: Layer Financial Technologies
   slug: "layerfi"
+- name: Lean TECHniques
+  slug: "leantechniques"
+- name: Legal 500
+  slug: "legal-500"
 - name: Leland
   slug: "leland"
 - name: Lendable
@@ -13706,8 +14364,12 @@ ashby:
   slug: "linqapp"
 - name: Liquid
   slug: "liquid"
+- name: Liquid AI
+  slug: "liquid-ai"
 - name: LiteLLM
   slug: "litellm"
+- name: Litmus
+  slug: "litmushiring"
 - name: LiveFlow
   slug: "liveflow"
 - name: LiveView Technologies
@@ -13730,6 +14392,8 @@ ashby:
   slug: "Lunon"
 - name: Mach9
   slug: "mach9"
+- name: Machina Cognita Technologies
+  slug: "machinacognita"
 - name: Madhive
   slug: "madhive"
 - name: Magical
@@ -13740,6 +14404,8 @@ ashby:
   slug: "maintainx"
 - name: Makai Labs
   slug: "makai-labs"
+- name: MakerMaker
+  slug: "makermaker.ai"
 - name: Mandolin
   slug: "mandolin"
 - name: Mariana Minerals
@@ -13822,6 +14488,8 @@ ashby:
   slug: "motorway"
 - name: MUBI
   slug: "MUBI"
+- name: Multiply
+  slug: "multiplyai"
 - name: Mural
   slug: "careers.mural"
 - name: MyJunior AI
@@ -13914,8 +14582,12 @@ ashby:
   slug: "oneapp"
 - name: One Robot
   slug: "onerobot"
+- name: onepot
+  slug: "onepot"
 - name: Ontic
   slug: "Ontic"
+- name: Open Vision Engineering
+  slug: "pocket"
 - name: OpenAI
   slug: "openai"
 - name: OpenArt AI
@@ -13934,6 +14606,8 @@ ashby:
   slug: "oratomic"
 - name: Orb
   slug: "orb"
+- name: Orbital
+  slug: "orbital"
 - name: Orbital Industries
   slug: "orbitalindustries"
 - name: Osmo
@@ -14020,12 +14694,16 @@ ashby:
   slug: "plaid"
 - name: Plot Technologies
   slug: "plot"
+- name: Plug Technologies
+  slug: "plugmotors"
 - name: Pluralis Research
   slug: "pluralis-research"
 - name: Pogo Technologies, Inc.
   slug: "joinpogo"
 - name: PointOne
   slug: "pointone"
+- name: Polished Snow
+  slug: "plsn"
 - name: Polymarket
   slug: "polymarket"
 - name: Polymath
@@ -14036,6 +14714,8 @@ ashby:
   slug: "posthog"
 - name: Powertown
   slug: "powertown"
+- name: Pragmatike
+  slug: "pragmatike"
 - name: Pramaana Labs
   slug: "pramaana-labs"
 - name: Preference Model
@@ -14118,6 +14798,8 @@ ashby:
   slug: "reliable-robotics"
 - name: Relling
   slug: "relling"
+- name: Remanence
+  slug: "remanence"
 - name: Remarcable
   slug: "remarcable-inc"
 - name: Remedy Scientific
@@ -14164,12 +14846,16 @@ ashby:
   slug: "rubie"
 - name: Rundoo
   slug: "rundoo"
+- name: Runna
+  slug: "runna"
 - name: RunPod
   slug: "runpod"
 - name: Runway
   slug: "runway"
 - name: Sampura Research
   slug: "sampura"
+- name: San Francisco Data
+  slug: "sfdata"
 - name: SandboxAQ
   slug: "sandboxaq"
 - name: Sardine
@@ -14184,6 +14870,8 @@ ashby:
   slug: "Sciforium"
 - name: Scout AI
   slug: "scout-ai"
+- name: Secfix
+  slug: "secfix"
 - name: Secureframe
   slug: "secureframe"
 - name: Sela AI
@@ -14254,6 +14942,8 @@ ashby:
   slug: "specter"
 - name: Spectral Labs
   slug: "spectral%20labs"
+- name: Speechmatics
+  slug: "speechmatics"
 - name: SpreeAI
   slug: "spreeai"
 - name: SpruceID
@@ -14270,6 +14960,10 @@ ashby:
   slug: "stradahq"
 - name: Strala Group
   slug: "strala-ai"
+- name: STRATOS Technologies
+  slug: "stratos"
+- name: Substrate Bio
+  slug: "ai-bio"
 - name: Subtotal
   slug: "subtotal"
 - name: Sunday Robotics
@@ -14346,6 +15040,8 @@ ashby:
   slug: "tldraw"
 - name: Tonal
   slug: "tonal"
+- name: Tonic
+  slug: "tonicai"
 - name: Traba
   slug: "traba"
 - name: Trace Labs
@@ -14358,10 +15054,14 @@ ashby:
   slug: "tradinghub"
 - name: Trainline
   slug: "trainline"
+- name: Trajectory
+  slug: "trajectory"
 - name: Treefera
   slug: "treefera"
 - name: Treeswift
   slug: "treeswift"
+- name: Trener Robotics
+  slug: "trener-robotics"
 - name: Triumph
   slug: "triumph-arcade"
 - name: TRM Labs
@@ -14444,10 +15144,14 @@ ashby:
   slug: "Vytalize%20Health"
 - name: Walrus
   slug: "walrusfi"
+- name: Warp Sciences
+  slug: "warp-sciences"
 - name: Watershed
   slug: "watershed"
 - name: Watney
   slug: "watney"
+- name: Wayve
+  slug: "wayve"
 - name: Wealth.com
   slug: "wealth-com"
 - name: Wealthsimple
@@ -14456,6 +15160,8 @@ ashby:
   slug: "weave"
 - name: Weaviate
   slug: "weaviate"
+- name: WebAI
+  slug: "webai"
 - name: WebFX
   slug: "webfx"
 - name: Western Magnetics
@@ -14478,16 +15184,22 @@ ashby:
   slug: "xapien"
 - name: Xero
   slug: "xero"
+- name: Xona Space Systems
+  slug: "xona-space"
 - name: Xterra AI
   slug: "xterra%20ai"
 - name: Yotta
   slug: "yotta"
 - name: Zapier
   slug: "zapier"
+- name: Zeit AI (YC S24)
+  slug: "zeit-ai"
 - name: Zello
   slug: "Zello"
 - name: ZeroMark
   slug: "zeromark"
+- name: ZettaSquared
+  slug: "zetta2"
 - name: Zilch
   slug: "zilch"
 - name: Zip
@@ -14543,6 +15255,9 @@ oracle:
 - name: ATCO
   host: "eezy.fa.ca2.oraclecloud.com"
   site: "CX"
+- name: Atlantic Health System
+  host: "erqh.fa.us2.oraclecloud.com"
+  site: "CX_1001"
 - name: AutoZone
   host: "egud.fa.us2.oraclecloud.com"
   site: "CX_1"
@@ -14585,6 +15300,9 @@ oracle:
 - name: Carmeuse
   host: "ekiz.fa.em2.oraclecloud.com"
   site: "CX"
+- name: Carnival Corporation
+  host: "eicl.fa.em5.oraclecloud.com"
+  site: "CX_4001"
 - name: Cetera Financial Group
   host: "ebhu.fa.us2.oraclecloud.com"
   site: "CX"
@@ -14626,6 +15344,9 @@ oracle:
   site: "CX_1033"
 - name: Cooper Companies
   host: "hcjy.fa.us2.oraclecloud.com"
+  site: "CX_1"
+- name: Corsair
+  host: "edix.fa.us2.oraclecloud.com"
   site: "CX_1"
 - name: CSC
   host: "hczw.fa.us2.oraclecloud.com"
@@ -14675,6 +15396,9 @@ oracle:
 - name: eClerx
   host: "fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com"
   site: "CX_1"
+- name: EHC
+  host: "ibwsjb.fa.ocs.oraclecloud.com"
+  site: "CX_1"
 - name: Emergent Holdings
   host: "ejko.fa.us2.oraclecloud.com"
   site: "CX_5"
@@ -14693,6 +15417,9 @@ oracle:
 - name: Fife Council
   host: "ekmu.fa.em3.oraclecloud.com"
   site: "CX_6009"
+- name: First Solar (US)
+  host: "fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com"
+  site: "CX_1"
 - name: FirstEnergy
   host: "fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com"
   site: "FirstEnergyCareers"
@@ -14726,6 +15453,9 @@ oracle:
 - name: GuideWell Mutual
   host: "fa-etum-saasfaprod1.fa.ocs.oraclecloud.com"
   site: "CX_1"
+- name: Harmonic
+  host: "egmn.fa.us2.oraclecloud.com"
+  site: "CX_1"
 - name: Hearst
   host: "eevd.fa.us6.oraclecloud.com"
   site: "CX_1"
@@ -14753,6 +15483,9 @@ oracle:
 - name: Hunt Oil Company
   host: "fa-eqcd-saasfaprod1.fa.ocs.oraclecloud.com"
   site: "CX_1"
+- name: Idaho National Laboratory
+  host: "elhe.fa.us8.oraclecloud.com"
+  site: "intern"
 - name: Infoblox
   host: "efpv.fa.us6.oraclecloud.com"
   site: "CX_1"
@@ -14798,6 +15531,9 @@ oracle:
 - name: Manhattan District Attorney's Office
   host: "fa-elzs-saasfaprod1.fa.ocs.oraclecloud.com"
   site: "CX"
+- name: Manitowoc
+  host: "fda.fa.us1.oraclecloud.com"
+  site: "CX_1"
 - name: Marriott International
   host: "ejwl.fa.us2.oraclecloud.com"
   site: "CX"
@@ -14843,6 +15579,9 @@ oracle:
 - name: Newmark Group
   host: "hdow.fa.us6.oraclecloud.com"
   site: "CX_1001"
+- name: NHA
+  host: "fa-eotc-saasfaprod1.fa.ocs.oraclecloud.com"
+  site: "CX_1001"
 - name: Nokia
   host: "fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com"
   site: "CX_1"
@@ -14855,6 +15594,9 @@ oracle:
 - name: NOV
   host: "egay.fa.us6.oraclecloud.com"
   site: "CX_4001"
+- name: Oceaneering
+  host: "ebfr.fa.us2.oraclecloud.com"
+  site: "CX_3001"
 - name: Omnicell
   host: "elrj.fa.us2.oraclecloud.com"
   site: "search"
@@ -14894,6 +15636,9 @@ oracle:
 - name: Rice University
   host: "emdz.fa.us2.oraclecloud.com"
   site: "CX_2001"
+- name: Ricoh
+  host: "cbha.fa.us2.oraclecloud.com"
+  site: "CX_1"
 - name: Ritchie Bros.
   host: "fa-exew-saasfaprod1.fa.ocs.oraclecloud.com"
   site: "CX_1"
@@ -14960,6 +15705,9 @@ oracle:
 - name: Tauck
   host: "fa-emxf-saasfaprod1.fa.ocs.oraclecloud.com"
   site: "CX"
+- name: Tenet Healthcare
+  host: "eodr.fa.us2.oraclecloud.com"
+  site: "CX_1001"
 - name: Texas Instruments
   host: "edbz.fa.us2.oraclecloud.com"
   site: "CX"
@@ -15095,6 +15843,8 @@ workable:
   slug: "getbits"
 - name: Blackline Safety
   slug: "blacklinesafety"
+- name: Blueprint AI (Mental Health)
+  slug: "blueprint-health"
 - name: Brady Martz
   slug: "brady-martz"
 - name: Caddi Workflow Automation
@@ -15141,6 +15891,8 @@ workable:
   slug: "debenhamsgroup"
 - name: DISA Technologies
   slug: "disa-technologies"
+- name: Diversified Services Network
+  slug: "dsn"
 - name: DMS
   slug: "digitalmediaservices"
 - name: Double Eleven
@@ -15151,6 +15903,8 @@ workable:
   slug: "ecareers"
 - name: Eagle Seven
   slug: "eagle-seven"
+- name: Ecliptic Enterprises
+  slug: "ecliptic-enterprises-corporation"
 - name: Elevate Semiconductor
   slug: "elevate-semiconductor"
 - name: Eluvio
@@ -15167,6 +15921,8 @@ workable:
   slug: "eurostar"
 - name: Facilities Management Express
   slug: "fmx"
+- name: Falcomm
+  slug: "falcomm"
 - name: Fasanara
   slug: "fasanara"
 - name: Fifty-Five
@@ -15205,10 +15961,16 @@ workable:
   slug: "harlem-childrens-zone"
 - name: HealthCorps
   slug: "healthcorpsorg"
+- name: Helical
+  slug: "helical"
+- name: HireHawk
+  slug: "hirehawk"
 - name: HOKALI
   slug: "hokali"
 - name: Homey
   slug: "homey"
+- name: Huckberry
+  slug: "huckberry"
 - name: Hugging Face
   slug: "huggingface"
 - name: HyperLight
@@ -15217,6 +15979,8 @@ workable:
   slug: "indra-uk"
 - name: Infleqtion
   slug: "coldquanta"
+- name: Informed Solutions
+  slug: "informed-solutions"
 - name: InterImage
   slug: "interimage"
 - name: Intetics
@@ -15235,6 +15999,8 @@ workable:
   slug: "kihomac"
 - name: LEAP Legal Software
   slug: "leap-legal-software"
+- name: Legatics
+  slug: "legatics"
 - name: Liberty Mutual Canada
   slug: "liberty-mutual-canada"
 - name: Longshot Systems
@@ -15273,6 +16039,8 @@ workable:
   slug: "neutreeno-1"
 - name: New Flyer
   slug: "new-flyer"
+- name: Nexvel
+  slug: "nexvelsolutions"
 - name: Node.Digital
   slug: "node"
 - name: NoGigiddy
@@ -15283,6 +16051,8 @@ workable:
   slug: "nuovophotography"
 - name: OceanComm
   slug: "oceancomm"
+- name: OHM Advisors
+  slug: "ohm-advisors"
 - name: OnLogic
   slug: "onlogic-inc"
 - name: Onyx Capital Group
@@ -15301,6 +16071,10 @@ workable:
   slug: "paxton-access"
 - name: Perry Homes
   slug: "perryhomes"
+- name: Persimmons.ai
+  slug: "persimmons-ai"
+- name: Phoenix Software
+  slug: "phoenix-software"
 - name: PlanetArt
   slug: "planetart"
 - name: Pony.ai
@@ -15313,6 +16087,8 @@ workable:
   slug: "premium-merchant-funding-3"
 - name: Prevail
   slug: "prevail"
+- name: Prolucid Technologies
+  slug: "prolucid-technologies"
 - name: ProNexus
   slug: "pronexus-1"
 - name: Prosync
@@ -15329,6 +16105,8 @@ workable:
   slug: "raveaerospace"
 - name: Raydar
   slug: "raydar"
+- name: Reasonable AI
+  slug: "reasonable"
 - name: Rebellion
   slug: "rebellion"
 - name: Red Rabbit Robotics
@@ -15359,6 +16137,10 @@ workable:
   slug: "securityriskadvisors"
 - name: Seeq
   slug: "seeq"
+- name: Senseye
+  slug: "senseye"
+- name: Serko
+  slug: "serko-ltd"
 - name: Sigma Defense
   slug: "sigmadefense"
 - name: Slip Robotics
@@ -15395,6 +16177,8 @@ workable:
   slug: "tarte-inc"
 - name: Tecsa
   slug: "tecsa"
+- name: Tecsys
+  slug: "tecsys"
 - name: Teguar
   slug: "teguar-corporation"
 - name: Terabase
@@ -15475,12 +16259,20 @@ applytojob:
   slug: "aerotech"
 - name: Alexandria Insights
   slug: "alexandriainsights"
+- name: All Lines Technology
+  slug: "alllinestechnology"
 - name: Amsive
   slug: "amsive"
+- name: AO Globe Life
+  slug: "aoglobelifebrittmarieyarian"
+- name: Aramco Americas
+  slug: "aramcoservices"
 - name: Artera Technologies
   slug: "arteratechnologies"
 - name: ASR International
   slug: "asrinternationalcorp"
+- name: ATA Engineering
+  slug: "ataengineering"
 - name: Axtria
   slug: "axtriainc"
 - name: Bestgate Engineering
@@ -15501,56 +16293,140 @@ applytojob:
   slug: "circuitboardmedics"
 - name: CloudFit Software
   slug: "cloudfitsoftware"
+- name: Connecticut State Community College
+  slug: "ctstatecommunitycollege"
+- name: CornerStone Partners
+  slug: "csptest2025"
 - name: Crackajack Digital Solutions
   slug: "crackajackdigitalsolutionsllc"
+- name: CVHCare
+  slug: "cvhcare"
 - name: EAi Technologies
   slug: "eaiti"
 - name: Elucid
   slug: "elucid"
+- name: EMC Research
+  slug: "emcresearch"
 - name: GliaCell Technologies
   slug: "gliacelltechnologies"
+- name: GoodPower
+  slug: "goodpower"
+- name: H2O.ai
+  slug: "h2oai"
+- name: Hanes Companies
+  slug: "hanescompanies"
 - name: HarmonyTech
   slug: "harmonytech"
+- name: Healthpeak Properties
+  slug: "healthpeak"
+- name: iManage
+  slug: "imanagecom"
+- name: Infinitive
+  slug: "infinitive"
 - name: Innovative Systems
   slug: "innovativesystems"
 - name: Intelliforce-IT Solutions Group
   slug: "intelliforceitsolutionsgroup"
 - name: IntelliGenesis
   slug: "intelligenesis"
+- name: K1
+  slug: "k1im"
+- name: Kentucky Science and Technology Corporation
+  slug: "thekentuckyscienceandtechnologycorporation"
 - name: Laansu
   slug: "laansu"
 - name: lowRISC
   slug: "lowrisc"
+- name: Marketbridge
+  slug: "marketbridge"
 - name: Miso Robotics
   slug: "misorobotics"
+- name: Montgomery Investment Technology, Inc.
+  slug: "fintools"
 - name: Nottingham Spirk
   slug: "nottinghamspirk"
 - name: Obsidian
   slug: "obsidian"
+- name: Orion Digital
+  slug: "mogo"
+- name: Pathlabs
+  slug: "pathlabs"
 - name: Peterson Technologies
   slug: "petersontechnologies"
+- name: Rantec Power Systems Inc.
+  slug: "rantecpowersystemsinc"
 - name: Red Arch Solutions
   slug: "redarchsolutions"
+- name: Richmond National
+  slug: "richmondnationalservices"
+- name: Rodan Energy Solutions
+  slug: "rodanenergysolutionsinc"
+- name: Rodriguez Services
+  slug: "rodriguezservicesllc"
+- name: SHOPLINE
+  slug: "shopline"
+- name: Southern Mississippi Trading
+  slug: "southernmississippitradingllc"
+- name: Southern States, LLC
+  slug: "southernstatesllc"
+- name: Space Dynamics Laboratory
+  slug: "spacedynamicslaboratory"
+- name: SWJ TECHNOLOGY
+  slug: "swjtechnology"
+- name: Synectic Solutions
+  slug: "synecsolu"
+- name: Tarana Wireless
+  slug: "taranawireless"
 - name: TechInsights
   slug: "techinsights"
+- name: Techstra Solutions
+  slug: "techstrasolutions"
+- name: The Cary Company
+  slug: "thecarycompany"
+- name: TMS International
+  slug: "tmsinternationalrawmaterialsandoptmization"
+- name: Toshiba International Corporation
+  slug: "taec"
+- name: United Methodist Communities
+  slug: "unitedmethodistcommunities"
+- name: Utilidata
+  slug: "karman"
 - name: Validity
   slug: "validity"
 
+- name: Valitana
+  slug: "valitanallc"
+- name: Valnet Freelance
+  slug: "valnetconcept"
+- name: Virtual Technologies Group
+  slug: "virtualtechnologygroupllc"
+- name: WELLSTAR Technologies
+  slug: "wellhealthtechnologiescorp"
 - name: WonderBotz
   slug: "wonderbotz"
 
 - name: WyeTech
   slug: "wyetech"
+- name: Zotec Partners
+  slug: "zotecpartners"
 pinpoint:
 - name: Confluence Technologies
   slug: "confluence"
+- name: Franklin Electric
+  slug: "franklin-electric"
 - name: IDT
   slug: "idtus"
 - name: Impulse Space
   slug: "impulsespace"
+- name: National Centre for Social Research
+  slug: "natcen"
 - name: Wolverine Trading
   slug: "wolve"
 ukg:
+- name: 1st Source
+  host: "recruiting.ultipro.com"
+  tenant: "sts1000sco"
+  board: "bdcbc22d-c568-4b9f-bc84-421f9522fd47"
 - name: Acuity Insurance
   host: "recruiting2.ultipro.com"
   tenant: "her1001acfin"
@@ -15559,18 +16435,42 @@ ukg:
   host: "recruiting.ultipro.com"
   tenant: "afl1002"
   board: "d535bad2-e3ea-c8c8-2fb2-63621892e293"
+- name: Alchemy
+  host: "recruiting.ultipro.com"
+  tenant: "ALC1004TELCO"
+  board: "e3a8eb11-96c0-4968-9120-a910524a61db"
 - name: Applied Research Associates
   host: "recruiting.ultipro.com"
   tenant: "APP1010ARAI"
   board: "07442cec-d18e-4589-ab15-8342edc29af7"
+- name: Aquestive Therapeutics
+  host: "recruiting.ultipro.com"
+  tenant: "AQU1000AQUE"
+  board: "8a380b89-3c6f-4511-8697-2fe5c64de6ac"
+- name: Ardurra
+  host: "recruiting.ultipro.com"
+  tenant: "KIN1006KEAI"
+  board: "8e199c52-6215-4abe-8c26-7a342cd4ff7e"
 - name: Avista
   host: "recruiting2.ultipro.com"
   tenant: "avi1000amast"
   board: "362abf68-95c3-4b17-a39d-76a6efe5ff18"
+- name: Baltimore Aircoil Company
+  host: "recruiting2.ultipro.com"
+  tenant: "AMS1003AMSII"
+  board: "15976ef7-7f1f-4b2f-8a0c-0e0ac1193dd8"
+- name: Banner Engineering
+  host: "recruiting.ultipro.com"
+  tenant: "ban1010"
+  board: "e9066a66-c3b9-e25c-d036-116705c05e46"
 - name: Bennett Thrasher
   host: "btcpa.rec.pro.ukg.net"
   tenant: "BEN1022BTLL"
   board: "702a70c1-c1f7-4971-8626-bb99571a35a2"
+- name: Blue Bird
+  host: "recruiting.ultipro.com"
+  tenant: "BLU1004BBBC"
+  board: "1dfd3da7-cc1c-4f67-a1ca-2de669150f8c"
 - name: Calamos Investments
   host: "recruiting2.ultipro.com"
   tenant: "cal1001cala"
@@ -15579,18 +16479,54 @@ ukg:
   host: "recruiting.ultipro.com"
   tenant: "AME1095ACHM"
   board: "c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a"
+- name: Centralized Supply Chain Services
+  host: "recruiting2.ultipro.com"
+  tenant: "INF1006CSCSV"
+  board: "cfbf4143-cfd9-45da-b8f8-e9d4ef4379a5"
+- name: CoServ
+  host: "recruiting2.ultipro.com"
+  tenant: "DEN1011DCEC"
+  board: "2615a3dd-3aa5-47ba-9a80-f7725d698200"
+- name: CTDI
+  host: "recruiting.ultipro.com"
+  tenant: "COM1019CTDI1"
+  board: "ab728dae-48cf-43af-8869-6b591e5d9495"
+- name: Culver's
+  host: "recruiting2.ultipro.com"
+  tenant: "CUL1004CULFS"
+  board: "e532cf53-c07c-4c3b-ba54-03feb99aa4f3"
 - name: Daikin Comfort
   host: "recruiting2.ultipro.com"
   tenant: "goo1038gomn"
   board: "75022464-9dbd-43d2-af44-2840603d5823"
+- name: Delta Dental Of Missouri
+  host: "recruiting2.ultipro.com"
+  tenant: "del1015ddom"
+  board: "e8d2dd7b-43e6-4235-802f-09aab4496b69"
+- name: E Ink
+  host: "recruiting.ultipro.com"
+  tenant: "EIN1000EINK"
+  board: "a41773f4-adab-4192-88a9-8bc27fbad529"
+- name: ECPI University
+  host: "recruiting.ultipro.com"
+  tenant: "ecp1000ecpi"
+  board: "e017f5e5-4f5e-4a98-a5d2-83db591e186f"
 - name: Encore Global
   host: "recruiting2.ultipro.com"
   tenant: "AUD1001AUDV"
   board: "b1e2129f-5d09-48e8-b7ff-4e900458d8a9"
+- name: Fidelity Bank
+  host: "recruiting.ultipro.com"
+  tenant: "fid1002"
+  board: "f4c0b704-935f-13c8-e696-6c4aa3318a47"
 - name: Fintech
   host: "recruiting.ultipro.com"
   tenant: "FIN1008FICT"
   board: "c0ae7303-ee90-41c6-b44a-abf63303ceb4"
+- name: First Merchants Bank
+  host: "recruiting.ultipro.com"
+  tenant: "FIR1024FRME"
+  board: "d8ba2a8e-910f-42cf-9614-28c6f0ccdee4"
 - name: GCI
   host: "recruiting.ultipro.com"
   tenant: "GCI1000GCI"
@@ -15611,6 +16547,18 @@ ukg:
   host: "recruiting.ultipro.com"
   tenant: "JEW1003JEWEL"
   board: "1ddbeeda-8206-7c8c-a849-dd0e865383de"
+- name: LJA Engineering
+  host: "recruiting2.ultipro.com"
+  tenant: "LJA1000LIAE"
+  board: "d412e071-8074-41d9-90fd-4429decd075e"
+- name: Los Angeles Dodgers
+  host: "recruiting.ultipro.com"
+  tenant: "LOS1000LADOD"
+  board: "5365ad6e-23ff-4703-bb77-1e9451fb855e"
+- name: MarshBerry
+  host: "recruiting.ultipro.com"
+  tenant: "MAR1036MBCI"
+  board: "0127d5ea-e4e8-48ee-a74a-cc71dcd13133"
 - name: Mawer Investment Management
   host: "recruiting.ultipro.ca"
   tenant: "MAW5000MAIM"
@@ -15627,6 +16575,10 @@ ukg:
   host: "recruiting2.ultipro.com"
   tenant: "MEL1001MEL"
   board: "d5ffce96-7247-41c4-831b-454b3454c233"
+- name: Merchants Insurance Group
+  host: "recruiting.ultipro.com"
+  tenant: "mer1018mmic"
+  board: "1b36f9bd-51dd-d343-e324-b2b56c792814"
 - name: Meridian Credit Union
   host: "recruiting.ultipro.ca"
   tenant: "MER5001MCUL"
@@ -15635,6 +16587,10 @@ ukg:
   host: "recruiting2.ultipro.com"
   tenant: "mes1003mfac"
   board: "69451223-cdce-4faf-9407-23a2cd5ac83b"
+- name: Miami HEAT
+  host: "recruiting.ultipro.com"
+  tenant: "mia1004mhlp"
+  board: "b34868a3-6ce1-4a28-b8fb-afb1cd5be9d3"
 - name: Milliman
   host: "recruiting2.ultipro.com"
   tenant: "MIL1017"
@@ -15643,6 +16599,22 @@ ukg:
   host: "recruiting.ultipro.com"
   tenant: "MOD1003MWA"
   board: "8990acfc-04f3-d65f-0565-a772e1a0157b"
+- name: MSU Federal Credit Union
+  host: "recruiting.ultipro.com"
+  tenant: "MIC1007"
+  board: "24c0bd68-a7ff-5460-0b4e-fe75a81b0396"
+- name: OneAmerica Financial
+  host: "recruiting.ultipro.com"
+  tenant: "one1003onea"
+  board: "02f5e999-587f-441c-83e0-b6effa8094b2"
+- name: Our Next Energy
+  host: "recruiting.ultipro.com"
+  tenant: "our1002onxe"
+  board: "5c7eeefc-e61c-417a-8468-f976a704a34d"
+- name: Park National Bank
+  host: "recruiting.ultipro.com"
+  tenant: "par1025pnatb"
+  board: "78198a68-8e94-4f76-b970-3a27214b2ee3"
 - name: Pason Systems
   host: "recruiting.ultipro.ca"
   tenant: "PAS5000PASON"
@@ -15651,10 +16623,26 @@ ukg:
   host: "recruiting2.ultipro.com"
   tenant: "pho1004phox"
   board: "acd90700-5979-43ba-b9f1-2d34847188e0"
+- name: PODS
+  host: "recruiting.ultipro.com"
+  tenant: "pod1000podse"
+  board: "9d07ea8d-f781-41bb-9e04-740ffea710c1"
+- name: Pride Mobility Products
+  host: "recruiting.ultipro.com"
+  tenant: "PRI1023PMPC"
+  board: "dfafc2d9-d71d-42e8-810a-be81d9719fbb"
+- name: Shamrock Foods Company
+  host: "recruiting2.ultipro.com"
+  tenant: "SHA1012SHRO"
+  board: "bd133796-9230-4370-9ed3-1ee1ae84a55f"
 - name: SIG SAUER
   host: "recruiting.ultipro.com"
   tenant: "sig1011sigsa"
   board: "9ec422f8-2ba7-4e60-983b-b473bf030bd6"
+- name: Sorenson
+  host: "recruiting2.ultipro.com"
+  tenant: "sor1001sore"
+  board: "1fe5e40e-4e0c-4b11-86e3-9a8e1f396263"
 - name: Southern Farm Bureau Life Insurance
   host: "recruiting2.ultipro.com"
   tenant: "sou1016sfbli"
@@ -15663,6 +16651,10 @@ ukg:
   host: "recruiting2.ultipro.com"
   tenant: "sou1052sppi"
   board: "bc99b5f0-ed6b-436e-b545-2196af0704de"
+- name: Starkey
+  host: "recruiting2.ultipro.com"
+  tenant: "sta1003stark"
+  board: "aa9d7813-93e5-4731-9f45-8ccb56bea5fd"
 - name: TASI Measurement
   host: "tasimeasurement.rec.pro.ukg.net"
   tenant: "TAS1500TASI"
@@ -15671,6 +16663,14 @@ ukg:
   host: "recruiting.ultipro.com"
   tenant: "TCO1001TCOM"
   board: "74e57e92-4355-44d7-8471-3c6eecfda9ef"
+- name: Tenaska
+  host: "recruiting.ultipro.com"
+  tenant: "TEN1001TEINC"
+  board: "52989607-07f5-4be5-b6f7-1878fa879db5"
+- name: TransCore
+  host: "recruiting2.ultipro.com"
+  tenant: "TRA1034TNSC"
+  board: "0885e26f-46c3-45cc-8f3a-b849c09d3bdd"
 - name: Trimont
   host: "recruiting.ultipro.com"
   tenant: "TRI1039TRES"
@@ -15679,6 +16679,14 @@ ukg:
   host: "recruiting2.ultipro.com"
   tenant: "ULT1008ULTE"
   board: "71bc1da6-c7b0-4b37-9f7b-076d7d68c57b"
+- name: United States Cold Storage
+  host: "recruiting.ultipro.com"
+  tenant: "uni1105uscs"
+  board: "f098a23a-c6d0-4336-8e06-18c0579c891d"
+- name: USAble Life
+  host: "recruiting.ultipro.com"
+  tenant: "USA1002USAL"
+  board: "003df104-d0d0-4233-8068-07ba35aacc79"
 - name: VT Industries
   host: "vtindustries.rec.pro.ukg.net"
   tenant: "VTI1500VTIN"
@@ -15695,6 +16703,10 @@ ukg:
   host: "recruiting.ultipro.com"
   tenant: "ame1065"
   board: "cdfdf806-e3aa-dfb4-4c6e-c7c656217b40"
+- name: Welltower
+  host: "recruiting.ultipro.com"
+  tenant: "WEL1008WLLT"
+  board: "30969ce4-3b7e-40a6-b86c-34d3616fe0ed"
 - name: Werner Electric Supply
   host: "recruiting2.ultipro.com"
   tenant: "WER1000WERE"
@@ -15708,6 +16720,10 @@ ukg:
   host: "recruiting2.ultipro.com"
   tenant: "WIS1003"
   board: "e6da0c90-f987-63dc-99a9-fb8c9014f57e"
+- name: "W\xFCrth Elektronik"
+  host: "recruiting.ultipro.com"
+  tenant: "wur1001wgna"
+  board: "e869ce68-a921-45eb-9467-2c7d2f5970a6"
 bamboohr:
 - name: Adidev Technologies
   slug: "adidev"
@@ -15715,48 +16731,174 @@ bamboohr:
   slug: "alkira"
 - name: All Options
   slug: "alloptions"
+- name: Amii
+  slug: "amii"
+- name: Angel Host
+  slug: "angelhost"
 - name: Apollo MCE
   slug: "apollomce"
+- name: Arcadion
+  slug: "arcadion"
+- name: Asure
+  slug: "asuresoftware"
+- name: Augurian
+  slug: "augurian"
 - name: Avnan
   slug: "avnan"
+- name: BCM One
+  slug: "bcmone"
 - name: Berkshire Grey
   slug: "berkshiregrey"
+- name: Birdseye Security Solutions
+  slug: "birdseyeaccount"
+- name: Blackhall & Powis
+  slug: "blackhallpowis"
+- name: Bloom Ads
+  slug: "bloomadsglobalmedia"
+- name: Calpion/Plutus Health
+  slug: "calpionplutus"
+- name: Canyon AeroConnect
+  slug: "canyonaeroconnect"
+- name: CARFAX Canada
+  slug: "carfaxcanada"
+- name: Ceox
+  slug: "ceox"
 - name: Context Labs
   slug: "contextlabs"
 - name: Convverge
   slug: "convverge"
+- name: Critical Environment Technologies
+  slug: "cetci"
+- name: Dakota Kitchen & Bath
+  slug: "dakotakitchen"
+- name: Daycos
+  slug: "daycos"
 - name: Digital.ai
   slug: "digitalai"
+- name: Don't Panic Labs
+  slug: "dontpaniclabs"
+- name: Dukosi
+  slug: "dukosi"
+- name: EBQ
+  slug: "ebq"
+- name: ECM Tek
+  slug: "ecmtek"
+- name: EFI Foundation
+  slug: "efifoundation"
+- name: Elutions
+  slug: "elutions"
+- name: Encepta
+  slug: "encepta"
+- name: Envitia
+  slug: "envitia"
 - name: EUNA Solutions
   slug: "euna"
 - name: Expedock
   slug: "expedock"
 - name: Flare
   slug: "flare"
+- name: Flexspring
+  slug: "flexspring"
+- name: FSP
+  slug: "fsp"
+- name: GeoSpectrum Technologies
+  slug: "geospectrum"
 - name: Gradient MSP
   slug: "gradientmsp"
+- name: ID Plans
+  slug: "idplans1"
+- name: IGD
+  slug: "igd"
+- name: Inspired Flight Technologies
+  slug: "inspiredflight"
+- name: Intercept
+  slug: "intercept"
+- name: Investure
+  slug: "investure"
+- name: IPConfigure
+  slug: "ipconfigure"
+- name: Kraun Electric
+  slug: "kraunelectric"
 - name: Marias Technology
   slug: "mariastechnology"
+- name: MD Analytics
+  slug: "mdanalytics"
+- name: MinuteBox
+  slug: "minutebox"
+- name: Miraterra
+  slug: "miraterra"
+- name: Nephila Capital
+  slug: "nephila"
+- name: Nomad GCS
+  slug: "nomadgcs"
 - name: NorthStar Earth & Space
   slug: "northstarearthandspace"
+- name: OctaiPipe
+  slug: "octaipipe"
 - name: Omnimed
   slug: "omnimed"
+- name: Performance Software
+  slug: "psware"
+- name: PHIHONG USA
+  slug: "phihong"
+- name: Portland State University Foundation
+  slug: "psuf"
+- name: Prometheus Group
+  slug: "prometheusgroup"
+- name: Punchcut
+  slug: "punchcut"
+- name: Ranovus
+  slug: "ranovus"
 - name: REXA
   slug: "rexa"
+- name: Road Commission for Oakland County
+  slug: "rcoc"
+- name: SAAZ Micro
+  slug: "saaz"
+- name: Securitymetrics
+  slug: "securitymetrics"
+- name: Sedaro
+  slug: "sedarotech"
+- name: Senstar
+  slug: "senstar"
 - name: Smule
   slug: "smule"
+- name: SSI
+  slug: "ssicorporate"
+- name: Tantalus Systems
+  slug: "tantalussystems"
 - name: Tech Mahindra
   slug: "techmahindra"
+- name: TerraSense Analytics
+  slug: "terrasense"
 - name: The SilverLogic
   slug: "silverlogic"
+- name: TriMark Digital
+  slug: "trimark"
 - name: Uneekor
   slug: "uneekor"
+- name: USAN
+  slug: "usan"
+- name: Vatic Outsourcing
+  slug: "vaticoutsourcing"
+- name: Water for Good
+  slug: "waterforgood"
+- name: Wavelynx
+  slug: "wavelynx"
 - name: Xradar
   slug: "xradar"
 
 breezy:
+- name: Beli
+  slug: "beli"
+- name: Benchmark Space Systems
+  slug: "benchmark-space-systems-inc"
+- name: Bitdeer
+  slug: "bitdeer"
 - name: Forge Nano
   slug: "forge-nano"
+- name: Gastronomous Technologies
+  slug: "gastronomous-technologies-inc"
 - name: JND Inc
   slug: "jnd-inc"
 - name: Logan A/C & Heat Services
@@ -15773,15 +16915,59 @@ breezy:
   slug: "north-wind-group"
 - name: NucleusTeq
   slug: "nucleusteq"
+- name: OTTO Engineering
+  slug: "otto-engineering-inc"
+- name: PRI Engineering
+  slug: "pri"
 - name: Pyrovio
   slug: "pyrovio"
+- name: Q-Block Computing
+  slug: "q-block-computing"
+- name: Seasats
+  slug: "seasats"
 - name: Vetsez
   slug: "vetsez"
 
 dover:
+- name: AlphaOne Robotics
+  slug: "alpha1robotics"
+- name: Coreintels
+  slug: "coreintels"
+- name: Diffuse Bio
+  slug: "diffuse-bio"
 - name: Fabri
   slug: "fabri-usa"
 
+- name: Headstarter
+  slug: "headstarter"
+- name: Ixana
+  slug: "ixana"
+- name: Mantlebio
+  slug: "mantlebio"
+- name: Natoma
+  slug: "natoma"
+- name: Northwaysports
+  slug: "northwaysports"
+- name: Operio
+  slug: "operio"
+- name: Peripheral
+  slug: "peripheral"
+- name: RetailReady
+  slug: "retailready"
+- name: Rivet
+  slug: "rivet"
+- name: SemiAnalysis
+  slug: "semianalysis"
+- name: Substrate
+  slug: "substrate"
+- name: Uplimit
+  slug: "uplimit"
+- name: Velocity Explorations
+  slug: "velocityexplorations"
+- name: Vooma
+  slug: "vooma"
+- name: Zingage
+  slug: "zingage"
 phenom:
 - name: MITRE
   host: "careers.mitre.org"
@@ -15800,3 +16986,12 @@ careers_portal:
   host: "careers.planview.com"
 - name: ViaSat
   host: "careers.viasat.com"
+recruitee:
+- name: Constructive Dialogue Institute
+  slug: "constructivedialogue"
+- name: Edwards Health Care Services
+  slug: "gemcorehealth"
+- name: Hard Rock Digital
+  slug: "hardrockdigital"
+- name: Huawei
+  slug: "huaweicanada"
