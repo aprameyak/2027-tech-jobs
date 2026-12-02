@@ -20,6 +20,7 @@ on:
       - '.github/scripts/normalize_locations.py'
       - '.github/scripts/test_normalize_locations.py'
       - '.github/scripts/test_title_rules.py'
+      - '.github/scripts/test_workable.py'
       - '.github/workflows/validate.yml'
   pull_request:
     branches: [main]
@@ -40,6 +41,7 @@ on:
       - '.github/scripts/normalize_locations.py'
       - '.github/scripts/test_normalize_locations.py'
       - '.github/scripts/test_title_rules.py'
+      - '.github/scripts/test_workable.py'
       - '.github/workflows/validate.yml'
 
 jobs:
@@ -64,3 +66,5 @@ jobs:
         run: python .github/scripts/test_normalize_locations.py
       - name: Title rule tests
         run: python .github/scripts/test_title_rules.py
+      - name: Workable parsing tests
+        run: python .github/scripts/test_workable.py

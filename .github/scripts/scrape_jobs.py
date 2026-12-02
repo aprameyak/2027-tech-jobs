@@ -1704,11 +1704,19 @@ def scrape_workable(company, slug):
         jobs = []
         for job in resp.json().get('jobs', []):
             title = job.get('title', '')
-            loc = job.get('location', {}) or {}
-            country = (loc.get('countryCode') or loc.get('country') or '').lower()
-            remote = bool(loc.get('remote', False))
-            city = loc.get('city', '') or ''
-            region = loc.get('region', '') or ''
+            loc = job.get('location') or {}
+            if not loc:
+                places = [p for p in (job.get('locations') or []) if isinstance(p, dict)]
+                loc = next(
+                    (p for p in places if (p.get('countryCode') or '').upper() in ('US', 'CA')),
+                    places[0] if places else {},
+                )
+            country = (
+                loc.get('countryCode') or loc.get('country') or job.get('country') or ''
+            ).lower()
+            remote = bool(loc.get('remote') or job.get('telecommuting'))
+            city = loc.get('city') or job.get('city') or ''
+            region = loc.get('region') or job.get('state') or ''
             title_l = title.lower()
 
             if not country and not city:
