@@ -4,7 +4,7 @@ Tech internships, off-cycle roles, and new grad positions for 2027 in the US, Ca
 
 **Browse the searchable site:** [2027techjobs.aprameyakannan.com](https://2027techjobs.aprameyakannan.com/)
 
-- [☀️ Summer 2027 Internships](./SUMMER.md) (5213)
+- [☀️ Summer 2027 Internships](./SUMMER.md) (5234)
 - [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1281)
 - [🎓 New Grad 2027](./NEWGRAD.md) (1742)
 
@@ -20,7 +20,7 @@ Found a role we're missing? [Open an issue](https://github.com/aprameyak/2027-te
 
 ## ☀️ Summer 2027 Internships
 
-Showing newest **75** of **5213** listings · [View full table](./SUMMER.md)
+Showing newest **75** of **5234** listings · [View full table](./SUMMER.md)
 
 <!-- TABLE_START summer -->
 
@@ -37,6 +37,9 @@ Showing newest **75** of **5213** listings · [View full table](./SUMMER.md)
 | Amii | Machine Learning Resident - Client: Publicus (12 month term) | Edmonton, AB | Undergrad | <a href="https://amii.bamboohr.com/careers/254?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | ↳ | Machine Learning Resident - Client: Future Fields (12 month term) | Edmonton, AB | Undergrad | <a href="https://amii.bamboohr.com/careers/256?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | AQR Capital Management | MIT Micro-Intern: AQR Arbitrage (IAP-Rocky Bryant) | Greenwich, CT | Undergrad | <a href="https://job-boards.greenhouse.io/joblinks/jobs/8176978?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
+| Axos Bank | Product Intern | <details><summary>**4 locations**</summary>Edison, NJ</br>Los Angeles, CA</br>San Diego, CA</br>Omaha, NE</details> | Undergrad | <a href="https://axos.wd5.myworkdayjobs.com/en-US/Axos/job/Edison-NJ/Product-Intern_JR5663?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
+| ↳ | Product Intern | <details><summary>**2 locations**</summary>Los Angeles, CA</br>San Diego, CA</details> | Undergrad | <a href="https://axos.wd5.myworkdayjobs.com/en-US/Axos/job/Los-Angeles-CA/Product-Intern_JR5661?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
+| ↳ | Product Intern | San Diego, CA | Undergrad | <a href="https://axos.wd5.myworkdayjobs.com/en-US/Axos/job/HQ---San-Diego-CA/Product-Intern_JR5648?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | Baltimore Aircoil Company | HRIS Intern | Jessup, MD | Undergrad | <a href="https://recruiting2.ultipro.com/AMS1003AMSII/JobBoard/15976ef7-7f1f-4b2f-8a0c-0e0ac1193dd8/OpportunityDetail?opportunityId=8cf02ccb-59d2-4585-a3d9-4aee8218f42f&utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | Bandwidth | Data Platform Engineer Intern - Summer 2027 | Raleigh, NC | Undergrad | <a href="https://job-boards.greenhouse.io/bandwidth/jobs/8432223?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | BCM One | AI Automation Intern | Remote (US) | Undergrad | <a href="https://bcmone.bamboohr.com/careers/628?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
@@ -44,6 +47,7 @@ Showing newest **75** of **5213** listings · [View full table](./SUMMER.md)
 | ↳ | Software Engineer Intern - Summer 2027 | New York, NY | Undergrad | <a href="https://beli.breezy.hr/p/2fc40eefdc15-software-engineer-intern-summer-2027?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | BETA Technologies Summer 2027 | Software, Controls & Autonomy Internships - Summer 2027 | South Burlington, VT | Undergrad | <a href="https://job-boards.greenhouse.io/summer2027/jobs/4399941009?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | Birdseye Security Solutions | Software Development Intern (Part-Time) | Mississauga, ON | Undergrad | <a href="https://birdseyeaccount.bamboohr.com/careers/286?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
+| BlackRock | 2027 CUNY Sophomore Internship Program - Technology - Software Engineering - New York | New York, NY | Undergrad | <a href="https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Software-Engineering---New-York_R267339?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | Blacksmith | Software Engineering Intern | New York, NY | Undergrad | <a href="https://jobs.ashbyhq.com/Blacksmith/0536033c-4e6a-4aa5-8418-d412a4ae6374/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | Blue Bird | Intern, Data Analytics | Macon, GA | Undergrad | <a href="https://recruiting.ultipro.com/BLU1004BBBC/JobBoard/1dfd3da7-cc1c-4f67-a1ca-2de669150f8c/OpportunityDetail?opportunityId=040f49cf-a6dd-406f-958c-bd411122159a&utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | Breeze Airways | Data Science Intern | Cottonwood Heights, UT | Undergrad | <a href="https://flybreeze.wd503.myworkdayjobs.com/en-US/breeze_airways/job/Cottonwood-Heights-UT-Corporate-Headquarters/Data-Science-Intern_JR100483?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
@@ -67,8 +71,10 @@ Showing newest **75** of **5213** listings · [View full table](./SUMMER.md)
 | ↳ | Software Development Engineer Intern (Full Stack) | Boston, MA | Undergrad | <a href="https://job-boards.greenhouse.io/ecjobb/jobs/8230777?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | ↳ | Software Development Engineer Intern (Full Stack) | Boston, MA | Undergrad | <a href="https://job-boards.greenhouse.io/ecjobb/jobs/8230763?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | Carlisle Companies | Product Management Intern | Carlisle, PA | Undergrad | <a href="https://jobs.smartrecruiters.com/Carlisle/3743990016055226?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
+| Centene | Data Analyst Undergraduate Summer Intern | Remote-MO, United States | Undergrad | <a href="https://centene.wd5.myworkdayjobs.com/en-US/Centene_External/job/Remote-MO/Undergraduate-Summer-Intern_1667793-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | Centralized Supply Chain Services | Information Technology Intern | Lenexa, KS | Undergrad | <a href="https://recruiting2.ultipro.com/INF1006CSCSV/JobBoard/cfbf4143-cfd9-45da-b8f8-e9d4ef4379a5/OpportunityDetail?opportunityId=e5237e22-0b2d-440b-a9f1-33a5ce15ae58&utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | ↳ | Data Quality Intern | Lenexa, KS | Undergrad | <a href="https://recruiting2.ultipro.com/INF1006CSCSV/JobBoard/cfbf4143-cfd9-45da-b8f8-e9d4ef4379a5/OpportunityDetail?opportunityId=a2ce0cf6-5514-4817-976f-974dcc0ca215&utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
+| Chatham Financial | 2027 Software Engineering Intern | Denver, CO | Undergrad | <a href="https://chathamfinancial.wd501.myworkdayjobs.com/en-US/ChathamFinancial/job/Denver/XMLNAME-2027-Software-Engineering-Intern_R-100349?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | Cirrus Logic | 2027 Internship - Software Engineer (AI/ML) | Austin, TX | Undergrad | <a href="https://jobs.eu.lever.co/cirrus/c5c67b95-e487-470b-97db-4c84e78e7f61?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | Clyde Companies | Cyber Security Intern | Orem, UT | Undergrad | <a href="https://careers.clydeinc.com/jobs/26907?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | ↳ | Cybersecurity Intern | Orem, UT | Undergrad | <a href="https://careers.clydeinc.com/jobs/25220?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
@@ -95,12 +101,6 @@ Showing newest **75** of **5213** listings · [View full table](./SUMMER.md)
 | ↳ | Software Development Internship | Redlands, CA | Undergrad | <a href="https://job-boards.greenhouse.io/studentprogram/jobs/5217883007?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | ↳ | Technical Support Internship | <details><summary>**2 locations**</summary>Redlands, CA</br>Charlotte, NC</details> | Undergrad | <a href="https://job-boards.greenhouse.io/studentprogram/jobs/5217857007?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | ↳ | UX Design Internship | Redlands, CA | Undergrad | <a href="https://job-boards.greenhouse.io/studentprogram/jobs/5286385007?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
-| ↳ | UX Researcher Internship | Redlands, CA | Undergrad | <a href="https://job-boards.greenhouse.io/studentprogram/jobs/5286365007?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
-| Fervo Energy | GIS Intern | Salt Lake City, UT | Undergrad | <a href="https://job-boards.greenhouse.io/fervoenergy/jobs/4512537009?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
-| Flagship Pioneering | Flagship Pioneering ML Internship | Cambridge, MA | Undergrad | <a href="https://boards.greenhouse.io/flagshippioneeringinc/jobs/8782467002?gh_jid=8782467002&utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
-| Formlabs | Business Systems Engineer Intern (Summer 2027) | Somerville, MA | Masters | <a href="https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
-| ↳ | Technology Operations Intern (Summer 2027) | Somerville, MA | Undergrad | <a href="https://careers.formlabs.com/job/8434614/apply/?gh_jid=8434614"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
-| Four Hands | Digital Asset Management Intern | Austin, TX | Undergrad | <a href="https://job-boards.greenhouse.io/fourhands/jobs/4526916009?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 <!-- TABLE_END summer -->
 
 ## 🔄 Off-Cycle Internships & Co-ops
