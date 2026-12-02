@@ -18,11 +18,18 @@ from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
 
+class _CappedRetry(Retry):
+    def get_retry_after(self, response):
+        value = super().get_retry_after(response)
+        return None if value is None else min(value, 10.0)
+
+
 def _retry_policy():
-    return Retry(
+    return _CappedRetry(
         total=4,
         connect=3,
         read=3,
+        status=2,
         backoff_factor=1.0,
         status_forcelist=[429, 500, 502, 503, 504],
         allowed_methods=None,
@@ -55,7 +62,7 @@ _llm_session = requests.Session()
 _llm_session.mount(
     'https://',
     HTTPAdapter(
-        max_retries=Retry(
+        max_retries=_CappedRetry(
             total=2,
             connect=2,
             read=2,
@@ -69,8 +76,10 @@ _llm_session.mount(
 )
 
 _workday_gate = threading.Lock()
-_workday_next_ok = 0.0
-_workday_interval = 0.35
+_workday_global_next = 0.0
+_workday_hosts = {}
+_WORKDAY_GLOBAL_INTERVAL = 0.2
+_WORKDAY_INTERVAL_START = 0.35
 _WORKDAY_INTERVAL_MIN = 0.25
 _WORKDAY_INTERVAL_MAX = 8.0
 
@@ -82,13 +91,16 @@ _LLM_MIN_INTERVAL = float(os.environ.get('LLM_MIN_INTERVAL', '1.25'))
 _WORKDAY_POST_ATTEMPTS = 2
 
 def _workday_post(api_url, payload, headers, timeout=(8, 20)):
-    global _workday_next_ok, _workday_interval
+    global _workday_global_next
+    host = api_url.split('://', 1)[-1].split('/', 1)[0].lower()
     last_resp = None
     for attempt in range(_WORKDAY_POST_ATTEMPTS):
         with _workday_gate:
+            state = _workday_hosts.setdefault(host, [0.0, _WORKDAY_INTERVAL_START])
             now = time.monotonic()
-            wait = max(0.0, _workday_next_ok - now)
-            _workday_next_ok = now + wait + _workday_interval
+            wait = max(0.0, state[0] - now, _workday_global_next - now)
+            state[0] = now + wait + state[1]
+            _workday_global_next = now + wait + _WORKDAY_GLOBAL_INTERVAL
         if wait > 0:
             if _workday_deadline is not None and time.monotonic() + wait >= _workday_deadline:
                 return last_resp
@@ -99,7 +111,7 @@ def _workday_post(api_url, payload, headers, timeout=(8, 20)):
             )
         except Exception:
             with _workday_gate:
-                _workday_next_ok = max(_workday_next_ok, time.monotonic() + _workday_interval)
+                state[0] = max(state[0], time.monotonic() + state[1])
             raise
         last_resp = resp
         if resp.status_code == 429:
@@ -107,14 +119,10 @@ def _workday_post(api_url, payload, headers, timeout=(8, 20)):
                 retry_after = float(resp.headers.get('Retry-After', ''))
             except (TypeError, ValueError):
                 retry_after = 0.0
-            pause = min(8.0, max(retry_after, min(2.0, 1.0 * (2 ** attempt))))
+            pause = min(3.0, max(retry_after, 1.0))
             with _workday_gate:
-                _workday_interval = min(
-                    _WORKDAY_INTERVAL_MAX, max(_workday_interval * 1.6, 1.0),
-                )
-                _workday_next_ok = max(
-                    _workday_next_ok, time.monotonic() + pause,
-                )
+                state[1] = min(_WORKDAY_INTERVAL_MAX, max(state[1] * 1.6, 1.0))
+                state[0] = max(state[0], time.monotonic() + pause)
             if attempt == _WORKDAY_POST_ATTEMPTS - 1:
                 return resp
             if _workday_deadline is not None and time.monotonic() + pause >= _workday_deadline:
@@ -122,7 +130,7 @@ def _workday_post(api_url, payload, headers, timeout=(8, 20)):
             continue
         if resp.status_code == 200:
             with _workday_gate:
-                _workday_interval = max(_WORKDAY_INTERVAL_MIN, _workday_interval * 0.9)
+                state[1] = max(_WORKDAY_INTERVAL_MIN, state[1] * 0.9)
         return resp
     return last_resp
 
@@ -2045,6 +2053,8 @@ def scrape_oracle(company, host, site_number, keywords=None):
                 )
                 if resp.status_code != 200:
                     print(f'  [{company}] Oracle HTTP {resp.status_code} ({search_term})')
+                    if resp.status_code in (401, 403, 404):
+                        return jobs
                     break
                 data = resp.json()
                 items = data.get('items') or []
@@ -2090,13 +2100,13 @@ def scrape_oracle(company, host, site_number, keywords=None):
     return jobs
 
 _workday_rate_limited = set()
-MAX_WORKDAY_PAGES_HARD = 3
-MAX_WORKDAY_DETAIL_FETCHES = 4
+MAX_WORKDAY_PAGES_HARD = 6
+MAX_WORKDAY_DETAIL_FETCHES = 12
 
 def _workday_detail_location(base_url, tenant, board, external_path, headers):
     path = f'/wday/cxs/{tenant}/{board}{external_path}' if board else f'/wday/cxs/{tenant}{external_path}'
     try:
-        resp = requests.get(f'{base_url}{path}', headers=headers, timeout=(8, 20))
+        resp = _workday_session.get(f'{base_url}{path}', headers=headers, timeout=(8, 20))
     except Exception:
         return None
     if resp.status_code != 200:
@@ -2196,7 +2206,10 @@ def scrape_workday(company, tenant, instance, board):
                         if (
                             not external_path
                             or detail_fetches >= MAX_WORKDAY_DETAIL_FETCHES
-                            or not re.match(r'^\d+ locations?$', raw_location.strip(), re.I)
+                            or not (
+                                re.match(r'^\d+ locations?$', raw_location.strip(), re.I)
+                                or _workday_location_unknown(location)
+                            )
                         ):
                             continue
                         detail_fetches += 1
