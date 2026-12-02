@@ -154746,5 +154746,74 @@
     "c": "medium",
     "v": "cs-is-v4",
     "a": 0
+  },
+  "2027 applied science internship - united states - master's student science recruiting": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "2027 applied science internship - canada, phd student science recruiting": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "2027 applied science internship - computer vision - united states, phd student science recruiting": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "2027 applied science internship - united states, phd student science recruiting frontier ai & robotics, frontier ai & robotics": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "2027 summer applied science internship - information & knowledge management (machine learning)- united states, phd student science recruiting": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "2027 applied science internship - gen ai & large language models - united states, phd student science recruiting": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "2027 applied science internship - recommender systems/ information retrieval (machine learning) - united states, phd student science recruiting": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "software engineer, developer acceleration ai, geo": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "s"
+  },
+  "software engineer, galileo": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "s"
+  },
+  "associate product marketing manager (apmm), 2027 start": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "software engineer iii, ai/ml genai, google workspace": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "s"
   }
 }
