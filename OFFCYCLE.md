@@ -1,6 +1,6 @@
 # 🔄 Off-Cycle Internships & Co-ops
 
-1272 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1277 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START offcycle -->
 
@@ -11,6 +11,10 @@
 | Critical Environment Technologies | Application Engineering Co-op | Delta, BC | Co-op | Undergrad | [Apply](https://cetci.bamboohr.com/careers/88?utm_source=aprameyak) | Dec 2 |
 | ↳ | Computer Science Co-Op | Delta, BC | Co-op | Undergrad | [Apply](https://cetci.bamboohr.com/careers/92?utm_source=aprameyak) | Dec 2 |
 | fgf brands | Quality Assurance Co-Op (Winter 2027) | Remote (US) | Co-op | Undergrad | [Apply](https://careerscoopinternen-fgfbrands.icims.com/jobs/30462/quality-assurance-co-op-%28winter-2027%29/job?utm_source=aprameyak) | Dec 2 |
+| First Solar (US) | Product and Technology Intern (Spring 2027) | Perrysburg, OH | Spring 2027 | Undergrad | [Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026163?utm_source=aprameyak) | Dec 2 |
+| ↳ | Data Science Intern (Spring 2027) | Perrysburg, OH | Spring 2027 | Undergrad | [Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026043?utm_source=aprameyak) | Dec 2 |
+| ↳ | Software Engineer Intern (1st Shift) - Spring 2027 | Perrysburg, OH | Spring 2027 | Undergrad | [Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1025352?utm_source=aprameyak) | Dec 2 |
+| ↳ | Data Science Intern – Device Characterization (Spring 2027) | Perrysburg, OH | Spring 2027 | Undergrad | [Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026161?utm_source=aprameyak) | Dec 2 |
 | Huawei | Co-op Engineer - Computer Network for AI | Markham, ON | Co-op | Undergrad | [Apply](https://huaweicanada.recruitee.com/o/co-op-engineer-computer-network-for-ai) | Dec 2 |
 | ↳ | Co-op Researcher – Agentic AI | Markham, ON | Co-op | Undergrad | [Apply](https://huaweicanada.recruitee.com/o/co-op-researcher-agentic-ai) | Dec 2 |
 | ↳ | Co-op Researcher - LLMs & Computer Vision | Markham, ON | Co-op | Masters | [Apply](https://huaweicanada.recruitee.com/o/co-op-researcher-llms-computer-vision-1) | Dec 2 |
@@ -43,6 +47,7 @@
 | Picton Mahoney Asset Management | Intern, Data Engineer (Winter 2027) - 8 Months | Toronto, ON | Winter 2027 | Undergrad | [Apply](https://pictonmahoney.bamboohr.com/careers/387?utm_source=aprameyak) | Dec 2 |
 | Punchcut | Interaction Design Intern - Spring 2027 | Remote (US) | Spring 2027 | Undergrad | [Apply](https://punchcut.bamboohr.com/careers/38?utm_source=aprameyak) | Dec 2 |
 | Qualcomm | FY27 Intern - AI Software Engineering Co-op - Canada (4 months) | Toronto, ON | Co-op | Undergrad | [Apply](https://qualcomm.eightfold.ai/careers/job/446721862429) | Dec 2 |
+| Ricoh | Co-op, Software Developer | Kitchener, ON | Co-op | Undergrad | [Apply](https://cbha.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8258?utm_source=aprameyak) | Dec 2 |
 | Rivian | Software Engineering Intern - Design Automation (Spring 2027 Co-Op) | Palo Alto, CA | Co-op | Undergrad | [Apply](https://careers.rivian.com/jobs/33748?lang=en-us) | Dec 2 |
 | ↳ | Software Engineering Intern - Enterprise Applications (Spring 2027 Co-Op) | Plymouth, MI | Co-op | Undergrad | [Apply](https://careers.rivian.com/jobs/33804?lang=en-us) | Dec 2 |
 | ↳ | Software Engineering Intern - Product Lifecycle Management (Spring 2027 Co-Op) | Palo Alto, CA | Co-op | Undergrad | [Apply](https://careers.rivian.com/jobs/33746?lang=en-us) | Dec 2 |

@@ -1,6 +1,6 @@
 # 🎓 New Grad 2027
 
-1741 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1745 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
@@ -21,6 +21,10 @@
 | ECPI University | Associate Software Developer | Virginia Beach, VA |  | Undergrad | [Apply](https://recruiting.ultipro.com/ecp1000ecpi/JobBoard/e017f5e5-4f5e-4a98-a5d2-83db591e186f/OpportunityDetail?opportunityId=4b69f6b1-0298-4c53-9d7a-5555320c1c56&utm_source=aprameyak) | Dec 2 |
 | Flexspring | AI Model Training and Deployment Developer - New Grad Opportunity | Remote (US) |  | Undergrad | [Apply](https://flexspring.bamboohr.com/careers/71?utm_source=aprameyak) | Dec 2 |
 | Hearst | QGenda Technical Engineer - New Grad | Atlanta, GA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/hearst/jobs/4517400009?utm_source=aprameyak) | Dec 2 |
+| Honeywell Aerospace | Software Engineering Full Time Employee - Recent Grad 2027 | Remote (US) |  | Undergrad | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120524?utm_source=aprameyak) | Dec 2 |
+| ↳ | Information Systems, Cyber Engineer & Data Science Full Time Employee - Recent Grad 2027 | Remote (US) |  | Undergrad | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120511?utm_source=aprameyak) | Dec 2 |
+| ↳ | Software Engineering Full Time Employee - Recent Grad 2027 (U.S. Person Required) | Remote (US) |  | Undergrad | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120265?utm_source=aprameyak) | Dec 2 |
+| ↳ | Information Systems & Data Science Full Time Employee - Recent Grad 2027 (U.S. Person Required) | Remote (US) |  | Masters | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120249?utm_source=aprameyak) | Dec 2 |
 | IMC Trading | 2027 Launchpad Quant Trading Program | Chicago, IL | Spring 2027 | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/5040483101?utm_source=aprameyak) | Dec 2 |
 | Integration Innovation (i3) | Junior Machine Learning Engineer | Arlington, VA |  | Undergrad | [Apply](https://i3-corps.jibeapply.com/jobs/5417?lang=en-us) | Dec 2 |
 | ↳ | Data Analyst (Junior-Associate) | Huntsville, AL |  | Undergrad | [Apply](https://i3-corps.jibeapply.com/jobs/5307?lang=en-us) | Dec 2 |

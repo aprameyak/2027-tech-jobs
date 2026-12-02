@@ -4,9 +4,9 @@ Tech internships, off-cycle roles, and new grad positions for 2027 in the US, Ca
 
 **Browse the searchable site:** [2027techjobs.aprameyakannan.com](https://2027techjobs.aprameyakannan.com/)
 
-- [☀️ Summer 2027 Internships](./SUMMER.md) (5173)
-- [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1272)
-- [🎓 New Grad 2027](./NEWGRAD.md) (1741)
+- [☀️ Summer 2027 Internships](./SUMMER.md) (5192)
+- [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1277)
+- [🎓 New Grad 2027](./NEWGRAD.md) (1745)
 
 ## Legend
 
@@ -20,7 +20,7 @@ Found a role we're missing? [Open an issue](https://github.com/aprameyak/2027-te
 
 ## ☀️ Summer 2027 Internships
 
-Showing newest **75** of **5173** listings · [View full table](./SUMMER.md)
+Showing newest **75** of **5192** listings · [View full table](./SUMMER.md)
 
 <!-- TABLE_START summer -->
 
@@ -100,12 +100,12 @@ Showing newest **75** of **5173** listings · [View full table](./SUMMER.md)
 | German American Bank | Information Security Intern | Jasper, IN | Undergrad | <a href="https://jobs.lever.co/germanamerican/5e0925f5-66df-4641-960b-4d85d0cf9642?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | ↳ | Information Security Intern | Whitehall, OH | Undergrad | <a href="https://jobs.lever.co/germanamerican/7f0fd853-ea4f-44f8-a885-bdd208858bbf?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | GoFundMe | Data Science Intern, Summer 2027 | San Francisco, CA | Undergrad | <a href="https://job-boards.greenhouse.io/gofundme/jobs/8380488?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
-| Harvard Companies | AI Engineering Intern-41029 | Miami, FL | Undergrad | <a href="https://corporate-harvard.icims.com/jobs/41029/ai-engineering-intern-41029/job?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
+| Harmonic | Software Engineer – Intern | San Jose, CA | Undergrad | <a href="https://egmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260188?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 <!-- TABLE_END summer -->
 
 ## 🔄 Off-Cycle Internships & Co-ops
 
-Showing newest **75** of **1272** listings · [View full table](./OFFCYCLE.md)
+Showing newest **75** of **1277** listings · [View full table](./OFFCYCLE.md)
 
 <!-- TABLE_START offcycle -->
 
@@ -116,6 +116,10 @@ Showing newest **75** of **1272** listings · [View full table](./OFFCYCLE.md)
 | Critical Environment Technologies | Application Engineering Co-op | Delta, BC | Co-op | Undergrad | <a href="https://cetci.bamboohr.com/careers/88?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | ↳ | Computer Science Co-Op | Delta, BC | Co-op | Undergrad | <a href="https://cetci.bamboohr.com/careers/92?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | fgf brands | Quality Assurance Co-Op (Winter 2027) | Remote (US) | Co-op | Undergrad | <a href="https://careerscoopinternen-fgfbrands.icims.com/jobs/30462/quality-assurance-co-op-%28winter-2027%29/job?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
+| First Solar (US) | Product and Technology Intern (Spring 2027) | Perrysburg, OH | Spring 2027 | Undergrad | <a href="https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026163?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
+| ↳ | Data Science Intern (Spring 2027) | Perrysburg, OH | Spring 2027 | Undergrad | <a href="https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026043?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
+| ↳ | Software Engineer Intern (1st Shift) - Spring 2027 | Perrysburg, OH | Spring 2027 | Undergrad | <a href="https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1025352?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
+| ↳ | Data Science Intern – Device Characterization (Spring 2027) | Perrysburg, OH | Spring 2027 | Undergrad | <a href="https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026161?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | Huawei | Co-op Engineer - Computer Network for AI | Markham, ON | Co-op | Undergrad | <a href="https://huaweicanada.recruitee.com/o/co-op-engineer-computer-network-for-ai"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | ↳ | Co-op Researcher – Agentic AI | Markham, ON | Co-op | Undergrad | <a href="https://huaweicanada.recruitee.com/o/co-op-researcher-agentic-ai"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | ↳ | Co-op Researcher - LLMs & Computer Vision | Markham, ON | Co-op | Masters | <a href="https://huaweicanada.recruitee.com/o/co-op-researcher-llms-computer-vision-1"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
@@ -148,6 +152,7 @@ Showing newest **75** of **1272** listings · [View full table](./OFFCYCLE.md)
 | Picton Mahoney Asset Management | Intern, Data Engineer (Winter 2027) - 8 Months | Toronto, ON | Winter 2027 | Undergrad | <a href="https://pictonmahoney.bamboohr.com/careers/387?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | Punchcut | Interaction Design Intern - Spring 2027 | Remote (US) | Spring 2027 | Undergrad | <a href="https://punchcut.bamboohr.com/careers/38?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | Qualcomm | FY27 Intern - AI Software Engineering Co-op - Canada (4 months) | Toronto, ON | Co-op | Undergrad | <a href="https://qualcomm.eightfold.ai/careers/job/446721862429"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
+| Ricoh | Co-op, Software Developer | Kitchener, ON | Co-op | Undergrad | <a href="https://cbha.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8258?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | Rivian | Software Engineering Intern - Design Automation (Spring 2027 Co-Op) | Palo Alto, CA | Co-op | Undergrad | <a href="https://careers.rivian.com/jobs/33748?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | ↳ | Software Engineering Intern - Enterprise Applications (Spring 2027 Co-Op) | Plymouth, MI | Co-op | Undergrad | <a href="https://careers.rivian.com/jobs/33804?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | ↳ | Software Engineering Intern - Product Lifecycle Management (Spring 2027 Co-Op) | Palo Alto, CA | Co-op | Undergrad | <a href="https://careers.rivian.com/jobs/33746?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
@@ -181,16 +186,11 @@ Showing newest **75** of **1272** listings · [View full table](./OFFCYCLE.md)
 | Anduril | Winter 2027 Reliability Engineer Co-op | Costa Mesa, CA | Co-op | Undergrad | <a href="https://boards.greenhouse.io/andurilindustries/jobs/5257693007?gh_jid=5257693007&utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 23 |
 | Astera Labs Early Career | Packaging Automation & Data Engineering Intern (Spring 2027 - January Start) | San Jose, CA | Spring 2027 | Undergrad | <a href="https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4738127005?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 23 |
 | Convverge | Junior Developer Co-op | Calgary, AB | Co-op | Undergrad | <a href="https://convverge.bamboohr.com/careers/31"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 23 |
-| Emerson Electric | Software Engineering Co-op (Jun-Dec 2027) | Eden Prairie, MN | Co-op | Undergrad | <a href="https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010738?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 23 |
-| EUNA Solutions | Associate AI-Enablement Developer - 8 mth Coop | Oakville, ON | Co-op | Undergrad | <a href="https://euna.bamboohr.com/careers/822"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 23 |
-| Flare | Stagiaire en développement logiciel – Hiver 2027 / Intern Software Developer – Winter 2027 | Montreal, QC | Winter 2027 | Undergrad | <a href="https://flare.bamboohr.com/careers/29"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 23 |
-| Gradient MSP | Junior Full Stack Developer | Remote (US) | Co-op | Undergrad | <a href="https://gradientmsp.bamboohr.com/careers/72?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 23 |
-| MDA | Engineering Student – AI/ML Specialist - Winter 2027 | Richmond, BC | Winter 2027 | Undergrad | <a href="https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/7667adcc-47ae-477a-9183-0d8ef8bc0748/OpportunityDetail?opportunityId=b5aef546-676b-4f7a-8c20-acfa8f25069f"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 23 |
 <!-- TABLE_END offcycle -->
 
 ## 🎓 New Grad 2027
 
-Showing newest **75** of **1741** listings · [View full table](./NEWGRAD.md)
+Showing newest **75** of **1745** listings · [View full table](./NEWGRAD.md)
 
 <!-- TABLE_START newgrad -->
 
@@ -211,6 +211,10 @@ Showing newest **75** of **1741** listings · [View full table](./NEWGRAD.md)
 | ECPI University | Associate Software Developer | Virginia Beach, VA |  | Undergrad | <a href="https://recruiting.ultipro.com/ecp1000ecpi/JobBoard/e017f5e5-4f5e-4a98-a5d2-83db591e186f/OpportunityDetail?opportunityId=4b69f6b1-0298-4c53-9d7a-5555320c1c56&utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | Flexspring | AI Model Training and Deployment Developer - New Grad Opportunity | Remote (US) |  | Undergrad | <a href="https://flexspring.bamboohr.com/careers/71?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | Hearst | QGenda Technical Engineer - New Grad | Atlanta, GA |  | Undergrad | <a href="https://job-boards.greenhouse.io/hearst/jobs/4517400009?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
+| Honeywell Aerospace | Software Engineering Full Time Employee - Recent Grad 2027 | Remote (US) |  | Undergrad | <a href="https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120524?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
+| ↳ | Information Systems, Cyber Engineer & Data Science Full Time Employee - Recent Grad 2027 | Remote (US) |  | Undergrad | <a href="https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120511?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
+| ↳ | Software Engineering Full Time Employee - Recent Grad 2027 (U.S. Person Required) | Remote (US) |  | Undergrad | <a href="https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120265?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
+| ↳ | Information Systems & Data Science Full Time Employee - Recent Grad 2027 (U.S. Person Required) | Remote (US) |  | Masters | <a href="https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120249?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | IMC Trading | 2027 Launchpad Quant Trading Program | Chicago, IL | Spring 2027 | Undergrad | <a href="https://job-boards.eu.greenhouse.io/imc/jobs/5040483101?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | Integration Innovation (i3) | Junior Machine Learning Engineer | Arlington, VA |  | Undergrad | <a href="https://i3-corps.jibeapply.com/jobs/5417?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | ↳ | Data Analyst (Junior-Associate) | Huntsville, AL |  | Undergrad | <a href="https://i3-corps.jibeapply.com/jobs/5307?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
@@ -267,10 +271,6 @@ Showing newest **75** of **1741** listings · [View full table](./NEWGRAD.md)
 | Johns Hopkins Applied Physics Laboratory | 2027 Graduate - Algorithm Development Engineer | Laurel, MD | Spring 2027 | Undergrad | <a href="https://careers.jhuapl.edu/jobs/60916?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 25 |
 | ↳ | 2027 Graduate - Software Systems Engineer | Laurel, MD | Spring 2027 | Masters | <a href="https://careers.jhuapl.edu/jobs/60601?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 25 |
 | ↳ | 2027 Graduate - Cyber Engineer/Scientist - Resilient Military Systems | Laurel, MD | Spring 2027 | Undergrad | <a href="https://careers.jhuapl.edu/jobs/59353?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 25 |
-| ↳ | 2027 PhD Graduate – Engineer or Scientist - Critical Infrastructure Protection | Laurel, MD | Spring 2027 | PhD | <a href="https://careers.jhuapl.edu/jobs/60567?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 25 |
-| ↳ | 2027 PhD Graduate – Wireless Communications Engineer – Wireless Cyber Capabilities | Laurel, MD | Spring 2027 | PhD | <a href="https://careers.jhuapl.edu/jobs/59922?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 25 |
-| ↳ | 2027 Graduate - Engineer/Researcher - Cyber Capabilities Development | Laurel, MD | Spring 2027 | Undergrad | <a href="https://careers.jhuapl.edu/jobs/60429?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 25 |
-| ↳ | 2027 Graduate - Analyst/Researcher - Cyber Capabilities Development | Laurel, MD | Spring 2027 | Undergrad | <a href="https://careers.jhuapl.edu/jobs/60428?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 25 |
 <!-- TABLE_END newgrad -->
 
 ## License
