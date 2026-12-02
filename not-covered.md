@@ -17,22 +17,23 @@ This file is the source of truth for gaps. Companies listed under `companies.yml
 | Oracle HCM | CE recruit API | `oracle` (195) |
 | Workable | public accounts API | `workable` (230) |
 | UKG / UltiPro | LoadSearchResults | `ukg` (75) |
-| BambooHR | `/careers/list` | `bamboohr` (81) |
+| BambooHR | `/careers/list` | `bamboohr` (84) |
 | Breezy | `/json` | `breezy` (19) |
 | Dover | `/feed/v1/boards/{slug}/jobs` | `dover` (19) |
 | Phenom | `/widgets` refineSearch | `phenom` (1) |
 | Avature | portal search API | `avature` (2) |
 | Pinpoint | `/postings.json` | `pinpoint` (6) |
-| Careers portal | `/api/jobs` | `careers_portal` (6) |
-| ApplyToJob / JazzHR | `/apply` HTML list | `applytojob` (77) |
+| Eightfold | PCSX / apply v2 jobs API | `eightfold` (5) |
+| Careers portal | `/api/jobs` | `careers_portal` (21) |
+| ApplyToJob / JazzHR | `/apply` HTML list | `applytojob` (89) |
 | Recruitee | public API | `recruitee` (4) |
 | Google | careers.google.com HTML search | built-in (`linkedin_amazon` group) |
 | Amazon | amazon.jobs JSON search | built-in (`linkedin_amazon` group) |
 | LinkedIn company pages | Apify job search | `linkedin` (8 companies: Apple, Microsoft, Meta, …) |
 
-## Not scraped (504 companies)
+## Not scraped (494 companies)
 
-### Custom / blocked / no public ATS API (292)
+### Custom / blocked / no public ATS API (285)
 
 84 Lumber (custom careers site — careers.84lumber.com)
 Acadian Asset Management (custom careers site — www.acadian-asset.com)
@@ -43,7 +44,6 @@ Aflac (unknown ATS — careers page blocked)
 AGCO (custom careers site — careers.agcocorp.com)
 AIM Defence (custom careers site — aimdefenceinc.applytojobs.ca)
 Air Canada (no public ATS API found)
-Akima (custom careers site — careers.akima.com)
 Akkodis (no public ATS API found)
 Allbirds (no public ATS API found)
 American Airlines (no public ATS API found)
@@ -97,7 +97,6 @@ Cintas (custom careers site — careers.cintas.com)
 Citadel (ATS endpoint unreachable or returns error)
 Citadel Securities (no public ATS API found)
 Clover Health (no public ATS API found)
-Clyde Companies (custom careers site — careers.clydeinc.com)
 Coalition (custom careers site — coalitioninc.com)
 Coca-Cola Company (no public ATS API found)
 Colgate-Palmolive (no public ATS API found)
@@ -149,7 +148,6 @@ Great-West Lifeco (no public ATS API found)
 Green Bay Packaging (custom careers site — gbpackaging.rec.pro.ukg.net)
 GreyOrange (ATS unclear — likely regional ATS, no public API found)
 HashiCorp (now IBM subsidiary — jobs hosted on IBM Careers, not supported)
-Haskell (custom careers site — haskell.jibeapply.com)
 Hershey Company (no public ATS API found)
 HME (custom careers site — hmeukg.rec.pro.ukg.net)
 Honda North America (no public ATS API found)
@@ -241,7 +239,6 @@ Progressive Corporation (no public ATS API found)
 Promega (custom careers site — careers.promega.com)
 Punch Through Design (custom careers site — punchthrough.homerun.co)
 PVH Corp (no public ATS API found)
-Qualcomm (ATS endpoint unreachable or returns error)
 QuinStreet (ATS not confirmed — closed listing)
 Ralph Lauren Corporation (no public ATS API found)
 RBC Capital Markets (no public ATS API found)
@@ -257,7 +254,6 @@ SageSure (custom careers site — www.sagesure.com)
 SAM (custom careers site — careers.sam.biz)
 SambaNova (custom careers site — sambanova.ai)
 Sandia National Laboratories (custom careers site — sandia.jobs)
-Schneider Electric (no public ATS API found)
 Scotiabank (no public ATS API found)
 Seagate Technology (no public ATS API found)
 Selective Insurance (custom careers site — jobs.selective.com)
@@ -280,7 +276,6 @@ Super Micro Computer (custom careers site — jobs.supermicro.com)
 Supermicro (ATS not confirmed — closed listing; likely iCIMS)
 Supernova Technology (ATS not confirmed — closed listing)
 Survalent (custom careers site — fitzii.com)
-Systems Planning and Analysis (custom careers site — spa.jibeapply.com)
 TD Securities (no public ATS API found)
 Teladoc Health (no public ATS API found)
 Tesco (custom careers site — tesco.avature.net)
@@ -313,7 +308,6 @@ VAST Data (Comeet ATS — not supported)
 Verition Fund Management LLC (custom careers site — www.verition.com)
 VF Corporation (no public ATS API found)
 Volkswagen Group of America (no public ATS API found)
-VTG (custom careers site — careers.vtgdefense.com)
 Warby Parker (no public ATS API found)
 Wave Life Sciences USA (custom careers site — wavelifesciences.com)
 Whirlpool Corporation (no public ATS API found)
@@ -327,7 +321,7 @@ Xanadu (custom careers site — xanadu.careers.hibob.com)
 XPO Logistics (no public ATS API found)
 Yum! Brands (no public ATS API found)
 
-### SmartRecruiters board invalid or empty (102)
+### SmartRecruiters board invalid or empty (99)
 
 A.T. Kearney (SmartRecruiters API returns 0 postings — not a valid company board)
 Activision Blizzard (SmartRecruiters API returns 0 postings — not a valid company board)
@@ -373,7 +367,6 @@ HPE (SmartRecruiters API returns 0 postings — not a valid company board)
 HSBC (SmartRecruiters API returns 0 postings — not a valid company board)
 Infosys (SmartRecruiters API returns 0 postings — not a valid company board)
 Jack Henry & Associates (SmartRecruiters API returns 0 postings — not a valid company board)
-Keysight Technologies (SmartRecruiters API returns 0 postings — not a valid company board)
 KLA Corporation (SmartRecruiters API returns 0 postings — not a valid company board)
 Klarna (SmartRecruiters API returns 0 postings — not a valid company board)
 KPMG (SmartRecruiters API returns 0 postings — not a valid company board)
@@ -402,7 +395,6 @@ PNC Financial Services (SmartRecruiters API returns 0 postings — not a valid c
 Publicis Sapient (SmartRecruiters API returns 0 postings — not a valid company board)
 Rapid7 (SmartRecruiters API returns 0 postings — not a valid company board)
 Redfin (SmartRecruiters API returns 0 postings — not a valid company board)
-Rivian (SmartRecruiters API returns 0 postings — not a valid company board)
 SAP (SmartRecruiters API returns 0 postings — not a valid company board)
 Sega of America (SmartRecruiters API returns 0 postings — not a valid company board)
 Shopify (SmartRecruiters API returns 0 postings — not a valid company board)
@@ -430,7 +422,6 @@ Wipro (SmartRecruiters API returns 0 postings — not a valid company board)
 X (Twitter) (SmartRecruiters API returns 0 postings — not a valid company board)
 Yelp (SmartRecruiters API returns 0 postings — not a valid company board)
 Zensar Technologies (SmartRecruiters API returns 0 postings — not a valid company board)
-ZS Associates (SmartRecruiters API returns 0 postings — not a valid company board)
 
 ### SAP SuccessFactors (no public API) (13)
 

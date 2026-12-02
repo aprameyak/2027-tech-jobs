@@ -16497,6 +16497,8 @@ applytojob:
   slug: "bestgateengineering"
 - name: Black Cape
   slug: "blackcape"
+- name: Blue Matter
+  slug: "bluematterconsulting"
 - name: BodySpec
   slug: "bodyspec"
 - name: Bright Silicon Technologies
@@ -16519,12 +16521,18 @@ applytojob:
   slug: "crackajackdigitalsolutionsllc"
 - name: CVHCare
   slug: "cvhcare"
+- name: Direct Agents
+  slug: "directagents"
 - name: EAi Technologies
   slug: "eaiti"
 - name: Elucid
   slug: "elucid"
 - name: EMC Research
   slug: "emcresearch"
+- name: GABLETEK
+  slug: "gabletek"
+- name: Geo Owl
+  slug: "geoowl"
 - name: GliaCell Technologies
   slug: "gliacelltechnologies"
 - name: GoodPower
@@ -16537,6 +16545,8 @@ applytojob:
   slug: "harmonytech"
 - name: Healthpeak Properties
   slug: "healthpeak"
+- name: Hiebing
+  slug: "hiebing"
 - name: iManage
   slug: "imanagecom"
 - name: Infinitive
@@ -16555,12 +16565,18 @@ applytojob:
   slug: "laansu"
 - name: lowRISC
   slug: "lowrisc"
+- name: LP Analyst
+  slug: "lpanalyst"
 - name: Marketbridge
   slug: "marketbridge"
+- name: METECS
+  slug: "metecs"
 - name: Miso Robotics
   slug: "misorobotics"
 - name: Montgomery Investment Technology, Inc.
   slug: "fintools"
+- name: Nebo
+  slug: "neboagency"
 - name: Nottingham Spirk
   slug: "nottinghamspirk"
 - name: Obsidian
@@ -16569,8 +16585,12 @@ applytojob:
   slug: "mogo"
 - name: Pathlabs
   slug: "pathlabs"
+- name: Peak 21
+  slug: "peaktwentyone"
 - name: Peterson Technologies
   slug: "petersontechnologies"
+- name: Prospect Equities
+  slug: "prospectequities"
 - name: Rantec Power Systems Inc.
   slug: "rantecpowersystemsinc"
 - name: Red Arch Solutions
@@ -16583,12 +16603,16 @@ applytojob:
   slug: "rodriguezservicesllc"
 - name: SHOPLINE
   slug: "shopline"
+- name: SimIS
+  slug: "simisinc"
 - name: Southern Mississippi Trading
   slug: "southernmississippitradingllc"
 - name: Southern States, LLC
   slug: "southernstatesllc"
 - name: Space Dynamics Laboratory
   slug: "spacedynamicslaboratory"
+- name: Stellar Science
+  slug: "stellarscience"
 - name: SWJ TECHNOLOGY
   slug: "swjtechnology"
 - name: Synectic Solutions
@@ -16627,6 +16651,7 @@ applytojob:
   slug: "wyetech"
 - name: Zotec Partners
   slug: "zotecpartners"
+
 pinpoint:
 - name: Confluence Technologies
   slug: "confluence"
@@ -17037,6 +17062,8 @@ bamboohr:
   slug: "ipconfigure"
 - name: Kraun Electric
   slug: "kraunelectric"
+- name: Lunar Outpost
+  slug: "lunaroutpost"
 - name: Marias Technology
   slug: "mariastechnology"
 - name: MD Analytics
@@ -17059,6 +17086,8 @@ bamboohr:
   slug: "psware"
 - name: PHIHONG USA
   slug: "phihong"
+- name: Picton Mahoney Asset Management
+  slug: "pictonmahoney"
 - name: Portland State University Foundation
   slug: "psuf"
 - name: Prometheus Group
@@ -17081,6 +17110,8 @@ bamboohr:
   slug: "senstar"
 - name: Smule
   slug: "smule"
+- name: Specter Aerospace
+  slug: "specteraerospace"
 - name: SSI
   slug: "ssicorporate"
 - name: Tantalus Systems
@@ -17191,19 +17222,67 @@ phenom:
   host: "careers.mitre.org"
   path: "/us/en/search-results"
 
+eightfold:
+- name: John Deere
+  host: "johndeere.eightfold.ai"
+  domain: "johndeere.com"
+- name: Microsoft
+  host: "apply.careers.microsoft.com"
+  domain: "microsoft.com"
+- name: Netflix
+  host: "explore.jobs.netflix.net"
+  domain: "netflix.com"
+- name: PayPal
+  host: "paypal.eightfold.ai"
+  domain: "paypal.com"
+- name: Qualcomm
+  host: "qualcomm.eightfold.ai"
+  domain: "qualcomm.com"
+
 careers_portal:
+- name: Akima
+  host: "careers.akima.com"
 - name: Aon
   host: "jobs.aon.com"
+- name: Clyde Companies
+  host: "careers.clydeinc.com"
+- name: Constellation Energy
+  host: "jobs.constellationenergy.com"
 - name: Garmin
   host: "careers.garmin.com"
+- name: Haskell
+  host: "haskell.jibeapply.com"
+- name: Integration Innovation (i3)
+  host: "i3-corps.jibeapply.com"
 - name: Johns Hopkins Applied Physics Laboratory
   host: "careers.jhuapl.edu"
+- name: Keysight Technologies
+  host: "jobs.keysight.com"
+- name: Medpace
+  host: "careers.medpace.com"
+- name: Noblis
+  host: "careers.noblis.org"
 - name: Panasonic
   host: "careers.na.panasonic.com"
 - name: Planview
   host: "careers.planview.com"
+- name: Publicis Groupe
+  host: "publicisgroupe.jibeapply.com"
+- name: Rivian
+  host: "careers.rivian.com"
+- name: Schneider Electric
+  host: "se.jibeapply.com"
+- name: Systems Planning and Analysis
+  host: "spa.jibeapply.com"
+- name: TRC Companies
+  host: "careers.trccompanies.com"
 - name: ViaSat
   host: "careers.viasat.com"
+- name: VTG
+  host: "careers.vtgdefense.com"
+- name: ZS
+  host: "jobs.zs.com"
+
 recruitee:
 - name: Constructive Dialogue Institute
   slug: "constructivedialogue"
