@@ -42957,8 +42957,9 @@
   },
   "security research engineer": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
+    "a": 0,
     "b": "s"
   },
   "area vice president, alps (austria & switzerland)": {
@@ -46383,8 +46384,9 @@
   },
   "software engineer 5 - member, commerce & games engineering": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
     "b": "s"
   },
   "android software engineer 4 \u2013 foundations teams": {
@@ -47338,8 +47340,9 @@
   },
   "sr lead product manager": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
+    "a": 0,
     "b": "s"
   },
   "sr manager, enterprise systems": {
@@ -47361,8 +47364,9 @@
   },
   "sr software engineer - cloud infrastructure and devops": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
     "b": "s"
   },
   "manager, paypal+ france lead": {
@@ -47432,8 +47436,9 @@
   },
   "sr. software engineer- cloud infrastructure and devops": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
     "b": "s"
   },
   "lead product manager - payment platform": {
@@ -63826,7 +63831,7 @@
   },
   "junior accountant": {
     "t": false,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0
   },
@@ -67143,8 +67148,9 @@
   },
   "ml research intern": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
+    "a": 0,
     "b": "s"
   },
   "graduate developer programme chicago 2027": {
@@ -67284,8 +67290,9 @@
   },
   "software engineer (early career)": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
     "b": "n"
   },
   "junior software engineer ": {
@@ -68169,7 +68176,7 @@
   },
   "application engineer intern": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
