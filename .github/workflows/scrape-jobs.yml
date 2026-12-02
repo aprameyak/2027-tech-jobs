@@ -235,7 +235,7 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install requests pyyaml
-      - name: Scrape Lever / SmartRecruiters / Workable / Recruitee / Pinpoint / iCIMS / Avature / Breezy / Dover / Phenom / Careers portals / ApplyToJob
+      - name: Scrape Lever / SmartRecruiters / Workable / Recruitee / Pinpoint / iCIMS / Avature / Breezy / Dover / Phenom / Eightfold / Careers portals / ApplyToJob
         timeout-minutes: 90
         env:
           BOARD_GROUP: other

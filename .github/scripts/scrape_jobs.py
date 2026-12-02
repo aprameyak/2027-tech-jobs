@@ -2826,6 +2826,84 @@ def scrape_phenom(company, host, path='/us/en/search-results'):
     return jobs
 
 
+def scrape_eightfold(company, host, domain, keywords=None):
+    host = (host or '').strip().rstrip('/')
+    if host.startswith('http'):
+        host = host.split('://', 1)[1].split('/', 1)[0]
+    if not host or not domain:
+        return []
+    base = f'https://{host}'
+    queries = keywords or [
+        'intern', 'internship', 'new grad', 'graduate', 'university',
+        'early career', '2027', 'co-op', 'entry level', 'student',
+    ]
+    jobs = []
+    seen = set()
+    legacy = False
+    try:
+        for query in queries:
+            start = 0
+            while start < 200:
+                if legacy:
+                    resp = _get(
+                        f'{base}/api/apply/v2/jobs',
+                        params={'domain': domain, 'query': query, 'start': start, 'num': 10},
+                        timeout=(10, 30),
+                    )
+                else:
+                    resp = _get(
+                        f'{base}/api/pcsx/search',
+                        params={'domain': domain, 'query': query, 'start': start, 'sort_by': 'relevance'},
+                        timeout=(10, 30),
+                    )
+                    if resp.status_code == 403 and start == 0:
+                        legacy = True
+                        continue
+                if resp.status_code != 200:
+                    print(f'  [{company}] Eightfold HTTP {resp.status_code}')
+                    return jobs
+                body = resp.json() or {}
+                rows = ((body.get('data') or {}).get('positions') if not legacy else body.get('positions')) or []
+                if not rows:
+                    break
+                for row in rows:
+                    jid = str(row.get('id') or '').strip()
+                    title = (row.get('name') or '').strip()
+                    if not jid or not title or jid in seen:
+                        continue
+                    seen.add(jid)
+                    if not is_candidate_title(title):
+                        continue
+                    locations = row.get('locations') or ([row.get('location')] if row.get('location') else [])
+                    location = ''
+                    for raw in locations:
+                        parts = [x.strip() for x in (raw or '').split(',') if x.strip()]
+                        if len(parts) > 1 and parts[0].lower() in ('united states', 'usa', 'canada'):
+                            parts = parts[:0:-1]
+                        cand = normalize_location(', '.join(parts))
+                        if cand and is_us_location(cand):
+                            location = cand
+                            break
+                    if not location:
+                        continue
+                    path = row.get('positionUrl') or f'/careers/job/{jid}'
+                    jobs.append({
+                        'id': f'eightfold_{host}_{jid}',
+                        'company': company,
+                        'title': title,
+                        'location': location,
+                        'url': base + path,
+                        'board': 'Eightfold',
+                    })
+                start += len(rows)
+                if len(rows) < 10:
+                    break
+                time.sleep(0.15)
+    except Exception as e:
+        print(f'  [{company}] Eightfold error: {e}')
+    return jobs
+
+
 def _clean_google_location(raw):
     if not raw:
         return ''
@@ -3051,7 +3129,7 @@ _BOARD_GROUP_BOARDS = {
     'other': {
         'lever', 'smartrecruiters', 'workable', 'recruitee', 'pinpoint',
         'icims', 'avature', 'breezy', 'dover', 'phenom', 'careers_portal',
-        'applytojob',
+        'applytojob', 'eightfold',
     },
 }
 
@@ -3234,6 +3312,17 @@ def main():
                 entry['host'],
                 entry.get('path', '/us/en/search-results'),
                 'phenom',
+            ))
+
+    if included_boards is None or 'eightfold' in included_boards:
+        for entry in config.get('eightfold', []):
+            scrape_tasks.append((
+                scrape_eightfold,
+                entry['name'],
+                entry['host'],
+                entry['domain'],
+                entry.get('keywords'),
+                'eightfold',
             ))
 
     if included_boards is None or 'careers_portal' in included_boards:
