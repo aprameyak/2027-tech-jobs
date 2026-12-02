@@ -19,6 +19,7 @@ on:
       - '.github/scripts/test_claude_board_prompts.py'
       - '.github/scripts/normalize_locations.py'
       - '.github/scripts/test_normalize_locations.py'
+      - '.github/scripts/test_title_rules.py'
       - '.github/workflows/validate.yml'
   pull_request:
     branches: [main]
@@ -38,6 +39,7 @@ on:
       - '.github/scripts/test_claude_board_prompts.py'
       - '.github/scripts/normalize_locations.py'
       - '.github/scripts/test_normalize_locations.py'
+      - '.github/scripts/test_title_rules.py'
       - '.github/workflows/validate.yml'
 
 jobs:
@@ -60,3 +62,5 @@ jobs:
         run: python .github/scripts/test_claude_board_prompts.py
       - name: Location normalization tests
         run: python .github/scripts/test_normalize_locations.py
+      - name: Title rule tests
+        run: python .github/scripts/test_title_rules.py
