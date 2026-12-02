@@ -6,11 +6,6 @@ on:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    strategy:
-      fail-fast: false
-      matrix:
-        interval: ['0.4', '1.2', '3.0']
-        ua: ['repo', 'browser']
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -20,5 +15,4 @@ jobs:
       - run: python .github/scripts/workday_probe.py
         env:
           PYTHONUNBUFFERED: '1'
-          PROBE_INTERVAL: ${{ matrix.interval }}
-          PROBE_UA: ${{ matrix.ua }}
+          PROBE_PHASES: '1.0,2.0,4.0,1.0'
