@@ -4,8 +4,8 @@ Tech internships, off-cycle roles, and new grad positions for 2027 in the US, Ca
 
 **Browse the searchable site:** [2027techjobs.aprameyakannan.com](https://2027techjobs.aprameyakannan.com/)
 
-- [☀️ Summer 2027 Internships](./SUMMER.md) (5234)
-- [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1281)
+- [☀️ Summer 2027 Internships](./SUMMER.md) (5244)
+- [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1266)
 - [🎓 New Grad 2027](./NEWGRAD.md) (1742)
 
 ## Legend
@@ -20,7 +20,7 @@ Found a role we're missing? [Open an issue](https://github.com/aprameyak/2027-te
 
 ## ☀️ Summer 2027 Internships
 
-Showing newest **75** of **5234** listings · [View full table](./SUMMER.md)
+Showing newest **75** of **5244** listings · [View full table](./SUMMER.md)
 
 <!-- TABLE_START summer -->
 
@@ -105,7 +105,7 @@ Showing newest **75** of **5234** listings · [View full table](./SUMMER.md)
 
 ## 🔄 Off-Cycle Internships & Co-ops
 
-Showing newest **75** of **1281** listings · [View full table](./OFFCYCLE.md)
+Showing newest **75** of **1266** listings · [View full table](./OFFCYCLE.md)
 
 <!-- TABLE_START offcycle -->
 
@@ -117,7 +117,7 @@ Showing newest **75** of **1281** listings · [View full table](./OFFCYCLE.md)
 | Clean Harbors | MIS Project Manager Co-Op | Norwell, MA | Co-op | Undergrad | <a href="https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/162173?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | Critical Environment Technologies | Application Engineering Co-op | Delta, BC | Co-op | Undergrad | <a href="https://cetci.bamboohr.com/careers/88?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | ↳ | Computer Science Co-Op | Delta, BC | Co-op | Undergrad | <a href="https://cetci.bamboohr.com/careers/92?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
-| fgf brands | Quality Assurance Co-Op (Winter 2027) | Remote (US) | Co-op | Undergrad | <a href="https://careerscoopinternen-fgfbrands.icims.com/jobs/30462/quality-assurance-co-op-%28winter-2027%29/job?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
+| fgf brands | Quality Assurance Co-Op (Winter 2027) | Remote (US) | Winter 2027 | Undergrad | <a href="https://careerscoopinternen-fgfbrands.icims.com/jobs/30462/quality-assurance-co-op-%28winter-2027%29/job?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | First Solar (US) | Product and Technology Intern (Spring 2027) | Perrysburg, OH | Spring 2027 | Undergrad | <a href="https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026163?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | ↳ | Data Science Intern (Spring 2027) | Perrysburg, OH | Spring 2027 | Undergrad | <a href="https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026043?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | ↳ | Software Engineer Intern (1st Shift) - Spring 2027 | Perrysburg, OH | Spring 2027 | Undergrad | <a href="https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1025352?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
@@ -144,8 +144,7 @@ Showing newest **75** of **1281** listings · [View full table](./OFFCYCLE.md)
 | ↳ | Analytics & Intelligence Co-op | Remote (US) | Co-op | Undergrad | <a href="https://intercept.bamboohr.com/careers/50?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | ITT | QA Engineering Co-op (Spring/Summer 2027) | Remote (US) | Co-op | Undergrad | <a href="https://careersenus-itt-inc.icims.com/jobs/18441/qa-engineering-co-op-%28spring-summer-2027%29/job?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | Jomboy Media | Business Intelligence Intern - Spring 2027 | New York, NY | Spring 2027 | Undergrad | <a href="https://job-boards.greenhouse.io/jomboymedia/jobs/4477954009?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
-| Lutron | Summer 2027 – Data Engineering Intern - Coopersburg, PA | Coopersburg, PA | Co-op | Undergrad | <a href="https://studentopportunities-lutron.icims.com/jobs/5517/summer-2027-%e2%80%93-data-engineering-intern---coopersburg%2c-pa/job?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
-| Medpace | Software Development Co-Op - Spring 2027 | Cincinnati, OH | Co-op | Undergrad | <a href="https://careers.medpace.com/jobs/12922?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
+| Medpace | Software Development Co-Op - Spring 2027 | Cincinnati, OH | Spring 2027 | Undergrad | <a href="https://careers.medpace.com/jobs/12922?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | ↳ | Data Engineer Intern - Spring 2027 | Cincinnati, OH | Spring 2027 | Undergrad | <a href="https://careers.medpace.com/jobs/12921?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | Nasdaq | Co-op 2026 - Back End Software Developer Intern | Toronto, ON | Co-op | Undergrad | <a href="https://job-boards.greenhouse.io/nasdaq/jobs/4453620009?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | Peripheral | [I] ML Engineering Intern - Infrastructure (Spring 2027) | Toronto, ON | Spring 2027 | Undergrad | <a href="https://jobs.dover.com/peripheral/4e75327c-7674-4d46-b1d5-81b6b417f8b0?rs=24593217&utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
@@ -157,12 +156,12 @@ Showing newest **75** of **1281** listings · [View full table](./OFFCYCLE.md)
 | Punchcut | Interaction Design Intern - Spring 2027 | Remote (US) | Spring 2027 | Undergrad | <a href="https://punchcut.bamboohr.com/careers/38?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | Qualcomm | FY27 Intern - AI Software Engineering Co-op - Canada (4 months) | Toronto, ON | Co-op | Undergrad | <a href="https://qualcomm.eightfold.ai/careers/job/446721862429"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | Ricoh | Co-op, Software Developer | Kitchener, ON | Co-op | Undergrad | <a href="https://cbha.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8258?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
-| Rivian | Software Engineering Intern - Design Automation (Spring 2027 Co-Op) | Palo Alto, CA | Co-op | Undergrad | <a href="https://careers.rivian.com/jobs/33748?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
-| ↳ | Software Engineering Intern - Enterprise Applications (Spring 2027 Co-Op) | Plymouth, MI | Co-op | Undergrad | <a href="https://careers.rivian.com/jobs/33804?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
-| ↳ | Software Engineering Intern - Product Lifecycle Management (Spring 2027 Co-Op) | Palo Alto, CA | Co-op | Undergrad | <a href="https://careers.rivian.com/jobs/33746?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
-| ↳ | Software Engineering Intern - Enterprise Applications (Spring 2027 Co-Op | Normal, IL | Co-op | Undergrad | <a href="https://careers.rivian.com/jobs/33803?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
-| ↳ | Software Engineering Intern - Machine Learning Research, Perception (Spring 2027 Co-Op) | Palo Alto, CA | Co-op | Undergrad | <a href="https://careers.rivian.com/jobs/33801?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
-| ↳ | Software Engineering Intern - Applied AI (Spring 2027 Co-Op) | Palo Alto, CA | Co-op | Undergrad | <a href="https://careers.rivian.com/jobs/33984?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
+| Rivian | Software Engineering Intern - Design Automation (Spring 2027 Co-Op) | Palo Alto, CA | Spring 2027 | Undergrad | <a href="https://careers.rivian.com/jobs/33748?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
+| ↳ | Software Engineering Intern - Enterprise Applications (Spring 2027 Co-Op) | Plymouth, MI | Spring 2027 | Undergrad | <a href="https://careers.rivian.com/jobs/33804?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
+| ↳ | Software Engineering Intern - Product Lifecycle Management (Spring 2027 Co-Op) | Palo Alto, CA | Spring 2027 | Undergrad | <a href="https://careers.rivian.com/jobs/33746?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
+| ↳ | Software Engineering Intern - Enterprise Applications (Spring 2027 Co-Op | Normal, IL | Spring 2027 | Undergrad | <a href="https://careers.rivian.com/jobs/33803?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
+| ↳ | Software Engineering Intern - Machine Learning Research, Perception (Spring 2027 Co-Op) | Palo Alto, CA | Spring 2027 | Undergrad | <a href="https://careers.rivian.com/jobs/33801?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
+| ↳ | Software Engineering Intern - Applied AI (Spring 2027 Co-Op) | Palo Alto, CA | Spring 2027 | Undergrad | <a href="https://careers.rivian.com/jobs/33984?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | ↳ | Software Engineering Intern - Product Development Portal (Spring Co-Op) | Palo Alto, CA | Co-op | Undergrad | <a href="https://careers.rivian.com/jobs/33745?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | SSI | Software Developer Co-op | Remote (US) | Co-op | Undergrad | <a href="https://ssicorporate.bamboohr.com/careers/101?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
 | Tenstorrent | IT Systems Administrator Co-Op | Toronto, ON | Co-op | Masters | <a href="https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5273589007?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 2 |
@@ -172,20 +171,21 @@ Showing newest **75** of **1281** listings · [View full table](./OFFCYCLE.md)
 | MDA | Junior Test Engineer - Digital (evening shift) | Sainte-Anne-de-Bellevue, QC | Co-op | Undergrad | <a href="https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=cf598591-bacb-4360-b1ff-2cb5699e57c6&utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 26 |
 | ↳ | Junior Test Engineer - Digital (evening shift) | Sainte-Anne-de-Bellevue, QC | Co-op | Undergrad | <a href="https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=faaeb0c3-6bdd-4b14-8d01-bb0896eedfb3&utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 26 |
 | Rubrik | Product Management Intern (MSP), Winter 2027 | Palo Alto, CA | Winter 2027 | Undergrad | <a href="https://www.rubrik.com/company/careers/departments/job.8412766?gh_jid=8412766"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 25 |
-| Anduril | Winter 2027 Test & Evaluation Engineer Co-op | Costa Mesa, CA | Co-op | Undergrad | <a href="https://boards.greenhouse.io/andurilindustries/jobs/5236583007?gh_jid=5236583007&utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
+| Anduril | Winter 2027 Test & Evaluation Engineer Co-op | Costa Mesa, CA | Winter 2027 | Undergrad | <a href="https://boards.greenhouse.io/andurilindustries/jobs/5236583007?gh_jid=5236583007&utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
 | Astera Labs Early Career | Platform Applications Engineer Intern/Co-op (Tools Development Engineer – COSMOS Platform Software) | Vancouver, BC | Co-op | Undergrad | <a href="https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4733856005?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
 | ↳ | Platform Applications Engineer Intern/Co-op (Tools & Validation Infrastructure) | Vancouver, BC | Co-op | Undergrad | <a href="https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4732319005?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
 | Elucid | Machine Learning PhD Intern: Spring 2027 | Remote (US) | Spring 2027 | PhD | <a href="https://elucid.applytojob.com/apply/A4aXsoyfPV/Machine-Learning-PhD-Intern-Spring-2027?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
 | ↳ | Software Engineering Intern: Spring 2027 | Remote (US) | Spring 2027 | Undergrad | <a href="https://elucid.applytojob.com/apply/6VSEqF73l9/Software-Engineering-Intern-Spring-2027?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
-| Innovative Systems | Intern/Co-op- Summer 2027 - Software Engineering | Remote (US) | Co-op | Undergrad | <a href="https://innovativesystems.applytojob.com/apply/nPMqeNSQOo/InternCoop-Summer-2027-Software-Engineering?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
 | QuEra Computing | Site Reliability Engineer Co-op | Boston, MA | Co-op | Undergrad | <a href="https://job-boards.greenhouse.io/queracomputinginc/jobs/5493521008?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
 | Regent | Commercial Business Development, Data Intern (Spring Co-Op/Summer) | North Kingstown, RI | Co-op | Undergrad | <a href="https://jobs.ashbyhq.com/REGENT/c32af35c-d7bc-4124-834b-7d35cf51dc7b/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
-| SharkNinja | Summer 2027: Software Development Test Engineering Co-op(May to August) | Needham, MA | Co-op | Undergrad | <a href="https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4725867006?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
 | Shield AI | June 2027 Co-Op - Software Engineer Intern | Dallas, TX | Co-op | Undergrad | <a href="https://jobs.ashbyhq.com/shield/a28e047a-ee12-452c-883b-ecd995d1b6b2/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
-| TechInsights | QA Test Automation Co-op Student (Winter 2027) | Remote (US) | Co-op | Undergrad | <a href="https://techinsights.applytojob.com/apply/ZJYFqNjcVl/QA-Test-Automation-Coop-Student-Winter-2027?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
-| ↳ | Software Development Co-op Student (Winter 2027) | Remote (US) | Co-op | Undergrad | <a href="https://techinsights.applytojob.com/apply/3yhis78252/Software-Development-Coop-Student-Winter-2027?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
+| TechInsights | QA Test Automation Co-op Student (Winter 2027) | Remote (US) | Winter 2027 | Undergrad | <a href="https://techinsights.applytojob.com/apply/ZJYFqNjcVl/QA-Test-Automation-Coop-Student-Winter-2027?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
+| ↳ | Software Development Co-op Student (Winter 2027) | Remote (US) | Winter 2027 | Undergrad | <a href="https://techinsights.applytojob.com/apply/3yhis78252/Software-Development-Coop-Student-Winter-2027?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 24 |
 | AFL | Process Documentation Intern (IT)- Spring 2027 | Duncan, SC | Spring 2027 | Undergrad | <a href="https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=732023e6-6e1f-44de-9a6e-884f71516675"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 23 |
 | ↳ | Web Design/Development Intern- Spring 2027 | Duncan, SC | Spring 2027 | Undergrad | <a href="https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=6e9432db-e1de-4103-b8dd-5bfd57365e4d"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 23 |
+| ↳ | Business Intelligence (BI) Co-Op- Spring 2027 | Duncan, SC | Spring 2027 | Undergrad | <a href="https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=33f4e729-d1f6-4137-a95a-4ac8b27a9453"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 23 |
+| Anduril | Winter 2027 Reliability Engineer Co-op | Costa Mesa, CA | Winter 2027 | Undergrad | <a href="https://boards.greenhouse.io/andurilindustries/jobs/5257693007?gh_jid=5257693007&utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 23 |
+| Astera Labs Early Career | Packaging Automation & Data Engineering Intern (Spring 2027 - January Start) | San Jose, CA | Spring 2027 | Undergrad | <a href="https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4738127005?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Nov 23 |
 <!-- TABLE_END offcycle -->
 
 ## 🎓 New Grad 2027
