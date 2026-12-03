@@ -1,11 +1,26 @@
 # 🔄 Off-Cycle Internships & Co-ops
 
-1271 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1286 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START offcycle -->
 
 | Company | Role | Location | Season / Term | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | ------------- | --------- | ---------------- | ----------- |
+| Acceldata | Software Engineering Co-op | Kitchener, ON | Co-op | Undergrad | [Apply](https://jobs.lever.co/acceldata/3b6d3dfe-5e49-41c9-98a5-f732fa63fdf4?utm_source=aprameyak) | Dec 3 |
+| Alberta Investment Management Corporation | Co-op, Risk Modelling (Winter 2027) | Calgary, AB | Co-op | Undergrad | [Apply](https://aimco.wd10.myworkdayjobs.com/en-US/AIMCoCareers/job/Edmonton/Co-op--Risk-Modelling--Winter-2027-_JR100957?utm_source=aprameyak) | Dec 3 |
+| Baltimore Aircoil Company | Emerging Technologies CO-OP | Jessup, MD | Co-op | Undergrad | [Apply](https://recruiting2.ultipro.com/AMS1003AMSII/JobBoard/15976ef7-7f1f-4b2f-8a0c-0e0ac1193dd8/OpportunityDetail?opportunityId=7f463e8f-215f-459d-91b7-70d400305e61&utm_source=aprameyak) | Dec 3 |
+| Bank of Montreal | Software Engineer, Winter 2027 (Co-op/Internship) -4 months | San Ramon, CA | Co-op | Undergrad | [Apply](https://bmo.wd3.myworkdayjobs.com/en-US/Privileged/job/San-Ramon-CA-USA/Software-Engineer--Winter-2027--Co-op-Internship---4-months_R260031974?utm_source=aprameyak) | Dec 3 |
+| Boston Properties | IT Data Services Co-Op | Boston, MA | Co-op | Undergrad | [Apply](https://edxn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/26192?utm_source=aprameyak) | Dec 3 |
+| Composio | Forward Deployed Engineering Internship (Fall 2026 & Winter 2027) | San Francisco, CA | Winter 2027 | Undergrad | [Apply](https://jobs.ashbyhq.com/composio/6b742321-a1e6-46d7-88d1-103bae44df23/application?utm_source=aprameyak) | Dec 3 |
+| DataVisor | Software Engineer Internship - Winter 2027 | Remote (Canada) | Winter 2027 | Undergrad | [Apply](https://apply.workable.com/datavisor-jobs/j/2FB6A93BF6/) | Dec 3 |
+| Firefly Aerospace | Internship - Software Engineering - Spring 2027 | Cedar Park, TX | Spring 2027 | Undergrad | [Apply](https://fireflyspace.wd115.myworkdayjobs.com/en-US/firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Spring-2027_JR100188?utm_source=aprameyak) | Dec 3 |
+| GIRO | Winter 2027 - Front-End Web Development Intern | Montreal, Rosemont | Winter 2027 | Undergrad | [Apply](https://giro.wd10.myworkdayjobs.com/en-US/GIRO/job/Montreal-Rosemont/Hiver-2027---Stagiaire-en-dveloppement-web--Front-end_R-100000317?utm_source=aprameyak) | Dec 3 |
+| Hearst | 2027 Hearst AI Newsroom Developer Fellowship Program | <details><summary>**6 locations**</summary>Albany, NY</br>Austin, TX</br>Dallas, TX</br>Houston, TX</br>San Antonio, TX</br>San Francisco, CA</details> | Co-op | Undergrad | [Apply](https://job-boards.greenhouse.io/hearst/jobs/4466321009?utm_source=aprameyak) | Dec 3 |
+| Heron Power | Intern, System Integration & Test Automation (Spring 2027) | Scotts Valley, CA | Spring 2027 | Undergrad | [Apply](https://jobs.ashbyhq.com/heron-power/7c3f30a6-f806-4bf5-a94c-cb4dece20cb2/application?utm_source=aprameyak) | Dec 3 |
+| Honeywell Aerospace | Honeywell Aerospace IT Intern / Co-Op | Remote (US) | Co-op | Undergrad | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/121380?utm_source=aprameyak) | Dec 3 |
+| Idaho National Laboratory | Agentic AI/SI Systems Intern - Spring 2027 | Idaho Falls, ID | Spring 2027 | Masters | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/intern/job/2418?utm_source=aprameyak) | Dec 3 |
+| ↳ | Cyber-Informed Engineering - Engineering Use Case and Model Development Intern - Spring 2027 | Idaho Falls, ID | Spring 2027 | Undergrad | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/intern/job/2412?utm_source=aprameyak) | Dec 3 |
+| Multimatic | IT Co-Op Student | Newmarket, ON | Co-op | Undergrad | [Apply](https://multimatic.wd10.myworkdayjobs.com/en-US/MMEC/job/Newmarket-Ontario/IT-Co-Op-Student_JR103757?utm_source=aprameyak) | Dec 3 |
 | Amentum | Spring 2027 Internship - Cybersecurity | Houston, TX | Spring 2027 | Undergrad | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TX-Houston/Spring-2027-Internship---Cybersecurity_R0176150?utm_source=aprameyak) | Dec 2 |
 | Angel Host | AI Product Engineer Internship - Co-op / Work Placement | Montreal, QC | Co-op | Undergrad | [Apply](https://angelhost.bamboohr.com/careers/123?utm_source=aprameyak) | Dec 2 |
 | Bose | Data Science Co-Op (NLP & GenAI) | <details><summary>**2 locations**</summary>Framingham, MA</br>Atlanta, GA</details> | Co-op | Undergrad | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers/job/US-MA---Framingham/Data-Science-Co-Op--NLP---GenAI-_R29251?utm_source=aprameyak) | Dec 2 |

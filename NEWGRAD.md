@@ -1,11 +1,53 @@
 # 🎓 New Grad 2027
 
-1742 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1784 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| Applied Intuition | Cybersecurity Software Engineer - New Grad (2027) | Sunnyvale, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/applied/a561fff8-aa38-4a5d-8b29-66c191f7328e/application?utm_source=aprameyak) | Dec 3 |
+| ↳ | Forward Deployed Engineer - New Grad (2027) | Sunnyvale, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/applied/31140958-d768-452c-8498-0b1c7f403943/application?utm_source=aprameyak) | Dec 3 |
+| ↳ | Software Integration Engineer - New Grad (2027) | Sunnyvale, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/applied/250080bd-10a8-4e5f-82b8-506029292d19/application?utm_source=aprameyak) | Dec 3 |
+| ↳ | UX Test Engineer - New Grad (2027) | Sunnyvale, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/applied/c222bb2f-893d-455b-8dd2-f585205632e4/application?utm_source=aprameyak) | Dec 3 |
+| ↳ | OTA/Cloud Validation Engineer - New Grad (2027) | Sunnyvale, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/applied/e5ec6599-5ae4-4f0f-b0fd-cd6f4cad8d95/application?utm_source=aprameyak) | Dec 3 |
+| ↳ | Build & Release Engineer - New Grad (2027) | Sunnyvale, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/applied/9534b49a-9feb-4063-ac33-a9c4d94a1352/application?utm_source=aprameyak) | Dec 3 |
+| Bask Health | Associate Product Manager, New Grad | Remote (US) |  | Undergrad | [Apply](https://apply.workable.com/bask-health-1/j/10419258C9/) | Dec 3 |
+| ↳ | Backend Engineer, New Grad | Remote (US) |  | Undergrad | [Apply](https://apply.workable.com/bask-health-1/j/472CF47F60/) | Dec 3 |
+| ↳ | Frontend Engineer, New Grad | Remote (US) |  | Undergrad | [Apply](https://apply.workable.com/bask-health-1/j/95FB1074E4/) | Dec 3 |
+| ↳ | Junior Applied AI Engineer | Remote (US) |  | Undergrad | [Apply](https://apply.workable.com/bask-health-1/j/B5B71C8A22/) | Dec 3 |
+| ↳ | Junior Back-End Software Engineer | Remote (US) |  | Undergrad | [Apply](https://apply.workable.com/bask-health-1/j/3A8CAD873C/) | Dec 3 |
+| ↳ | Junior Backend Engineer | Remote (US) |  | Undergrad | [Apply](https://apply.workable.com/bask-health-1/j/007CBE9F1D/) | Dec 3 |
+| ↳ | Junior Backend Engineer, Platform | Remote (US) |  | Undergrad | [Apply](https://apply.workable.com/bask-health-1/j/1A2C5E6D86/) | Dec 3 |
+| ↳ | Junior Front-End Software Engineer | Remote (US) |  | Undergrad | [Apply](https://apply.workable.com/bask-health-1/j/01A6A33272/) | Dec 3 |
+| ↳ | Junior Full Stack Engineer | Remote (US) |  | Undergrad | [Apply](https://apply.workable.com/bask-health-1/j/DFC51193B4/) | Dec 3 |
+| ↳ | Junior Full Stack Engineer, Merchant Tools | Remote (US) |  | Undergrad | [Apply](https://apply.workable.com/bask-health-1/j/A48E0F40EA/) | Dec 3 |
+| ↳ | Software Engineer, Early Career | Remote (US) |  | Undergrad | [Apply](https://apply.workable.com/bask-health-1/j/3AC4353728/) | Dec 3 |
+| Chalk | Forward Deployed Engineer - New Grad | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/chalk/927c74a5-1b40-490d-b3be-a29baec4db6f/application?utm_source=aprameyak) | Dec 3 |
+| Cohort AI Inc. | Associate Data Engineer | Naperville, IL |  | Undergrad | [Apply](https://jobs.ashbyhq.com/cohort/1ccefa5e-f19c-4753-99ff-e05cfdbf671e/application?utm_source=aprameyak) | Dec 3 |
+| Composio | Forward Deployed Engineer (New Grad) | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/composio/f83a19a0-8188-4100-9dd5-b259efb342e6/application?utm_source=aprameyak) | Dec 3 |
+| DataVisor | Data Scientist (Entry Level) - LLMs for Fraud Detection | Mountain View, CA |  | Masters | [Apply](https://apply.workable.com/datavisor-jobs/j/26662D53C4/) | Dec 3 |
+| ↳ | Infrastructure Engineer, Junior / New Grad (Toronto) | Remote (Canada) |  | Undergrad | [Apply](https://apply.workable.com/datavisor-jobs/j/14ABD92A86/) | Dec 3 |
+| Fireworks AI | Member of Technical Staff, Systems Infrastructure (2026 PhD New Grad) | San Mateo, CA | Spring 2026 | PhD | [Apply](https://jobs.ashbyhq.com/fireworks/ad58a098-ef75-4a4b-8475-55c2653213ef/application?utm_source=aprameyak) | Dec 3 |
+| Gelber Group | Associate Software Engineer / Software Engineer - Trading Applications Team | Chicago, IL |  | Undergrad | [Apply](https://job-boards.greenhouse.io/gelbergroup/jobs/4733502006?utm_source=aprameyak) | Dec 3 |
+| Headlands Technologies | Quantitative Researcher – New Grad | <details><summary>**4 locations**</summary>Amsterdam</br>Chicago, IL</br>London</br>New York, NY</details> |  | Undergrad | [Apply](https://job-boards.greenhouse.io/headlandstechnologiesllc/jobs/4227566009?utm_source=aprameyak) | Dec 3 |
+| HireHawk | Associate Software Engineer (Remote) \| United States | Remote (US) |  | Undergrad | [Apply](https://apply.workable.com/hirehawk/j/E300AE4F78/) | Dec 3 |
+| Honeywell Aerospace | Cyber Security Full Time Employee - Recent Grad 2027 | Remote (US) |  | Undergrad | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/122179?utm_source=aprameyak) | Dec 3 |
+| ↳ | Cyber Security Full Time Employee - Recent Grad 2027 (U.S. Person Required) | Remote (US) |  | Undergrad | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/122176?utm_source=aprameyak) | Dec 3 |
+| Litera | Associate Software Engineer | Denver, CO |  | Undergrad | [Apply](https://litera.wd12.myworkdayjobs.com/en-US/Litera_Careers/job/Denver-CO/Associate-Software-Engineer_R-501347?utm_source=aprameyak) | Dec 3 |
+| Lovelytics | 2027 Advance Program Data Associate (DC) | Arlington, VA | Spring 2027 | Undergrad | [Apply](https://job-boards.greenhouse.io/lovelytics/jobs/4462233009?utm_source=aprameyak) | Dec 3 |
+| Nextech Systems | Associate Software Support Representative (Remote - US) | Remote (US) |  | Undergrad | [Apply](https://jobs.lever.co/nextech/18313fab-9a03-404c-b865-db91b4c55fbc?utm_source=aprameyak) | Dec 3 |
+| Node.Digital | Junior AI/ML Engineer | Herndon, VA |  | Undergrad | [Apply](https://apply.workable.com/node/j/2E183FDDB9/) | Dec 3 |
+| Palantir | Forward Deployed Software Engineer, New Grad - Intel, US Government | Washington, DC |  | Undergrad | [Apply](https://jobs.lever.co/palantir/fbca0358-083a-4222-bdbb-3bd729b48382?utm_source=aprameyak) | Dec 3 |
+| ↳ | Forward Deployed Software Engineer, New Grad - US Government | Washington, DC |  | Undergrad | [Apply](https://jobs.lever.co/palantir/cbe90327-3e6e-451c-a54c-1d3cbcef5aeb?utm_source=aprameyak) | Dec 3 |
+| ↳ | Software Engineer, New Grad - Production Infrastructure | Washington, DC |  | Undergrad | [Apply](https://jobs.lever.co/palantir/15844944-fb69-4b57-9531-e988650b20c6?utm_source=aprameyak) | Dec 3 |
+| PingWind | Junior Software Developer | Remote (US) |  | Undergrad | [Apply](https://jobs.lever.co/pingwind/ec3e48af-4640-416e-b9bf-2a1fbebf6dd3?utm_source=aprameyak) | Dec 3 |
+| Quora | Software Engineer New Grad, Machine Learning Platform - Quora (Remote) | Remote (US) |  | Undergrad | [Apply](https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0/application?utm_source=aprameyak) | Dec 3 |
+| ↳ | Full Stack Software Engineer, New Grad - Quora (Remote) | Remote (US) |  | Undergrad | [Apply](https://jobs.ashbyhq.com/quora/5494e6a1-a973-46af-b9f3-57208eb91b52/application?utm_source=aprameyak) | Dec 3 |
+| ↳ | Machine Learning Engineer, New Grad - Quora (Remote) | Remote (US) |  | Undergrad | [Apply](https://jobs.ashbyhq.com/quora/40659fe7-545e-4b08-b6d7-2567b18b9ed3/application?utm_source=aprameyak) | Dec 3 |
+| Red Ventures | 2027 Launch Program: Associate Product Manager, AI | Charlotte, NC | Spring 2027 | Undergrad | [Apply](https://www.redventures.com/careers/positions/open?gh_jid=8092530) | Dec 3 |
+| Takt | Associate Software Engineer, Frontend | Reston, VA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/takt/e1e94261-9016-42c8-ab86-3b5adaf3cb98/application?utm_source=aprameyak) | Dec 3 |
+| Tidal Wave Auto Spa | Junior Data Analyst | <details><summary>**3 locations**</summary>Thomaston, GA</br>Peachtree Corners, GA</br>Birmingham, AL</details> |  | Undergrad | [Apply](https://tidalwaveautospa.wd1.myworkdayjobs.com/en-US/TWAS/job/Thomaston-GA/Junior-Data-Analyst_R11470?utm_source=aprameyak) | Dec 3 |
 | Aechelon Technology | Junior 3D Graphics Software Engineer | Overland Park, KS |  | Undergrad | [Apply](https://job-boards.greenhouse.io/aechelontechnology/jobs/4831329008?utm_source=aprameyak) | Dec 2 |
 | Akima | Associate Software Programmer (TS clearance, SCI eligibility) | Fort Detrick, MD |  | Undergrad | [Apply](https://careers.akima.com/jobs/26142?lang=en-us) | Dec 2 |
 | AlphaOne Robotics | Junior Robotics Software Engineer | Dallas, TX |  | Undergrad | [Apply](https://jobs.dover.com/alphaone-robotics/7f098d3e-3028-4522-bec7-4d5c16220a92?rs=24593217&utm_source=aprameyak) | Dec 2 |
