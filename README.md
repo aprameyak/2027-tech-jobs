@@ -5,7 +5,7 @@ Tech internships, off-cycle roles, and new grad positions for 2027 in the US, Ca
 **Browse the searchable site:** [2027techjobs.aprameyakannan.com](https://2027techjobs.aprameyakannan.com/)
 
 - [☀️ Summer 2027 Internships](./SUMMER.md) (5244)
-- [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1266)
+- [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1271)
 - [🎓 New Grad 2027](./NEWGRAD.md) (1742)
 
 ## Legend
@@ -105,7 +105,7 @@ Showing newest **75** of **5244** listings · [View full table](./SUMMER.md)
 
 ## 🔄 Off-Cycle Internships & Co-ops
 
-Showing newest **75** of **1266** listings · [View full table](./OFFCYCLE.md)
+Showing newest **75** of **1271** listings · [View full table](./OFFCYCLE.md)
 
 <!-- TABLE_START offcycle -->
 

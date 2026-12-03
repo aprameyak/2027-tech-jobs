@@ -19,6 +19,7 @@ LISTINGS_FILE = Path('listings.json')
 OFFCYCLE_SEASONS = {
     'Co-op', 'Fall 2027', 'Spring 2027', 'Winter 2027',
     'Fall 2026', 'Spring 2026', 'Winter 2026', 'Summer 2026',
+    'Summer 2028',
 }
 NEWGRAD_SEASON = '2027 (New Grad — no specific season)'
 

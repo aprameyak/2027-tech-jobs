@@ -1,6 +1,6 @@
 # 🔄 Off-Cycle Internships & Co-ops
 
-1266 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1271 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START offcycle -->
 
@@ -427,6 +427,11 @@
 | Disney | Antipiracy Technical/Operations Intern, Spring 2027 | Burbank, CA | Spring 2027 | Undergrad | [Apply](https://disney.wd5.myworkdayjobs.com/en-US/disneycareer/job/Burbank-CA-USA/Antipiracy-Technical-Operations-Intern--Spring-2027_10162682-1?utm_source=aprameyak) | Oct 23 |
 | Flagship Pioneering | ProFound Therapeutics: AI/ML Engineering - SAGE Platform Co-Op | Cambridge, MA | Co-op | Undergrad | [Apply](https://job-boards.greenhouse.io/fspco-op012325/jobs/8911276002?utm_source=aprameyak) | Oct 23 |
 | ↳ | ProFound Therapeutics: Bioinformatics Data Engineering Co-Op | Cambridge, MA | Co-op | Undergrad | [Apply](https://job-boards.greenhouse.io/fspco-op012325/jobs/8911245002?utm_source=aprameyak) | Oct 23 |
+| Lazard | 2028 Summer Analyst - Houston Power, Energy & Infrastructure | Houston, TX | Summer 2028 | Undergrad | [Apply](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6730?utm_source=aprameyak) | Oct 23 |
+| ↳ | 2028 Summer Analyst - Boston Technology | Boston, MA | Summer 2028 | Undergrad | [Apply](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6750?utm_source=aprameyak) | Oct 23 |
+| ↳ | 2028 Summer Analyst - Charlotte Technology | Charlotte, NC | Summer 2028 | Undergrad | [Apply](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6751?utm_source=aprameyak) | Oct 23 |
+| ↳ | 2028 Summer Analyst - San Francisco Technology | San Francisco, CA | Summer 2028 | Undergrad | [Apply](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6752?utm_source=aprameyak) | Oct 23 |
+| ↳ | 2028 Summer Analyst - Minneapolis Industrials & Technology | Minneapolis, MN | Summer 2028 | Undergrad | [Apply](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6753?utm_source=aprameyak) | Oct 23 |
 | Nokia | Network Systems Engineer Co-op/Intern | Remote (Canada) | Co-op | Masters | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41672?utm_source=aprameyak) | Oct 23 |
 | Shield AI | June 2027 Co-op - Reliability Engineering #5953 | Seattle, WA | Co-op | Undergrad | [Apply](https://jobs.lever.co/shieldai/bef440ce-0365-4de7-9b1e-b1288cdaf7f3?utm_source=aprameyak) | Oct 23 |
 | TD Bank | Global Markets Intern/ Co-op | Toronto, ON | Co-op | Undergrad | [Apply](https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Global-Markets-Intern--Co-op_R_1518670?utm_source=aprameyak) | Oct 23 |

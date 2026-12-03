@@ -1263,6 +1263,7 @@ def location_from_structured(location, country, region='', city=''):
 OFFCYCLE_SEASONS = (
     'Co-op', 'Fall 2027', 'Spring 2027', 'Winter 2027',
     'Fall 2026', 'Spring 2026', 'Winter 2026', 'Summer 2026',
+    'Summer 2028',
 )
 
 def infer_listing_type(title):
@@ -1312,6 +1313,8 @@ def infer_listing_type(title):
         return 'Internship', 'Winter 2026'
     if 'summer 2026' in t:
         return 'Internship', 'Summer 2026'
+    if 'summer 2028' in t or re.search(r'\b2028\s+summer\b', t):
+        return 'Internship', 'Summer 2028'
 
     if not is_intern:
         if re.search(
@@ -1499,6 +1502,8 @@ def build_entry(job):
                     season = 'Winter 2027'
                 elif '2026' in title_l and 'summer' in title_l:
                     season = 'Summer 2026'
+                elif '2028' in title_l and 'summer' in title_l:
+                    season = 'Summer 2028'
                 else:
                     season = 'Co-op'
             listing_type = 'Internship'
@@ -1552,6 +1557,8 @@ def add_job_directly(job, listings_file, rebuild=True):
                         season = 'Winter 2027'
                     elif '2026' in tl and 'summer' in tl:
                         season = 'Summer 2026'
+                    elif '2028' in tl and 'summer' in tl:
+                        season = 'Summer 2028'
                     else:
                         season = 'Co-op'
                 listing_type = 'Internship'

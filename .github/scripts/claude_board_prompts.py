@@ -145,7 +145,7 @@ def build_triage_prompt(lines, n):
         '"company":"","role":"",'
         '"type":"Internship"|"New Grad (Full-Time)",'
         '"season":"Summer 2027"|"Co-op"|"Fall 2026"|"Fall 2027"|"Spring 2027"|'
-        '"Winter 2027"|"Summer 2026"|"2027 (New Grad — no specific season)",'
+        '"Winter 2027"|"Summer 2026"|"Summer 2028"|"2027 (New Grad — no specific season)",'
         '"location":"City, ST","education":"Undergrad"|"Masters"|"PhD"|'
         '"Undergrad; Masters"|"Undergrad; PhD"|"Masters; PhD"|"Undergrad; Masters; PhD",'
         '"citizenship":"Unknown"|"Yes — U.S. citizenship required",'

@@ -50,7 +50,7 @@ Each entry in `listings.json` must include:
 | `type` | When to use |
 |--------|-------------|
 | `summer` | Summer 2027 internships only |
-| `offcycle` | Fall/Spring/Winter internships, co-ops, non-Summer-2027 terms, and Summer 2026 roles still open |
+| `offcycle` | Fall/Spring/Winter internships, co-ops, non-Summer-2027 terms, Summer 2026 still open, and Summer 2028 |
 | `newgrad` | Full-time 2027 entry-level roles |
 
 ### Sponsorship flags in README
