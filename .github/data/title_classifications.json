@@ -10307,7 +10307,7 @@
   },
   "applied ai architect": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -30096,8 +30096,9 @@
   },
   "software engineer - customer experience": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
     "b": "s"
   },
   "software engineer-full stack": {
@@ -32391,7 +32392,7 @@
   },
   "ios engineer": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -33603,7 +33604,7 @@
   },
   "director, forward deployed engineering": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -38143,7 +38144,7 @@
   },
   "senior software engineer - c++": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -79494,9 +79495,9 @@
     "b": "s"
   },
   "member of technical staff, intern": {
-    "t": true,
-    "c": "stale",
-    "v": "cs-is-v2",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
