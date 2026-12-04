@@ -1,6 +1,6 @@
 # 🎓 New Grad 2027
 
-1812 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1815 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
@@ -14,11 +14,14 @@
 | ↳ | Associate Solutions Engineer, New Grad | Remote (US) |  | Undergrad | [Apply](https://apply.workable.com/bask-health-1/j/AC6A87E0C2/) | Dec 4 |
 | ↳ | Creative Frontend Developer | Remote (US) |  | Undergrad | [Apply](https://apply.workable.com/bask-health-1/j/645D296669/) | Dec 4 |
 | ↳ | Product Builder, Early Career | Remote (US) |  | Undergrad | [Apply](https://apply.workable.com/bask-health-1/j/854A2D27D1/) | Dec 4 |
+| BCBST | Associate Data Engineer I | Chattanooga, TN |  | Undergrad | [Apply](https://bcbst.wd1.myworkdayjobs.com/en-US/external/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-I_R-52187?utm_source=aprameyak) | Dec 4 |
+| ↳ | Associate Data Engineer II | Chattanooga, TN |  | Undergrad | [Apply](https://bcbst.wd1.myworkdayjobs.com/en-US/external/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-II_R-51973?utm_source=aprameyak) | Dec 4 |
 | Best Friend Finance | Associate Product Manager, Core Experience | San Francisco, CA |  | Undergrad | [Apply](https://apply.workable.com/bff/j/E65A168CB6/) | Dec 4 |
 | ↳ | Associate Product Manager, New Products | San Francisco, CA |  | Undergrad | [Apply](https://apply.workable.com/bff/j/758B8CE1EB/) | Dec 4 |
 | CCT | Technical Consultant - Early Careers | Tulsa, OK |  | Undergrad | [Apply](https://jobs.lever.co/casino-cash-trac/7ce28efa-000e-4848-9972-ade20d8694a1?utm_source=aprameyak) | Dec 4 |
 | Charles Schwab | Associate - Software Development & Engineering | <details><summary>**2 locations**</summary>Southlake, TX</br>Austin, TX</details> |  | Undergrad | [Apply](https://career-schwab.icims.com/jobs/129593/associate---software-development-%26-engineering/job?utm_source=aprameyak) | Dec 4 |
 | Church & Dwight | Associate Data Scientist | Ewing, NJ |  | Undergrad | [Apply](https://churchdwight.wd1.myworkdayjobs.com/en-US/chdcareers/job/USA-Ewing-NJ/Associate-Data-Scientist_R2026-15739-1?utm_source=aprameyak) | Dec 4 |
+| DTCC | Software Development Engineering in Test Associate | Dallas, TX |  | Undergrad | [Apply](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215339?utm_source=aprameyak) | Dec 4 |
 | FSH Technologies | Generalist/Builder - New Grad | Philadelphia, PA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/FSH/892bbc19-a5a7-4461-ae31-aa0cb0593ed4/application?utm_source=aprameyak) | Dec 4 |
 | Grant Thornton | AI Data Engineer Associate | Edison, NJ |  | Undergrad | [Apply](https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/116136?utm_source=aprameyak) | Dec 4 |
 | Honeywell Aerospace | Honeywell Aerospace Early Career – IT Analyst | Remote (US) |  | Undergrad | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/121371?utm_source=aprameyak) | Dec 4 |

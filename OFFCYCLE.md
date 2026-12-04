@@ -1,6 +1,6 @@
 # 🔄 Off-Cycle Internships & Co-ops
 
-1295 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1296 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START offcycle -->
 
@@ -8,6 +8,7 @@
 | ------- | ---- | -------- | ------------- | --------- | ---------------- | ----------- |
 | Ameren | Application Development Co-Op | St. Louis, MO | Co-op | Undergrad | [Apply](https://ameren.wd1.myworkdayjobs.com/en-US/External/job/St-Louis-MO/Application-Development-Co-Op_034623-1?utm_source=aprameyak) | Dec 4 |
 | Amgen | Undergrad Co-op - Accelerating Attribute Sciences’ Data Compilation Capabilities & Agility | Cambridge, MA | Co-op | Undergrad | [Apply](https://amgen.wd1.myworkdayjobs.com/en-US/careers/job/US---Massachusetts---Cambridge/Undergrad-Co-op---Accelerating-Attribute-Sciences--Data-Compilation-Capabilities---Agility_R-258090?utm_source=aprameyak) | Dec 4 |
+| Ciena | Stagiaire en développement logiciel - Software developer Intern/Co-op | Remote (Canada) | Co-op | Undergrad | [Apply](https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Quebec/Stagiaire-en-dveloppement-logiciel---Software-developer-Intern-Co-op_R032046?utm_source=aprameyak) | Dec 4 |
 | IMC Trading | 2027 IMC PhD Fellowship | <details><summary>**6 locations**</summary>Amsterdam, Netherlands</br>Chicago, United States</br>Hong Kong, Hong Kong</br>London, United Kingdom</br>New York, United States</br>Sydney, Australia</details> | Co-op | PhD | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/5036172101?utm_source=aprameyak) | Dec 4 |
 | Manulife | Winter Co-op 2027 - Technology | Waterloo, ON | Co-op | Undergrad | [Apply](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Waterloo-Ontario/Winter-Co-op-2027---Technology_JR26081171?utm_source=aprameyak) | Dec 4 |
 | Mill | Data Infrastructure Intern, Spring 2027 | San Bruno, CA | Spring 2027 | Undergrad | [Apply](https://job-boards.greenhouse.io/mill/jobs/4760480005?utm_source=aprameyak) | Dec 4 |
