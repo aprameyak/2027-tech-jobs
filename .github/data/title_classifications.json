@@ -18015,7 +18015,7 @@
   },
   "sr. forward deployed engineer": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -63049,7 +63049,7 @@
   },
   "junior trader": {
     "t": false,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0
   },
@@ -64419,7 +64419,7 @@
   },
   "digital production engineering intern or student co-op": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "o"
@@ -68411,7 +68411,7 @@
   },
   "game research & development intern, engine research": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -159115,5 +159115,11 @@
     "v": "cs-is-v4",
     "a": 1,
     "b": "s"
+  },
+  "d\u00e9veloppeur\u00b7euse s\u00e9nior en collecte de renseignements clandestins / senior cyber threat intel collection developer": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
   }
 }
