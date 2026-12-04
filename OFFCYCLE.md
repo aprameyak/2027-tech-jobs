@@ -1,11 +1,20 @@
 # 🔄 Off-Cycle Internships & Co-ops
 
-1286 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1295 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START offcycle -->
 
 | Company | Role | Location | Season / Term | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | ------------- | --------- | ---------------- | ----------- |
+| Ameren | Application Development Co-Op | St. Louis, MO | Co-op | Undergrad | [Apply](https://ameren.wd1.myworkdayjobs.com/en-US/External/job/St-Louis-MO/Application-Development-Co-Op_034623-1?utm_source=aprameyak) | Dec 4 |
+| Amgen | Undergrad Co-op - Accelerating Attribute Sciences’ Data Compilation Capabilities & Agility | Cambridge, MA | Co-op | Undergrad | [Apply](https://amgen.wd1.myworkdayjobs.com/en-US/careers/job/US---Massachusetts---Cambridge/Undergrad-Co-op---Accelerating-Attribute-Sciences--Data-Compilation-Capabilities---Agility_R-258090?utm_source=aprameyak) | Dec 4 |
+| IMC Trading | 2027 IMC PhD Fellowship | <details><summary>**6 locations**</summary>Amsterdam, Netherlands</br>Chicago, United States</br>Hong Kong, Hong Kong</br>London, United Kingdom</br>New York, United States</br>Sydney, Australia</details> | Co-op | PhD | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/5036172101?utm_source=aprameyak) | Dec 4 |
+| Manulife | Winter Co-op 2027 - Technology | Waterloo, ON | Co-op | Undergrad | [Apply](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Waterloo-Ontario/Winter-Co-op-2027---Technology_JR26081171?utm_source=aprameyak) | Dec 4 |
+| Mill | Data Infrastructure Intern, Spring 2027 | San Bruno, CA | Spring 2027 | Undergrad | [Apply](https://job-boards.greenhouse.io/mill/jobs/4760480005?utm_source=aprameyak) | Dec 4 |
+| Proofpoint | Technical Account Manager Co-op | Pittsburgh, PA | Co-op | Undergrad | [Apply](https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers/job/Pittsburgh-PA/Technical-Account-Manager-Co-op_R15077?utm_source=aprameyak) | Dec 4 |
+| Risepoint | Analytics Solutions Co-Op | Remote (US) | Co-op | Undergrad | [Apply](https://risepoint.wd503.myworkdayjobs.com/en-US/Risepoint/job/US---Remote/Analytics-Solutions-Co-Op_JR101354?utm_source=aprameyak) | Dec 4 |
+| ↳ | Analytics Engineering Co-Op | Remote (US) | Co-op | Undergrad | [Apply](https://risepoint.wd503.myworkdayjobs.com/en-US/Risepoint/job/US---Remote/Analytics-Engineering-Co-Op_JR101355?utm_source=aprameyak) | Dec 4 |
+| The Exploration Company | Spring 2027 Internship (Software) | Los Angeles, CA | Spring 2027 | Undergrad | [Apply](https://jobs.ashbyhq.com/the-exploration-company/e23f19f1-b5fa-408a-822c-c6c37631a2fe/application?utm_source=aprameyak) | Dec 4 |
 | Acceldata | Software Engineering Co-op | Kitchener, ON | Co-op | Undergrad | [Apply](https://jobs.lever.co/acceldata/3b6d3dfe-5e49-41c9-98a5-f732fa63fdf4?utm_source=aprameyak) | Dec 3 |
 | Alberta Investment Management Corporation | Co-op, Risk Modelling (Winter 2027) | Calgary, AB | Co-op | Undergrad | [Apply](https://aimco.wd10.myworkdayjobs.com/en-US/AIMCoCareers/job/Edmonton/Co-op--Risk-Modelling--Winter-2027-_JR100957?utm_source=aprameyak) | Dec 3 |
 | Baltimore Aircoil Company | Emerging Technologies CO-OP | Jessup, MD | Co-op | Undergrad | [Apply](https://recruiting2.ultipro.com/AMS1003AMSII/JobBoard/15976ef7-7f1f-4b2f-8a0c-0e0ac1193dd8/OpportunityDetail?opportunityId=7f463e8f-215f-459d-91b7-70d400305e61&utm_source=aprameyak) | Dec 3 |

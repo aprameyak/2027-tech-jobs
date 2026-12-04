@@ -1,11 +1,39 @@
 # 🎓 New Grad 2027
 
-1784 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1812 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| AbbVie | Associate Front-End Software Engineer II | North Chicago, IL |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017239446?utm_source=aprameyak) | Dec 4 |
+| ↳ | Associate Data Engineer I | Mettawa, IL |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017239256?utm_source=aprameyak) | Dec 4 |
+| ↳ | Associate Full-Stack Software Engineer II | Mettawa, IL |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017239216?utm_source=aprameyak) | Dec 4 |
+| ↳ | Associate Data Engineer II | Mettawa, IL |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017238816?utm_source=aprameyak) | Dec 4 |
+| Bask Health | Associate Product Designer, New Grad | Remote (US) |  | Undergrad | [Apply](https://apply.workable.com/bask-health-1/j/3D7A081280/) | Dec 4 |
+| ↳ | Associate Solutions Engineer, New Grad | Remote (US) |  | Undergrad | [Apply](https://apply.workable.com/bask-health-1/j/AC6A87E0C2/) | Dec 4 |
+| ↳ | Creative Frontend Developer | Remote (US) |  | Undergrad | [Apply](https://apply.workable.com/bask-health-1/j/645D296669/) | Dec 4 |
+| ↳ | Product Builder, Early Career | Remote (US) |  | Undergrad | [Apply](https://apply.workable.com/bask-health-1/j/854A2D27D1/) | Dec 4 |
+| Best Friend Finance | Associate Product Manager, Core Experience | San Francisco, CA |  | Undergrad | [Apply](https://apply.workable.com/bff/j/E65A168CB6/) | Dec 4 |
+| ↳ | Associate Product Manager, New Products | San Francisco, CA |  | Undergrad | [Apply](https://apply.workable.com/bff/j/758B8CE1EB/) | Dec 4 |
+| CCT | Technical Consultant - Early Careers | Tulsa, OK |  | Undergrad | [Apply](https://jobs.lever.co/casino-cash-trac/7ce28efa-000e-4848-9972-ade20d8694a1?utm_source=aprameyak) | Dec 4 |
+| Charles Schwab | Associate - Software Development & Engineering | <details><summary>**2 locations**</summary>Southlake, TX</br>Austin, TX</details> |  | Undergrad | [Apply](https://career-schwab.icims.com/jobs/129593/associate---software-development-%26-engineering/job?utm_source=aprameyak) | Dec 4 |
+| Church & Dwight | Associate Data Scientist | Ewing, NJ |  | Undergrad | [Apply](https://churchdwight.wd1.myworkdayjobs.com/en-US/chdcareers/job/USA-Ewing-NJ/Associate-Data-Scientist_R2026-15739-1?utm_source=aprameyak) | Dec 4 |
+| FSH Technologies | Generalist/Builder - New Grad | Philadelphia, PA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/FSH/892bbc19-a5a7-4461-ae31-aa0cb0593ed4/application?utm_source=aprameyak) | Dec 4 |
+| Grant Thornton | AI Data Engineer Associate | Edison, NJ |  | Undergrad | [Apply](https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/116136?utm_source=aprameyak) | Dec 4 |
+| Honeywell Aerospace | Honeywell Aerospace Early Career – IT Analyst | Remote (US) |  | Undergrad | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/121371?utm_source=aprameyak) | Dec 4 |
+| LSEG | AI Product & Business Graduate Associate | New York, NY |  | Undergrad | [Apply](https://lseg.wd3.myworkdayjobs.com/en-US/Graduate_Careers/job/New-York-City-United-States/AI-Product---Business-Graduate-Associate_R0125574?utm_source=aprameyak) | Dec 4 |
+| Prolucid Technologies | Junior Software Engineer/Developer | Mississauga, ON |  | Undergrad | [Apply](https://apply.workable.com/prolucid-technologies/j/DBA98070BB/) | Dec 4 |
+| Raydar | Junior Frontend Engineer | San Francisco, CA |  | Undergrad | [Apply](https://apply.workable.com/raydar/j/5DB8D39F32/) | Dec 4 |
+| Rokt | Junior Software Engineer - Rokt Residency | New York, NY |  | Undergrad | [Apply](https://apply.workable.com/rokt/j/616F2D0286/) | Dec 4 |
+| SAS | Sr Associate Data Scientist | Cary, NC |  | Undergrad | [Apply](https://careers-sas.icims.com/jobs/43025/sr-associate-data-scientist/job?utm_source=aprameyak) | Dec 4 |
+| Trexquant | Quantitative Researcher - Early Career (USA) | New York, NY |  | Undergrad | [Apply](https://apply.workable.com/trexquant/j/974C6CE712/) | Dec 4 |
+| Veeva Systems | Associate Consultant - Entry-Level Clinical Data Technology Consulting | Madison, WI |  | Undergrad | [Apply](https://jobs.lever.co/veeva/34e52048-35af-413c-a230-4f1957f175d3?utm_source=aprameyak) | Dec 4 |
+| ↳ | Associate Consultant - Entry-Level Technology Consulting | Madison, WI |  | Undergrad | [Apply](https://jobs.lever.co/veeva/3ddb0cdf-2efb-4dd5-aeb1-c6bbea7fd5a1?utm_source=aprameyak) | Dec 4 |
+| ↳ | Associate Technical Consultant - Entry-Level Consulting | Madison, WI |  | Undergrad | [Apply](https://jobs.lever.co/veeva/7accd619-65f9-45c2-9ee3-e258081e1ee9?utm_source=aprameyak) | Dec 4 |
+| Weekday AI | Junior Data Scientist | Remote (US) |  | Undergrad | [Apply](https://apply.workable.com/weekday-1/j/427EA8BE44/) | Dec 4 |
+| ↳ | Junior Software Engineer | Remote (US) |  | Undergrad | [Apply](https://apply.workable.com/weekday-1/j/6BB5CCCA21/) | Dec 4 |
+| ZettaSquared | Forward Engineer / AI Developer - College Graduate Program | Houston, TX |  | Undergrad | [Apply](https://jobs.ashbyhq.com/zetta2/28a44d44-b138-476f-acda-65384f1623dc/application?utm_source=aprameyak) | Dec 4 |
 | Applied Intuition | Cybersecurity Software Engineer - New Grad (2027) | Sunnyvale, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/applied/a561fff8-aa38-4a5d-8b29-66c191f7328e/application?utm_source=aprameyak) | Dec 3 |
 | ↳ | Forward Deployed Engineer - New Grad (2027) | Sunnyvale, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/applied/31140958-d768-452c-8498-0b1c7f403943/application?utm_source=aprameyak) | Dec 3 |
 | ↳ | Software Integration Engineer - New Grad (2027) | Sunnyvale, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/applied/250080bd-10a8-4e5f-82b8-506029292d19/application?utm_source=aprameyak) | Dec 3 |
