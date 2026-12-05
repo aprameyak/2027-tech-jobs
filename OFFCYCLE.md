@@ -1,11 +1,17 @@
 # 🔄 Off-Cycle Internships & Co-ops
 
-1296 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1302 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START offcycle -->
 
 | Company | Role | Location | Season / Term | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | ------------- | --------- | ---------------- | ----------- |
+| CCC Intelligent Solutions | Security Intern Spring 2027 | Chicago, IL | Spring 2027 | Undergrad | [Apply](https://cccis.wd1.myworkdayjobs.com/en-US/broadbean_external/job/Chicago-Green-St-IL/Security-Intern-Spring-2027_0015064?utm_source=aprameyak) | Dec 5 |
+| Honeywell | Data Science Engineer (PhD Coop) | Atlanta, GA | Co-op | PhD | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159328?utm_source=aprameyak) | Dec 5 |
+| ↳ | Full Stack Data Engineer (Masters Coop) | Atlanta, GA | Co-op | Masters | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159301?utm_source=aprameyak) | Dec 5 |
+| Louisiana Blue | CW IT Service Management Intern (Spring 2027) | Los Angeles, CA | Spring 2027 | Undergrad | [Apply](https://bcbsla.wd1.myworkdayjobs.com/en-US/Generation_Blue/job/Remote-LA/CW-IT-Service-Management-Intern--Spring-2027-_R12137?utm_source=aprameyak) | Dec 5 |
+| Marathon Petroleum | Intern/Co-op - Digital/Information Technology (Fall 2027) | <details><summary>**2 locations**</summary>Findlay, OH</br>San Antonio, TX</details> | Co-op | Undergrad | [Apply](https://mpc.wd1.myworkdayjobs.com/en-US/MPCCareers/job/Findlay-Ohio/Intern-Co-op---Information-Technology--Fall-2027-_00023354?utm_source=aprameyak) | Dec 5 |
+| State of Nebraska | Data Internship (Spring 2027) | Lincoln, NE | Spring 2027 | Undergrad | [Apply](https://son.wd108.myworkdayjobs.com/en-US/NebraskaStateCareers/job/Lincoln-NE/Data-Internship--Spring-2027-_JR2026-00030841-1?utm_source=aprameyak) | Dec 5 |
 | Ameren | Application Development Co-Op | St. Louis, MO | Co-op | Undergrad | [Apply](https://ameren.wd1.myworkdayjobs.com/en-US/External/job/St-Louis-MO/Application-Development-Co-Op_034623-1?utm_source=aprameyak) | Dec 4 |
 | Amgen | Undergrad Co-op - Accelerating Attribute Sciences’ Data Compilation Capabilities & Agility | Cambridge, MA | Co-op | Undergrad | [Apply](https://amgen.wd1.myworkdayjobs.com/en-US/careers/job/US---Massachusetts---Cambridge/Undergrad-Co-op---Accelerating-Attribute-Sciences--Data-Compilation-Capabilities---Agility_R-258090?utm_source=aprameyak) | Dec 4 |
 | Ciena | Stagiaire en développement logiciel - Software developer Intern/Co-op | Remote (Canada) | Co-op | Undergrad | [Apply](https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Quebec/Stagiaire-en-dveloppement-logiciel---Software-developer-Intern-Co-op_R032046?utm_source=aprameyak) | Dec 4 |

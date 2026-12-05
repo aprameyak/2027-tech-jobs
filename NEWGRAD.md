@@ -1,11 +1,18 @@
 # 🎓 New Grad 2027
 
-1815 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1822 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| Anthropic | Research Engineer / Research Scientist, Finetuning | <details><summary>**3 locations**</summary>San Francisco, CA</br>New York, NY</br>Seattle, WA</details> |  | Undergrad | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5489567008?utm_source=aprameyak) | Dec 5 |
+| Cartesian Systems | Applied Research Scientist | Cambridge, MA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/cartesiansystems/jobs/4516933009?utm_source=aprameyak) | Dec 5 |
+| CDK Global | Associate Software Engineer | Austin, TX |  | Undergrad | [Apply](https://cdk.wd1.myworkdayjobs.com/en-US/CDK/job/Austin-TX-USA/Associate-Software-Engineer_JR9345-1?utm_source=aprameyak) | Dec 5 |
+| Dover | Associate Data Engineer | Watertown, MA |  | Undergrad | [Apply](https://dover.wd103.myworkdayjobs.com/en-US/Dover/job/Watertown-Massachusetts-USA/Associate-Data-Engineer_JR103603?utm_source=aprameyak) | Dec 5 |
+| InterImage | Full Stack Developer (Entry/Associate Level) | Columbia, MD |  | Undergrad | [Apply](https://apply.workable.com/interimage/j/8DBD237A8E/) | Dec 5 |
+| Invesco | Early Career Analyst - Real Estate (Data Science) | Dallas, TX |  | Undergrad | [Apply](https://invesco.wd1.myworkdayjobs.com/en-US/IVZearlycareers/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-1?utm_source=aprameyak) | Dec 5 |
+| ↳ | Early Career Analyst - Real Estate (Data Science) | Dallas, TX |  | Undergrad | [Apply](https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-2?utm_source=aprameyak) | Dec 5 |
 | AbbVie | Associate Front-End Software Engineer II | North Chicago, IL |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017239446?utm_source=aprameyak) | Dec 4 |
 | ↳ | Associate Data Engineer I | Mettawa, IL |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017239256?utm_source=aprameyak) | Dec 4 |
 | ↳ | Associate Full-Stack Software Engineer II | Mettawa, IL |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017239216?utm_source=aprameyak) | Dec 4 |
