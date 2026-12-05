@@ -1,12 +1,13 @@
 # 🎓 New Grad 2027
 
-1822 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1823 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
 | Anthropic | Research Engineer / Research Scientist, Finetuning | <details><summary>**3 locations**</summary>San Francisco, CA</br>New York, NY</br>Seattle, WA</details> |  | Undergrad | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5489567008?utm_source=aprameyak) | Dec 5 |
+| CACI | Early Career NASA Spacecraft Flight Software Development Engineer | Houston, TX |  | Undergrad | [Apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Flight-Software-Development-Engineer_335800?utm_source=aprameyak) | Dec 5 |
 | Cartesian Systems | Applied Research Scientist | Cambridge, MA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/cartesiansystems/jobs/4516933009?utm_source=aprameyak) | Dec 5 |
 | CDK Global | Associate Software Engineer | Austin, TX |  | Undergrad | [Apply](https://cdk.wd1.myworkdayjobs.com/en-US/CDK/job/Austin-TX-USA/Associate-Software-Engineer_JR9345-1?utm_source=aprameyak) | Dec 5 |
 | Dover | Associate Data Engineer | Watertown, MA |  | Undergrad | [Apply](https://dover.wd103.myworkdayjobs.com/en-US/Dover/job/Watertown-Massachusetts-USA/Associate-Data-Engineer_JR103603?utm_source=aprameyak) | Dec 5 |
