@@ -164396,5 +164396,12 @@
     "c": "high",
     "v": "cs-is-v4",
     "a": 0
+  },
+  "sr software security engineer": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "s"
   }
 }
