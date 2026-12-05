@@ -18016,7 +18016,7 @@
   },
   "sr. forward deployed engineer": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -72257,7 +72257,7 @@
   },
   "financial management program internship": {
     "t": false,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0
   },
@@ -161715,5 +161715,11 @@
     "v": "cs-is-v4",
     "a": 1,
     "b": "s"
+  },
+  "defence capability consultant": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
   }
 }
