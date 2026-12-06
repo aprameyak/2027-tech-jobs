@@ -1,13 +1,18 @@
 # 🎓 New Grad 2027
 
-1825 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1830 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| LangChain | Deployed Engineer (Early Career- SF) | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/langchain/0f35c8e1-9318-411d-929b-04c60e6d8522/application?utm_source=aprameyak) | Dec 6 |
+| NetApp | NetApp Emerging Talent - Entry Level Software Engineer (Systems) | RTP, NC |  | Undergrad | [Apply](https://netapp.eightfold.ai/careers/job/45578212) | Dec 6 |
+| ↳ | NetApp Emerging Talent - Entry Level Software Engineer (Cloud) | RTP, NC |  | Undergrad | [Apply](https://netapp.eightfold.ai/careers/job/45577128) | Dec 6 |
 | State of North Carolina | IT Security & Compliance Specialist I - Early Career - EHRA | Wake County, NC |  | Undergrad | [Apply](https://nc.wd108.myworkdayjobs.com/en-US/NC_Careers/job/Wake-County-NC/IT-Security---Compliance-Specialist-I---Early-Career---EHRA_JR-129951-1?utm_source=aprameyak) | Dec 6 |
 | The Boeing Company | Software Engineer–Developer, Phantom Works Weapons (Associate or Experienced) | <details><summary>**2 locations**</summary>Saint Charles, MO</br>Saint Louis, MO</details> |  | Undergrad | [Apply](https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Saint-Charles-MO/Software-Engineer-Developer--Phantom-Works-Weapons--Associate-or-Experienced-_JR2026517300?utm_source=aprameyak) | Dec 6 |
+| Weekday AI | Game Developer | Remote (US) |  | Undergrad | [Apply](https://apply.workable.com/weekday-1/j/84F64AE591/) | Dec 6 |
+| ↳ | Game Developer (Godot Expert) | Remote (US) |  | Undergrad | [Apply](https://apply.workable.com/weekday-1/j/2C75505361/) | Dec 6 |
 | Anthropic | Research Engineer / Research Scientist, Finetuning | <details><summary>**3 locations**</summary>San Francisco, CA</br>New York, NY</br>Seattle, WA</details> |  | Undergrad | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5489567008?utm_source=aprameyak) | Dec 5 |
 | CACI | Early Career NASA Spacecraft Flight Software Development Engineer | Houston, TX |  | Undergrad | [Apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Flight-Software-Development-Engineer_335800?utm_source=aprameyak) | Dec 5 |
 | Cartesian Systems | Applied Research Scientist | Cambridge, MA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/cartesiansystems/jobs/4516933009?utm_source=aprameyak) | Dec 5 |
