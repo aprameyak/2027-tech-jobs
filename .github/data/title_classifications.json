@@ -12438,7 +12438,7 @@
   },
   "enterprise product manager": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -18644,7 +18644,7 @@
   },
   "staff backend software engineer": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -27121,7 +27121,7 @@
   },
   "senior full-stack engineer": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -31370,7 +31370,7 @@
   },
   "apprentice product manager": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -38696,7 +38696,7 @@
   },
   "defensive security analyst": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -38718,7 +38718,7 @@
   },
   "deployment strategist - japan forward deployed": {
     "t": false,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0
   },
@@ -38729,7 +38729,7 @@
   },
   "deployment strategist - korea forward deployed": {
     "t": false,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0
   },
@@ -38770,7 +38770,7 @@
   },
   "deployment strategist, new grad - intel, us government": {
     "t": false,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0
   },
@@ -38808,7 +38808,7 @@
   },
   "forward deployed engineer - mixed reality": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -38821,7 +38821,7 @@
   },
   "forward deployed infrastructure engineer - us government": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -39053,7 +39053,7 @@
   },
   "mixed reality developer": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -39152,14 +39152,14 @@
   },
   "senior identity security engineer": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
   },
   "senior software engineer - autonomous systems": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -39173,7 +39173,7 @@
   },
   "senior software engineer, substrate": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -39276,7 +39276,7 @@
   },
   "software engineer - mission manager": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -39363,14 +39363,14 @@
   },
   "technical program manager (tpm)": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
   },
   "technical program manager (tpm) - defense": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -39382,7 +39382,7 @@
   },
   "web application developer - defense": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -42996,7 +42996,7 @@
   },
   "security research engineer": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -43914,7 +43914,7 @@
   },
   "staff full stack software engineer": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -47379,7 +47379,7 @@
   },
   "sr lead product manager": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -48844,7 +48844,7 @@
   },
   "senior infrastructure software engineer": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -63056,7 +63056,7 @@
   },
   "junior trader": {
     "t": false,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0
   },
@@ -63876,7 +63876,7 @@
   },
   "junior accountant": {
     "t": false,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0
   },
@@ -67200,7 +67200,7 @@
   },
   "ml research intern": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -67508,7 +67508,7 @@
   },
   "product designer, internship - us government": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -67521,7 +67521,7 @@
   },
   "product designer, new grad - us government": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "n"
@@ -67589,7 +67589,7 @@
   },
   "associate product manager - vault crm suite": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "n"
@@ -68231,7 +68231,7 @@
   },
   "application engineer intern": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -79795,7 +79795,7 @@
   },
   "junior forward deployed engineer": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "cs-is-v2",
     "a": 0
   },
