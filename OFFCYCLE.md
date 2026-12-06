@@ -1,17 +1,19 @@
 # 🔄 Off-Cycle Internships & Co-ops
 
-1311 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1313 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START offcycle -->
 
 | Company | Role | Location | Season / Term | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | ------------- | --------- | ---------------- | ----------- |
 | ABB | Cybersecurity and Digital Solution Intern-Winter 2027 | Saint-Laurent, QC | Winter 2027 | Undergrad | [Apply](https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/Saint-Laurent-Quebec-Canada/Cybersecurity-and-Digital-Solution-Intern-Winter-2027_JR00054654?utm_source=aprameyak) | Dec 6 |
+| Gastronomous Technologies | Co-Op Full Stack Developer | Oakville, ON | Co-op | Undergrad | [Apply](https://gastronomous-technologies-inc.breezy.hr/p/2986a6fb7975-co-op-full-stack-developer?utm_source=aprameyak) | Dec 6 |
 | Huawei | Co-op Engineer- Distributed Agent System | Markham, ON | Co-op | Undergrad | [Apply](https://huaweicanada.recruitee.com/o/co-op-engineer-distributed-agent-system-1) | Dec 6 |
 | ↳ | Co-op Researcher - AI Computing System | Vancouver, BC | Co-op | Undergrad | [Apply](https://huaweicanada.recruitee.com/o/co-op-researcher-ai-computing-system-1) | Dec 6 |
 | ↳ | Co-op Researcher-AI for Autonomous Driving & Multimodal Learning | Markham, ON | Co-op | Undergrad | [Apply](https://huaweicanada.recruitee.com/o/co-op-researcher-ai-for-autonomous-driving-multimodal-learning) | Dec 6 |
 | ↳ | Co-op Engineer-Mobile AI | Markham, ON | Co-op | Undergrad | [Apply](https://huaweicanada.recruitee.com/o/co-op-engineer-mobile-ai) | Dec 6 |
 | ↳ | Co-op Researcher - LLMs Reasoning | Montreal, QC | Co-op | Masters | [Apply](https://huaweicanada.recruitee.com/o/co-op-researcher-llms-reasoning-2) | Dec 6 |
+| Peripheral | [I] ML Research Intern - Reconstruction (Spring 2027) | Toronto, ON | Spring 2027 | Undergrad | [Apply](https://jobs.dover.com/peripheral/d05a12b8-ad7b-43b2-b8dc-f58651fa4811?rs=24593217&utm_source=aprameyak) | Dec 6 |
 | RTX | Part Time Co-op – Software Engineer (Remote) | Richardson, TX | Co-op | Undergrad | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Part-Time-Co-op---Software-Engineer---Remote-_01893003?utm_source=aprameyak) | Dec 6 |
 | Synchrony | Emerging Technology Intern - Spring 2027 | University of Illinois Hub, United States | Spring 2027 | Undergrad | [Apply](https://synchronyfinancial.wd5.myworkdayjobs.com/en-US/University/job/University-of-Illinois-Hub/Emerging-Technology-Intern---Spring-2027_2602658?utm_source=aprameyak) | Dec 6 |
 | ↳ | UConn Stamford Digital Technology Center Intern - Spring 2027 | Stamford Hub, United States | Spring 2027 | Undergrad | [Apply](https://synchronyfinancial.wd5.myworkdayjobs.com/en-US/University/job/Stamford-Hub/UConn-Stamford-Digital-Technology-Center-Intern---Spring-2027_2602659?utm_source=aprameyak) | Dec 6 |
