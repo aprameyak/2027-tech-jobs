@@ -1,11 +1,14 @@
 # 🔄 Off-Cycle Internships & Co-ops
 
-1302 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1305 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START offcycle -->
 
 | Company | Role | Location | Season / Term | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | ------------- | --------- | ---------------- | ----------- |
+| RTX | Part Time Co-op – Software Engineer (Remote) | Richardson, TX | Co-op | Undergrad | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Part-Time-Co-op---Software-Engineer---Remote-_01893003?utm_source=aprameyak) | Dec 6 |
+| Synchrony | Emerging Technology Intern - Spring 2027 | University of Illinois Hub, United States | Spring 2027 | Undergrad | [Apply](https://synchronyfinancial.wd5.myworkdayjobs.com/en-US/University/job/University-of-Illinois-Hub/Emerging-Technology-Intern---Spring-2027_2602658?utm_source=aprameyak) | Dec 6 |
+| ↳ | UConn Stamford Digital Technology Center Intern - Spring 2027 | Stamford Hub, United States | Spring 2027 | Undergrad | [Apply](https://synchronyfinancial.wd5.myworkdayjobs.com/en-US/University/job/Stamford-Hub/UConn-Stamford-Digital-Technology-Center-Intern---Spring-2027_2602659?utm_source=aprameyak) | Dec 6 |
 | CCC Intelligent Solutions | Security Intern Spring 2027 | Chicago, IL | Spring 2027 | Undergrad | [Apply](https://cccis.wd1.myworkdayjobs.com/en-US/broadbean_external/job/Chicago-Green-St-IL/Security-Intern-Spring-2027_0015064?utm_source=aprameyak) | Dec 5 |
 | Honeywell | Data Science Engineer (PhD Coop) | Atlanta, GA | Co-op | PhD | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159328?utm_source=aprameyak) | Dec 5 |
 | ↳ | Full Stack Data Engineer (Masters Coop) | Atlanta, GA | Co-op | Masters | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159301?utm_source=aprameyak) | Dec 5 |

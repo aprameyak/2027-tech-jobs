@@ -1,11 +1,13 @@
 # 🎓 New Grad 2027
 
-1823 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1825 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| State of North Carolina | IT Security & Compliance Specialist I - Early Career - EHRA | Wake County, NC |  | Undergrad | [Apply](https://nc.wd108.myworkdayjobs.com/en-US/NC_Careers/job/Wake-County-NC/IT-Security---Compliance-Specialist-I---Early-Career---EHRA_JR-129951-1?utm_source=aprameyak) | Dec 6 |
+| The Boeing Company | Software Engineer–Developer, Phantom Works Weapons (Associate or Experienced) | <details><summary>**2 locations**</summary>Saint Charles, MO</br>Saint Louis, MO</details> |  | Undergrad | [Apply](https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Saint-Charles-MO/Software-Engineer-Developer--Phantom-Works-Weapons--Associate-or-Experienced-_JR2026517300?utm_source=aprameyak) | Dec 6 |
 | Anthropic | Research Engineer / Research Scientist, Finetuning | <details><summary>**3 locations**</summary>San Francisco, CA</br>New York, NY</br>Seattle, WA</details> |  | Undergrad | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5489567008?utm_source=aprameyak) | Dec 5 |
 | CACI | Early Career NASA Spacecraft Flight Software Development Engineer | Houston, TX |  | Undergrad | [Apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Flight-Software-Development-Engineer_335800?utm_source=aprameyak) | Dec 5 |
 | Cartesian Systems | Applied Research Scientist | Cambridge, MA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/cartesiansystems/jobs/4516933009?utm_source=aprameyak) | Dec 5 |
