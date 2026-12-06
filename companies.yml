@@ -891,6 +891,8 @@ greenhouse:
   slug: "humaninterestswe1"
 - name: HumanSignal
   slug: "humansignal"
+- name: Hunter Douglas
+  slug: "hunterdouglas"
 - name: i360technologies
   slug: "i360technologiesinc"
 - name: iCapital Network
@@ -1921,6 +1923,8 @@ greenhouse:
   slug: "williamblair"
 - name: Wilson Elser
   slug: "wilsonelser"
+- name: Wing
+  slug: "wing"
 - name: Winton
   slug: "winton"
 - name: Wonderschool
@@ -2146,6 +2150,8 @@ lever:
   slug: "drivemode"
 - name: Duetti
   slug: "duetti"
+- name: Dun & Bradstreet
+  slug: "dnb"
 - name: Dutch
   slug: "dutch"
 - name: Dynamic Catholic
@@ -2776,6 +2782,8 @@ smartrecruiters:
   identifier: "Carlisle"
 - name: Catch22
   identifier: "Catch22"
+- name: Check Point Software
+  identifier: "CheckPointSoftwareTechnologies2"
 - name: Circle Logistics
   identifier: "CircleLogistics1"
 - name: City and County of San Francisco
@@ -3413,6 +3421,10 @@ workday:
   tenant: "allstate"
   instance: "wd5"
   board: "sourcing_event"
+- name: Ally Financial
+  tenant: "ally"
+  instance: "wd1"
+  board: "Ally"
 - name: Alston & Bird Law Firm
   tenant: "alston"
   instance: "wd1"
@@ -3977,6 +3989,10 @@ workday:
   tenant: "benefis"
   instance: "wd1"
   board: "bhs"
+- name: Bentley Systems
+  tenant: "bentleysystems"
+  instance: "wd5"
+  board: "bentley"
 - name: BeOne
   tenant: "beigene"
   instance: "wd5"
@@ -5581,6 +5597,10 @@ workday:
   tenant: "formulaone"
   instance: "wd3"
   board: "F1"
+- name: Forrester Research
+  tenant: "forrester"
+  instance: "wd501"
+  board: "careers"
 - name: FORTNA
   tenant: "mhs"
   instance: "wd1"
@@ -5817,6 +5837,10 @@ workday:
   tenant: "greatamerica"
   instance: "wd12"
   board: "greatamericacareers"
+- name: Green Dot
+  tenant: "greendotcorp"
+  instance: "wd1"
+  board: "gdc"
 - name: Greene Tweed
   tenant: "gtweed"
   instance: "wd1"
@@ -12230,6 +12254,8 @@ icims:
   - "Early Career"
   - "co-op"
   - "Associate"
+- name: MSCI Inc.
+  host: "uscareers-msci.icims.com"
 - name: Nakupuna Companies
   host: "careers-nakupuna.icims.com"
   keywords:
@@ -13818,6 +13844,8 @@ avature:
   - "Student"
   - "Early Career"
   - "Intern"
+- name: Synopsys
+  portal: "synopsys"
 linkedin:
 - name: Apple
   company_id: "162479"
@@ -15913,6 +15941,9 @@ oracle:
 - name: Pella
   host: "ebgj.fa.us2.oraclecloud.com"
   site: "CX_1"
+- name: Perficient
+  host: "fa-etqd-saasfaprod1.fa.ocs.oraclecloud.com"
+  site: "CX_1"
 - name: Phoenix Group
   host: "fa-enor-saasfaprod1.fa.ocs.oraclecloud.com"
   site: "CX"
@@ -16899,6 +16930,10 @@ ukg:
   host: "recruiting.ultipro.ca"
   tenant: "MAC5000MCDW"
   board: "7667adcc-47ae-477a-9183-0d8ef8bc0748"
+- name: Medical Mutual of Ohio
+  host: "medmutual.rec.pro.ukg.net"
+  tenant: "MED1500MMOO"
+  board: "ef821115-21e9-4a27-9b98-50f8e2f05f30"
 - name: Melaleuca
   host: "recruiting2.ultipro.com"
   tenant: "MEL1001MEL"
@@ -17307,17 +17342,29 @@ dover:
 - name: Zingage
   slug: "zingage"
 phenom:
+- name: Ascension
+  host: "jobs.ascension.org"
+  path: "/us/en/search-results"
+- name: Battelle
+  host: "jobs.battelle.org"
+  path: "/us/en/search-results"
 - name: MITRE
   host: "careers.mitre.org"
   path: "/us/en/search-results"
 
 eightfold:
+- name: HSBC
+  host: "hsbc.eightfold.ai"
+  domain: "hsbc.com"
 - name: John Deere
   host: "johndeere.eightfold.ai"
   domain: "johndeere.com"
 - name: Microsoft
   host: "apply.careers.microsoft.com"
   domain: "microsoft.com"
+- name: NetApp
+  host: "netapp.eightfold.ai"
+  domain: "netapp.com"
 - name: Netflix
   host: "explore.jobs.netflix.net"
   domain: "netflix.com"
