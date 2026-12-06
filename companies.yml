@@ -707,6 +707,8 @@ greenhouse:
   slug: "flexport"
 - name: FlightHub
   slug: "flighthub"
+- name: Flipp
+  slug: "flipp"
 - name: Flow Traders
   slug: "flowtraders"
 - name: Focal Systems
@@ -967,6 +969,8 @@ greenhouse:
   slug: "studentinternships"
 - name: iSpot.tv
   slug: "ispottv"
+- name: Iterative Health
+  slug: "iterativehealth"
 - name: ITS Logistics
   slug: "itslogisticsllc"
 - name: Ivalua
@@ -1187,6 +1191,8 @@ greenhouse:
   slug: "testnisc"
 - name: National Life
   slug: "nationallifeinsurancecompany"
+- name: Navan
+  slug: "tripactions"
 - name: Neo4j
   slug: "neo4j"
 - name: Neros Technologies
@@ -1247,6 +1253,8 @@ greenhouse:
   slug: "offerup"
 - name: OH.io
   slug: "ohio"
+- name: Oklo
+  slug: "oklo"
 - name: Okta
   slug: "okta"
 - name: OKX
@@ -1517,6 +1525,8 @@ greenhouse:
   slug: "rubrik"
 - name: Rugged Robotics
   slug: "ruggedrobotics"
+- name: RVO Health
+  slug: "rvohealth"
 - name: Sage
   slug: "sage49"
 - name: SageSure
@@ -1641,6 +1651,8 @@ greenhouse:
   slug: "southernpovertylawcenter"
 - name: SpyCloud
   slug: "spycloud"
+- name: Squarepoint Capital
+  slug: "squarepointcapital"
 - name: Squarespace
   slug: "squarespace"
 - name: SRS Acquiom
@@ -1939,6 +1951,8 @@ greenhouse:
   slug: "xantium"
 - name: Xebia
   slug: "xebiausa"
+- name: Xometry
+  slug: "xometry"
 - name: XPENG Motors
   slug: "xpengmotors"
 - name: XTX Markets
@@ -2104,6 +2118,8 @@ lever:
   slug: "commerce-undergraduate"
 - name: Commonwealth Fusion Systems
   slug: "cfsenergy"
+- name: Convergent Research
+  slug: "convergentresearch"
 - name: Conversica
   slug: "conversica"
 - name: Coupa Software
@@ -2244,6 +2260,8 @@ lever:
   slug: "immiland-canada-inc"
 - name: Immuta
   slug: "immuta"
+- name: Included Health
+  slug: "includedhealth"
 - name: InfraServices
   slug: "infraservices"
 - name: Institute for Foundation Models
@@ -2296,6 +2314,8 @@ lever:
   slug: "lightship"
 - name: Loft Orbital
   slug: "loftorbital"
+- name: Lumafield
+  slug: "lumafield"
 - name: Lumaril
   slug: "lumaril-corporation"
 - name: Lumotive
@@ -2362,6 +2382,8 @@ lever:
   slug: "nuvacore"
 - name: Octopus Energy
   slug: "octoenergy"
+- name: Odin Dynamics
+  slug: "odin-dynamics"
 - name: Oliver Wyman
   slug: "oliverwyman"
 - name: Olo
@@ -9175,6 +9197,10 @@ workday:
   tenant: "verily"
   instance: "wd1"
   board: "verily_careers"
+- name: Veritiv
+  tenant: "veritiv"
+  instance: "wd5"
+  board: "veritivcareers"
 - name: Verizon Communications
   tenant: "verizon"
   instance: "wd12"
@@ -13977,6 +14003,8 @@ ashby:
   slug: "bedrock-robotics"
 - name: Benchling
   slug: "benchling"
+- name: Benevity
+  slug: "benevity"
 - name: Bestow
   slug: "bestow"
 - name: Bild AI
@@ -14195,6 +14223,8 @@ ashby:
   slug: "dittoai"
 - name: dmodel
   slug: "dmodel"
+- name: Docker
+  slug: "docker"
 - name: Dome Systems Inc
   slug: "dome-systems-inc"
 - name: DriveWealth
@@ -14451,6 +14481,8 @@ ashby:
   slug: "highlightai"
 - name: HighlightTA
   slug: "highlightta"
+- name: Hims & Hers
+  slug: "hims-and-hers"
 - name: Hinge Health
   slug: "hinge-health"
 - name: Hipp Health
@@ -14469,6 +14501,8 @@ ashby:
   slug: "hooglee"
 - name: Hook Music
   slug: "hookmusic"
+- name: Hopper
+  slug: "hopper"
 - name: Horizon3.ai
   slug: "horizon3ai"
 - name: HoYoverse
@@ -14585,6 +14619,8 @@ ashby:
   slug: "laminar-jobs"
 - name: Lance
   slug: "Lance"
+- name: LangChain
+  slug: "langchain"
 - name: Latent Defense
   slug: "Latent Defense"
 - name: Latent Defense
@@ -15431,6 +15467,8 @@ ashby:
   slug: "wispr-flow"
 - name: Within
   slug: "within.ai"
+- name: Witness AI
+  slug: "witnessai"
 - name: Wiz
   slug: "wiz"
 - name: WorldEngine AI
@@ -16244,6 +16282,8 @@ workable:
   slug: "coldquanta"
 - name: Informed Solutions
   slug: "informed-solutions"
+- name: Innovaccer
+  slug: "innovaccer-analytics"
 - name: InterImage
   slug: "interimage"
 - name: Intetics
@@ -17193,6 +17233,8 @@ breezy:
   slug: "forge-nano"
 - name: Gastronomous Technologies
   slug: "gastronomous-technologies-inc"
+- name: Grid Aero
+  slug: "grid-aero"
 - name: JND Inc
   slug: "jnd-inc"
 - name: Logan A/C & Heat Services
@@ -17222,6 +17264,8 @@ breezy:
 - name: Vetsez
   slug: "vetsez"
 
+- name: Wavetronix
+  slug: "wavetronix"
 dover:
 - name: AlphaOne Robotics
   slug: "alpha1robotics"

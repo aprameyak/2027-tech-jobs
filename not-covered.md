@@ -8,17 +8,17 @@ This file is the source of truth for gaps. Companies listed under `companies.yml
 
 | Source | Mechanism | Config |
 | --- | --- | --- |
-| Greenhouse | public boards API | `companies.yml` → `greenhouse` (982 boards) |
-| Lever | public postings API | `lever` (349) |
-| Ashby | posting API | `ashby` (827) |
-| Workday | CXS jobs API | `workday` (1592) |
+| Greenhouse | public boards API | `companies.yml` → `greenhouse` (989 boards) |
+| Lever | public postings API | `lever` (353) |
+| Ashby | posting API | `ashby` (833) |
+| Workday | CXS jobs API | `workday` (1593) |
 | SmartRecruiters | public postings API | `smartrecruiters` (235) |
 | iCIMS | search API | `icims` (330) |
 | Oracle HCM | CE recruit API | `oracle` (195) |
-| Workable | public accounts API | `workable` (230) |
+| Workable | public accounts API | `workable` (231) |
 | UKG / UltiPro | LoadSearchResults | `ukg` (75) |
 | BambooHR | `/careers/list` | `bamboohr` (84) |
-| Breezy | `/json` | `breezy` (19) |
+| Breezy | `/json` | `breezy` (21) |
 | Dover | `/feed/v1/boards/{slug}/jobs` | `dover` (19) |
 | Phenom | `/widgets` refineSearch | `phenom` (1) |
 | Avature | portal search API | `avature` (2) |
@@ -31,7 +31,7 @@ This file is the source of truth for gaps. Companies listed under `companies.yml
 | Amazon | amazon.jobs JSON search | built-in (`linkedin_amazon` group) |
 | LinkedIn company pages | Apify job search | `linkedin` (8 companies: Apple, Microsoft, Meta, …) |
 
-## Not scraped (470 companies)
+## Not scraped (474 companies)
 
 ### Custom / blocked / no public ATS API (262)
 
@@ -444,17 +444,19 @@ SynQor (Jobvite — not supported)
 The Opus Group (Jobvite — not supported)
 Visionist (Jobvite — not supported)
 
-### Brassring / Kenexa (no public API) (1)
+### Brassring / Kenexa (no public API) (2)
 
+General Atomics (Brassring / Kenexa — no public API)
 IBM (Kenexa — not supported)
 
-### Rippling (not supported) (33)
+### Rippling (not supported) (34)
 
 AMS (Rippling ATS — not supported)
 Astra Space (Rippling ATS — not supported)
 Barry's (Rippling ATS — not supported)
 Bound (Rippling ATS — not supported)
 Citylogix (Rippling ATS — not supported)
+ConceptPlus (Rippling ATS — not supported)
 Eagle Wireless (Rippling ATS — not supported)
 Edgehog Trading (Rippling ATS — not supported)
 Empowerly (Rippling ATS — not supported)
@@ -539,8 +541,10 @@ Solarity (Paycom — not supported)
 Veregy (ADP Workforce Now — not supported)
 Virginia Tech Applied Research Corporation (ClearCompany — not supported)
 
-### Other (3)
+### Other (5)
 
 Family Health Centers of San Diego (Workday tenant: fhcsd — healthcare nonprofit, marginal scope)
+Firestorm (Gem ATS — no public listing API)
+ICD (Oracle HCM — host/site not discoverable)
 Lockheed Martin (Workday — endpoint unreachable)
 Revionics (acquired by Aptos — jobs posted under Aptos Workday instance; no separate Revionics board)
