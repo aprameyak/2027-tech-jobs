@@ -20,8 +20,8 @@ This file is the source of truth for gaps. Companies listed under `companies.yml
 | BambooHR | `/careers/list` | `bamboohr` (84) |
 | Breezy | `/json` | `breezy` (21) |
 | Dover | `/feed/v1/boards/{slug}/jobs` | `dover` (19) |
-| Phenom | `/widgets` refineSearch | `phenom` (3) |
-| Avature | portal search API | `avature` (3) |
+| Phenom | `/widgets` refineSearch | `phenom` (1) |
+| Avature | portal search API | `avature` (2) |
 | Pinpoint | `/postings.json` | `pinpoint` (6) |
 | Eightfold | PCSX / apply v2 jobs API | `eightfold` (7) |
 | Careers portal | `/api/jobs` | `careers_portal` (21) |
@@ -31,9 +31,9 @@ This file is the source of truth for gaps. Companies listed under `companies.yml
 | Amazon | amazon.jobs JSON search | built-in (`linkedin_amazon` group) |
 | LinkedIn company pages | Apify job search | `linkedin` (8 companies: Apple, Microsoft, Meta, …) |
 
-## Not scraped (409 companies)
+## Not scraped (412 companies)
 
-### Custom / blocked / no public ATS API (231)
+### Custom / blocked / no public ATS API (234)
 
 84 Lumber (custom careers site — careers.84lumber.com)
 Acadian Asset Management (custom careers site — www.acadian-asset.com)
@@ -53,6 +53,7 @@ Anheuser-Busch InBev (no public ATS API found)
 Applied Medical (custom careers site — careers.appliedmedical.com)
 Arcfield (custom careers site — careers.arcfield.com)
 Arkansas Center for Data Sciences (YC-hosted job listing — no public ATS API)
+Ascension (Phenom board jobs.ascension.org is live but postings are ~99% clinical nursing roles — no in-scope tech volume)
 Aspect Capital (custom careers site — aspectcapital-94a5ce.careers.hibob.com)
 ASSA ABLOY (custom careers site — assaabloy.jobs2web.com)
 AST SpaceMobile (custom careers site — ast-science.com)
@@ -62,6 +63,7 @@ AXA (custom careers site — careers.axa.com)
 Axiom Consultants (custom careers site — axiomconsultants.applicantpro.com)
 Balyasny Asset Management (custom Salesforce-hosted portal — not scrapeable)
 Bandai Namco Entertainment America (no public ATS API found)
+Battelle (Phenom board jobs.battelle.org is live but job records carry no apply URLs — listings cannot be linked)
 Bell Canada (no public ATS API found)
 Beltways (custom career site — beltways.com/careers)
 Biodesix (custom careers site — www.biodesix.com)
@@ -228,6 +230,7 @@ Super Micro Computer (custom careers site — jobs.supermicro.com)
 Supermicro (ATS not confirmed — closed listing; likely iCIMS)
 Supernova Technology (ATS not confirmed — closed listing)
 Survalent (custom careers site — fitzii.com)
+Synopsys (Avature board synopsys.avature.net is live but job links carry query strings and listings omit locations — not parseable)
 TD Securities (no public ATS API found)
 Teladoc Health (no public ATS API found)
 Tesco (custom careers site — tesco.avature.net)

@@ -13844,8 +13844,6 @@ avature:
   - "Student"
   - "Early Career"
   - "Intern"
-- name: Synopsys
-  portal: "synopsys"
 linkedin:
 - name: Apple
   company_id: "162479"
@@ -17342,12 +17340,6 @@ dover:
 - name: Zingage
   slug: "zingage"
 phenom:
-- name: Ascension
-  host: "jobs.ascension.org"
-  path: "/us/en/search-results"
-- name: Battelle
-  host: "jobs.battelle.org"
-  path: "/us/en/search-results"
 - name: MITRE
   host: "careers.mitre.org"
   path: "/us/en/search-results"
