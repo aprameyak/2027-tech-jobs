@@ -1,12 +1,14 @@
 # ☀️ Summer 2027 Internships
 
-5786 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+5811 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
+| 3M | Internship - 2027 Undergraduate Manufacturing Technology Intern | Maplewood, MN | Undergrad | [Apply](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Manufacturing-Technology-Intern_R01174449?utm_source=aprameyak) | Dec 7 |
 | C.H. Robinson | Cyber Security Internship 2027 | Eden Prairie, MN | Undergrad | [Apply](https://chrobinson.wd5.myworkdayjobs.com/en-US/CHRobinson/job/Eden-Prairie-MN-United-States-of-America/Security-Internship-2027_R49322?utm_source=aprameyak) | Dec 7 |
+| Camping World | AI Intern | Lincolnshire, IL | Undergrad | [Apply](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Lincolnshire-IL/AI-Intern_26_09088?utm_source=aprameyak) | Dec 7 |
 | Cboe Global Markets | DevOps Intern | Overland Park OPX, United States | Undergrad | [Apply](https://cboe.wd1.myworkdayjobs.com/en-US/external_career_cboe/job/Overland-Park-OPX/Trade-Desk-Intern_R-4659?utm_source=aprameyak) | Dec 7 |
 | ↳ | Infrastructure Intern | <details><summary>**3 locations**</summary>Chicago, IL</br>Kansas City, MO</br>New York, NY</details> | Undergrad | [Apply](https://cboe.wd1.myworkdayjobs.com/en-US/external_career_cboe/job/Chicago-IL/Infrastructure-Intern_R-4658-1?utm_source=aprameyak) | Dec 7 |
 | ↳ | Linux Engineer Intern | <details><summary>**3 locations**</summary>Chicago, IL</br>Kansas City, MO</br>New York, NY</details> | Undergrad | [Apply](https://cboe.wd1.myworkdayjobs.com/en-US/external_career_cboe/job/Chicago-IL/Linux-Engineer-Intern_R-4661?utm_source=aprameyak) | Dec 7 |
@@ -24,8 +26,10 @@
 | ↳ | 2027 Summer Enterprise Architecture Intern (Chicago, IL) | Chicago, IL | Undergrad | [Apply](https://jobs.constellationenergy.com/jobs/138733?lang=en-us) | Dec 7 |
 | ↳ | 2027 Summer Information Technology DEX Product Intern (Remote) | Baltimore, MD | Undergrad | [Apply](https://jobs.constellationenergy.com/jobs/138703?lang=en-us) | Dec 7 |
 | ↳ | 2027 Summer Business Performance & Analytics Intern (Houston, TX) | Houston, TX | Undergrad | [Apply](https://jobs.constellationenergy.com/jobs/138770?lang=en-us) | Dec 7 |
+| Copart | Technology Product Analyst Intern | Dallas, TX | Undergrad | [Apply](https://copart.wd12.myworkdayjobs.com/en-US/copart/job/Dallas-TX---Headquarters/Technology-Product-Analyst-Intern_JR113116?utm_source=aprameyak) | Dec 7 |
 | Draper | Machine Intelligence Intern (Summer 2027) | Cambridge, MA | Undergrad | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/draper_careers/job/Cambridge-MA/Machine-Intelligence-Intern--Summer-2027-_JR003212?utm_source=aprameyak) | Dec 7 |
 | ↳ | Cyber Effects Engineering Intern (Summer 2027) | Cambridge, MA | Undergrad | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/draper_careers/job/Cambridge-MA/Cyber-Effects-Engineering-Intern--Summer-2027-_JR003189?utm_source=aprameyak) | Dec 7 |
+| Empire State Realty Trust | Service Desk & AV Support Intern | New York, NY | Undergrad | [Apply](https://jobs.lever.co/esrtreit/c88d02a3-4075-4e74-9575-a26c74361e22?utm_source=aprameyak) | Dec 7 |
 | General Dynamics Information Technology | Summer 2027 AI and Estimation Intern | Falls Church, VA | Undergrad | [Apply](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Falls-Church/Technical-Intern---AI-and-Estimation_RQ230646?utm_source=aprameyak) | Dec 7 |
 | ↳ | Summer 2027 Quality Assurance Associate Intern | Falls Church, VA | Undergrad | [Apply](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Quality-Assurance-Associate--Intern_RQ230889?utm_source=aprameyak) | Dec 7 |
 | ↳ | JMSC-P Boundary Enclave Administrator Intern | Schofield, HI | Undergrad | [Apply](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-HI-Schofield/JMSC-P-Boundary-Enclave-Administrator-Intern_RQ231969-1?utm_source=aprameyak) | Dec 7 |
@@ -39,19 +43,40 @@
 | Gentex Corporation | Business Systems Summer Intern 2027 | Holland 16th St, United States | Masters | [Apply](https://gentex.wd5.myworkdayjobs.com/en-US/Gentex/job/Holland-16th-St/Business-Systems-Summer-Intern-2027_REQ026812?utm_source=aprameyak) | Dec 7 |
 | ↳ | UI/UX Design Summer Intern 2027 | Zeeland, MI | Undergrad | [Apply](https://gentex.wd5.myworkdayjobs.com/en-US/Gentex/job/Zeeland-MI/UI-UX-Design-Summer-Intern-2027_REQ026809?utm_source=aprameyak) | Dec 7 |
 | Haskell | Summer 2027 Automation Intern | Jacksonville, FL | Undergrad | [Apply](https://haskell.jibeapply.com/jobs/7408?lang=en-us) | Dec 7 |
+| IDEMIA | Software Engineering Internship | Reston, VA | Undergrad | [Apply](https://uscareers-idemia.icims.com/jobs/8657/software-engineering-internship/job?utm_source=aprameyak) | Dec 7 |
 | Insulet Corporation | Intern, Product Management: June - August 2027 (Hybrid) | US - Massachusetts, United States | Undergrad | [Apply](https://insulet.wd5.myworkdayjobs.com/en-US/insuletcareers/job/US---Massachusetts/Intern--Product-Management--June---August-2027--Hybrid-_REQ-2026-18170?utm_source=aprameyak) | Dec 7 |
 | Integration Innovation (i3) | IT Infrastructure / Platform Services Intern | Huntsville, AL | Undergrad | [Apply](https://i3-corps.jibeapply.com/jobs/5654?lang=en-us) | Dec 7 |
 | ↳ | Data Management Internship | Huntsville, AL | Undergrad | [Apply](https://i3-corps.jibeapply.com/jobs/5490?lang=en-us) | Dec 7 |
+| KLA | AI/ML Engineering Intern – Model Evaluation, Scalability & Agentic AI | Milpitas, CA | Undergrad | [Apply](https://kla.wd1.myworkdayjobs.com/en-US/UR/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389?utm_source=aprameyak) | Dec 7 |
+| ↳ | Software Engineering Intern | Milpitas, CA | Undergrad | [Apply](https://kla.wd1.myworkdayjobs.com/en-US/UR/job/Milpitas-CA/Software-Engineering-Intern_2643462?utm_source=aprameyak) | Dec 7 |
+| ↳ | Software Applications Engineering Intern | Milpitas, CA | Undergrad | [Apply](https://kla.wd1.myworkdayjobs.com/en-US/UR/job/Milpitas-CA/Software-Applications-Engineering-Intern_2642337?utm_source=aprameyak) | Dec 7 |
+| Liberty Mutual | Risk Engineering Development Program – Summer 2027 | <details><summary>**5 locations**</summary>Raleigh, NC</br>Los Angeles, CA</br>Orange, CA</br>New York, NY</br>Philadelphia, PA</details> | Undergrad | [Apply](https://campus-libertymutual.icims.com/jobs/261693/risk-engineering-development-program-%e2%80%93-summer-2027/job?utm_source=aprameyak) | Dec 7 |
 | Medpace | Business Systems Analyst Internship - Summer 2027 | Cincinnati, OH | Masters | [Apply](https://careers.medpace.com/jobs/13128?lang=en-us) | Dec 7 |
+| ↳ | Quality Assurance (QA) Intern - Summer 2027 | Cincinnati, OH | Undergrad | [Apply](https://careers.medpace.com/jobs/13064?lang=en-us) | Dec 7 |
 | NCR Voyix | Software Engineer Intern | ATLANTA, GA | Undergrad | [Apply](https://ncr.wd1.myworkdayjobs.com/en-US/ext_us/job/ATLANTA-GA-USA/Software-Engineer-Intern--_R0158553-3?utm_source=aprameyak) | Dec 7 |
 | NetApp | Intern - Product Manager | San Jose, CA | Undergrad | [Apply](https://netapp.eightfold.ai/careers/job/45500454) | Dec 7 |
 | Noblis | Summer 2027 - Instructional Systems Design Intern | <details><summary>**2 locations**</summary>Reston, VA</br>Springfield, VA</details> | Masters | [Apply](https://careers.noblis.org/jobs/28096?lang=en-us) | Dec 7 |
+| Qualcomm | FY27 Intern - Deep Learning Research Internship - Canada (4 Months) | Markham, ON | Undergrad | [Apply](https://qualcomm.eightfold.ai/careers/job/446721913898) | Dec 7 |
+| ↳ | FY27 Intern - Deep Learning Research Internship - Canada (4 Months) | Markham, ON | Undergrad | [Apply](https://qualcomm.eightfold.ai/careers/job/446721828828) | Dec 7 |
+| ↳ | FY27 Intern - Deep Learning Research Internship - Embodied AI - Canada (4 Months) | Markham, ON | Undergrad | [Apply](https://qualcomm.eightfold.ai/careers/job/446721858024) | Dec 7 |
+| ↳ | FY27 Intern - Software Validation Engineering Internship - Canada (16 months) | Markham, ON | Undergrad | [Apply](https://qualcomm.eightfold.ai/careers/job/446722003454) | Dec 7 |
+| ↳ | FY27 Intern - AI/ML Research - Autonomous Agents - Canada (4 Months) | Markham, ON | Undergrad | [Apply](https://qualcomm.eightfold.ai/careers/job/446722470696) | Dec 7 |
+| ↳ | FY27 Intern - GPU Compiler Development Internship - Canada (4 months) | Markham, ON | Undergrad | [Apply](https://qualcomm.eightfold.ai/careers/job/446722198182) | Dec 7 |
+| ↳ | Security (Product, Systems, Cyber) Engineering Internship - Summer 2027 | San Diego, CA | Undergrad | [Apply](https://qualcomm.eightfold.ai/careers/job/446720740636) | Dec 7 |
+| ↳ | Multimedia Engineering Internship – Summer 2027 | San Diego, CA | Undergrad | [Apply](https://qualcomm.eightfold.ai/careers/job/446720740640) | Dec 7 |
+| ↳ | Product Management Internship - Summer 2027 | San Diego, CA | Undergrad | [Apply](https://qualcomm.eightfold.ai/careers/job/446720741706) | Dec 7 |
+| ↳ | Information Technology (IT) Internship – Summer 2027 | San Diego, CA | Undergrad | [Apply](https://qualcomm.eightfold.ai/careers/job/446720741716) | Dec 7 |
 | RTX | Statistics & Data Analytics Intern - Summer 2027 | East Hartford, CT | Undergrad | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089?utm_source=aprameyak) | Dec 7 |
 | ↳ | Engine Diagnostics Analytics and Data Engineer – Intern Summer 2027 - Onsite/Remote | <details><summary>**2 locations**</summary>East Hartford, CT</br>Remote (US)</details> | Undergrad | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654?utm_source=aprameyak) | Dec 7 |
 | Saputo | Intern, Trade Promotion Management Business and Data Analyst | <details><summary>**2 locations**</summary>Georgetown, ON</br>Mississauga, ON</details> | Undergrad | [Apply](https://saputo.wd5.myworkdayjobs.com/en-US/saputo_external_careers/job/Georgetown-ON/Intern--Trade-Promotion-Management-Business-and-Data-Analyst_JR68377-1?utm_source=aprameyak) | Dec 7 |
 | Signet Jewelers | Information Security Compliance Intern (Akron/Hybrid ) | Support Center, OH | Undergrad | [Apply](https://signetjewelers.wd1.myworkdayjobs.com/en-US/SignetCorporateCareers/job/Support-Center---Akron-OH/Information-Security-Compliance-Intern--Akron-Hybrid--_REQ_84701?utm_source=aprameyak) | Dec 7 |
 | ↳ | SDS Process Improvement/Analytics & Documentation Intern | Support Center, OH | Undergrad | [Apply](https://signetjewelers.wd1.myworkdayjobs.com/en-US/SignetCorporateCareers/job/Support-Center---Akron-OH/SDS-Process-Improvement-Analytics---Documentation-Intern_REQ_84852-1?utm_source=aprameyak) | Dec 7 |
 | ↳ | IT Analyst Intern- SAP Incentive Management (Akron/Hybrid) | Support Center, OH | Undergrad | [Apply](https://signetjewelers.wd1.myworkdayjobs.com/en-US/SignetCorporateCareers/job/Support-Center---Akron-OH/IT-Analyst-Intern--SAP-Incentive-Management--Akron-Hybrid-_REQ_84732?utm_source=aprameyak) | Dec 7 |
+| SJI | Data Analytics Intern | Folsom, NJ | Undergrad | [Apply](https://sjindustries.wd1.myworkdayjobs.com/en-US/SJI/job/Folsom-NJ/Engineering-Design-Intern_R4369?utm_source=aprameyak) | Dec 7 |
+| Solventum | Data Science Intern (Solventum) (Summer 2027) | Eagan, MN | Undergrad | [Apply](https://healthcare.wd1.myworkdayjobs.com/en-US/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929?utm_source=aprameyak) | Dec 7 |
+| State of North Carolina | Geographic Information System (GIS) Technician Intern | Wake County Wake, United States | Undergrad | [Apply](https://nc.wd108.myworkdayjobs.com/en-US/NC_Careers/job/Wake-County-Wake/Geographic-Information-System--GIS--Technician-Intern_JR-129786?utm_source=aprameyak) | Dec 7 |
+| ↳ | A/V Production Technology Intern | McDowell County, NC | Undergrad | [Apply](https://nc.wd108.myworkdayjobs.com/en-US/NC_Careers/job/McDowell-County-NC/A-V-Production-Technology-Intern_JR-129840?utm_source=aprameyak) | Dec 7 |
+| Systems Planning and Analysis | UI/UX Software Intern - Summer 2027 | Perry, UT | Undergrad | [Apply](https://spa.jibeapply.com/jobs/23699?lang=en-us) | Dec 7 |
 | TruStage | Information Technology - Technology Compliance Internship (Hybrid - Madison WI) | Madison, WI | Undergrad | [Apply](https://trustage.wd1.myworkdayjobs.com/en-US/TruStage/job/Madison-WI/Information-Technology---Technology-Compliance-Internship--Hybrid---Madison-WI-_R-012375?utm_source=aprameyak) | Dec 7 |
 | ↳ | Information Technology - Application Development Internship (hybrid) | Madison, WI | Undergrad | [Apply](https://trustage.wd1.myworkdayjobs.com/en-US/TruStage/job/Madison-WI/Enterprise-Information---Technology-Internship--Hybrid-_R-012155?utm_source=aprameyak) | Dec 7 |
 | Zotec Partners | Business Intelligence Intern | Remote (US) | Undergrad | [Apply](https://zotecpartners.applytojob.com/apply/csKRdla8ap/Business-Intelligence-Intern?utm_source=aprameyak) | Dec 7 |

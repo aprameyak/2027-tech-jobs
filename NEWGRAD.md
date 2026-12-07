@@ -1,14 +1,28 @@
 # 🎓 New Grad 2027
 
-1974 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1989 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| Interco | Junior Software Developer | St. Louis, MO |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/Interco/744000165755740?utm_source=aprameyak) | Dec 7 |
 | Lutron | Project UX Designer 2027 - Philadelphia, PA | Philadelphia, PA |  | Undergrad | [Apply](https://studentopportunities-lutron.icims.com/jobs/5473/project-ux-designer-2027---philadelphia%2c-pa/job?utm_source=aprameyak) | Dec 7 |
 | ↳ | Information Technology Specialist 2027 - Lehigh Valley, PA | Coopersburg, PA |  | Undergrad | [Apply](https://studentopportunities-lutron.icims.com/jobs/5461/information-technology-specialist-2027---lehigh-valley%2c-pa/job?utm_source=aprameyak) | Dec 7 |
 | ↳ | Information Technology Application Specialist 2027 - Lehigh Valley, PA | Center Valley, PA |  | Undergrad | [Apply](https://studentopportunities-lutron.icims.com/jobs/5460/information-technology-application-specialist-2027---lehigh-valley%2c-pa/job?utm_source=aprameyak) | Dec 7 |
+| Medpace | Junior Data Governance Analyst | Cincinnati, OH |  | Undergrad | [Apply](https://careers.medpace.com/jobs/13127?lang=en-us) | Dec 7 |
+| ↳ | Junior Business Intelligence Engineer | Cincinnati, OH |  | Undergrad | [Apply](https://careers.medpace.com/jobs/13026?lang=en-us) | Dec 7 |
+| ↳ | Shiny App Developer | Denver, CO |  | Undergrad | [Apply](https://careers.medpace.com/jobs/12909?lang=en-us) | Dec 7 |
+| ↳ | Shiny App Developer | Irving, TX |  | Undergrad | [Apply](https://careers.medpace.com/jobs/12908?lang=en-us) | Dec 7 |
+| ↳ | Shiny App Developer | Cincinnati, OH |  | Undergrad | [Apply](https://careers.medpace.com/jobs/12907?lang=en-us) | Dec 7 |
+| ↳ | SAS Programmer - Entry Level | Cincinnati, OH |  | Undergrad | [Apply](https://careers.medpace.com/jobs/11881?lang=en-us) | Dec 7 |
+| ↳ | SAS Programmer - Advanced Degrees | Cincinnati, OH |  | Undergrad | [Apply](https://careers.medpace.com/jobs/11879?lang=en-us) | Dec 7 |
+| ↳ | R Programmer | Denver, CO |  | Undergrad | [Apply](https://careers.medpace.com/jobs/12910?lang=en-us) | Dec 7 |
+| ↳ | R Programmer | Cincinnati, OH |  | Undergrad | [Apply](https://careers.medpace.com/jobs/12912?lang=en-us) | Dec 7 |
+| ↳ | R Programmer | Irving, TX |  | Undergrad | [Apply](https://careers.medpace.com/jobs/12911?lang=en-us) | Dec 7 |
+| ↳ | Entry-Level Business Systems Analyst - Accounting | Cincinnati, OH |  | Masters | [Apply](https://careers.medpace.com/jobs/12695?lang=en-us) | Dec 7 |
+| mthree | Junior Software Engineer | Remote (US) |  | Undergrad | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4374589006?utm_source=aprameyak) | Dec 7 |
+| Northrop Grumman | Associate Simulation Software Engineer / Simulation Software Engineer | Dulles, VA |  | Undergrad | [Apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Virginia-Dulles/Associate-Simulation-Software-Engineer---Simulation-Software-Engineer_R10263121?utm_source=aprameyak) | Dec 7 |
 | Prolific | Database Administrator - Graduates - AI Training - Rotorua, New Zealand | Remote (US) |  | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4872751101?utm_source=aprameyak) | Dec 7 |
 | ↳ | Database Administrator - Graduates - AI Training - Saltillo, Mexico | Remote (US) |  | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4872794101?utm_source=aprameyak) | Dec 7 |
 | ↳ | Database Administrator - Graduates - AI Training - San Luis Potosí, Mexico | Remote (US) |  | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4872786101?utm_source=aprameyak) | Dec 7 |
@@ -34,6 +48,7 @@
 | ↳ | Member of Technical Staff - General | San Francisco, CA |  | Undergrad | [Apply](https://jobs.dover.com/semianalysis/2a9c8da5-6d59-4ac8-8302-3877345dbce1?rs=24593217&utm_source=aprameyak) | Dec 7 |
 | ↳ | Member of Technical Staff - Tokenomics | San Francisco, CA |  | Undergrad | [Apply](https://jobs.dover.com/semianalysis/ffee5704-015b-4805-964d-297b72e90350?rs=24593217&utm_source=aprameyak) | Dec 7 |
 | ↳ | Member of Technical Staff - Frontier System Modelling | San Francisco, CA |  | Undergrad | [Apply](https://jobs.dover.com/semianalysis/e3810c0c-5fb2-4fc1-a13b-08c6dd13d2de?rs=24593217&utm_source=aprameyak) | Dec 7 |
+| Shield AI | Engineer I, Software Integration - New Grad - 6214 | Arlington, VA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/shield/bffebf59-65b7-4f4f-805e-a9cdf0d2b252/application?utm_source=aprameyak) | Dec 7 |
 | WGU | Associate Software Engineer | Salt Lake City, UT |  | Undergrad | [Apply](https://wgu.wd5.myworkdayjobs.com/en-US/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026780?utm_source=aprameyak) | Dec 7 |
 | ↳ | Associate Software Engineer | Salt Lake City, UT |  | Undergrad | [Apply](https://wgu.wd5.myworkdayjobs.com/en-US/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026778?utm_source=aprameyak) | Dec 7 |
 | LangChain | Deployed Engineer (Early Career- SF) | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/langchain/0f35c8e1-9318-411d-929b-04c60e6d8522/application?utm_source=aprameyak) | Dec 6 |
