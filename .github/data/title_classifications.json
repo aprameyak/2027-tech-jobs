@@ -68478,7 +68478,7 @@
   },
   "associate engineer quality": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0
   },
@@ -76279,7 +76279,7 @@
   },
   "summer intern - global supply strategy": {
     "t": false,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0
   },
@@ -171753,6 +171753,41 @@
     "b": "s"
   },
   "ai/ml engineering intern \u2013 model evaluation, scalability & agentic ai": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "s"
+  },
+  "kubernetes and linux container platform engineer": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "s"
+  },
+  "internship - 2027 undergraduate manufacturing technology intern": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "s"
+  },
+  "associate simulation software engineer / simulation software engineer": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "n"
+  },
+  "data science intern (solventum) (summer 2027)": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "s"
+  },
+  "big data engineer - nyc - freewheel": {
     "t": true,
     "c": "high",
     "v": "cs-is-v4",
