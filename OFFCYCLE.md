@@ -1,11 +1,12 @@
 # 🔄 Off-Cycle Internships & Co-ops
 
-1313 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1314 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START offcycle -->
 
 | Company | Role | Location | Season / Term | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | ------------- | --------- | ---------------- | ----------- |
+| Constellation Energy | Drexel Co-op (Spring/Summer 2027) - AI Analyst - Baltimore, MD | Baltimore, MD | Co-op | Undergrad | [Apply](https://jobs.constellationenergy.com/jobs/143249?lang=en-us) | Dec 7 |
 | ABB | Cybersecurity and Digital Solution Intern-Winter 2027 | Saint-Laurent, QC | Winter 2027 | Undergrad | [Apply](https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/Saint-Laurent-Quebec-Canada/Cybersecurity-and-Digital-Solution-Intern-Winter-2027_JR00054654?utm_source=aprameyak) | Dec 6 |
 | Gastronomous Technologies | Co-Op Full Stack Developer | Oakville, ON | Co-op | Undergrad | [Apply](https://gastronomous-technologies-inc.breezy.hr/p/2986a6fb7975-co-op-full-stack-developer?utm_source=aprameyak) | Dec 6 |
 | Huawei | Co-op Engineer- Distributed Agent System | Markham, ON | Co-op | Undergrad | [Apply](https://huaweicanada.recruitee.com/o/co-op-engineer-distributed-agent-system-1) | Dec 6 |

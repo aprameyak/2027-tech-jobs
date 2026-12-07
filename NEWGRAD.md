@@ -1,11 +1,41 @@
 # 🎓 New Grad 2027
 
-1944 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1974 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| Lutron | Project UX Designer 2027 - Philadelphia, PA | Philadelphia, PA |  | Undergrad | [Apply](https://studentopportunities-lutron.icims.com/jobs/5473/project-ux-designer-2027---philadelphia%2c-pa/job?utm_source=aprameyak) | Dec 7 |
+| ↳ | Information Technology Specialist 2027 - Lehigh Valley, PA | Coopersburg, PA |  | Undergrad | [Apply](https://studentopportunities-lutron.icims.com/jobs/5461/information-technology-specialist-2027---lehigh-valley%2c-pa/job?utm_source=aprameyak) | Dec 7 |
+| ↳ | Information Technology Application Specialist 2027 - Lehigh Valley, PA | Center Valley, PA |  | Undergrad | [Apply](https://studentopportunities-lutron.icims.com/jobs/5460/information-technology-application-specialist-2027---lehigh-valley%2c-pa/job?utm_source=aprameyak) | Dec 7 |
+| Prolific | Database Administrator - Graduates - AI Training - Rotorua, New Zealand | Remote (US) |  | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4872751101?utm_source=aprameyak) | Dec 7 |
+| ↳ | Database Administrator - Graduates - AI Training - Saltillo, Mexico | Remote (US) |  | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4872794101?utm_source=aprameyak) | Dec 7 |
+| ↳ | Database Administrator - Graduates - AI Training - San Luis Potosí, Mexico | Remote (US) |  | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4872786101?utm_source=aprameyak) | Dec 7 |
+| ↳ | Database Administrator - Graduates - AI Training - Seville, Spain | Remote (US) |  | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4872705101?utm_source=aprameyak) | Dec 7 |
+| ↳ | Database Administrator - Graduates - AI Training - Seville, Spain | Remote (US) |  | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4872706101?utm_source=aprameyak) | Dec 7 |
+| ↳ | Database Administrator - Graduates - AI Training - Sheffield, UK | Remote (US) |  | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4871294101?utm_source=aprameyak) | Dec 7 |
+| ↳ | Database Administrator - Graduates - AI Training - Strasbourg, France | Remote (US) |  | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4872732101?utm_source=aprameyak) | Dec 7 |
+| ↳ | Database Administrator - Graduates - AI Training - Tauranga, New Zealand | Remote (US) |  | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4872744101?utm_source=aprameyak) | Dec 7 |
+| ↳ | Database Administrator - Graduates - AI Training - Tijuana, Mexico | Remote (US) |  | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4872766101?utm_source=aprameyak) | Dec 7 |
+| ↳ | Database Administrator - Graduates - AI Training - Tlalnepantla, Mexico | Remote (US) |  | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4872810101?utm_source=aprameyak) | Dec 7 |
+| ↳ | Database Administrator - Graduates - AI Training - Toluca, Mexico | Remote (US) |  | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4872849101?utm_source=aprameyak) | Dec 7 |
+| ↳ | Database Administrator - Graduates - AI Training - Torreón, Mexico | Remote (US) |  | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4872822101?utm_source=aprameyak) | Dec 7 |
+| ↳ | Database Administrator - Graduates - AI Training - Toulouse, France | Remote (US) |  | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4872718101?utm_source=aprameyak) | Dec 7 |
+| ↳ | Database Administrator - Graduates - AI Training - Tuxtla Gutiérrez, Mexico | Remote (US) |  | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4872852101?utm_source=aprameyak) | Dec 7 |
+| ↳ | Database Administrator - Graduates - AI Training - Valencia, Spain | Remote (US) |  | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4872704101?utm_source=aprameyak) | Dec 7 |
+| ↳ | Database Administrator - Graduates - AI Training - Veracruz, Mexico | Remote (US) |  | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4872807101?utm_source=aprameyak) | Dec 7 |
+| ↳ | Database Administrator - Graduates - AI Training - Villahermosa, Mexico | Remote (US) |  | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4872857101?utm_source=aprameyak) | Dec 7 |
+| ↳ | Database Administrator - Graduates - AI Training - Wellington, New Zealand | Remote (US) |  | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4872736101?utm_source=aprameyak) | Dec 7 |
+| ↳ | Database Administrator - Graduates - AI Training - Zapopan, Mexico | Remote (US) |  | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4872769101?utm_source=aprameyak) | Dec 7 |
+| RTX | Associate Software Engineer I – CDS / Engine System Software - Onsite | East Hartford, CT |  | Undergrad | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Associate-Software-Engineer-I---CDS---Engine-System-Software---Onsite_01884098?utm_source=aprameyak) | Dec 7 |
+| SemiAnalysis | Member of Technical Staff - ClusterMAX | San Francisco, CA |  | Undergrad | [Apply](https://jobs.dover.com/semianalysis/25548f68-1703-4a24-9e85-881e99a9174e?rs=24593217&utm_source=aprameyak) | Dec 7 |
+| ↳ | Member of Technical Staff - Inference | San Francisco, CA |  | Undergrad | [Apply](https://jobs.dover.com/semianalysis/cceeb59b-6073-4bdf-bba7-3b557631b5e1?rs=24593217&utm_source=aprameyak) | Dec 7 |
+| ↳ | Member of Technical Staff - General | San Francisco, CA |  | Undergrad | [Apply](https://jobs.dover.com/semianalysis/2a9c8da5-6d59-4ac8-8302-3877345dbce1?rs=24593217&utm_source=aprameyak) | Dec 7 |
+| ↳ | Member of Technical Staff - Tokenomics | San Francisco, CA |  | Undergrad | [Apply](https://jobs.dover.com/semianalysis/ffee5704-015b-4805-964d-297b72e90350?rs=24593217&utm_source=aprameyak) | Dec 7 |
+| ↳ | Member of Technical Staff - Frontier System Modelling | San Francisco, CA |  | Undergrad | [Apply](https://jobs.dover.com/semianalysis/e3810c0c-5fb2-4fc1-a13b-08c6dd13d2de?rs=24593217&utm_source=aprameyak) | Dec 7 |
+| WGU | Associate Software Engineer | Salt Lake City, UT |  | Undergrad | [Apply](https://wgu.wd5.myworkdayjobs.com/en-US/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026780?utm_source=aprameyak) | Dec 7 |
+| ↳ | Associate Software Engineer | Salt Lake City, UT |  | Undergrad | [Apply](https://wgu.wd5.myworkdayjobs.com/en-US/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026778?utm_source=aprameyak) | Dec 7 |
 | LangChain | Deployed Engineer (Early Career- SF) | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/langchain/0f35c8e1-9318-411d-929b-04c60e6d8522/application?utm_source=aprameyak) | Dec 6 |
 | M&T Bank | 2027 Management Development Program - Digital Strategy Project Management (Buffalo, NY) | Buffalo, NY | Spring 2027 | Undergrad | [Apply](https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Buffalo-NY/XMLNAME-2027-Management-Development-Program---Digital-Strategy-Project-Management--Buffalo--NY-_R89213?utm_source=aprameyak) | Dec 6 |
 | ↳ | 2027 Technology Development Program - Infrastructure Automation | Buffalo, NY | Spring 2027 | Undergrad | [Apply](https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Infrastructure-Automation_R92087?utm_source=aprameyak) | Dec 6 |
