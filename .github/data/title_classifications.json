@@ -29597,8 +29597,9 @@
   },
   "principal software engineer, ai engineering": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
+    "a": 0,
     "b": "s"
   },
   "principal software engineer, ai (web & data)": {
