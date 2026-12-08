@@ -68478,7 +68478,7 @@
   },
   "associate engineer quality": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0
   },
@@ -76279,7 +76279,7 @@
   },
   "summer intern - global supply strategy": {
     "t": false,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0
   },
@@ -171793,5 +171793,41 @@
     "v": "cs-is-v4",
     "a": 1,
     "b": "s"
+  },
+  "data analytics coordinator": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "director, data analytics & intelligence": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "associate director, data & analytics": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "ad and data operations coordinator": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "operational technology and systems integration lead engineer": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "senior software developer, euna grants": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
   }
 }
