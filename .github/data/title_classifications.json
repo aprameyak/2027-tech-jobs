@@ -68245,9 +68245,9 @@
     "a": 0
   },
   "application engineer intern": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "medium",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
