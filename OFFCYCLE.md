@@ -1,11 +1,16 @@
 # 🔄 Off-Cycle Internships & Co-ops
 
-1318 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1323 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START offcycle -->
 
 | Company | Role | Location | Season / Term | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | ------------- | --------- | ---------------- | ----------- |
+| ASML | Internship/Co-op: Data Engineer | San Diego, CA | Co-op | Undergrad | [Apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship-Co-op--Data-Engineer_J-00360239?utm_source=aprameyak) | Dec 8 |
+| Grow Financial | Systems Analyst Intern- Spring 2027 | Remote (US) | Spring 2027 | Masters | [Apply](https://careers-growfinancial.icims.com/jobs/2977/systems-analyst-intern--spring-2027/job?utm_source=aprameyak) | Dec 8 |
+| Lennox | EHS & Security Technology Analyst - Co-Op | Richardson, TX | Co-op | Undergrad | [Apply](https://uscareers-lennox.icims.com/jobs/61029/ehs-%26-security-technology-analyst---co-op/job?utm_source=aprameyak) | Dec 8 |
+| Milliman | AI Product Engineer Intern Spring 2027 (Part-time) - CMH Health (Remote) | Brookfield, WI | Spring 2027 | Undergrad | [Apply](https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=dc55a112-5c5a-45ca-aad6-945833ab4143&utm_source=aprameyak) | Dec 8 |
+| Schneider Electric | Summer 2027 Security Analyst Co-Op | Andover, MA | Co-op | Undergrad | [Apply](https://se.jibeapply.com/jobs/142432?lang=en-us) | Dec 8 |
 | AltaLink | Co-Op Student - IS Project Delivery | Calgary, AB | Co-op | Undergrad | [Apply](https://apply.workable.com/altalink/j/2FE5868535/) | Dec 7 |
 | Constellation Energy | Drexel Co-op (Spring/Summer 2027) - AI Analyst - Baltimore, MD | Baltimore, MD | Co-op | Undergrad | [Apply](https://jobs.constellationenergy.com/jobs/143249?lang=en-us) | Dec 7 |
 | Medpace | Quality Assurance (QA) Intern - Spring 2027 | Cincinnati, OH | Spring 2027 | Undergrad | [Apply](https://careers.medpace.com/jobs/12944?lang=en-us) | Dec 7 |
