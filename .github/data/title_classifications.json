@@ -5394,7 +5394,7 @@
   },
   "quality systems engineer ": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -7061,9 +7061,9 @@
     "b": "s"
   },
   "senior product sourcing engineer, autonomous airpower": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -8784,7 +8784,7 @@
   },
   "software product manager, air defense": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -9234,7 +9234,7 @@
   },
   "staff software security engineer": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -10305,9 +10305,10 @@
   },
   "anthropic fellows program, the anthropic institute (economics & policy)": {
     "t": false,
-    "c": "stale",
-    "v": "",
-    "a": 0
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "s"
   },
   "applied ai architect": {
     "t": true,
@@ -11324,9 +11325,9 @@
     "b": "s"
   },
   "research engineer, code rl (reinforcement learning)": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -13528,8 +13529,8 @@
   },
   "finance manager, commissions": {
     "t": false,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0
   },
   "financial reporting manager": {
@@ -16096,9 +16097,10 @@
     "b": "s"
   },
   "senior program manager, contracts & analytics": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
     "b": "s"
   },
   "senior site reliability engineer, core ai infrastructure": {
@@ -17022,9 +17024,9 @@
     "b": "s"
   },
   "manager, forward deployed engineering": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -18013,7 +18015,7 @@
   },
   "sr forward deployed engineer": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -18044,9 +18046,9 @@
     "b": "s"
   },
   "sr. forward deployed engineer (fde) - healthcare & life sciences": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -18057,9 +18059,9 @@
     "b": "s"
   },
   "sr. forward deployed engineer (fde) - manufacturing": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -18088,9 +18090,9 @@
     "b": "s"
   },
   "sr. forward deployed engineer - public sector": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -28111,7 +28113,7 @@
   },
   "senior software engineer, atlas clusters platform": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -31908,8 +31910,9 @@
   },
   "sr. software engineer, big data, tvscientific": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
     "b": "s"
   },
   "sr. software engineer - full stack": {
@@ -34825,7 +34828,7 @@
   },
   "backend/api engineer, money as a service": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -35274,7 +35277,7 @@
   },
   "forward deployed engineer, privy": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -35999,7 +36002,7 @@
   },
   "program manager, risk ops enablement": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -36663,7 +36666,7 @@
   },
   "experienced quantitative trader": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -36982,7 +36985,7 @@
   },
   "global security operations center operator": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -37164,7 +37167,7 @@
   },
   "senior / staff applied research software engineer - emerging tech": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -37308,7 +37311,7 @@
   },
   "staff, software engineer (l4)": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -38443,7 +38446,7 @@
   },
   "technical trainer, vce": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -48705,9 +48708,9 @@
     "b": "s"
   },
   "sr. staff forward deployed engineer": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -51072,7 +51075,7 @@
   },
   "senior software engineer, app performance": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -52101,7 +52104,7 @@
   },
   "cnc programmer (starship components) - level 4/5 (2nd shift)": {
     "t": false,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0
   },
@@ -52347,7 +52350,7 @@
   },
   "data center specialist (starlink)": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -53976,7 +53979,7 @@
   },
   "it systems administrator, mission systems": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0,
     "b": "s"
@@ -57142,7 +57145,7 @@
   },
   "sr. cyber assurance analyst, starlink": {
     "t": false,
-    "c": "stale",
+    "c": "low",
     "v": "",
     "a": 0
   },
@@ -66016,9 +66019,9 @@
   },
   "data analytics engineer intern": {
     "t": true,
-    "c": "stale",
-    "v": "",
-    "a": 0,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
     "b": "s"
   },
   "principal research scientist ii central core function operations leader": {
@@ -78776,9 +78779,9 @@
   },
   "research engineer intern": {
     "t": true,
-    "c": "stale",
-    "v": "",
-    "a": 0,
+    "c": "medium",
+    "v": "cs-is-v4",
+    "a": 1,
     "b": "s"
   },
   "naval architecture intern": {
