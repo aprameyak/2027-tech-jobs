@@ -5394,7 +5394,7 @@
   },
   "quality systems engineer ": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -8784,7 +8784,7 @@
   },
   "software product manager, air defense": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -9234,7 +9234,7 @@
   },
   "staff software security engineer": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -11965,7 +11965,7 @@
   },
   "staff software engineer, ios": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -12442,7 +12442,7 @@
   },
   "enterprise product manager": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -18015,7 +18015,7 @@
   },
   "sr forward deployed engineer": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -18649,7 +18649,7 @@
   },
   "staff backend software engineer": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -27126,7 +27126,7 @@
   },
   "senior full-stack engineer": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -28113,7 +28113,7 @@
   },
   "senior software engineer, atlas clusters platform": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -29599,7 +29599,7 @@
   },
   "principal software engineer, ai engineering": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -31376,7 +31376,7 @@
   },
   "apprentice product manager": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -34828,7 +34828,7 @@
   },
   "backend/api engineer, money as a service": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -35277,7 +35277,7 @@
   },
   "forward deployed engineer, privy": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -36002,7 +36002,7 @@
   },
   "program manager, risk ops enablement": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -36666,7 +36666,7 @@
   },
   "experienced quantitative trader": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -36985,7 +36985,7 @@
   },
   "global security operations center operator": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -37167,7 +37167,7 @@
   },
   "senior / staff applied research software engineer - emerging tech": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -37311,7 +37311,7 @@
   },
   "staff, software engineer (l4)": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -38446,7 +38446,7 @@
   },
   "technical trainer, vce": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -38704,7 +38704,7 @@
   },
   "defensive security analyst": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -38726,7 +38726,7 @@
   },
   "deployment strategist - japan forward deployed": {
     "t": false,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0
   },
@@ -38737,7 +38737,7 @@
   },
   "deployment strategist - korea forward deployed": {
     "t": false,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0
   },
@@ -38778,7 +38778,7 @@
   },
   "deployment strategist, new grad - intel, us government": {
     "t": false,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0
   },
@@ -38816,7 +38816,7 @@
   },
   "forward deployed engineer - mixed reality": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -38829,7 +38829,7 @@
   },
   "forward deployed infrastructure engineer - us government": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -39061,7 +39061,7 @@
   },
   "mixed reality developer": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -39160,14 +39160,14 @@
   },
   "senior identity security engineer": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
   },
   "senior software engineer - autonomous systems": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -39181,7 +39181,7 @@
   },
   "senior software engineer, substrate": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -39284,7 +39284,7 @@
   },
   "software engineer - mission manager": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -39371,14 +39371,14 @@
   },
   "technical program manager (tpm)": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
   },
   "technical program manager (tpm) - defense": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -39390,7 +39390,7 @@
   },
   "web application developer - defense": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -43004,7 +43004,7 @@
   },
   "security research engineer": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -43922,7 +43922,7 @@
   },
   "staff full stack software engineer": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -44642,7 +44642,7 @@
   },
   "distributed systems engineer 6 - ad eventing": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -45397,7 +45397,7 @@
   },
   "distributed systems engineer 6 - ads member experience": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -45651,7 +45651,7 @@
   },
   "director, enterprise security (ucan)": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -46151,7 +46151,7 @@
   },
   "director, technical program management - ads foundations, supply & decisioning": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -47402,7 +47402,7 @@
   },
   "sr lead product manager": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -51075,7 +51075,7 @@
   },
   "senior software engineer, app performance": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -52104,7 +52104,7 @@
   },
   "cnc programmer (starship components) - level 4/5 (2nd shift)": {
     "t": false,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0
   },
@@ -52350,7 +52350,7 @@
   },
   "data center specialist (starlink)": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -53979,7 +53979,7 @@
   },
   "it systems administrator, mission systems": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -57145,7 +57145,7 @@
   },
   "sr. cyber assurance analyst, starlink": {
     "t": false,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0
   },
@@ -60031,7 +60031,7 @@
   },
   "senior android engineer": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -63079,7 +63079,7 @@
   },
   "junior trader": {
     "t": false,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0
   },
@@ -63899,7 +63899,7 @@
   },
   "junior accountant": {
     "t": false,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0
   },
@@ -67223,7 +67223,7 @@
   },
   "ml research intern": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -67531,7 +67531,7 @@
   },
   "product designer, internship - us government": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -67544,7 +67544,7 @@
   },
   "product designer, new grad - us government": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "n"
@@ -67612,7 +67612,7 @@
   },
   "associate product manager - vault crm suite": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "n"
@@ -79819,7 +79819,7 @@
   },
   "junior forward deployed engineer": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "cs-is-v2",
     "a": 0
   },
@@ -172961,5 +172961,54 @@
     "c": "high",
     "v": "cs-is-v4",
     "a": 0
+  },
+  "2027 market technology intern (undergraduate)": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "s"
+  },
+  "machine learning scientist ii - marketplace health": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "s"
+  },
+  "sr fullstack engineer": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "s"
+  },
+  "tech lead software engineering sr advisor": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "s"
+  },
+  "ai platform engineer intern - enterprise ai enablement": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "s"
+  },
+  "data analyst intern - spring 2027": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "o"
+  },
+  "summer 2027 data science intern - fire safety research institute": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "s"
   }
 }
