@@ -1,6 +1,6 @@
 # 🎓 New Grad 2027
 
-2018 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+2027 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
@@ -13,14 +13,22 @@
 | ↳ | 2027 University Graduate - Research Scientist/Engineer | San Jose, CA | Spring 2027 | Undergrad | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173589?utm_source=aprameyak) | Dec 8 |
 | ↳ | 2027 University Graduate - Machine Learning Engineer | San Jose, CA | Spring 2027 | Undergrad | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575?utm_source=aprameyak) | Dec 8 |
 | ↳ | 2027 University Graduate - Research Scientist/Engineerr | Seattle, WA | Spring 2027 | Undergrad | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582?utm_source=aprameyak) | Dec 8 |
+| Aechelon Technology | Associate Platform Engineer | South San Francisco, CA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/aechelontechnology/jobs/5407414008?utm_source=aprameyak) | Dec 8 |
 | Cotiviti | Associate Software Engineer | Remote (US) |  | Undergrad | [Apply](https://careers-cotiviti.icims.com/jobs/22412/associate-software-engineer/job?utm_source=aprameyak) | Dec 8 |
 | Eurofins | Entry Level Business Application Specialist | Lancaster, PA |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000165819082?utm_source=aprameyak) | Dec 8 |
+| GRVTY | Junior Software Engineer | <details><summary>**2 locations**</summary>Denver, CO</br>Sterling, VA</details> |  | Undergrad | [Apply](https://job-boards.greenhouse.io/grvty/jobs/4540894009?utm_source=aprameyak) | Dec 8 |
+| ↳ | Junior Software Engineer | Cambridge, MA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/grvty/jobs/4541078009?utm_source=aprameyak) | Dec 8 |
+| GuidePoint Security | Associate Application Security Engineer - Mid-Atlantic region (Remote in VA, MD, PA, NC, DE, NJ, or DC) | Remote (US) |  | Undergrad | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6282580004?gh_jid=6282580004&utm_source=aprameyak) | Dec 8 |
+| Keysight Technologies | Solution Engineer - NAS, Recent Graduate | Santa Clara, CA |  | Undergrad | [Apply](https://jobs.keysight.com/jobs/54646?lang=en-us) | Dec 8 |
+| ↳ | RF/uW Solutions Engineer, Recent Graduate | El Segundo, CA |  | Undergrad | [Apply](https://jobs.keysight.com/jobs/54785?lang=en-us) | Dec 8 |
 | Machina Cognita Technologies | Junior Software Engineer | Northern Virginia, VA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/machinacognita/b4cce243-31a6-425e-9bda-abe650630e24/application?utm_source=aprameyak) | Dec 8 |
 | ↳ | Junior Software Engineer | Lafayette, IN |  | Undergrad | [Apply](https://jobs.ashbyhq.com/machinacognita/cc6c1d20-11a1-4142-b8c2-1b513b7119e6/application?utm_source=aprameyak) | Dec 8 |
 | ↳ | Junior Software Engineer | Carlsbad, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/machinacognita/f34f48b7-9890-4426-878f-5ee92e8dc119/application?utm_source=aprameyak) | Dec 8 |
 | ↳ | Junior Machine Learning Engineer | Carlsbad, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/machinacognita/d1eb1bee-f888-4af2-8933-e4425ee6556d/application?utm_source=aprameyak) | Dec 8 |
 | Mayo Clinic | Associate Software Engineer - IS Mod - Limited Tenure | Rochester, MN |  | Undergrad | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/397292?utm_source=aprameyak) | Dec 8 |
 | Nebo | Entry-Level Full Stack Engineering (or Externship) | Remote (US) |  | Undergrad | [Apply](https://neboagency.applytojob.com/apply/oQXkB2Hsrw/EntryLevel-Full-Stack-Engineering-or-Externship?utm_source=aprameyak) | Dec 8 |
+| Peraton | Software Engineering, Associate - Herndon, VA | Herndon, VA |  | Undergrad | [Apply](https://careers-peraton.icims.com/jobs/182597/software-engineering%2c-associate---herndon%2c-va/job?utm_source=aprameyak) | Dec 8 |
+| Persona AI | Engineer I, SW Infrastructure | Houston, TX |  | Undergrad | [Apply](https://jobs.ashbyhq.com/persona.ai/6dfbf2fb-1154-445b-8fde-258f513be83a/application?utm_source=aprameyak) | Dec 8 |
 | Prolific | Psychology - Graduates - AI Training | Remote (US) |  | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4854749101?utm_source=aprameyak) | Dec 8 |
 | ↳ | Psychology - Graduates - AI Training - Belfast, UK | Remote (US) |  | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4868707101?utm_source=aprameyak) | Dec 8 |
 | ↳ | Psychology - Graduates - AI Training - Birmingham, UK | Remote (US) |  | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4868698101?utm_source=aprameyak) | Dec 8 |
@@ -34,6 +42,7 @@
 | ↳ | Psychology - Graduates - AI Training - Edinburgh, UK | Remote (US) |  | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4868699101?utm_source=aprameyak) | Dec 8 |
 | ↳ | Psychology - Graduates - AI Training - El Paso, US | Remote (US) |  | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4854760101?utm_source=aprameyak) | Dec 8 |
 | ↳ | Psychology - Graduates - AI Training - Glasgow, UK | Remote (US) |  | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4868701101?utm_source=aprameyak) | Dec 8 |
+| SAS | Sr Associate Data Scientist- Agent Development | Cary, NC |  | Undergrad | [Apply](https://careers-sas.icims.com/jobs/49600/sr-associate-data-scientist--agent-development/job?utm_source=aprameyak) | Dec 8 |
 | Wonderbrands | IT Technical Support Analyst (Open to New Graduates) | Etobicoke, ON |  | Undergrad | [Apply](https://careersen-wonderbrands.icims.com/jobs/31448/it-technical-support-analyst-%28open-to-new-graduates%29/job?utm_source=aprameyak) | Dec 8 |
 | Interco | Junior Software Developer | St. Louis, MO |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/Interco/744000165755740?utm_source=aprameyak) | Dec 7 |
 | Lutron | Project UX Designer 2027 - Philadelphia, PA | Philadelphia, PA |  | Undergrad | [Apply](https://studentopportunities-lutron.icims.com/jobs/5473/project-ux-designer-2027---philadelphia%2c-pa/job?utm_source=aprameyak) | Dec 7 |
