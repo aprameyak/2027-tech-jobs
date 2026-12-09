@@ -37,8 +37,8 @@
   },
   "analytics engineer ii": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "medium",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -5393,9 +5393,9 @@
     "b": "s"
   },
   "quality systems engineer ": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -8783,9 +8783,9 @@
     "b": "s"
   },
   "software product manager, air defense": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -9234,8 +9234,8 @@
   },
   "staff software security engineer": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -18015,8 +18015,8 @@
   },
   "sr forward deployed engineer": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -28113,8 +28113,8 @@
   },
   "senior software engineer, atlas clusters platform": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -34828,8 +34828,8 @@
   },
   "backend/api engineer, money as a service": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "medium",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -35277,8 +35277,8 @@
   },
   "forward deployed engineer, privy": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "medium",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -36001,9 +36001,9 @@
     "b": "s"
   },
   "program manager, risk ops enablement": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -36666,8 +36666,8 @@
   },
   "experienced quantitative trader": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -36985,8 +36985,8 @@
   },
   "global security operations center operator": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "medium",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -37167,8 +37167,8 @@
   },
   "senior / staff applied research software engineer - emerging tech": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -37311,8 +37311,8 @@
   },
   "staff, software engineer (l4)": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -38446,8 +38446,8 @@
   },
   "technical trainer, vce": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "low",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -51075,8 +51075,8 @@
   },
   "senior software engineer, app performance": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -52104,8 +52104,8 @@
   },
   "cnc programmer (starship components) - level 4/5 (2nd shift)": {
     "t": false,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0
   },
   "commercial counsel, starlink": {
@@ -52350,8 +52350,8 @@
   },
   "data center specialist (starlink)": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "medium",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -53979,8 +53979,8 @@
   },
   "it systems administrator, mission systems": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -57144,9 +57144,9 @@
     "v": ""
   },
   "sr. cyber assurance analyst, starlink": {
-    "t": false,
-    "c": "stale",
-    "v": "",
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0
   },
   "sr. database reliability engineer": {
@@ -65539,9 +65539,10 @@
     "b": "o"
   },
   "structures engineering internship - spring 2027": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
     "b": "o"
   },
   "vehicle integration & test internship - spring 2027": {
