@@ -26725,7 +26725,7 @@
   },
   "product design manager, design systems": {
     "t": true,
-    "c": "low",
+    "c": "stale",
     "v": "",
     "a": 0,
     "b": "s"
@@ -173010,5 +173010,24 @@
     "v": "cs-is-v4",
     "a": 1,
     "b": "s"
+  },
+  "robotics engineering intern - summer 2027": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "s"
+  },
+  "video editor \u2013 ai training & evaluation (pooling: future opportunities)": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "data architecture practice lead (internal only)": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
   }
 }
