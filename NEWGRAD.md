@@ -1,11 +1,29 @@
 # 🎓 New Grad 2027
 
-2027 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+2045 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| Datalab USA | Programmer Analyst - Marketing Analytics (entry-level data scientist) | Germantown, MD |  | Undergrad | [Apply](https://jobs.lever.co/datalabusa/bcbca84c-35b2-4d7d-aa9b-e3a0405e8cf3?utm_source=aprameyak) | Dec 9 |
+| GRVTY | Junior Software Engineer | Sterling, VA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/grvty/jobs/4540874009?utm_source=aprameyak) | Dec 9 |
+| ↳ | Junior Systems Engineer | Sterling, VA |  | Masters | [Apply](https://job-boards.greenhouse.io/grvty/jobs/4540736009?utm_source=aprameyak) | Dec 9 |
+| HireHawk | Junior Backend Software Engineer (Remote) \| United States | Remote (US) |  | Undergrad | [Apply](https://apply.workable.com/hirehawk/j/75F5135280/) | Dec 9 |
+| Keysight Technologies | Solutions Engineer (Recent Graduate) | Arlington Heights, IL |  | Undergrad | [Apply](https://jobs.keysight.com/jobs/53913?lang=en-us) | Dec 9 |
+| ↳ | Solutions Engineer (Recent Graduate) | <details><summary>**2 locations**</summary>Ottawa, ON</br>Mississauga, ON</details> |  | Undergrad | [Apply](https://jobs.keysight.com/jobs/53912?lang=en-us) | Dec 9 |
+| NewsBreak | Data Infra Engineer, New Grad | Mountain View, CA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/newsbreak/jobs/4735078006?utm_source=aprameyak) | Dec 9 |
+| ↳ | Data Infra Engineer, New Grad | Mountain View, CA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/newsbreak/jobs/4735080006?utm_source=aprameyak) | Dec 9 |
+| Rivian | Early Career - AI Platform, Autonomy | Palo Alto, CA |  | Undergrad | [Apply](https://careers.rivian.com/jobs/37688?lang=en-us) | Dec 9 |
+| The Boeing Company | F-15 Mission Systems Associate Software Engineer | Berkeley, MO |  | Masters | [Apply](https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Berkeley-MO/F-15-Mission-Systems-Associate-Software-Engineer_JR2026529225?utm_source=aprameyak) | Dec 9 |
+| ZS | Business Technology Solutions Associate Consultant - Veeva | <details><summary>**11 locations**</summary>Chicago, IL</br>New York, NY</br>Boston, MA</br>Princeton, NJ</br>Philadelphia, PA</br>Bethesda, MD</br>Evanston, IL</br>South San Francisco, CA</br>Bellevue, WA</br>San Diego, CA</br>Thousand Oaks, CA</details> |  | Undergrad | [Apply](https://jobs.zs.com/jobs/32114?lang=en-us) | Dec 9 |
+| ↳ | Digital Customer Experience Associate Consultant | <details><summary>**6 locations**</summary>Philadelphia, PA</br>Princeton, NJ</br>New York, NY</br>Boston, MA</br>Chicago, IL</br>South San Francisco, CA</details> |  | Undergrad | [Apply](https://jobs.zs.com/jobs/89570?lang=en-us) | Dec 9 |
+| ↳ | Business Systems Analyst - Associate Consultant | South San Francisco, CA |  | Masters | [Apply](https://jobs.zs.com/jobs/70201?lang=en-us) | Dec 9 |
+| ↳ | Business Technology Solutions Associate Consultant - Salesforce Health/Life Sciences Cloud | <details><summary>**4 locations**</summary>Princeton, NJ</br>Philadelphia, PA</br>Boston, MA</br>New York, NY</details> |  | Undergrad | [Apply](https://jobs.zs.com/jobs/88938?lang=en-us) | Dec 9 |
+| ↳ | Associate Consultant, Scientific Data & AI | Boston, MA |  | Undergrad | [Apply](https://jobs.zs.com/jobs/69590?lang=en-us) | Dec 9 |
+| ↳ | Decision Analytics Associate Consultant- Digital Customer Experience | <details><summary>**5 locations**</summary>Princeton, NJ</br>Philadelphia, PA</br>New York, NY</br>Boston, MA</br>South San Francisco, CA</details> |  | Undergrad | [Apply](https://jobs.zs.com/jobs/31533?lang=en-us) | Dec 9 |
+| ↳ | Business Technology Solutions Consultant- Emerging Pharma | <details><summary>**2 locations**</summary>New York, NY</br>Boston, MA</details> |  | Undergrad | [Apply](https://jobs.zs.com/jobs/33752?lang=en-us) | Dec 9 |
+| ↳ | Business Technology Solutions Associate Consultant- Emerging Pharma | <details><summary>**2 locations**</summary>Boston, MA</br>New York, NY</details> |  | Undergrad | [Apply](https://jobs.zs.com/jobs/32054?lang=en-us) | Dec 9 |
 | Adobe | 2027 University Graduate - Applied Scientist | Seattle, WA | Spring 2027 | Undergrad | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Applied-Scientist_R173577?utm_source=aprameyak) | Dec 8 |
 | ↳ | 2027 University Graduate - User Researcher | San Jose, CA | Spring 2027 | Undergrad | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---User-Researcher_R173576?utm_source=aprameyak) | Dec 8 |
 | ↳ | 2027 University Graduate - Research Scientist | San Jose, CA | Spring 2027 | Undergrad | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173587?utm_source=aprameyak) | Dec 8 |

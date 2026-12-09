@@ -1,11 +1,15 @@
 # 🔄 Off-Cycle Internships & Co-ops
 
-1325 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1329 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START offcycle -->
 
 | Company | Role | Location | Season / Term | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | ------------- | --------- | ---------------- | ----------- |
+| Rivian | Technical Product Management Intern - Product Management Product Development (Spring 2027 Co-Op) | Palo Alto, CA | Co-op | Undergrad | [Apply](https://careers.rivian.com/jobs/33793?lang=en-us) | Dec 9 |
+| ↳ | Engineering Intern - ML Compilers (Spring 2027 Co-op) | Palo Alto, CA | Co-op | Undergrad | [Apply](https://careers.rivian.com/jobs/33829?lang=en-us) | Dec 9 |
+| Rochester Regional Health | RIT Co-op: Web Applications | <details><summary>**2 locations**</summary>Riedman - Remote, United States</br>Riedman Campus, United States</details> | Co-op | Undergrad | [Apply](https://rrhs.wd5.myworkdayjobs.com/en-US/RRH/job/Riedman---Remote/RIT-Co-op--Web-Applications_REQ_233333?utm_source=aprameyak) | Dec 9 |
+| University of Nevada, Reno | Student Worker - Junior Web Developer | University of Nevada, Reno - Main Campus, United States | Co-op | Undergrad | [Apply](https://nshe.wd1.myworkdayjobs.com/en-US/UNR-external/job/University-of-Nevada-Reno---Main-Campus/Student-Worker---Junior-Web-Developer_R0154512?utm_source=aprameyak) | Dec 9 |
 | ASML | Internship/Co-op: Data Engineer | San Diego, CA | Co-op | Undergrad | [Apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship-Co-op--Data-Engineer_J-00360239?utm_source=aprameyak) | Dec 8 |
 | Grow Financial | Systems Analyst Intern- Spring 2027 | Remote (US) | Spring 2027 | Masters | [Apply](https://careers-growfinancial.icims.com/jobs/2977/systems-analyst-intern--spring-2027/job?utm_source=aprameyak) | Dec 8 |
 | Lennox | EHS & Security Technology Analyst - Co-Op | Richardson, TX | Co-op | Undergrad | [Apply](https://uscareers-lennox.icims.com/jobs/61029/ehs-%26-security-technology-analyst---co-op/job?utm_source=aprameyak) | Dec 8 |

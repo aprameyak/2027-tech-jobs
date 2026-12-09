@@ -1,11 +1,53 @@
 # ☀️ Summer 2027 Internships
 
-5920 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+5962 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
+| Baxter International | Intern - Data Science | Round Lake, IL | Undergrad | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---Data-Science_JR-214618-1?utm_source=aprameyak) | Dec 9 |
+| Blue Cross and Blue Shield of Kansas | Cyber security/IAM intern | Topeka, United States | Undergrad | [Apply](https://bcbsks.wd1.myworkdayjobs.com/en-US/external/job/Topeka/Cyber-security-IAM-intern_R2026439?utm_source=aprameyak) | Dec 9 |
+| CornerStone Partners | AI and Automation Intern - Summer 2027 | Remote (US) | Undergrad | [Apply](https://csptest2025.applytojob.com/apply/zkjZABQZka/AI-And-Automation-Intern-Summer-2027?utm_source=aprameyak) | Dec 9 |
+| Emerson Electric | Cloud Software Engineering Intern | Austin, TX | Undergrad | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995?utm_source=aprameyak) | Dec 9 |
+| Honeywell | Cyber Security Intern – Identity & Access Management (IAM) | Phoenix, AZ | Undergrad | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158455?utm_source=aprameyak) | Dec 9 |
+| Idaho National Laboratory | Digital Twin Development internship - Summer 2027 | Idaho Falls, ID | Undergrad | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/intern/job/2322?utm_source=aprameyak) | Dec 9 |
+| ↳ | SI-assisted Sample Inventory and Data Management Intern – Summer 2027 | Idaho Falls, ID | Undergrad | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/intern/job/2451?utm_source=aprameyak) | Dec 9 |
+| Keysight Technologies | AI and Business Analytics Intern | Santa Rosa, CA | Undergrad | [Apply](https://jobs.keysight.com/jobs/58523?lang=en-us) | Dec 9 |
+| ↳ | Applied AI Intern – RAG & Agents | Santa Rosa, CA | Undergrad | [Apply](https://jobs.keysight.com/jobs/58554?lang=en-us) | Dec 9 |
+| ↳ | Agentic AI — PhD Intern (Modeling Agent) | Sacramento, CA | PhD | [Apply](https://jobs.keysight.com/jobs/54739?lang=en-us) | Dec 9 |
+| ↳ | IT Engineer, Generalist, Intern | Colorado Springs, CO | Undergrad | [Apply](https://jobs.keysight.com/jobs/54722?lang=en-us) | Dec 9 |
+| ↳ | IT Engineer Generalist, Intern | Santa Rosa, CA | Undergrad | [Apply](https://jobs.keysight.com/jobs/54716?lang=en-us) | Dec 9 |
+| ↳ | IT Engineering Intern | Colorado Springs, CO | Undergrad | [Apply](https://jobs.keysight.com/jobs/54649?lang=en-us) | Dec 9 |
+| ↳ | Process AI Automation, Intern | Austin, TX | Undergrad | [Apply](https://jobs.keysight.com/jobs/54637?lang=en-us) | Dec 9 |
+| LinkedIn | Information Security Engineering Intern (Detection & Response), Summer 2027 | Sunnyvale, CA | Undergrad | [Apply](https://jobs.smartrecruiters.com/LinkedIn3/744000166069249?utm_source=aprameyak) | Dec 9 |
+| Medpace | Information Security Intern- Summer 2027 | Cincinnati, OH | Undergrad | [Apply](https://careers.medpace.com/jobs/14180?lang=en-us) | Dec 9 |
+| Monolithic Power Systems | IT Helpdesk Intern | San Jose, CA | Undergrad | [Apply](https://monolithicpower.wd12.myworkdayjobs.com/en-US/MPS_Careers/job/San-Jose-CA/IT-Helpdesk-Intern_R-2181?utm_source=aprameyak) | Dec 9 |
+| Nokia | Technical Documentation Writer Summer Intern | Remote (US) | Undergrad | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42523?utm_source=aprameyak) | Dec 9 |
+| OneMain Financial | Technology Intern | <details><summary>**2 locations**</summary>Baltimore, MD</br>Evansville, IN</details> | Undergrad | [Apply](https://myhrhome.wd1.myworkdayjobs.com/en-US/OneMainCareers/job/Baltimore-MD/Technology-Intern_R2612-53477?utm_source=aprameyak) | Dec 9 |
+| RAVE Aerospace | Intern - Product Support Engineering | Brea, CA | Undergrad | [Apply](https://apply.workable.com/raveaerospace/j/567199A75F/) | Dec 9 |
+| ↳ | Intern - Software Release Management | Brea, CA | Undergrad | [Apply](https://apply.workable.com/raveaerospace/j/8991373FD4/) | Dec 9 |
+| Rivian | Computer Vision Software - Summer 2027 Internships | <details><summary>**5 locations**</summary>Palo Alto, CA</br>Irvine, CA</br>Plymouth, MI</br>Atlanta, GA</br>Normal, IL</details> | Undergrad | [Apply](https://careers.rivian.com/jobs/34315?lang=en-us) | Dec 9 |
+| Ryan | Summer 2027 Intern, Business Solutions | Plano, TX | Undergrad | [Apply](https://ryan.wd1.myworkdayjobs.com/en-US/RyanCareers/job/Plano/Summer-2027-Intern--Business-Solutions_R0020816-1?utm_source=aprameyak) | Dec 9 |
+| ↳ | Summer 2027 Intern, Business Solutions | Plano, TX | Undergrad | [Apply](https://ryan.wd1.myworkdayjobs.com/en-US/RyanCareers/job/Plano/Summer-2027-Intern--Business-Solutions_R0020812-1?utm_source=aprameyak) | Dec 9 |
+| ↳ | Summer 2027 Intern, Business Solutions | Plano, TX | Undergrad | [Apply](https://ryan.wd1.myworkdayjobs.com/en-US/RyanCareers/job/Plano/Summer-2027-Intern--Business-Solutions_R0020814-1?utm_source=aprameyak) | Dec 9 |
+| ↳ | Summer 2027 Intern, Application Development | Burlington, MA | Undergrad | [Apply](https://ryan.wd1.myworkdayjobs.com/en-US/RyanCareers/job/Burlington/Summer-2027-Intern--Application-Development_R0020810-1?utm_source=aprameyak) | Dec 9 |
+| ↳ | Summer 2027 Intern, UX Design | Plano, TX | Undergrad | [Apply](https://ryan.wd1.myworkdayjobs.com/en-US/RyanCareers/job/Plano/Summer-2027-Intern--UX-Design_R0020873-1?utm_source=aprameyak) | Dec 9 |
+| Samsung | Data Engineer Intern | Plano, TX | Undergrad | [Apply](https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Data-Engineer-Intern_R122374?utm_source=aprameyak) | Dec 9 |
+| ↳ | RAN System Performance Intern | Plano, TX | Undergrad | [Apply](https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/RAN-System-Performance-Intern_R122138?utm_source=aprameyak) | Dec 9 |
+| ↳ | Software Development Engineer - Intern | Mountain View, CA | Undergrad | [Apply](https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/645-Clyde-Avenue-Mountain-View-CA-USA/Software-Development-Engineer---Intern_R122018?utm_source=aprameyak) | Dec 9 |
+| ↳ | 5G vRAN Automation Intern | Plano, TX | Undergrad | [Apply](https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/XMLNAME-5G-vRAN-Automation-Intern_R122025?utm_source=aprameyak) | Dec 9 |
+| ↳ | Business Operations & Data Analytics Intern | Plano, TX | Undergrad | [Apply](https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Business-Operations---Data-Analytics-Intern_R122135?utm_source=aprameyak) | Dec 9 |
+| ↳ | Product Management Tools and Automation Intern | Plano, TX | Undergrad | [Apply](https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Product-Management-Tools-and-Automation-Intern_R122022?utm_source=aprameyak) | Dec 9 |
+| Samsung Research America | 2027 Summer Intern, ML Research Engineer (AI Agent Security) | Mountain View, CA | Undergrad | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002?utm_source=aprameyak) | Dec 9 |
+| State of North Carolina | River Basin Plan StoryMaps (ESRI/AGOL) Intern | Raleigh Wake | Undergrad | [Apply](https://nc.wd108.myworkdayjobs.com/en-US/NC_Careers/job/Raleigh-Wake/River-Basin-Plan-StoryMaps--ESRI-AGOL-_JR-129781?utm_source=aprameyak) | Dec 9 |
+| T-Mobile | Summer 2027 Assoc AI Engineer Internship | <details><summary>**2 locations**</summary>Overland Park, KS</br>Frisco, TX</details> | Undergrad | [Apply](https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Overland-Park-Kansas/Summer-2027-Assoc-AI-Engineer-Internship_REQ380492?utm_source=aprameyak) | Dec 9 |
+| United Wholesale Mortgage | 2027 Enterprise Technology Summer Internship Program | Remote (US) | Undergrad | [Apply](https://careers-uwmcareers.icims.com/jobs/17106/2027-enterprise-technology-summer-internship-program/job?utm_source=aprameyak) | Dec 9 |
+| Vertex Pharmaceuticals | Summer 2027 Intern, Statistical Programming | Boston, MA | Undergrad | [Apply](https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411-1?utm_source=aprameyak) | Dec 9 |
+| ViaSat | Software Engineer Intern | Carlsbad, CA | Undergrad | [Apply](https://careers.viasat.com/jobs/12557?lang=en-us) | Dec 9 |
+| Williams International | (4) Intern - Full Stack Developer (Summer 2027) | Pontiac, MI | Undergrad | [Apply](https://recruiting.ultipro.com/WIL1006WI/JobBoard/b5d9d0d6-a149-4636-95d5-8dfede315cab/OpportunityDetail?opportunityId=85f3c1c1-2222-4aad-913e-782cf9c14ef5&utm_source=aprameyak) | Dec 9 |
+| ZOLL Medical | IT Application Intern | Pittsburgh, PA | Undergrad | [Apply](https://zoll.wd5.myworkdayjobs.com/en-US/ZOLLMedicalCorp/job/Pittsburgh-PA/IT-Application-Intern_R21061?utm_source=aprameyak) | Dec 9 |
+| Zoox | UX Researcher Intern, Rider Experience [Summer 2027] | Foster City, CA | Undergrad | [Apply](https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d?utm_source=aprameyak) | Dec 9 |
 | Allegion | Summer Intern - Product Management | Carmel, IN | Undergrad | [Apply](https://allegion.wd5.myworkdayjobs.com/en-US/EarlyTalent_Careers/job/Carmel-IN/Summer-Intern---Product-Management_JR37369?utm_source=aprameyak) | Dec 8 |
 | ↳ | Summer Intern - User Experience (UX) | Golden, CO | Undergrad | [Apply](https://allegion.wd5.myworkdayjobs.com/en-US/EarlyTalent_Careers/job/Golden-CO/Summer-Intern---User-Experience--UX-_JR37673?utm_source=aprameyak) | Dec 8 |
 | ↳ | Summer Intern - Software Systems Engineering | Golden, CO | Masters | [Apply](https://allegion.wd5.myworkdayjobs.com/en-US/EarlyTalent_Careers/job/Golden-CO/Summer-Intern---Software-Systems-Engineering_JR37395?utm_source=aprameyak) | Dec 8 |
