@@ -4388,8 +4388,9 @@
   },
   "mission software engineer, air vehicle autonomy, c++": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
     "b": "s"
   },
   "mission software engineer, air vehicle autonomy, frontend": {
@@ -4400,8 +4401,9 @@
   },
   "mission software engineer, air vehicle autonomy, genswe": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
     "b": "s"
   },
   "mission software engineer - connected warfare": {
@@ -5529,8 +5531,9 @@
   },
   "robotics software engineer, air vehicle autonomy": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
     "b": "s"
   },
   "robotics software engineer, behaviors": {
@@ -9137,9 +9140,9 @@
     "b": "s"
   },
   "staff robotics software engineer, air vehicle autonomy": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -55945,9 +55948,9 @@
     "b": "s"
   },
   "reliability engineer (starlink/akoustis)": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
