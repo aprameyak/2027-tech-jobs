@@ -1,11 +1,15 @@
 # 🔄 Off-Cycle Internships & Co-ops
 
-1329 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1333 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START offcycle -->
 
 | Company | Role | Location | Season / Term | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | ------------- | --------- | ---------------- | ----------- |
+| Generac | Software Engineer co-op | Toronto, ON | Co-op | Undergrad | [Apply](https://generac.wd5.myworkdayjobs.com/en-US/external/job/Toronto-Canada/Software-Engineer-co-op_JR19063?utm_source=aprameyak) | Dec 10 |
+| Idaho National Laboratory | Cyber-Informed Engineering - Engineering Use Case and Model Development Intern - Spring 2027 | Idaho Falls, ID | Spring 2027 | Undergrad | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/intern/job/2500?utm_source=aprameyak) | Dec 10 |
+| Montgomery Investment Technology, Inc. | Computer Programming Internship Winter 2027 | Remote (US) | Winter 2027 | Undergrad | [Apply](https://fintools.applytojob.com/apply/o7r6gV8IMh/Computer-Programming-Internship-Winter-2027?utm_source=aprameyak) | Dec 10 |
+| UMG Contingent Worker Company | BI Analyst Co-op | Remote (US) | Co-op | Undergrad | [Apply](https://umusic.wd5.myworkdayjobs.com/en-US/umgpp/job/Remote-Massachusetts/BI-Analyst-Co-op_UMG-28052?utm_source=aprameyak) | Dec 10 |
 | Rivian | Technical Product Management Intern - Product Management Product Development (Spring 2027 Co-Op) | Palo Alto, CA | Co-op | Undergrad | [Apply](https://careers.rivian.com/jobs/33793?lang=en-us) | Dec 9 |
 | ↳ | Engineering Intern - ML Compilers (Spring 2027 Co-op) | Palo Alto, CA | Co-op | Undergrad | [Apply](https://careers.rivian.com/jobs/33829?lang=en-us) | Dec 9 |
 | Rochester Regional Health | RIT Co-op: Web Applications | <details><summary>**2 locations**</summary>Riedman - Remote, United States</br>Riedman Campus, United States</details> | Co-op | Undergrad | [Apply](https://rrhs.wd5.myworkdayjobs.com/en-US/RRH/job/Riedman---Remote/RIT-Co-op--Web-Applications_REQ_233333?utm_source=aprameyak) | Dec 9 |
