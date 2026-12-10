@@ -1,14 +1,17 @@
 # 🔄 Off-Cycle Internships & Co-ops
 
-1333 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1336 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START offcycle -->
 
 | Company | Role | Location | Season / Term | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | ------------- | --------- | ---------------- | ----------- |
+| Axcelis | Data Scientist Co-op | Beverly, MA | Co-op | Undergrad | [Apply](https://axcelis.wd1.myworkdayjobs.com/en-US/axcelis/job/Beverly-MA/Data-Scientist-Co-op_12184?utm_source=aprameyak) | Dec 10 |
+| Excellus BCBS | College Intern - Spring 2027 - AI Engineering (Multiple Openings Available) | <details><summary>**6 locations**</summary>Rochester, United States</br>Buffalo, United States</br>Utica, United States</br>Dewitt, United States</br>Binghamton, United States</br>Albany, United States</details> | Spring 2027 | Undergrad | [Apply](https://lthc.wd1.myworkdayjobs.com/en-US/excellusbcbscareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463-2?utm_source=aprameyak) | Dec 10 |
 | Generac | Software Engineer co-op | Toronto, ON | Co-op | Undergrad | [Apply](https://generac.wd5.myworkdayjobs.com/en-US/external/job/Toronto-Canada/Software-Engineer-co-op_JR19063?utm_source=aprameyak) | Dec 10 |
 | Idaho National Laboratory | Cyber-Informed Engineering - Engineering Use Case and Model Development Intern - Spring 2027 | Idaho Falls, ID | Spring 2027 | Undergrad | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/intern/job/2500?utm_source=aprameyak) | Dec 10 |
 | Montgomery Investment Technology, Inc. | Computer Programming Internship Winter 2027 | Remote (US) | Winter 2027 | Undergrad | [Apply](https://fintools.applytojob.com/apply/o7r6gV8IMh/Computer-Programming-Internship-Winter-2027?utm_source=aprameyak) | Dec 10 |
+| The Walt Disney Company | Antipiracy Technical Intern, Spring 2027 | Burbank, CA | Spring 2027 | Undergrad | [Apply](https://disney.wd5.myworkdayjobs.com/en-US/disneycareerdc/job/Burbank-CA-USA/Antipiracy-Technical-Intern--Spring-2027_10162685?utm_source=aprameyak) | Dec 10 |
 | UMG Contingent Worker Company | BI Analyst Co-op | Remote (US) | Co-op | Undergrad | [Apply](https://umusic.wd5.myworkdayjobs.com/en-US/umgpp/job/Remote-Massachusetts/BI-Analyst-Co-op_UMG-28052?utm_source=aprameyak) | Dec 10 |
 | Rivian | Technical Product Management Intern - Product Management Product Development (Spring 2027 Co-Op) | Palo Alto, CA | Co-op | Undergrad | [Apply](https://careers.rivian.com/jobs/33793?lang=en-us) | Dec 9 |
 | ↳ | Engineering Intern - ML Compilers (Spring 2027 Co-op) | Palo Alto, CA | Co-op | Undergrad | [Apply](https://careers.rivian.com/jobs/33829?lang=en-us) | Dec 9 |

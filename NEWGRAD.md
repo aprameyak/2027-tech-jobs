@@ -1,19 +1,24 @@
 # 🎓 New Grad 2027
 
-2053 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+2058 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
 | Amentum | Entry Level Software Engineer | Dahlgren, VA |  | Undergrad | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177513?utm_source=aprameyak) | Dec 10 |
+| Calamos Investments | Associate Data Scientist | Chicago, IL |  | Undergrad | [Apply](https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=06c47fa5-a897-468d-8eaa-018d970491c0&utm_source=aprameyak) | Dec 10 |
 | Epiq Systems | Associate Platform Engineer | Tampa, FL |  | Undergrad | [Apply](https://epiqsystems.wd503.myworkdayjobs.com/en-US/Epiq_Careers/job/Tampa-FL/Associate-Platform-Engineer_R0035191?utm_source=aprameyak) | Dec 10 |
 | Infinitive | Consultant, Business Analysis (2027) | Remote (US) |  | Undergrad | [Apply](https://infinitive.applytojob.com/apply/ClkUX1XrBl/Consultant-Business-Analysis-2027?utm_source=aprameyak) | Dec 10 |
 | ↳ | Consultant, Technology (2027) | Remote (US) |  | Undergrad | [Apply](https://infinitive.applytojob.com/apply/oxNOKtQIux/Consultant-Technology-2027?utm_source=aprameyak) | Dec 10 |
+| ManTech | Junior Data Analyst | Remote (US) |  | Undergrad | [Apply](https://careers.mantech.com/en_US/careers/JobDetail/Junior-Data-Analyst/67459) | Dec 10 |
 | Montgomery Investment Technology, Inc. | Quantitative Finance Analyst 2027 | Remote (US) |  | Undergrad | [Apply](https://fintools.applytojob.com/apply/ewazvYEwOK/Quantitative-Finance-Analyst-2027?utm_source=aprameyak) | Dec 10 |
 | OTR Solutions | Junior Salesforce Platform Engineer | Roswell, GA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/otrcapital1/jobs/8978284002?utm_source=aprameyak) | Dec 10 |
 | Parasail | Forward Deploy Engineer, Model Inference (New Graduate '27) | San Mateo, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/parasail/da595923-4e35-4ba1-875d-383276069cf7/application?utm_source=aprameyak) | Dec 10 |
+| Schnucks | Junior Software Engineer | Schnucks Store Support Center (Corporate Office), United States |  | Undergrad | [Apply](https://schnucks.wd5.myworkdayjobs.com/en-US/SchnucksCareers/job/Schnucks-Store-Support-Center-Corporate-Office/Junior-Software-Engineer_R-0045538?utm_source=aprameyak) | Dec 10 |
 | Sinclair | Associate Engineer, Software Development | Seattle, WA |  | Undergrad | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17757?utm_source=aprameyak) | Dec 10 |
+| Susquehanna International Group | Associate Linux/Windows Engineer - New Grad | Remote (US) |  | Undergrad | [Apply](https://careers-sig.icims.com/jobs/15677/associate-linux-windows-engineer---new-grad/job?utm_source=aprameyak) | Dec 10 |
+| ZS | Associate Data Engineer (AWS & ML) | Toronto, ON |  | Undergrad | [Apply](https://jobs.zs.com/jobs/90456?lang=en-us) | Dec 10 |
 | Datalab USA | Programmer Analyst - Marketing Analytics (entry-level data scientist) | Germantown, MD |  | Undergrad | [Apply](https://jobs.lever.co/datalabusa/bcbca84c-35b2-4d7d-aa9b-e3a0405e8cf3?utm_source=aprameyak) | Dec 9 |
 | GRVTY | Junior Software Engineer | Sterling, VA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/grvty/jobs/4540874009?utm_source=aprameyak) | Dec 9 |
 | ↳ | Junior Systems Engineer | Sterling, VA |  | Masters | [Apply](https://job-boards.greenhouse.io/grvty/jobs/4540736009?utm_source=aprameyak) | Dec 9 |
