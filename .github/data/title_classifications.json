@@ -7668,8 +7668,9 @@
   },
   "senior software engineer, radar": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
     "b": "s"
   },
   "senior software engineer, rail": {
@@ -13068,8 +13069,9 @@
   },
   "machine learning engineer iii, search relevance": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
     "b": "s"
   },
   "manager, business development": {
