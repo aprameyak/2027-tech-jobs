@@ -174086,5 +174086,42 @@
     "c": "high",
     "v": "cs-is-v4",
     "a": 0
+  },
+  "spring 2027 quality co-op": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "o"
+  },
+  "senior consultant (budgetpro)": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "technical solutions specialist, payments": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "gestionnaire de programme \u2013 program manager": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "directeur.rice principal.e, plateforme et s\u00e9curit\u00e9 \u2013 senior director, platform and security": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "sr. design engineer, android + design systems": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
   }
 }
