@@ -175467,5 +175467,29 @@
     "v": "cs-is-v4",
     "a": 1,
     "b": "s"
+  },
+  "principal rf systems production manager 1": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "rf systems engineer subject matter expert": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "senior full-stack developer - hybrid": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "developer experience (devex) engineer": {
+    "t": true,
+    "c": "medium",
+    "v": "cs-is-v4",
+    "a": 0
   }
 }
