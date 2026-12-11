@@ -11969,8 +11969,8 @@
   },
   "staff software engineer, ios": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -12446,8 +12446,8 @@
   },
   "enterprise product manager": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -18655,8 +18655,8 @@
   },
   "staff backend software engineer": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -27132,8 +27132,8 @@
   },
   "senior full-stack engineer": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -31382,8 +31382,8 @@
   },
   "apprentice product manager": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "medium",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -38711,8 +38711,8 @@
   },
   "defensive security analyst": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -38732,9 +38732,9 @@
     "v": ""
   },
   "deployment strategist - japan forward deployed": {
-    "t": false,
-    "c": "stale",
-    "v": "",
+    "t": true,
+    "c": "medium",
+    "v": "cs-is-v4",
     "a": 0
   },
   "deployment strategist - japan government": {
@@ -38743,9 +38743,9 @@
     "v": ""
   },
   "deployment strategist - korea forward deployed": {
-    "t": false,
-    "c": "stale",
-    "v": "",
+    "t": true,
+    "c": "medium",
+    "v": "cs-is-v4",
     "a": 0
   },
   "deployment strategist - spain": {
@@ -38785,9 +38785,10 @@
   },
   "deployment strategist, new grad - intel, us government": {
     "t": false,
-    "c": "stale",
-    "v": "",
-    "a": 0
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "n"
   },
   "devops engineer": {
     "t": true,
@@ -38823,8 +38824,8 @@
   },
   "forward deployed engineer - mixed reality": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "medium",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -38836,8 +38837,8 @@
   },
   "forward deployed infrastructure engineer - us government": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "medium",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -39068,8 +39069,8 @@
   },
   "mixed reality developer": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "medium",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -39167,15 +39168,15 @@
   },
   "senior identity security engineer": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
   "senior software engineer - autonomous systems": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -39188,8 +39189,8 @@
   },
   "senior software engineer, substrate": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -39291,8 +39292,8 @@
   },
   "software engineer - mission manager": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -39378,15 +39379,15 @@
   },
   "technical program manager (tpm)": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "medium",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
   "technical program manager (tpm) - defense": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -39397,8 +39398,8 @@
   },
   "web application developer - defense": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -43011,8 +43012,8 @@
   },
   "security research engineer": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -43929,8 +43930,8 @@
   },
   "staff full stack software engineer": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -47409,8 +47410,8 @@
   },
   "sr lead product manager": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -60039,8 +60040,8 @@
   },
   "senior android engineer": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -63086,9 +63087,9 @@
     "v": ""
   },
   "junior trader": {
-    "t": false,
-    "c": "stale",
-    "v": "",
+    "t": true,
+    "c": "medium",
+    "v": "cs-is-v4",
     "a": 0
   },
   "general interest - campus": {
@@ -63907,8 +63908,8 @@
   },
   "junior accountant": {
     "t": false,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0
   },
   "production programmer - entry level sql developer": {
@@ -67234,9 +67235,9 @@
   },
   "ml research intern": {
     "t": true,
-    "c": "stale",
-    "v": "",
-    "a": 0,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
     "b": "s"
   },
   "graduate developer programme chicago 2027": {
@@ -67542,9 +67543,9 @@
   },
   "product designer, internship - us government": {
     "t": true,
-    "c": "stale",
-    "v": "",
-    "a": 0,
+    "c": "medium",
+    "v": "cs-is-v4",
+    "a": 1,
     "b": "s"
   },
   "product designer, new grad": {
@@ -67555,9 +67556,9 @@
   },
   "product designer, new grad - us government": {
     "t": true,
-    "c": "stale",
-    "v": "",
-    "a": 0,
+    "c": "medium",
+    "v": "cs-is-v4",
+    "a": 1,
     "b": "n"
   },
   "associate engineer, manufacturing": {
@@ -67623,8 +67624,8 @@
   },
   "associate product manager - vault crm suite": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "medium",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "n"
   },
@@ -79830,8 +79831,8 @@
   },
   "junior forward deployed engineer": {
     "t": true,
-    "c": "stale",
-    "v": "cs-is-v2",
+    "c": "medium",
+    "v": "cs-is-v4",
     "a": 0
   },
   "operations research scientist ": {
