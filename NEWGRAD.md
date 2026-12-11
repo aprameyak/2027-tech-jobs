@@ -1,11 +1,22 @@
 # 🎓 New Grad 2027
 
-2058 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+2069 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| Accenture Federal Services | Junior Data Analyst (Crystal City, VA) | Crystal City, VA |  | Undergrad | [Apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4735029006?gh_jid=4735029006&utm_source=aprameyak) | Dec 11 |
+| Calamos Investments | Associate Data Scientist | Chicago, IL |  | Undergrad | [Apply](https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=7803444f-ff28-49f4-8257-e8c4cd19108a&utm_source=aprameyak) | Dec 11 |
+| Florida Gulf Coast University | Open-Rank Faculty (Assistant, Associate, Full Professor), Computing & Software Engineering | Main Campus, United States |  | Undergrad | [Apply](https://fgcu.wd5.myworkdayjobs.com/en-US/eaglejobs/job/Main-Campus/Open-Rank-Faculty--Assistant--Associate--Full-Professor---Computing---Software-Engineering_R0007938?utm_source=aprameyak) | Dec 11 |
+| General Dynamics Mission Systems | Systems Engineer – Entry Level | Pittsfield, MA |  | Masters | [Apply](https://careers-gdms.icims.com/jobs/89623/systems-engineer-%e2%80%93-entry-level/job?utm_source=aprameyak) | Dec 11 |
+| Netic | Software Engineer, Product (New Grad) | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf/application?utm_source=aprameyak) | Dec 11 |
+| ↳ | Forward Deployed Engineer (New Grad) | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/netic/6cf904cf-6859-447d-a6c8-69cdc22ed717/application?utm_source=aprameyak) | Dec 11 |
+| Palantir | Product Designer, New Grad - US Government | Washington, DC |  | Undergrad | [Apply](https://jobs.lever.co/palantir/25378ba0-db78-4c70-8174-a05ce514fc65?utm_source=aprameyak) | Dec 11 |
+| Roblox | [2027] Data Scientist - PhD Early Career - Economy | San Mateo, CA | Spring 2027 | PhD | [Apply](https://careers.roblox.com/jobs/8379556?gh_jid=8379556) | Dec 11 |
+| Roku | AI Software Engineer, Early Careers | San Jose, CA |  | Undergrad | [Apply](https://www.weareroku.com/jobs/8475677?gh_jid=8475677) | Dec 11 |
+| The Boeing Company | DevSecOps Software Engineer, Phantom Works (Associate or Experienced) | <details><summary>**2 locations**</summary>Saint Charles, MO</br>Saint Louis, MO</details> |  | Undergrad | [Apply](https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Saint-Charles-MO/DevSecOps-Software-Engineer--Phantom-Works--Associate-or-Experienced-_JR2026530214?utm_source=aprameyak) | Dec 11 |
+| WGU | Associate Software Engineer | Salt Lake City, UT |  | Undergrad | [Apply](https://wgu.wd5.myworkdayjobs.com/en-US/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026835?utm_source=aprameyak) | Dec 11 |
 | Amentum | Entry Level Software Engineer | Dahlgren, VA |  | Undergrad | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177513?utm_source=aprameyak) | Dec 10 |
 | Calamos Investments | Associate Data Scientist | Chicago, IL |  | Undergrad | [Apply](https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=06c47fa5-a897-468d-8eaa-018d970491c0&utm_source=aprameyak) | Dec 10 |
 | Epiq Systems | Associate Platform Engineer | Tampa, FL |  | Undergrad | [Apply](https://epiqsystems.wd503.myworkdayjobs.com/en-US/Epiq_Careers/job/Tampa-FL/Associate-Platform-Engineer_R0035191?utm_source=aprameyak) | Dec 10 |

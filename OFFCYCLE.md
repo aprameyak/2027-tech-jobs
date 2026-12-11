@@ -1,11 +1,18 @@
 # 🔄 Off-Cycle Internships & Co-ops
 
-1336 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1343 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START offcycle -->
 
 | Company | Role | Location | Season / Term | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | ------------- | --------- | ---------------- | ----------- |
+| Ancestry | AI Discovery Co-Op - Agentic Personalization | Remote (US) | Co-op | Undergrad | [Apply](https://ancestry.wd501.myworkdayjobs.com/en-US/Careers/job/Remote/AI-Discovery-Co-Op---Agentic-Personalization_R003511?utm_source=aprameyak) | Dec 11 |
+| Cboe Global Markets | Data Analyst Intern, Equities Execution Consulting – Winter 2027 (Co-op/Internship), Toronto | Toronto, ON | Co-op | Undergrad | [Apply](https://cboe.wd1.myworkdayjobs.com/en-US/external_career_cboe/job/Toronto-Canada/Data-Analyst-Intern--Equities-Execution-Consulting---Winter-2027--Co-op-Internship---Toronto_R-4895?utm_source=aprameyak) | Dec 11 |
+| Elk Valley Resources | May 2027 Desktop Support Co-op | Sparwood, BC | Co-op | Undergrad | [Apply](https://jobs.lever.co/evr/303e50c4-a186-4eeb-9a02-841b85972c01?utm_source=aprameyak) | Dec 11 |
+| ↳ | May 2027 HRIS Co-op | Vancouver, BC | Co-op | Undergrad | [Apply](https://jobs.lever.co/evr/6ed96c2b-0419-4b21-ab6b-cafeb4ccabc6?utm_source=aprameyak) | Dec 11 |
+| ↳ | May 2027 Operational Technology Co-op | Sparwood, BC | Co-op | Undergrad | [Apply](https://jobs.lever.co/evr/361fab0a-5009-4b13-a274-f9941b2b5514?utm_source=aprameyak) | Dec 11 |
+| Hologic | Co-op, Software Engineer | Marlborough, MA | Co-op | Undergrad | [Apply](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12957?utm_source=aprameyak) | Dec 11 |
+| Watts Water | Product Management Co-op, Jan-June 2027 | Menomonee Falls, WI | Co-op | Undergrad | [Apply](https://wattswater.wd5.myworkdayjobs.com/en-US/external/job/Menomonee-Falls-WI/Product-Management-Co-op--Jan-June-2027_10017702-1?utm_source=aprameyak) | Dec 11 |
 | Axcelis | Data Scientist Co-op | Beverly, MA | Co-op | Undergrad | [Apply](https://axcelis.wd1.myworkdayjobs.com/en-US/axcelis/job/Beverly-MA/Data-Scientist-Co-op_12184?utm_source=aprameyak) | Dec 10 |
 | Excellus BCBS | College Intern - Spring 2027 - AI Engineering (Multiple Openings Available) | <details><summary>**6 locations**</summary>Rochester, United States</br>Buffalo, United States</br>Utica, United States</br>Dewitt, United States</br>Binghamton, United States</br>Albany, United States</details> | Spring 2027 | Undergrad | [Apply](https://lthc.wd1.myworkdayjobs.com/en-US/excellusbcbscareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463-2?utm_source=aprameyak) | Dec 10 |
 | Generac | Software Engineer co-op | Toronto, ON | Co-op | Undergrad | [Apply](https://generac.wd5.myworkdayjobs.com/en-US/external/job/Toronto-Canada/Software-Engineer-co-op_JR19063?utm_source=aprameyak) | Dec 10 |
