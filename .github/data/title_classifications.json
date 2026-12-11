@@ -14046,9 +14046,10 @@
     "a": 0
   },
   "senior engineering manager, data engineering": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
     "b": "s"
   },
   "senior enterprise and strategic account specialist": {
@@ -37235,8 +37236,9 @@
   },
   "software engineer (l3)": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
     "b": "s"
   },
   "software engineer (l3) data substrate": {
@@ -65710,8 +65712,10 @@
   },
   "intern, financial planning & analysis": {
     "t": false,
-    "c": "stale",
-    "v": ""
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "s"
   },
   "research scientist, battlespace awareness": {
     "t": true,
