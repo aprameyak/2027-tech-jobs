@@ -1,11 +1,28 @@
 # 🎓 New Grad 2027
 
-2069 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+2086 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| AbbVie | Associate Data Scientist II- Bioinformatics | Cambridge, MA |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017403526?utm_source=aprameyak) | Dec 12 |
+| Atoms | AI Researcher - New Grad (BS/MS) | San Francisco, CA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980549002?utm_source=aprameyak) | Dec 12 |
+| ↳ | AI Researcher - New Grad (PhD) | San Francisco, CA |  | PhD | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980501002?utm_source=aprameyak) | Dec 12 |
+| Atoms AI | AI Researcher - New Grad (BS/MS) | San Francisco, CA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/atoms/jobs/8980548002?utm_source=aprameyak) | Dec 12 |
+| ↳ | AI Researcher - New Grad (PhD) | San Francisco, CA |  | PhD | [Apply](https://job-boards.greenhouse.io/atoms/jobs/8980500002?utm_source=aprameyak) | Dec 12 |
+| DMC Engineering | Entry Level Software Engineer (Mines Spring 2027) | <details><summary>**2 locations**</summary>Chicago, IL</br>Seattle, WA</details> | Spring 2027 | Undergrad | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508984008?utm_source=aprameyak) | Dec 12 |
+| ↳ | Entry Level Software Engineer (Missouri S&T Spring 2027) | <details><summary>**2 locations**</summary>Chicago, IL</br>Seattle, WA</details> | Spring 2027 | Undergrad | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509041008?utm_source=aprameyak) | Dec 12 |
+| ↳ | Entry Level Software Engineer (Mizzou Spring 2027) | <details><summary>**2 locations**</summary>Chicago, IL</br>Seattle, WA</details> | Spring 2027 | Undergrad | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509047008?utm_source=aprameyak) | Dec 12 |
+| ↳ | Entry Level Software Engineer (NC State Spring 2027) | <details><summary>**2 locations**</summary>Chicago, IL</br>Seattle, WA</details> | Spring 2027 | Undergrad | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509001008?utm_source=aprameyak) | Dec 12 |
+| ↳ | Entry Level Software Engineer (UIUC Spring 2027) | <details><summary>**2 locations**</summary>Chicago, IL</br>Seattle, WA</details> | Spring 2027 | Undergrad | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509035008?utm_source=aprameyak) | Dec 12 |
+| ↳ | Entry Level Software Engineer (University of Cincinnati Spring 2027) | <details><summary>**2 locations**</summary>Chicago, IL</br>Seattle, WA</details> | Spring 2027 | Undergrad | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509055008?utm_source=aprameyak) | Dec 12 |
+| ↳ | Entry Level Software Engineer (University of Dayton Spring 2027) | <details><summary>**2 locations**</summary>Chicago, IL</br>Seattle, WA</details> | Spring 2027 | Undergrad | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509058008?utm_source=aprameyak) | Dec 12 |
+| ↳ | Entry Level Software Engineer (WashU Spring 2027) | <details><summary>**2 locations**</summary>Chicago, IL</br>Seattle, WA</details> | Spring 2027 | Undergrad | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509038008?utm_source=aprameyak) | Dec 12 |
+| Fortive | Associate Software Engineer | Austin, TX |  | Undergrad | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11390?utm_source=aprameyak) | Dec 12 |
+| ITS Logistics | Associate Data Analyst - Liberty (Reno) | Reno, NV |  | Undergrad | [Apply](https://job-boards.greenhouse.io/itslogisticsllc/jobs/4816589008?utm_source=aprameyak) | Dec 12 |
+| Protective Life | Associate Data Engineer - Obsidian | New York Metropolitan Area |  | Undergrad | [Apply](https://jobs.lever.co/protective/ca7625e3-2cdb-4f9d-b0a4-8d4c3d172a10?utm_source=aprameyak) | Dec 12 |
+| SpaceX | New Graduate Software Engineer (Starshield) | Hawthorne, CA |  | Undergrad | [Apply](https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002&utm_source=aprameyak) | Dec 12 |
 | Accenture Federal Services | Junior Data Analyst (Crystal City, VA) | Crystal City, VA |  | Undergrad | [Apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4735029006?gh_jid=4735029006&utm_source=aprameyak) | Dec 11 |
 | Calamos Investments | Associate Data Scientist | Chicago, IL |  | Undergrad | [Apply](https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=7803444f-ff28-49f4-8257-e8c4cd19108a&utm_source=aprameyak) | Dec 11 |
 | Florida Gulf Coast University | Open-Rank Faculty (Assistant, Associate, Full Professor), Computing & Software Engineering | Main Campus, United States |  | Undergrad | [Apply](https://fgcu.wd5.myworkdayjobs.com/en-US/eaglejobs/job/Main-Campus/Open-Rank-Faculty--Assistant--Associate--Full-Professor---Computing---Software-Engineering_R0007938?utm_source=aprameyak) | Dec 11 |

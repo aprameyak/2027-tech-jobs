@@ -1,11 +1,12 @@
 # 🔄 Off-Cycle Internships & Co-ops
 
-1343 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1344 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START offcycle -->
 
 | Company | Role | Location | Season / Term | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | ------------- | --------- | ---------------- | ----------- |
+| First Bank & Trust | SharePoint/Power Platform Intern - Fall 2026 | <details><summary>**2 locations**</summary>Brookings, SD</br>Madison, WI</details> | Fall 2026 | Undergrad | [Apply](https://bankeasy.wd5.myworkdayjobs.com/en-US/bank-easy-job-openings/job/Brookings-SD-East/SharePoint-Power-Platform-Intern_R-100780?utm_source=aprameyak) | Dec 12 |
 | Ancestry | AI Discovery Co-Op - Agentic Personalization | Remote (US) | Co-op | Undergrad | [Apply](https://ancestry.wd501.myworkdayjobs.com/en-US/Careers/job/Remote/AI-Discovery-Co-Op---Agentic-Personalization_R003511?utm_source=aprameyak) | Dec 11 |
 | Cboe Global Markets | Data Analyst Intern, Equities Execution Consulting – Winter 2027 (Co-op/Internship), Toronto | Toronto, ON | Co-op | Undergrad | [Apply](https://cboe.wd1.myworkdayjobs.com/en-US/external_career_cboe/job/Toronto-Canada/Data-Analyst-Intern--Equities-Execution-Consulting---Winter-2027--Co-op-Internship---Toronto_R-4895?utm_source=aprameyak) | Dec 11 |
 | Elk Valley Resources | May 2027 Desktop Support Co-op | Sparwood, BC | Co-op | Undergrad | [Apply](https://jobs.lever.co/evr/303e50c4-a186-4eeb-9a02-841b85972c01?utm_source=aprameyak) | Dec 11 |
