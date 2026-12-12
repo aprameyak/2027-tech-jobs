@@ -60159,8 +60159,8 @@
   },
   "senior machine learning engineer, robotics": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -63599,8 +63599,9 @@
   },
   "ml phd intern - llms & generative ai": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
     "b": "s"
   },
   "research analyst summer intern": {
