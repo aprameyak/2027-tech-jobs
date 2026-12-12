@@ -40220,8 +40220,9 @@
   },
   "software engineering technical leader": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
     "b": "s"
   },
   "software engineer (simulation)": {
@@ -42600,9 +42601,10 @@
     "b": "s"
   },
   "senior qa automation engineer - networking l2/l3": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
     "b": "s"
   },
   "senior manager, pricing strategy and monetization": {
@@ -72303,9 +72305,10 @@
   },
   "financial management program internship": {
     "t": false,
-    "c": "stale",
-    "v": "",
-    "a": 0
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "s"
   },
   "2027 summer internship - finance & accounting": {
     "t": false,
