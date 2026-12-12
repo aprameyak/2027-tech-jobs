@@ -1,11 +1,13 @@
 # ☀️ Summer 2027 Internships
 
-6183 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+6195 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
+| Alston & Bird Law Firm | Website Design & Communication Intern - Summer 2027 | Atlanta, GA | Undergrad | [Apply](https://alston.wd1.myworkdayjobs.com/en-US/ExternalCareer/job/Atlanta/Website-Design---Communication-Intern---Summer-2027_JR100989?utm_source=aprameyak) | Dec 12 |
+| Amcor | Business Intelligence Internship | AF Oshkosh Division, WI | Undergrad | [Apply](https://amcor.wd5.myworkdayjobs.com/en-US/amcor_external_career_site/job/AF-Oshkosh-Division-Head-Office-WI/Business-Intelligence-Internship_REQ_95255?utm_source=aprameyak) | Dec 12 |
 | Argonne National Laboratory | Business Systems Administration Internship | Lemont, IL | Masters | [Apply](https://argonne.wd1.myworkdayjobs.com/en-US/EDU_PUB/job/Lemont-IL-USA/Business-Systems-Administration-Internship_413528?utm_source=aprameyak) | Dec 12 |
 | Atoms | AI Research Intern (BS/MS) | Mountain View, CA | Undergrad | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8982023002?utm_source=aprameyak) | Dec 12 |
 | ↳ | AI Research Intern (PhD) | San Francisco, CA | PhD | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8982022002?utm_source=aprameyak) | Dec 12 |
@@ -15,8 +17,10 @@
 | ↳ | AI Research Intern (PhD) | San Francisco, CA | PhD | [Apply](https://job-boards.greenhouse.io/atoms/jobs/8980507002?utm_source=aprameyak) | Dec 12 |
 | ↳ | MBA Technical Strategy and Operations Intern | San Francisco, CA | Undergrad | [Apply](https://job-boards.greenhouse.io/atoms/jobs/8980508002?utm_source=aprameyak) | Dec 12 |
 | ↳ | MBA Technical Strategy and Operations Intern | San Francisco, CA | Undergrad | [Apply](https://job-boards.greenhouse.io/atoms/jobs/8980588002?utm_source=aprameyak) | Dec 12 |
+| Bank of Montreal | AI Intern, Summer 2027 (Internship) - 10 weeks | Chicago, IL | Undergrad | [Apply](https://bmo.wd3.myworkdayjobs.com/en-US/Privileged/job/Chicago-IL-USA/AI-Intern--Summer-2027--Internship----10-weeks_R260032351?utm_source=aprameyak) | Dec 12 |
 | Blue Sky Innovators | DevSecOps and Cybersecurity Intern CCI, Secret Clearance Eligible | Reston, VA | Undergrad | [Apply](https://job-boards.greenhouse.io/blueskyinnovators/jobs/5509134008?utm_source=aprameyak) | Dec 12 |
 | Bose | Audio Machine Learning Research Intern \| Summer 2027 | Framingham, MA | Undergrad | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29455?utm_source=aprameyak) | Dec 12 |
+| Colonial Pipeline Company | Cyber Intern | Alpharetta, GA | Undergrad | [Apply](https://colpipe.wd1.myworkdayjobs.com/en-US/Search/job/Alpharetta-GA/Cyber-Intern_R0002102?utm_source=aprameyak) | Dec 12 |
 | Eulerity | Web Development Engineer Intern | New York, NY | Undergrad | [Apply](https://job-boards.greenhouse.io/eulerity/jobs/4735861006?utm_source=aprameyak) | Dec 12 |
 | Genuine Parts Company | Technology Intern – Cybersecurity - Summer 2027 | USA GPC Windy Hill | Undergrad | [Apply](https://genpt.wd1.myworkdayjobs.com/en-US/Careers/job/USA-GPC-Windy-Hill/Technology-Intern---Cybersecurity---Summer-2027_R26_0000040766?utm_source=aprameyak) | Dec 12 |
 | Hologic | IT Project Communications & AI Video Intern | Remote (US) | Undergrad | [Apply](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12860?utm_source=aprameyak) | Dec 12 |
@@ -29,6 +33,7 @@
 | Johns Hopkins Applied Physics Laboratory | 2027 Internship - Software Development - Multi-Mission Planning Development | Laurel, MD | Undergrad | [Apply](https://careers.jhuapl.edu/jobs/59843?lang=en-us) | Dec 12 |
 | KLA | Software Engineer Intern | Ann Arbor, MI | Undergrad | [Apply](https://kla.wd1.myworkdayjobs.com/en-US/annarbor/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014-1?utm_source=aprameyak) | Dec 12 |
 | Leidos | Software Engineering Intern | Huntsville, AL | Undergrad | [Apply](https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Software-Engineering-Intern_R-00198842?utm_source=aprameyak) | Dec 12 |
+| Magna | Intern, IT | Highland Park, MI | Undergrad | [Apply](https://magna.wd3.myworkdayjobs.com/en-US/magna/job/Highland-Park-Michigan-US/Intern--IT_R00273062?utm_source=aprameyak) | Dec 12 |
 | Microsoft | Research Intern - Data Center and AI Networking | Mountain View, CA | Undergrad | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557075457) | Dec 12 |
 | ↳ | Research Intern - OneDrive and SharePoint | Redmond, WA | Undergrad | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557136624) | Dec 12 |
 | ↳ | Research Intern - Next-Generation AI Agents | Redmond, WA | Undergrad | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557070079) | Dec 12 |
@@ -59,18 +64,25 @@
 | ↳ | Product Design: Internship Opportunities for University Students | Redmond, WA | Undergrad | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557004807) | Dec 12 |
 | ↳ | Security Research: PhD Internship Opportunities | Redmond, WA | PhD | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557074642) | Dec 12 |
 | NCR Atleos | Technology Intern | <details><summary>**2 locations**</summary>ATLANTA, GA</br>Frisco, TX</details> | Undergrad | [Apply](https://ncratleos.wd1.myworkdayjobs.com/en-US/ext_intern/job/ATLANTA-GA-USA/Technology-Intern_R1154684?utm_source=aprameyak) | Dec 12 |
+| Nissan Global | Data Science Intern - Summer 2027 - Franklin, TN | Franklin, TN | Undergrad | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Data-Science-Intern---Summer-2027---Franklin--TN_R00214250?utm_source=aprameyak) | Dec 12 |
 | NJM Insurance Group | I.T. Workday Technical Intern | NJM - Trenton, United States | Undergrad | [Apply](https://njm.wd1.myworkdayjobs.com/en-US/njm/job/NJM---Trenton/IT-Workday-Technical-Intern_R2008201-1?utm_source=aprameyak) | Dec 12 |
 | Nokia | Mobile Network System Intern | Remote (US) | Undergrad | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42689?utm_source=aprameyak) | Dec 12 |
+| Oracle | Intern Conversion - Platform Software Engineer | Remote (US) | Undergrad | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768?utm_source=aprameyak) | Dec 12 |
+| ↳ | Intern Conversion - Application Software Engineer | Remote (US) | Undergrad | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769?utm_source=aprameyak) | Dec 12 |
 | Philadelphia Gas Works | Summer Intern - Engineering Services - Data Science | Remote (US) | Undergrad | [Apply](https://careers-pgworks.icims.com/jobs/2226/summer-intern---engineering-services---data-science/job?utm_source=aprameyak) | Dec 12 |
 | Pinterest | Product Manager Intern 2027 (USA) | San Francisco, CA | Undergrad | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443069) | Dec 12 |
 | Proofpoint | AI Intern — Education | <details><summary>**3 locations**</summary>Draper, UT</br>Sunnyvale, CA</br>Pittsburgh, PA</details> | Undergrad | [Apply](https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers/job/Draper-UT/AI-Intern---Education_R15115?utm_source=aprameyak) | Dec 12 |
+| PTC | Strategic Technology Alliances Intern (Summer 2027) | Boston, MA | Undergrad | [Apply](https://ptc.wd1.myworkdayjobs.com/en-US/ptc/job/Boston-MA-USA/Strategic-Technology-Alliances-Intern--Summer-2027-_JR113179?utm_source=aprameyak) | Dec 12 |
 | SAIC | Intern Technical II | Chantilly, VA | Undergrad | [Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619935?utm_source=aprameyak) | Dec 12 |
 | Schneider Electric | Security Analyst Intern | Victoria, Canada | Undergrad | [Apply](https://se.jibeapply.com/jobs/152107?lang=en-us) | Dec 12 |
 | Space Kinetic | Summer 2027 Software Engineering Development Program (3 Months - Path to Hire) | El Segundo, CA | Undergrad | [Apply](https://job-boards.greenhouse.io/spacekinetic/jobs/5493997008?utm_source=aprameyak) | Dec 12 |
 | Toyota Research Institute | Human-Centered AI Research Intern, Human Computer Interaction | Los Altos, CA | Undergrad | [Apply](https://jobs.lever.co/tri/84e8a9b2-9835-4e89-ab1a-f7915341237e?utm_source=aprameyak) | Dec 12 |
 | Truveta | ML PhD Intern - LLMs & Generative AI | Seattle, WA | PhD | [Apply](https://job-boards.greenhouse.io/truveta/jobs/6290567004?utm_source=aprameyak) | Dec 12 |
+| Valmont | Technical Support Intern | Huron, SD | Undergrad | [Apply](https://valmont.wd1.myworkdayjobs.com/en-US/ValmontCareers/job/Huron-SD/Technical-Support-Intern_R29137?utm_source=aprameyak) | Dec 12 |
+| Venerable | IT Internship - Summer 2027 | PA-West Chester - Dunwoody Dr, United States | Undergrad | [Apply](https://venerable.wd5.myworkdayjobs.com/en-US/venerablecareers/job/PA-West-Chester---Dunwoody-Dr/IT-Internship---Summer-2027_REQ778?utm_source=aprameyak) | Dec 12 |
 | Veradigm | Software Development Intern | Raleigh, NC | Undergrad | [Apply](https://veradigm.wd12.myworkdayjobs.com/en-US/VR/job/Raleigh-NC/Software-Development-Intern_JR11267?utm_source=aprameyak) | Dec 12 |
 | VT Industries | Software QA Intern | Holstein, IA | Undergrad | [Apply](https://vtindustries.rec.pro.ukg.net/VTI1500VTIN/JobBoard/674339ab-9285-4ba2-80bd-aa3503cae1b2/OpportunityDetail?opportunityId=a8eba6fe-bf29-4c2e-be07-63503cd543eb&utm_source=aprameyak) | Dec 12 |
+| Zebra Technologies | 2027 Summer Internship (US) - Software Engineer | Lincolnshire, IL | Undergrad | [Apply](https://zebra.wd501.myworkdayjobs.com/en-US/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103651?utm_source=aprameyak) | Dec 12 |
 | American Family Insurance Group | Summer 2027 Intern - Application Billing Center Developer | WI Madison, United States | Undergrad | [Apply](https://amfam.wd1.myworkdayjobs.com/en-US/AmFamGroupInternCareers/job/WI-Madison/Intern---Application-Billing-Center-Developer_R39407?utm_source=aprameyak) | Dec 11 |
 | American Fidelity | Salesforce Intern (Oklahoma City Office) | Oklahoma City, OK | Undergrad | [Apply](https://americanfidelity.wd5.myworkdayjobs.com/en-US/External/job/Oklahoma-City-Oklahoma/Salesforce-Intern--Oklahoma-City-Office-_JR1257?utm_source=aprameyak) | Dec 11 |
 | Asana | Software Engineer Intern | Vancouver, BC | Undergrad | [Apply](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) | Dec 11 |

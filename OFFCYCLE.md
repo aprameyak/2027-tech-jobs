@@ -1,12 +1,20 @@
 # 🔄 Off-Cycle Internships & Co-ops
 
-1344 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1352 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START offcycle -->
 
 | Company | Role | Location | Season / Term | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | ------------- | --------- | ---------------- | ----------- |
+| Bank of Montreal | Data Science Analyst - Audit AI & Analytics, Summer 2027 (Co-op/Internship) - 4 Months | Toronto, ON | Co-op | Undergrad | [Apply](https://bmo.wd3.myworkdayjobs.com/en-US/Privileged/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932?utm_source=aprameyak) | Dec 12 |
+| ↳ | Data Analyst, Summer 2027 (Co-op/Internship) - 4 Months | Toronto, ON | Co-op | Undergrad | [Apply](https://bmo.wd3.myworkdayjobs.com/en-US/Privileged/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930?utm_source=aprameyak) | Dec 12 |
+| ↳ | Junior Cybersecurity Intern, Summer 2027 (Co-op/Internship) - 4 Months | Toronto, ON | Co-op | Undergrad | [Apply](https://bmo.wd3.myworkdayjobs.com/en-US/Privileged/job/Toronto-ON-CAN/Junior-Cybersecurity-Intern--Summer-2027--Co-op-Internship----4-Months_R260031623-1?utm_source=aprameyak) | Dec 12 |
 | First Bank & Trust | SharePoint/Power Platform Intern - Fall 2026 | <details><summary>**2 locations**</summary>Brookings, SD</br>Madison, WI</details> | Fall 2026 | Undergrad | [Apply](https://bankeasy.wd5.myworkdayjobs.com/en-US/bank-easy-job-openings/job/Brookings-SD-East/SharePoint-Power-Platform-Intern_R-100780?utm_source=aprameyak) | Dec 12 |
+| Hitachi | Software Analyst Intern (Winter 2027, 8months) | Toronto, ON | Winter 2027 | Undergrad | [Apply](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Toronto-Ontario-Canada/Software-Analyst-Intern--Winter-2027--8months-_R0153861?utm_source=aprameyak) | Dec 12 |
+| Sun Life | Business Operations Software Engineer 2027 Co-op | <details><summary>**3 locations**</summary>Hartford, CT</br>Portland, ME</br>Kansas City, MO</details> | Co-op | Undergrad | [Apply](https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Sun-Life-Wellesley/Business-Operations-Software-Engineer-2027-Co-op_JR00128863?utm_source=aprameyak) | Dec 12 |
+| Tarrant Regional Water District | Spring 2027 Cyber Security Student Assistant (T060-SP) | Fort Worth, TX | Spring 2027 | Undergrad | [Apply](https://trwd.wd1.myworkdayjobs.com/en-US/TRWDCareers/job/Fort-Worth-TX/Spring-2027-Cyber-Security-Student-Assistant--T060-_JR100210?utm_source=aprameyak) | Dec 12 |
+| UMG Contingent Worker Company | Data Engineer Co-Op | Remote (US) | Co-op | Undergrad | [Apply](https://umusic.wd5.myworkdayjobs.com/en-US/umgpp/job/Remote-New-York/Data-Engineer-Co-Op_UMG-26319?utm_source=aprameyak) | Dec 12 |
+| Valsoft Corporation | Integration Analyst Intern - Finance Systems (Co-op) | Montreal, QC | Co-op | Masters | [Apply](https://apply.workable.com/valsoft-corp/j/658D76B5D5/) | Dec 12 |
 | Ancestry | AI Discovery Co-Op - Agentic Personalization | Remote (US) | Co-op | Undergrad | [Apply](https://ancestry.wd501.myworkdayjobs.com/en-US/Careers/job/Remote/AI-Discovery-Co-Op---Agentic-Personalization_R003511?utm_source=aprameyak) | Dec 11 |
 | Cboe Global Markets | Data Analyst Intern, Equities Execution Consulting – Winter 2027 (Co-op/Internship), Toronto | Toronto, ON | Co-op | Undergrad | [Apply](https://cboe.wd1.myworkdayjobs.com/en-US/external_career_cboe/job/Toronto-Canada/Data-Analyst-Intern--Equities-Execution-Consulting---Winter-2027--Co-op-Internship---Toronto_R-4895?utm_source=aprameyak) | Dec 11 |
 | Elk Valley Resources | May 2027 Desktop Support Co-op | Sparwood, BC | Co-op | Undergrad | [Apply](https://jobs.lever.co/evr/303e50c4-a186-4eeb-9a02-841b85972c01?utm_source=aprameyak) | Dec 11 |
