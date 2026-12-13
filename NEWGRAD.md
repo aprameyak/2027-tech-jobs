@@ -14,7 +14,7 @@
 | Atoms AI | AI Researcher - New Grad (BS/MS) | San Francisco, CA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/atoms/jobs/8980548002?utm_source=aprameyak) | Dec 12 |
 | ↳ | AI Researcher - New Grad (PhD) | San Francisco, CA |  | PhD | [Apply](https://job-boards.greenhouse.io/atoms/jobs/8980500002?utm_source=aprameyak) | Dec 12 |
 | BCBST | Associate Software Engineer II | Chattanooga, TN |  | Undergrad | [Apply](https://bcbst.wd1.myworkdayjobs.com/en-US/external/job/USA-TN-Chattanooga-Remote/Associate-Software-Engineer-II_R-51813?utm_source=aprameyak) | Dec 12 |
-| DMC Engineering | Entry Level Software Engineer (Mines Spring 2027) | <details><summary>**2 locations**</summary>Chicago, IL</br>Seattle, WA</details> | Spring 2027 | Undergrad | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508984008?utm_source=aprameyak) | Dec 12 |
+| DMC Engineering 🛂 | Entry Level Software Engineer (Mines Spring 2027) | <details><summary>**2 locations**</summary>Chicago, IL</br>Seattle, WA</details> | Spring 2027 | Undergrad | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508984008?utm_source=aprameyak) | Dec 12 |
 | ↳ | Entry Level Software Engineer (Missouri S&T Spring 2027) | <details><summary>**2 locations**</summary>Chicago, IL</br>Seattle, WA</details> | Spring 2027 | Undergrad | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509041008?utm_source=aprameyak) | Dec 12 |
 | ↳ | Entry Level Software Engineer (Mizzou Spring 2027) | <details><summary>**2 locations**</summary>Chicago, IL</br>Seattle, WA</details> | Spring 2027 | Undergrad | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509047008?utm_source=aprameyak) | Dec 12 |
 | ↳ | Entry Level Software Engineer (NC State Spring 2027) | <details><summary>**2 locations**</summary>Chicago, IL</br>Seattle, WA</details> | Spring 2027 | Undergrad | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509001008?utm_source=aprameyak) | Dec 12 |
@@ -47,14 +47,14 @@
 | ↳ | Consultant, Technology (2027) | Remote (US) |  | Undergrad | [Apply](https://infinitive.applytojob.com/apply/oxNOKtQIux/Consultant-Technology-2027?utm_source=aprameyak) | Dec 10 |
 | ManTech | Junior Data Analyst | Remote (US) |  | Undergrad | [Apply](https://careers.mantech.com/en_US/careers/JobDetail/Junior-Data-Analyst/67459) | Dec 10 |
 | Montgomery Investment Technology, Inc. | Quantitative Finance Analyst 2027 | Remote (US) |  | Undergrad | [Apply](https://fintools.applytojob.com/apply/ewazvYEwOK/Quantitative-Finance-Analyst-2027?utm_source=aprameyak) | Dec 10 |
-| OTR Solutions | Junior Salesforce Platform Engineer | Roswell, GA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/otrcapital1/jobs/8978284002?utm_source=aprameyak) | Dec 10 |
+| OTR Solutions 🛂 | Junior Salesforce Platform Engineer | Roswell, GA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/otrcapital1/jobs/8978284002?utm_source=aprameyak) | Dec 10 |
 | Parasail | Forward Deploy Engineer, Model Inference (New Graduate '27) | San Mateo, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/parasail/da595923-4e35-4ba1-875d-383276069cf7/application?utm_source=aprameyak) | Dec 10 |
 | Schnucks | Junior Software Engineer | Schnucks Store Support Center (Corporate Office), United States |  | Undergrad | [Apply](https://schnucks.wd5.myworkdayjobs.com/en-US/SchnucksCareers/job/Schnucks-Store-Support-Center-Corporate-Office/Junior-Software-Engineer_R-0045538?utm_source=aprameyak) | Dec 10 |
 | Sinclair | Associate Engineer, Software Development | Seattle, WA |  | Undergrad | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17757?utm_source=aprameyak) | Dec 10 |
 | Susquehanna International Group | Associate Linux/Windows Engineer - New Grad | Remote (US) |  | Undergrad | [Apply](https://careers-sig.icims.com/jobs/15677/associate-linux-windows-engineer---new-grad/job?utm_source=aprameyak) | Dec 10 |
 | ZS | Associate Data Engineer (AWS & ML) | Toronto, ON |  | Undergrad | [Apply](https://jobs.zs.com/jobs/90456?lang=en-us) | Dec 10 |
-| Datalab USA | Programmer Analyst - Marketing Analytics (entry-level data scientist) | Germantown, MD |  | Undergrad | [Apply](https://jobs.lever.co/datalabusa/bcbca84c-35b2-4d7d-aa9b-e3a0405e8cf3?utm_source=aprameyak) | Dec 9 |
-| GRVTY | Junior Software Engineer | Sterling, VA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/grvty/jobs/4540874009?utm_source=aprameyak) | Dec 9 |
+| Datalab USA 🛂 | Programmer Analyst - Marketing Analytics (entry-level data scientist) | Germantown, MD |  | Undergrad | [Apply](https://jobs.lever.co/datalabusa/bcbca84c-35b2-4d7d-aa9b-e3a0405e8cf3?utm_source=aprameyak) | Dec 9 |
+| GRVTY 🇺🇸 | Junior Software Engineer | Sterling, VA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/grvty/jobs/4540874009?utm_source=aprameyak) | Dec 9 |
 | ↳ | Junior Systems Engineer | Sterling, VA |  | Masters | [Apply](https://job-boards.greenhouse.io/grvty/jobs/4540736009?utm_source=aprameyak) | Dec 9 |
 | HireHawk | Junior Backend Software Engineer (Remote) \| United States | Remote (US) |  | Undergrad | [Apply](https://apply.workable.com/hirehawk/j/75F5135280/) | Dec 9 |
 | Keysight Technologies | Solutions Engineer (Recent Graduate) | Arlington Heights, IL |  | Undergrad | [Apply](https://jobs.keysight.com/jobs/53913?lang=en-us) | Dec 9 |
@@ -109,7 +109,7 @@
 | ↳ | Psychology - Graduates - AI Training - Glasgow, UK | Remote (US) |  | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4868701101?utm_source=aprameyak) | Dec 8 |
 | SAS | Sr Associate Data Scientist- Agent Development | Cary, NC |  | Undergrad | [Apply](https://careers-sas.icims.com/jobs/49600/sr-associate-data-scientist--agent-development/job?utm_source=aprameyak) | Dec 8 |
 | Wonderbrands | IT Technical Support Analyst (Open to New Graduates) | Etobicoke, ON |  | Undergrad | [Apply](https://careersen-wonderbrands.icims.com/jobs/31448/it-technical-support-analyst-%28open-to-new-graduates%29/job?utm_source=aprameyak) | Dec 8 |
-| Interco | Junior Software Developer | St. Louis, MO |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/Interco/744000165755740?utm_source=aprameyak) | Dec 7 |
+| Interco 🛂 | Junior Software Developer | St. Louis, MO |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/Interco/744000165755740?utm_source=aprameyak) | Dec 7 |
 | Lutron | Project UX Designer 2027 - Philadelphia, PA | Philadelphia, PA |  | Undergrad | [Apply](https://studentopportunities-lutron.icims.com/jobs/5473/project-ux-designer-2027---philadelphia%2c-pa/job?utm_source=aprameyak) | Dec 7 |
 | ↳ | Information Technology Specialist 2027 - Lehigh Valley, PA | Coopersburg, PA |  | Undergrad | [Apply](https://studentopportunities-lutron.icims.com/jobs/5461/information-technology-specialist-2027---lehigh-valley%2c-pa/job?utm_source=aprameyak) | Dec 7 |
 | ↳ | Information Technology Application Specialist 2027 - Lehigh Valley, PA | Center Valley, PA |  | Undergrad | [Apply](https://studentopportunities-lutron.icims.com/jobs/5460/information-technology-application-specialist-2027---lehigh-valley%2c-pa/job?utm_source=aprameyak) | Dec 7 |
@@ -124,7 +124,7 @@
 | ↳ | R Programmer | Cincinnati, OH |  | Undergrad | [Apply](https://careers.medpace.com/jobs/12912?lang=en-us) | Dec 7 |
 | ↳ | R Programmer | Irving, TX |  | Undergrad | [Apply](https://careers.medpace.com/jobs/12911?lang=en-us) | Dec 7 |
 | ↳ | Entry-Level Business Systems Analyst - Accounting | Cincinnati, OH |  | Masters | [Apply](https://careers.medpace.com/jobs/12695?lang=en-us) | Dec 7 |
-| mthree | Junior Software Engineer | Remote (US) |  | Undergrad | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4374589006?utm_source=aprameyak) | Dec 7 |
+| mthree 🛂 | Junior Software Engineer | Remote (US) |  | Undergrad | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4374589006?utm_source=aprameyak) | Dec 7 |
 | Northrop Grumman | Associate Simulation Software Engineer / Simulation Software Engineer | Dulles, VA |  | Undergrad | [Apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Virginia-Dulles/Associate-Simulation-Software-Engineer---Simulation-Software-Engineer_R10263121?utm_source=aprameyak) | Dec 7 |
 | Prolific | Database Administrator - Graduates - AI Training - Rotorua, New Zealand | Remote (US) |  | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4872751101?utm_source=aprameyak) | Dec 7 |
 | ↳ | Database Administrator - Graduates - AI Training - Saltillo, Mexico | Remote (US) |  | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4872794101?utm_source=aprameyak) | Dec 7 |
@@ -295,7 +295,7 @@
 | ↳ | Associate Data Engineer II | Chattanooga, TN |  | Undergrad | [Apply](https://bcbst.wd1.myworkdayjobs.com/en-US/external/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-II_R-51973?utm_source=aprameyak) | Dec 4 |
 | Best Friend Finance | Associate Product Manager, Core Experience | San Francisco, CA |  | Undergrad | [Apply](https://apply.workable.com/bff/j/E65A168CB6/) | Dec 4 |
 | ↳ | Associate Product Manager, New Products | San Francisco, CA |  | Undergrad | [Apply](https://apply.workable.com/bff/j/758B8CE1EB/) | Dec 4 |
-| CCT | Technical Consultant - Early Careers | Tulsa, OK |  | Undergrad | [Apply](https://jobs.lever.co/casino-cash-trac/7ce28efa-000e-4848-9972-ade20d8694a1?utm_source=aprameyak) | Dec 4 |
+| CCT 🛂 | Technical Consultant - Early Careers | Tulsa, OK |  | Undergrad | [Apply](https://jobs.lever.co/casino-cash-trac/7ce28efa-000e-4848-9972-ade20d8694a1?utm_source=aprameyak) | Dec 4 |
 | Charles Schwab | Associate - Software Development & Engineering | <details><summary>**2 locations**</summary>Southlake, TX</br>Austin, TX</details> |  | Undergrad | [Apply](https://career-schwab.icims.com/jobs/129593/associate---software-development-%26-engineering/job?utm_source=aprameyak) | Dec 4 |
 | Church & Dwight | Associate Data Scientist | Ewing, NJ |  | Undergrad | [Apply](https://churchdwight.wd1.myworkdayjobs.com/en-US/chdcareers/job/USA-Ewing-NJ/Associate-Data-Scientist_R2026-15739-1?utm_source=aprameyak) | Dec 4 |
 | DTCC | Software Development Engineering in Test Associate | Dallas, TX |  | Undergrad | [Apply](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215339?utm_source=aprameyak) | Dec 4 |
@@ -308,12 +308,12 @@
 | Rokt | Junior Software Engineer - Rokt Residency | New York, NY |  | Undergrad | [Apply](https://apply.workable.com/rokt/j/616F2D0286/) | Dec 4 |
 | SAS | Sr Associate Data Scientist | Cary, NC |  | Undergrad | [Apply](https://careers-sas.icims.com/jobs/43025/sr-associate-data-scientist/job?utm_source=aprameyak) | Dec 4 |
 | Trexquant | Quantitative Researcher - Early Career (USA) | New York, NY |  | Undergrad | [Apply](https://apply.workable.com/trexquant/j/974C6CE712/) | Dec 4 |
-| Veeva Systems | Associate Consultant - Entry-Level Clinical Data Technology Consulting | Madison, WI |  | Undergrad | [Apply](https://jobs.lever.co/veeva/34e52048-35af-413c-a230-4f1957f175d3?utm_source=aprameyak) | Dec 4 |
+| Veeva Systems 🛂 | Associate Consultant - Entry-Level Clinical Data Technology Consulting | Madison, WI |  | Undergrad | [Apply](https://jobs.lever.co/veeva/34e52048-35af-413c-a230-4f1957f175d3?utm_source=aprameyak) | Dec 4 |
 | ↳ | Associate Consultant - Entry-Level Technology Consulting | Madison, WI |  | Undergrad | [Apply](https://jobs.lever.co/veeva/3ddb0cdf-2efb-4dd5-aeb1-c6bbea7fd5a1?utm_source=aprameyak) | Dec 4 |
 | ↳ | Associate Technical Consultant - Entry-Level Consulting | Madison, WI |  | Undergrad | [Apply](https://jobs.lever.co/veeva/7accd619-65f9-45c2-9ee3-e258081e1ee9?utm_source=aprameyak) | Dec 4 |
 | Weekday AI | Junior Data Scientist | Remote (US) |  | Undergrad | [Apply](https://apply.workable.com/weekday-1/j/427EA8BE44/) | Dec 4 |
 | ↳ | Junior Software Engineer | Remote (US) |  | Undergrad | [Apply](https://apply.workable.com/weekday-1/j/6BB5CCCA21/) | Dec 4 |
-| ZettaSquared | Forward Engineer / AI Developer - College Graduate Program | Houston, TX |  | Undergrad | [Apply](https://jobs.ashbyhq.com/zetta2/28a44d44-b138-476f-acda-65384f1623dc/application?utm_source=aprameyak) | Dec 4 |
+| ZettaSquared 🛂 | Forward Engineer / AI Developer - College Graduate Program | Houston, TX |  | Undergrad | [Apply](https://jobs.ashbyhq.com/zetta2/28a44d44-b138-476f-acda-65384f1623dc/application?utm_source=aprameyak) | Dec 4 |
 | Applied Intuition | Cybersecurity Software Engineer - New Grad (2027) | Sunnyvale, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/applied/a561fff8-aa38-4a5d-8b29-66c191f7328e/application?utm_source=aprameyak) | Dec 3 |
 | ↳ | Forward Deployed Engineer - New Grad (2027) | Sunnyvale, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/applied/31140958-d768-452c-8498-0b1c7f403943/application?utm_source=aprameyak) | Dec 3 |
 | ↳ | Software Integration Engineer - New Grad (2027) | Sunnyvale, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/applied/250080bd-10a8-4e5f-82b8-506029292d19/application?utm_source=aprameyak) | Dec 3 |
@@ -343,7 +343,7 @@
 | Honeywell Aerospace | Cyber Security Full Time Employee - Recent Grad 2027 | Remote (US) |  | Undergrad | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/122179?utm_source=aprameyak) | Dec 3 |
 | ↳ | Cyber Security Full Time Employee - Recent Grad 2027 (U.S. Person Required) | Remote (US) |  | Undergrad | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/122176?utm_source=aprameyak) | Dec 3 |
 | Litera | Associate Software Engineer | Denver, CO |  | Undergrad | [Apply](https://litera.wd12.myworkdayjobs.com/en-US/Litera_Careers/job/Denver-CO/Associate-Software-Engineer_R-501347?utm_source=aprameyak) | Dec 3 |
-| Lovelytics | 2027 Advance Program Data Associate (DC) | Arlington, VA | Spring 2027 | Undergrad | [Apply](https://job-boards.greenhouse.io/lovelytics/jobs/4462233009?utm_source=aprameyak) | Dec 3 |
+| Lovelytics 🛂 | 2027 Advance Program Data Associate (DC) | Arlington, VA | Spring 2027 | Undergrad | [Apply](https://job-boards.greenhouse.io/lovelytics/jobs/4462233009?utm_source=aprameyak) | Dec 3 |
 | Nextech Systems | Associate Software Support Representative (Remote - US) | Remote (US) |  | Undergrad | [Apply](https://jobs.lever.co/nextech/18313fab-9a03-404c-b865-db91b4c55fbc?utm_source=aprameyak) | Dec 3 |
 | Node.Digital | Junior AI/ML Engineer | Herndon, VA |  | Undergrad | [Apply](https://apply.workable.com/node/j/2E183FDDB9/) | Dec 3 |
 | Palantir | Forward Deployed Software Engineer, New Grad - Intel, US Government | Washington, DC |  | Undergrad | [Apply](https://jobs.lever.co/palantir/fbca0358-083a-4222-bdbb-3bd729b48382?utm_source=aprameyak) | Dec 3 |
@@ -354,7 +354,7 @@
 | ↳ | Full Stack Software Engineer, New Grad - Quora (Remote) | Remote (US) |  | Undergrad | [Apply](https://jobs.ashbyhq.com/quora/5494e6a1-a973-46af-b9f3-57208eb91b52/application?utm_source=aprameyak) | Dec 3 |
 | ↳ | Machine Learning Engineer, New Grad - Quora (Remote) | Remote (US) |  | Undergrad | [Apply](https://jobs.ashbyhq.com/quora/40659fe7-545e-4b08-b6d7-2567b18b9ed3/application?utm_source=aprameyak) | Dec 3 |
 | Red Ventures | 2027 Launch Program: Associate Product Manager, AI | Charlotte, NC | Spring 2027 | Undergrad | [Apply](https://www.redventures.com/careers/positions/open?gh_jid=8092530) | Dec 3 |
-| Takt | Associate Software Engineer, Frontend | Reston, VA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/takt/e1e94261-9016-42c8-ab86-3b5adaf3cb98/application?utm_source=aprameyak) | Dec 3 |
+| Takt 🛂 | Associate Software Engineer, Frontend | Reston, VA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/takt/e1e94261-9016-42c8-ab86-3b5adaf3cb98/application?utm_source=aprameyak) | Dec 3 |
 | Tidal Wave Auto Spa | Junior Data Analyst | <details><summary>**3 locations**</summary>Thomaston, GA</br>Peachtree Corners, GA</br>Birmingham, AL</details> |  | Undergrad | [Apply](https://tidalwaveautospa.wd1.myworkdayjobs.com/en-US/TWAS/job/Thomaston-GA/Junior-Data-Analyst_R11470?utm_source=aprameyak) | Dec 3 |
 | Aechelon Technology | Junior 3D Graphics Software Engineer | Overland Park, KS |  | Undergrad | [Apply](https://job-boards.greenhouse.io/aechelontechnology/jobs/4831329008?utm_source=aprameyak) | Dec 2 |
 | Akima | Associate Software Programmer (TS clearance, SCI eligibility) | Fort Detrick, MD |  | Undergrad | [Apply](https://careers.akima.com/jobs/26142?lang=en-us) | Dec 2 |
@@ -392,7 +392,7 @@
 | ↳ | Machine Learning Engineer - College Graduate | San Diego, CA |  | Undergrad | [Apply](https://qualcomm.eightfold.ai/careers/job/446717859953) | Dec 2 |
 | ↳ | Entry Level & Senior Software Engineer, AI Software Platform (Onsite) | San Diego, CA |  | Undergrad | [Apply](https://qualcomm.eightfold.ai/careers/job/446718120116) | Dec 2 |
 | Resultant | Junior Data Engineer - Databricks | Indianapolis, IN |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/Resultant/744000164646320?utm_source=aprameyak) | Dec 2 |
-| Rivet Industries | Software Engineer, XR Team (New Grads) | Bellevue, WA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df/application?utm_source=aprameyak) | Dec 2 |
+| Rivet Industries 🛂 | Software Engineer, XR Team (New Grads) | Bellevue, WA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df/application?utm_source=aprameyak) | Dec 2 |
 | Rivian | Early Career - Cybersecurity Application Security Engineer | Vancouver, BC |  | Undergrad | [Apply](https://careers.rivian.com/jobs/31067?lang=en-us) | Dec 2 |
 | ↳ | Early Career - Cloud Engineer, Cloud Operations | Atlanta, GA |  | Undergrad | [Apply](https://careers.rivian.com/jobs/30776?lang=en-us) | Dec 2 |
 | Scout AI | Software Engineer, Agent Harnessing (New Grad, 2027) | Sunnyvale, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e/application?utm_source=aprameyak) | Dec 2 |
@@ -448,7 +448,7 @@
 | MITRE | Associate Data Engineer | McLean, VA |  | Undergrad | [Apply](https://mitre.wd5.myworkdayjobs.com/MITRE/job/McLean-VA/Associate-Data-Engineer_R118112-1/apply?utm_source=aprameyak) | Nov 25 |
 | NavAide | Junior Data Analyst | Remote (US) |  | Undergrad | [Apply](https://navaide.breezy.hr/p/d27f3578d26d-junior-data-analyst?utm_source=aprameyak) | Nov 25 |
 | University of St. Thomas | Graduate Assistant for Data Analytics, Center for Well-Being | Remote (US) |  | Undergrad | [Apply](https://studentemployment-stthomas.icims.com/jobs/10464/graduate-assistant-for-data-analytics%2c-center-for-well-being/job?utm_source=aprameyak) | Nov 25 |
-| Veeva Systems | Associate Software Engineer - 2027 Start Dates | Raleigh, NC | Spring 2027 | Undergrad | [Apply](https://jobs.lever.co/veeva/7272b636-1a5e-4e4b-a0af-763d2951429f?utm_source=aprameyak) | Nov 25 |
+| Veeva Systems 🛂 | Associate Software Engineer - 2027 Start Dates | Raleigh, NC | Spring 2027 | Undergrad | [Apply](https://jobs.lever.co/veeva/7272b636-1a5e-4e4b-a0af-763d2951429f?utm_source=aprameyak) | Nov 25 |
 | Ande | Software Engineer, AI (Early Career) | New York, NY |  | Undergrad | [Apply](https://jobs.ashbyhq.com/ande/8ff8145e-8040-4a7a-a90c-cc1fdc36deb1/application?utm_source=aprameyak) | Nov 24 |
 | Astera Labs Early Career | Platform Solutions Engineer NCG (CE) | Cary, NC |  | Undergrad | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731637005?utm_source=aprameyak) | Nov 24 |
 | ↳ | Platform Solutions Engineer NCG (EE) | Cary, NC |  | Undergrad | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731598005?utm_source=aprameyak) | Nov 24 |
@@ -461,10 +461,10 @@
 | C3.ai Jobs | Forward Deployed Engineer - Federal, New Grad 2027 | Tysons, VA | Spring 2027 | Undergrad | [Apply](https://c3.ai/job-description/8900477002?gh_jid=8900477002) | Nov 24 |
 | ↳ | Forward Deployed Engineer, New Grad 2027 | Redwood City, CA | Spring 2027 | Undergrad | [Apply](https://c3.ai/job-description/8804558002?gh_jid=8804558002) | Nov 24 |
 | Calyx Containers | Software Tester (Entry Level) | Remote (US) |  | Undergrad | [Apply](https://calyxcontainers.applytojob.com/apply/JeajrFSAfK/Software-Tester-Entry-Level?utm_source=aprameyak) | Nov 24 |
-| Datalab USA | Production Programmer - Entry Level SQL Developer | Germantown, MD |  | Undergrad | [Apply](https://jobs.lever.co/datalabusa/df8bf76b-2626-4bb2-b4f2-dbefb165228a?utm_source=aprameyak) | Nov 24 |
+| Datalab USA 🛂 | Production Programmer - Entry Level SQL Developer | Germantown, MD |  | Undergrad | [Apply](https://jobs.lever.co/datalabusa/df8bf76b-2626-4bb2-b4f2-dbefb165228a?utm_source=aprameyak) | Nov 24 |
 | EAi Technologies | Software Quality Assurance Engineer - Entry Level | Remote (US) |  | Undergrad | [Apply](https://eaiti.applytojob.com/apply/9fZhMKFkIW/Software-Quality-Assurance-Engineer-Entry-Level?utm_source=aprameyak) | Nov 24 |
 | Enterprise | Engineer 1, Software - Revenue Management | St. Louis, MO |  | Undergrad | [Apply](https://us-erac.icims.com/jobs/598218/engineer-1%2c-software---revenue-management/job?utm_source=aprameyak) | Nov 24 |
-| Further Early Career | Graduate Program: Entry Level Analytics Developer 2027 | Cleveland, OH |  | Undergrad | [Apply](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8932692002?utm_source=aprameyak) | Nov 24 |
+| Further Early Career 🛂 | Graduate Program: Entry Level Analytics Developer 2027 | Cleveland, OH |  | Undergrad | [Apply](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8932692002?utm_source=aprameyak) | Nov 24 |
 | ↳ | Graduate Program: Entry Level Developer 2027 | Dallas, TX |  | Undergrad | [Apply](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8906198002?utm_source=aprameyak) | Nov 24 |
 | General Matter | Design Reliability Engineer (New Grad) | Los Angeles, CA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5492316008?utm_source=aprameyak) | Nov 24 |
 | GHD | Graduate Developer | FARMINGTON HILLS, MI |  | Undergrad | [Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29509?utm_source=aprameyak) | Nov 24 |
@@ -520,8 +520,8 @@
 | Digital.ai | Associate Software Engineer | Lafayette, IN |  | Undergrad | [Apply](https://digitalai.bamboohr.com/careers/75?utm_source=aprameyak) | Nov 23 |
 | EAi Technologies | Physics/Math Graduate - Entry Level Software Developer | Remote (US) |  | Undergrad | [Apply](https://eaiti.applytojob.com/apply/04bnB7a43f/PhysicsMath-Graduate-Entry-Level-Software-Developer?utm_source=aprameyak) | Nov 23 |
 | Encore Global | Associate Application Developer | Schiller Park, IL |  | Undergrad | [Apply](https://recruiting2.ultipro.com/AUD1001AUDV/JobBoard/b1e2129f-5d09-48e8-b7ff-4e900458d8a9/OpportunityDetail?opportunityId=bf6ce5bb-f991-46de-a0cb-50f4f9577ee9&utm_source=aprameyak) | Nov 23 |
-| Further Early Career | Graduate Program: Entry-Level AI/Data Engineer 2027 | Cleveland, OH |  | Undergrad | [Apply](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8932674002?utm_source=aprameyak) | Nov 23 |
-| Integra FEC | Data Analyst / Associate Data Scientist | Austin, TX |  | Undergrad | [Apply](https://job-boards.greenhouse.io/integra/jobs/5083082008?utm_source=aprameyak) | Nov 23 |
+| Further Early Career 🛂 | Graduate Program: Entry-Level AI/Data Engineer 2027 | Cleveland, OH |  | Undergrad | [Apply](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8932674002?utm_source=aprameyak) | Nov 23 |
+| Integra FEC 🛂 | Data Analyst / Associate Data Scientist | Austin, TX |  | Undergrad | [Apply](https://job-boards.greenhouse.io/integra/jobs/5083082008?utm_source=aprameyak) | Nov 23 |
 | ↳ | Junior Data Scientist | Austin, TX |  | Undergrad | [Apply](https://job-boards.greenhouse.io/integra/jobs/5487065008?utm_source=aprameyak) | Nov 23 |
 | Johns Hopkins Applied Physics Laboratory | 2027 PhD Graduate Software Engineering/ML/Data Scientist - Intelligence Systems | Laurel, MD | Spring 2027 | PhD | [Apply](https://careers.jhuapl.edu/jobs/59654?lang=en-us) | Nov 23 |
 | Koddi | Associate Platform Engineer | Fort Worth, TX |  | Undergrad | [Apply](https://job-boards.greenhouse.io/koddi/jobs/8944760002?utm_source=aprameyak) | Nov 23 |
@@ -640,7 +640,7 @@
 | ↳ | Software Engineer (Associate or Experienced) | Kent, WA |  | Undergrad | [Apply](https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Kent-WA/Software-Engineer--Associate-or-Experienced-_JR2026526264-1?utm_source=aprameyak) | Nov 12 |
 | ↳ | SATCOM Mission Planning Software Engineer (Associate or Experienced) | Seal Beach, CA |  | Undergrad | [Apply](https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Seal-Beach-CA/ESS-Mission-Planning-Associate-Experienced-Software-Engineer_JR2026512722-2?utm_source=aprameyak) | Nov 12 |
 | UTHealth Houston | Database Analyst Programmer-Associate (On-Site) | San Antonio, TX |  | Undergrad | [Apply](https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8007?utm_source=aprameyak) | Nov 12 |
-| AECOM | Entry-Level GIS Specialist | Honolulu, HI |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000160900745?utm_source=aprameyak) | Nov 11 |
+| AECOM 🛂 🇺🇸 | Entry-Level GIS Specialist | Honolulu, HI |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000160900745?utm_source=aprameyak) | Nov 11 |
 | Manhattan Associates | Technology Consultant - Early Career Spring & Summer 2027 | Atlanta, GA | Summer 2027 | Undergrad | [Apply](https://manh.wd5.myworkdayjobs.com/en-US/campus/job/Atlanta-GA/Technology-Consultant---Early-Career-Spring---Summer-2027_17011?utm_source=aprameyak) | Nov 11 |
 | Abacus Insights | Associate Data Engineer | Remote (US) |  | Undergrad | [Apply](https://boards.greenhouse.io/abacusinsights/jobs/8917380002?gh_jid=8917380002&utm_source=aprameyak) | Nov 10 |
 | Amentum | Junior Software Developer | Dahlgren, VA |  | Undergrad | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Junior-Software-Developer_R0175040?utm_source=aprameyak) | Nov 10 |
@@ -760,7 +760,7 @@
 | ASSYST 🇺🇸 | Full Stack Developer (Entry Level) | Sterling, VA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/assystinc/jobs/4436912009?utm_source=aprameyak) | Nov 4 |
 | CACI 🇺🇸 | Java Developer | Sarasota, FL |  | Undergrad | [Apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Sarasota-FL-US/Java-Developer_334675?utm_source=aprameyak) | Nov 4 |
 | ↳ | Java Developer | Sarasota, FL |  | Undergrad | [Apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Sarasota-FL-US/Java-Developer_334678?utm_source=aprameyak) | Nov 4 |
-| CapTech Consulting | User Experience Associate Consultant (Graduating Dec. 2026 - Summer 2027) | Richmond, VA | Summer 2027 | Undergrad | [Apply](https://jobs.smartrecruiters.com/CapTechConsulting/744000159183799?utm_source=aprameyak) | Nov 4 |
+| CapTech Consulting 🛂 | User Experience Associate Consultant (Graduating Dec. 2026 - Summer 2027) | Richmond, VA | Summer 2027 | Undergrad | [Apply](https://jobs.smartrecruiters.com/CapTechConsulting/744000159183799?utm_source=aprameyak) | Nov 4 |
 | Duolingo | QA Specialist I, Recent Graduate | <details><summary>**2 locations**</summary>New York, NY</br>Pittsburgh, PA</details> | Spring 2025 – Spring 2026 | Undergrad | [Apply](https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8928682002?utm_source=aprameyak) | Nov 4 |
 | ↳ | QA Specialist I, Recent Graduate | <details><summary>**2 locations**</summary>New York, NY</br>Pittsburgh, PA</details> |  | Undergrad | [Apply](https://careers.duolingo.com/jobs/8927565002?gh_jid=8927565002) | Nov 4 |
 | endeavorai.com | Forward Deployed Engineer, 2027 Graduate | Chicago, IL | Spring 2027 | Undergrad | [Apply](https://jobs.ashbyhq.com/endeavorai/00a6bb4f-fccb-4948-a2e9-71b736c2b0b4/application?utm_source=aprameyak) | Nov 4 |
@@ -855,7 +855,7 @@
 | UL Solutions | 2027 Campus Full Time: Engineer | Northbrook, IL | Spring 2027 | Undergrad | [Apply](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/10362?utm_source=aprameyak) | Nov 2 |
 | Unity | U-Accelerate : Développeur(euse) de logiciels, nouveau(elle) diplômé(e) // U-Accelerate: Software Developer, New Grad | Montreal, QC |  | Undergrad | [Apply](https://unitytech.wd1.myworkdayjobs.com/en-US/Unity/job/Montreal-Canada/U-Accelerate---Dveloppeur-euse--de-logiciels--nouveau-elle--diplm-e-----U-Accelerate--Software-Developer--New-Grad_JOBREQ-2616768?utm_source=aprameyak) | Nov 2 |
 | CACI | Web Developer | Chantilly, VA |  | Undergrad | [Apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Chantilly-VA-US/Web-Developer_334234?utm_source=aprameyak) | Nov 1 |
-| CapTech Consulting | User Experience Associate Consultant (Graduating Dec. 2026 - Summer 2027) | Richmond, VA | Summer 2027 | Undergrad | [Apply](https://jobs.smartrecruiters.com/CapTechConsulting/744000146446890?utm_source=aprameyak) | Nov 1 |
+| CapTech Consulting 🛂 | User Experience Associate Consultant (Graduating Dec. 2026 - Summer 2027) | Richmond, VA | Summer 2027 | Undergrad | [Apply](https://jobs.smartrecruiters.com/CapTechConsulting/744000146446890?utm_source=aprameyak) | Nov 1 |
 | Cenovus Energy | New Grad, Process Data Solutions, Calgary (June 2027) | Calgary, AB | Spring 2027 | Undergrad | [Apply](https://cenovus.wd3.myworkdayjobs.com/en-US/careers/job/CA-AB-Calgary/New-Grad--Process-Data-Solutions--Calgary--June-2027-_R-411229-1?utm_source=aprameyak) | Nov 1 |
 | City of Philadelphia | ERP Integrations Developer | Philadelphia, PA |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000156351611?utm_source=aprameyak) | Nov 1 |
 | Diesel Laptops | C#/C+ Programmer Entry level to Mid Level (Remote) DieselLaptops.com – Columbia, SC | Columbia, SC |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/DieselLaptops/743999720796574?utm_source=aprameyak) | Nov 1 |
@@ -1022,7 +1022,7 @@
 | RTX | Entry-Level Software Developer - Application Support & Sustainment (Remote) | Cedar Rapids, IA |  | Undergrad | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-108--400-Collins-Rd-NE--BLDG-108/Entry-Level-Software-Developer---Application-Support---Sustainment--Remote-_01885356?utm_source=aprameyak) | Oct 30 |
 | Saab 🇺🇸 | Associate Software Engineer | East Syracuse, NY |  | Undergrad | [Apply](https://saabusa.wd1.myworkdayjobs.com/en-US/saab_careers/job/East-Syracuse-NY-Collamer/Associate-Software-Engineer_R-03377-1?utm_source=aprameyak) | Oct 30 |
 | The Aerospace Corporation 🇺🇸 | IC 2027 Software Integration Engineer | Chantilly, VA |  | Undergrad | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/external/job/Chantilly-VA/IC-2027-Software-Integration-Engineer_R017007?utm_source=aprameyak) | Oct 30 |
-| Interco | Junior Software Developer | St. Louis, MO |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/Interco/744000158582219?utm_source=aprameyak) | Oct 29 |
+| Interco 🛂 | Junior Software Developer | St. Louis, MO |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/Interco/744000158582219?utm_source=aprameyak) | Oct 29 |
 | KeyBank | Quantitative Analytics Associate | Brooklyn, OH |  | Undergrad | [Apply](https://keybank.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Brooklyn-OH/Quantitative-Analytics-Associate_R-41937?utm_source=aprameyak) | Oct 29 |
 | LLNL 🇺🇸 | SI/ML Computational Biologist - Academic Graduate Appointee | Livermore, CA |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/llnl/3743990016508836?utm_source=aprameyak) | Oct 29 |
 | Micron Technology | New College Grad - Data Scientist, AI for Business Functions | Boise, ID |  | Undergrad | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Boise-ID---Main-Site/New-College-Grad---Data-Scientist--AI-for-Business-Functions_JR115682?utm_source=aprameyak) | Oct 29 |
@@ -1085,7 +1085,7 @@
 | Pure Storage | Junior DevOps Engineer | Santa Clara, CA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/purestorage/jobs/8282746?utm_source=aprameyak) | Oct 22 |
 | Rendezvous Robotics | Flight Software Engineer (Early Career) | Golden, CO | Spring 2027 | Undergrad | [Apply](https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4464270009?utm_source=aprameyak) | Oct 22 |
 | Stantec | ICT Designer-New Graduate 2027 | Chicago, IL | Spring 2027 | Undergrad | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008306?utm_source=aprameyak) | Oct 22 |
-| Affirm | Analyst, Early Career (Full Stack) | <details><summary>**2 locations**</summary>New York, NY</br>San Francisco, CA</details> |  | Undergrad | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8039471003?utm_source=aprameyak) | Oct 21 |
+| Affirm 🛂 | Analyst, Early Career (Full Stack) | <details><summary>**2 locations**</summary>New York, NY</br>San Francisco, CA</details> |  | Undergrad | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8039471003?utm_source=aprameyak) | Oct 21 |
 | Amentum | Entry Level Software Engineer | Dahlgren, VA |  | Undergrad | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0148259?utm_source=aprameyak) | Oct 21 |
 | Brain Co. | AI/ML Engineer, 2027 New Grad | San Francisco, CA | Spring 2027 | Undergrad | [Apply](https://jobs.ashbyhq.com/brainco/4c9f8f00-0caf-4927-80da-02a3e53cb0cd/application?utm_source=aprameyak) | Oct 21 |
 | ↳ | AI Security Engineer, 2027 New Grad | San Francisco, CA | Spring 2027 | Undergrad | [Apply](https://jobs.ashbyhq.com/brainco/32c4e1c9-ccd1-4dca-a68b-31ad1b868030/application?utm_source=aprameyak) | Oct 21 |
@@ -1282,7 +1282,7 @@
 | DoorDash | Software Engineer, Entry-Level (Graduation Date Winter 2026 - Spring/Summer 2027) | Toronto, ON | Winter 2026 | Undergrad | [Apply](https://job-boards.greenhouse.io/doordashcanada/jobs/8176003?utm_source=aprameyak) | Sep 20 |
 | DTCC | Associate Product Manager (APM) | Jersey City, NJ |  | Undergrad | [Apply](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/213782?utm_source=aprameyak) | Sep 20 |
 | ↳ | Software Development Associate | Jersey City, NJ |  | Undergrad | [Apply](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214670?utm_source=aprameyak) | Sep 20 |
-| Garner Health | Associate Software Engineer | New York, NY |  | Undergrad | [Apply](https://job-boards.greenhouse.io/garnerhealth/jobs/6174210004?utm_source=aprameyak) | Sep 20 |
+| Garner Health 🛂 | Associate Software Engineer | New York, NY |  | Undergrad | [Apply](https://job-boards.greenhouse.io/garnerhealth/jobs/6174210004?utm_source=aprameyak) | Sep 20 |
 | General Dynamics Mission Systems 🇺🇸 | Junior Software Engineer | Dedham, MA |  | Undergrad | [Apply](https://careers-gdms.icims.com/jobs/68413?utm_source=aprameyak) | Sep 20 |
 | ↳ | Entry Level Infrastructure Software Engineer | Pittsfield, MA |  | Undergrad | [Apply](https://careers-gdms.icims.com/jobs/72580/entry-level-infrastructure-software-engineer/job?utm_source=aprameyak) | Sep 20 |
 | Hatch IT | Full Stack Developer | Washington, DC |  | Undergrad | [Apply](https://jobs.lever.co/hatchit/01dc3371-523c-451b-b4e7-14f5b5d7ef9b?utm_source=aprameyak) | Sep 20 |
@@ -1384,7 +1384,7 @@
 | InterSystems | Software Engineer Rotational Program - Early Career | Boston, MA | Spring 2027 | Undergrad | [Apply](https://job-boards.greenhouse.io/intersystems/jobs/7827894003?utm_source=aprameyak) | Sep 19 |
 | Jobsbridge | Entry Level Mobile Developer | San Francisco, CA |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/Jobsbridge1/88661424?utm_source=aprameyak) | Sep 19 |
 | Klaviyo 🛂 | Software Engineer 1 | Boston, MA | Fall 2026 – Summer 2027 | Undergrad | [Apply](https://job-boards.greenhouse.io/klaviyocampus/jobs/7989324003?utm_source=aprameyak) | Sep 19 |
-| Meow | Software Engineer New Grad | New York, NY | Spring 2027 | Undergrad | [Apply](https://jobs.ashbyhq.com/meow/56e3b840-11a0-4e98-baca-44e8e26b5218/application?embed=true&utm_source=aprameyak) | Sep 19 |
+| Meow 🛂 | Software Engineer New Grad | New York, NY | Spring 2027 | Undergrad | [Apply](https://jobs.ashbyhq.com/meow/56e3b840-11a0-4e98-baca-44e8e26b5218/application?embed=true&utm_source=aprameyak) | Sep 19 |
 | Mimecast | Software Engineer 1 - Endpoint Sensor | Minneapolis, MN |  | Undergrad | [Apply](https://mimecast.wd5.myworkdayjobs.com/Mimecast-Careers/job/United-States-of-America-Minnesota--Minneapolis/Software-Engineer-I_R6708-1?utm_source=aprameyak) | Sep 19 |
 | National Software Management | Entry Level Data Analyst - Business Analyst | Atlanta, GA |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/NationalSoftwareManagement1/744000146255004?utm_source=aprameyak) | Sep 19 |
 | NVIDIA | Research Scientist New Grad - Circuits | <details><summary>**2 locations**</summary>Santa Clara, CA</br>Durham, NC</details> | Spring 2026 | Masters | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Circuits---New-College-Grad-2026_JR2010010?utm_source=aprameyak) | Sep 19 |
@@ -1435,7 +1435,7 @@
 | ↳ | Software Engineer, Infrastructure, PhD, Early Career, 2027 Start | Sunnyvale, CA | Spring 2027 | PhD | [Apply](https://www.google.com/about/careers/applications/jobs/results/84680705375642310) | Sep 14 |
 | ↳ | Software Engineer, Early Career, Campus | Mountain View, CA |  | Undergrad | [Apply](https://www.google.com/about/careers/applications/jobs/results/78703249065943750) | Sep 14 |
 | ↳ | Software Engineer, Systems Research, PhD, Early Career | Sunnyvale, CA |  | PhD | [Apply](https://www.google.com/about/careers/applications/jobs/results/76908711519363782) | Sep 14 |
-| mthree | Développeur génie logiciel / Junior Software Developer – Canada (Montreal) | Montreal, QC |  | Undergrad | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4713052006?utm_source=aprameyak) | Sep 14 |
+| mthree 🛂 | Développeur génie logiciel / Junior Software Developer – Canada (Montreal) | Montreal, QC |  | Undergrad | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4713052006?utm_source=aprameyak) | Sep 14 |
 | Solar Turbines 🛂 | 2027 Entry Level Suppler Technical Engineer | San Diego, CA | Spring 2027 | Undergrad | [Apply](https://cat.wd5.myworkdayjobs.com/en-US/SolarTurbines/job/San-Diego-California/XMLNAME-2027-Entry-Level-Suppler-Technical-Engineer-_R0000383122?utm_source=aprameyak) | Sep 14 |
 | Two Six Technologies | Junior Software Developer | <details><summary>**2 locations**</summary>Aurora, CO</br>Herndon, VA</details> |  | Undergrad | [Apply](https://job-boards.greenhouse.io/twosixtechnologies/jobs/5838068004?utm_source=aprameyak) | Sep 14 |
 | SpaceX | New Graduate Engineer, Security Software (Starshield) | Washington, DC | 2026 – 2027 | Undergrad | [Apply](https://boards.greenhouse.io/spacex/jobs/8802897002?gh_jid=8802897002&utm_source=aprameyak) | Sep 12 |
@@ -1816,7 +1816,7 @@
 | Luma AI | Research Scientist / Engineer - Data | Remote (US) |  | Undergrad | [Apply](https://jobs.ashbyhq.com/luma-ai/f41a9fc6-40b5-4063-b093-b50ffe919ad8?utm_source=aprameyak) | Jul 31 |
 | NewsBreak | Software Engineer, ML Infra (Junior & New Grad) | Mountain View, CA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/newsbreak/jobs/4615879006?utm_source=aprameyak) | Jul 31 |
 | Canonical | Software Engineer - Python - Cloud | Remote (US) |  | Undergrad | [Apply](https://job-boards.greenhouse.io/canonical/jobs/3257589?utm_source=aprameyak) | Jul 30 |
-| Cloudflare | Software Engineer, Cloudflare Network | Austin, TX |  | Undergrad | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8088751?utm_source=aprameyak) | Jul 30 |
+| Cloudflare 🛂 | Software Engineer, Cloudflare Network | Austin, TX |  | Undergrad | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8088751?utm_source=aprameyak) | Jul 30 |
 | D2L | Software Developer Rotation Program | <details><summary>**4 locations**</summary>Winnipeg, MB</br>Toronto, ON</br>Kitchener, ON</br>Vancouver, BC</details> |  | Undergrad | [Apply](https://www.d2l.com/careers/jobs/?gh_jid=7336031&job_id=7336031) | Jul 30 |
 | EvenUp | Early Career Machine Learning Engineer | <details><summary>**2 locations**</summary>San Francisco, CA</br>Toronto, ON</details> |  | Undergrad | [Apply](https://jobs.ashbyhq.com/evenup/fe3d36b4-696b-4c47-be72-2186b266035b?utm_source=aprameyak) | Jul 30 |
 | Global Relay | Junior Software Developer Engineer in Test | Vancouver, BC |  | Undergrad | [Apply](https://www.globalrelay.com/careers/jobs?gh_jid=5616305004) | Jul 30 |
@@ -1828,7 +1828,7 @@
 | Jane Street | Software Engineer Full-Time: New Grad | New York, NY |  | Undergrad | [Apply](https://www.janestreet.com/join-jane-street/position/8594541002) | Jul 28 |
 | L2TMedia | Junior Digital Media Data Analyst | Evanston, IL |  | Undergrad | [Apply](https://l2tmediallc.applytojob.com/b2dvJrHuSV/Junior-Digital-Media-Data-Analyst?utm_source=aprameyak) | Jul 28 |
 | N1 | Software Engineer (Backend Rust) | New York, NY |  | Undergrad | [Apply](https://jobs.ashbyhq.com/n1/99a78724-a7eb-4801-9e75-cf4465950567?utm_source=aprameyak) | Jul 28 |
-| PMG | Graduate Leadership Program - AI and Software Engineering | Dallas, TX | Fall 2026 | Undergrad; Masters | [Apply](https://job-boards.greenhouse.io/pmg/jobs/8587038002?utm_source=aprameyak) | Jul 28 |
+| PMG 🛂 | Graduate Leadership Program - AI and Software Engineering | Dallas, TX | Fall 2026 | Undergrad; Masters | [Apply](https://job-boards.greenhouse.io/pmg/jobs/8587038002?utm_source=aprameyak) | Jul 28 |
 | Point72 | Quantitative Developer | New York, NY |  | Undergrad | [Apply](https://careers.point72.com/CSJobDetail?jobCode=CSS-0013369&jobName=quantitative-developer&locale=English&location=New+York) | Jul 28 |
 | Quora | New Grad: Machine Learning Engineer | Remote (US) |  | Undergrad | [Apply](https://jobs.ashbyhq.com/quora/e8acc816-a9af-445d-8135-47599ac9be0f?utm_source=aprameyak) | Jul 28 |
 | Tesla | Wireless Bluetooth Software Engineer | Palo Alto, CA |  | Undergrad | [Apply](https://www.tesla.com/careers/search/job/243519) | Jul 28 |
@@ -1889,7 +1889,7 @@
 | Westinghouse Electric Company | Safety Software Engineer 1&C HMI Systems | Cranberry Township, PA |  | Undergrad | [Apply](https://careers.westinghousenuclear.com/job/Warrendale-Safety-SW-I&C-Engineer-HMI-Systems-OR/1411189300/?ats=successfactors) | Jul 27 |
 | D3 | Backend Engineer - New Grad | Los Angeles, CA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/d3/jobs/4915295008?utm_source=aprameyak) | Jul 26 |
 | Flock Safety | Associate Wireless Software Engineer | Atlanta, GA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/flock%20safety/b50cadaf-7eb1-4237-8e37-a1f6a1a359ee?utm_source=aprameyak) | Jul 26 |
-| mthree | Junior Production Support/SRE Analyst | Toronto, ON |  | Undergrad | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4683660006?utm_source=aprameyak) | Jul 26 |
+| mthree 🛂 | Junior Production Support/SRE Analyst | Toronto, ON |  | Undergrad | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4683660006?utm_source=aprameyak) | Jul 26 |
 | ↳ | Junior Production Support/SRE Analyst | Halifax, NS |  | Undergrad | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4455218006?utm_source=aprameyak) | Jul 26 |
 | ↳ | Développeur génie logiciel / Junior Software Developer – Canada (Montreal) | Montreal, QC |  | Undergrad | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4628952006?utm_source=aprameyak) | Jul 26 |
 | NewsBreak | NewsBreak Venture, AI Growth Intelligence Engineer (New Grad） | Mountain View, CA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/newsbreak/jobs/4694899006?utm_source=aprameyak) | Jul 26 |
@@ -1979,7 +1979,7 @@
 | Chevron 🛂 | 2026-2027 IT - Software Engineer - Full-Time | Houston, TX | Spring 2027 | Undergrad | [Apply](https://chevron.wd5.myworkdayjobs.com/en-US/university/job/Houston-Texas-United-States-of-America/XMLNAME-2026-2027-Information-Technology---Software-Engineer---Full-Time_R000072400-1?utm_source=aprameyak) | Jul 23 |
 | Collective | Software Engineer New Grad | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/collective/40516856-b29c-4b38-b434-68be5241bacf?utm_source=aprameyak) | Jul 23 |
 | Confido | Software Engineer New Grad | New York, NY |  | Undergrad | [Apply](https://jobs.ashbyhq.com/confido/69c0e572-b2f4-442f-beb8-1240155c629e?utm_source=aprameyak) | Jul 23 |
-| Cylake | Software Engineer - University Grad | Sunnyvale, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/cylake-inc/1d1ac42e-299c-42af-bd7c-b8c5fb07f735?utm_source=aprameyak) | Jul 23 |
+| Cylake 🛂 | Software Engineer - University Grad | Sunnyvale, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/cylake-inc/1d1ac42e-299c-42af-bd7c-b8c5fb07f735?utm_source=aprameyak) | Jul 23 |
 | D3 | Frontend Engineer - New Grad | Los Angeles, CA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/d3/jobs/4915213008?utm_source=aprameyak) | Jul 23 |
 | DAT Freight & Analytics | Software Engineer 1 | Seattle, WA |  | Undergrad | [Apply](https://careers.dat.com/jobs/6091895004) | Jul 23 |
 | Flashpoint | Data Engineer 1 | Remote (US) |  | Undergrad | [Apply](https://jobs.ashbyhq.com/flashpoint.io/84e64d83-f0b2-43db-8151-94dc75f2c705?utm_source=aprameyak) | Jul 23 |
