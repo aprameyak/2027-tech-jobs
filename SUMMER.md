@@ -1,11 +1,31 @@
 # ☀️ Summer 2027 Internships
 
-6195 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+6215 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
+| Assurant | IT Intern | Atlanta, GA | Undergrad | [Apply](https://assurant.wd1.myworkdayjobs.com/en-US/External_Limited_Posting/job/Florida-Virtual/IT-Intern_R-114949?utm_source=aprameyak) | Dec 13 |
+| CarMax | CarMax Auto Finance, Technology Intern | Atlanta, GA | Undergrad | [Apply](https://carmax.wd1.myworkdayjobs.com/en-US/External/job/Corporate---Atlanta/CarMax-Auto-Finance--Technology-Intern_JR-191466?utm_source=aprameyak) | Dec 13 |
+| ↳ | Technology Intern-CarMax Auto Finance Credit | Corporate - Richmond, United States | Undergrad | [Apply](https://carmax.wd1.myworkdayjobs.com/en-US/External/job/Corporate---Richmond/Technology-Intern-CarMax-Auto-Finance-Credit_JR-191465?utm_source=aprameyak) | Dec 13 |
+| Cohesity | Security Governance & Risk Intern | Cohesity - Heathrow, United States | Undergrad | [Apply](https://cohesity.wd5.myworkdayjobs.com/en-US/Cohesity_Careers/job/Cohesity---Heathrow/Security-Governance---Risk-Intern_R04596-1?utm_source=aprameyak) | Dec 13 |
+| Daimler Truck | Technical Business Analyst Intern | Portland, OR | Undergrad | [Apply](https://dtna.wd5.myworkdayjobs.com/en-US/dtna_external/job/Portland-OR-US/Technical-Business-Analyst-Intern_DT-21076?utm_source=aprameyak) | Dec 13 |
+| Draper | Systems Concepts and Design Intern (Summer 2027) | Cambridge, MA | Masters | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/draper_careers/job/Cambridge-MA/Systems-Concepts-and-Design-Intern--Summer-2027-_JR003219?utm_source=aprameyak) | Dec 13 |
+| Entegris | Research Scientist Intern - Summer 2027 | Aurora, IL | Undergrad | [Apply](https://entegris.wd1.myworkdayjobs.com/en-US/entegriscareers/job/Aurora-IL/Research-Scientist-Intern---Summer-2027_REQ-15836?utm_source=aprameyak) | Dec 13 |
+| Jefferson Health | Cybersecurity Intern | Montgomery County, PA | Undergrad | [Apply](https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal/job/Montgomery-County-PA/Cybersecurity-Intern_REQ-0041970-1?utm_source=aprameyak) | Dec 13 |
+| KLA | Software Engineer Intern | Ann Arbor, MI | Undergrad | [Apply](https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014-2?utm_source=aprameyak) | Dec 13 |
+| Marvell Technology | Legal AI Enablement Intern, BS/BA - Summer 2027 | Santa Clara, CA | Undergrad | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers2/job/Santa-Clara-CA/Legal-Operations-Intern--BS-BA---Summer-2027_2605582?utm_source=aprameyak) | Dec 13 |
+| ↳ | Machine Learning Engineer Intern, BS/MS - Summer 2027 | Santa Clara, CA | Masters | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers2/job/Santa-Clara-CA/Machine-Learning-Engineer-Intern--BS-MS---Summer-2027_2604989?utm_source=aprameyak) | Dec 13 |
+| ↳ | Legal AI Enablement Intern, BS/BA - Summer 2027 | Santa Clara, CA | Undergrad | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/marvellcareers/job/Santa-Clara-CA/Legal-Operations-Intern--BS-BA---Summer-2027_2605582-1?utm_source=aprameyak) | Dec 13 |
+| PNC | Data, Modeling, and Analytics Undergraduate Intern | <details><summary>**3 locations**</summary>East Brunswick, NJ</br>Vienna, VA</br>Pittsburgh, PA</details> | Undergrad | [Apply](https://pnc.wd5.myworkdayjobs.com/en-US/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Undergraduate-Intern_R243877-1?utm_source=aprameyak) | Dec 13 |
+| Saputo | Intern, CRM Implementation Analyst | <details><summary>**2 locations**</summary>Georgetown, ON</br>Mississauga, ON</details> | Undergrad | [Apply](https://saputo.wd5.myworkdayjobs.com/en-US/saputo_external_careers/job/Georgetown-ON/Intern--CRM-Implementation-Analyst_JR68378?utm_source=aprameyak) | Dec 13 |
+| ↳ | Intern, Application Security Analyst | Saint-Laurent, QC | Undergrad | [Apply](https://saputo.wd5.myworkdayjobs.com/en-US/saputo_external_careers/job/Saint-Laurent-QC/Stagiaire--Analyste-en-scurit-des-applications_JR68826?utm_source=aprameyak) | Dec 13 |
+| Signet Jewelers | Application Management Software Intern | Support Center, OH | Undergrad | [Apply](https://signetjewelers.wd1.myworkdayjobs.com/en-US/SignetCorporateCareers/job/Support-Center---Akron-OH/Application-Management-Software-Intern_REQ_84419?utm_source=aprameyak) | Dec 13 |
+| ↳ | IT Corporate Service Desk Intern | Support Center, OH | Undergrad | [Apply](https://signetjewelers.wd1.myworkdayjobs.com/en-US/SignetCorporateCareers/job/Support-Center---Akron-OH/IT-Corporate-Service-Desk-Intern_REQ_84418?utm_source=aprameyak) | Dec 13 |
+| SJI | ServiceNow Intern | Folsom, NJ | Undergrad | [Apply](https://sjindustries.wd1.myworkdayjobs.com/en-US/SJI/job/Folsom-NJ/ServiceNow-Intern_R4370?utm_source=aprameyak) | Dec 13 |
+| ↳ | System Integrity Intern | Union, NJ | Undergrad | [Apply](https://sjindustries.wd1.myworkdayjobs.com/en-US/SJI/job/Union-NJ/System-Integrity-Intern_R4367?utm_source=aprameyak) | Dec 13 |
+| ↳ | System Integrity Engineer Intern | Millville, NJ | Undergrad | [Apply](https://sjindustries.wd1.myworkdayjobs.com/en-US/SJI/job/Millville-NJ/System-Integrity-Engineer-Intern_R4344?utm_source=aprameyak) | Dec 13 |
 | Alston & Bird Law Firm | Website Design & Communication Intern - Summer 2027 | Atlanta, GA | Undergrad | [Apply](https://alston.wd1.myworkdayjobs.com/en-US/ExternalCareer/job/Atlanta/Website-Design---Communication-Intern---Summer-2027_JR100989?utm_source=aprameyak) | Dec 12 |
 | Amcor | Business Intelligence Internship | AF Oshkosh Division, WI | Undergrad | [Apply](https://amcor.wd5.myworkdayjobs.com/en-US/amcor_external_career_site/job/AF-Oshkosh-Division-Head-Office-WI/Business-Intelligence-Internship_REQ_95255?utm_source=aprameyak) | Dec 12 |
 | Argonne National Laboratory | Business Systems Administration Internship | Lemont, IL | Masters | [Apply](https://argonne.wd1.myworkdayjobs.com/en-US/EDU_PUB/job/Lemont-IL-USA/Business-Systems-Administration-Internship_413528?utm_source=aprameyak) | Dec 12 |

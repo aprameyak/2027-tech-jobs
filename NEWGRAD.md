@@ -1,11 +1,13 @@
 # 🎓 New Grad 2027
 
-2090 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+2092 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| The Boeing Company | Associate Software Test Engineer | Kent, WA |  | Undergrad | [Apply](https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Kent-WA/Associate-Software-Test-Engineer_JR2026531709?utm_source=aprameyak) | Dec 13 |
+| Woodward Governor | Duales Studium Wirtschaftsinformatik (B.Sc.) (m/w/d) für 2027 | Glatten, DE |  | Undergrad | [Apply](https://woodward.wd5.myworkdayjobs.com/en-US/woodward/job/Glatten-DE/Duales-Studium-Wirtschaftsinformatik--BSc--fr-2027_JR111436-1?utm_source=aprameyak) | Dec 13 |
 | AbbVie | Associate Data Scientist II- Bioinformatics | Cambridge, MA |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017403526?utm_source=aprameyak) | Dec 12 |
 | Atoms | AI Researcher - New Grad (BS/MS) | San Francisco, CA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980549002?utm_source=aprameyak) | Dec 12 |
 | ↳ | AI Researcher - New Grad (PhD) | San Francisco, CA |  | PhD | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980501002?utm_source=aprameyak) | Dec 12 |
