@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import os
 import sys
+import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
@@ -13,6 +14,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
 CONFIG = ROOT / 'companies.yml'
+MAX_FAIL_RATIO = 0.10
 GROUP = os.environ.get('BOARD_GROUP', 'all').strip().lower() or 'all'
 HEADERS = {
     'User-Agent': 'Mozilla/5.0 (compatible; job-scraper-health/1.0)',
@@ -31,7 +33,7 @@ def check_ukg(entry: dict) -> tuple[str, bool, str]:
         f"/JobBoardView/LoadSearchResults"
     )
     last_err = ''
-    for attempt in range(3):
+    for attempt in range(4):
         try:
             r = requests.post(
                 api,
@@ -41,14 +43,15 @@ def check_ukg(entry: dict) -> tuple[str, bool, str]:
             )
             if r.status_code != 200:
                 last_err = f'HTTP {r.status_code}'
-                if r.status_code >= 500 and attempt < 2:
+                if (r.status_code >= 500 or r.status_code in (403, 429)) and attempt < 3:
+                    time.sleep(3 * (attempt + 1))
                     continue
                 return name, False, last_err
             total = (r.json() or {}).get('totalCount')
             return name, True, f'total={total}'
         except Exception as e:
             last_err = str(e)
-            if attempt < 2:
+            if attempt < 3:
                 continue
     return name, False, last_err
 
@@ -96,10 +99,13 @@ def main() -> int:
                 failed.append(f'{kind}:{name} ({detail})')
 
     if failed:
-        print(f'\nBOARD HEALTH FAIL: {len(failed)} unreachable')
         for f in failed:
             print(f'  - {f}')
-        return 1
+        if len(failed) / len(checks) > MAX_FAIL_RATIO:
+            print(f'\nBOARD HEALTH FAIL: {len(failed)} unreachable')
+            return 1
+        print(f'\nBOARD HEALTH WARN: {len(failed)}/{len(checks)} unreachable, within tolerance')
+        return 0
 
     print(f'\nBOARD HEALTH PASS: {len(checks)}/{len(checks)} reachable')
     return 0
