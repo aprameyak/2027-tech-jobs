@@ -39,7 +39,9 @@ jobs:
           BOARD_GROUP: greenhouse
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           PRIORITY_ALERT_WEBHOOK_URL: ${{ secrets.PRIORITY_ALERT_WEBHOOK_URL }}
-        run: python .github/scripts/scrape_jobs.py
+        run: |
+          set -o pipefail
+          python .github/scripts/scrape_jobs.py 2>&1 | tee "$RUNNER_TEMP/scrape.log"
       - name: Commit data files
         run: |
           git config user.name "baldmeya"
@@ -57,6 +59,9 @@ jobs:
             git commit -m "scraper data: greenhouse"
             for i in 1 2 3 4 5; do git pull --rebase -X ours && git push && break; sleep $((i*5)); done
           fi
+      - name: Scrape health
+        if: always()
+        run: python .github/scripts/check_scrape_health.py "$RUNNER_TEMP/scrape.log"
 
   scrape-ashby:
     if: ${{ github.event_name != 'workflow_dispatch' || github.event.inputs.board_group == '' || github.event.inputs.board_group == 'ashby' }}
@@ -77,7 +82,9 @@ jobs:
           BOARD_GROUP: ashby
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           PRIORITY_ALERT_WEBHOOK_URL: ${{ secrets.PRIORITY_ALERT_WEBHOOK_URL }}
-        run: python .github/scripts/scrape_jobs.py
+        run: |
+          set -o pipefail
+          python .github/scripts/scrape_jobs.py 2>&1 | tee "$RUNNER_TEMP/scrape.log"
       - name: Commit data files
         run: |
           git config user.name "baldmeya"
@@ -94,6 +101,9 @@ jobs:
             git commit -m "scraper data: ashby"
             for i in 1 2 3 4 5; do git pull --rebase -X ours && git push && break; sleep $((i*5)); done
           fi
+      - name: Scrape health
+        if: always()
+        run: python .github/scripts/check_scrape_health.py "$RUNNER_TEMP/scrape.log"
 
   scrape-workday:
     if: ${{ github.event_name != 'workflow_dispatch' || github.event.inputs.board_group == '' || github.event.inputs.board_group == 'workday' }}
@@ -127,7 +137,9 @@ jobs:
           WORKDAY_TIME_BUDGET_SEC: '2700'
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           PRIORITY_ALERT_WEBHOOK_URL: ${{ secrets.PRIORITY_ALERT_WEBHOOK_URL }}
-        run: python .github/scripts/scrape_jobs.py
+        run: |
+          set -o pipefail
+          python .github/scripts/scrape_jobs.py 2>&1 | tee "$RUNNER_TEMP/scrape.log"
       - name: Commit data files
         if: success() || failure()
         run: |
@@ -149,6 +161,9 @@ jobs:
             git commit -m "scraper data: workday shard ${{ matrix.shard }}"
             for i in 1 2 3 4 5; do git pull --rebase -X ours && git push && break; sleep $((i*5)); done
           fi
+      - name: Scrape health
+        if: always()
+        run: python .github/scripts/check_scrape_health.py "$RUNNER_TEMP/scrape.log"
 
   scrape-linkedin-amazon:
     if: ${{ github.event_name != 'workflow_dispatch' || github.event.inputs.board_group == '' || github.event.inputs.board_group == 'linkedin_amazon' }}
@@ -170,7 +185,9 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
           PRIORITY_ALERT_WEBHOOK_URL: ${{ secrets.PRIORITY_ALERT_WEBHOOK_URL }}
-        run: python .github/scripts/scrape_jobs.py
+        run: |
+          set -o pipefail
+          python .github/scripts/scrape_jobs.py 2>&1 | tee "$RUNNER_TEMP/scrape.log"
       - name: Commit data files
         run: |
           git config user.name "baldmeya"
@@ -187,6 +204,9 @@ jobs:
             git commit -m "scraper data: linkedin_amazon"
             for i in 1 2 3 4 5; do git pull --rebase -X ours && git push && break; sleep $((i*5)); done
           fi
+      - name: Scrape health
+        if: always()
+        run: python .github/scripts/check_scrape_health.py "$RUNNER_TEMP/scrape.log"
 
   scrape-oracle:
     if: ${{ github.event_name != 'workflow_dispatch' || github.event.inputs.board_group == '' || github.event.inputs.board_group == 'oracle' }}
@@ -207,7 +227,9 @@ jobs:
           BOARD_GROUP: oracle
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           PRIORITY_ALERT_WEBHOOK_URL: ${{ secrets.PRIORITY_ALERT_WEBHOOK_URL }}
-        run: python .github/scripts/scrape_jobs.py
+        run: |
+          set -o pipefail
+          python .github/scripts/scrape_jobs.py 2>&1 | tee "$RUNNER_TEMP/scrape.log"
       - name: Commit data files
         run: |
           git config user.name "baldmeya"
@@ -224,6 +246,9 @@ jobs:
             git commit -m "scraper data: oracle"
             for i in 1 2 3 4 5; do git pull --rebase -X ours && git push && break; sleep $((i*5)); done
           fi
+      - name: Scrape health
+        if: always()
+        run: python .github/scripts/check_scrape_health.py "$RUNNER_TEMP/scrape.log"
 
   scrape-other:
     if: ${{ github.event_name != 'workflow_dispatch' || github.event.inputs.board_group == '' || github.event.inputs.board_group == 'other' }}
@@ -246,7 +271,9 @@ jobs:
           SPONSORSHIP_MAX_JOBS: '40'
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           PRIORITY_ALERT_WEBHOOK_URL: ${{ secrets.PRIORITY_ALERT_WEBHOOK_URL }}
-        run: python .github/scripts/scrape_jobs.py
+        run: |
+          set -o pipefail
+          python .github/scripts/scrape_jobs.py 2>&1 | tee "$RUNNER_TEMP/scrape.log"
       - name: Commit data files
         if: success() || failure()
         run: |
@@ -264,6 +291,9 @@ jobs:
             git commit -m "scraper data: other"
             for i in 1 2 3 4 5; do git pull --rebase -X ours && git push && break; sleep $((i*5)); done
           fi
+      - name: Scrape health
+        if: always()
+        run: python .github/scripts/check_scrape_health.py "$RUNNER_TEMP/scrape.log"
 
   scrape-ukg:
     if: ${{ github.event_name != 'workflow_dispatch' || github.event.inputs.board_group == '' || github.event.inputs.board_group == 'ukg' }}
@@ -288,7 +318,9 @@ jobs:
           BOARD_GROUP: ukg
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           PRIORITY_ALERT_WEBHOOK_URL: ${{ secrets.PRIORITY_ALERT_WEBHOOK_URL }}
-        run: python .github/scripts/scrape_jobs.py
+        run: |
+          set -o pipefail
+          python .github/scripts/scrape_jobs.py 2>&1 | tee "$RUNNER_TEMP/scrape.log"
       - name: Commit data files
         run: |
           git config user.name "baldmeya"
@@ -305,6 +337,9 @@ jobs:
             git commit -m "scraper data: ukg"
             for i in 1 2 3 4 5; do git pull --rebase -X ours && git push && break; sleep $((i*5)); done
           fi
+      - name: Scrape health
+        if: always()
+        run: python .github/scripts/check_scrape_health.py "$RUNNER_TEMP/scrape.log"
 
   scrape-bamboohr:
     if: ${{ github.event_name != 'workflow_dispatch' || github.event.inputs.board_group == '' || github.event.inputs.board_group == 'bamboohr' }}
@@ -329,7 +364,9 @@ jobs:
           BOARD_GROUP: bamboohr
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           PRIORITY_ALERT_WEBHOOK_URL: ${{ secrets.PRIORITY_ALERT_WEBHOOK_URL }}
-        run: python .github/scripts/scrape_jobs.py
+        run: |
+          set -o pipefail
+          python .github/scripts/scrape_jobs.py 2>&1 | tee "$RUNNER_TEMP/scrape.log"
       - name: Commit data files
         run: |
           git config user.name "baldmeya"
@@ -346,6 +383,9 @@ jobs:
             git commit -m "scraper data: bamboohr"
             for i in 1 2 3 4 5; do git pull --rebase -X ours && git push && break; sleep $((i*5)); done
           fi
+      - name: Scrape health
+        if: always()
+        run: python .github/scripts/check_scrape_health.py "$RUNNER_TEMP/scrape.log"
 
   apply:
     needs: [scrape-greenhouse, scrape-ashby, scrape-workday, scrape-oracle, scrape-linkedin-amazon, scrape-other, scrape-ukg, scrape-bamboohr]
