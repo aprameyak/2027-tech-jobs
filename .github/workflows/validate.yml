@@ -22,6 +22,8 @@ on:
       - '.github/scripts/test_title_rules.py'
       - '.github/scripts/test_workable.py'
       - '.github/scripts/test_us_location.py'
+      - '.github/scripts/check_scrape_health.py'
+      - '.github/scripts/test_scrape_health.py'
       - '.github/workflows/validate.yml'
   pull_request:
     branches: [main]
@@ -44,6 +46,8 @@ on:
       - '.github/scripts/test_title_rules.py'
       - '.github/scripts/test_workable.py'
       - '.github/scripts/test_us_location.py'
+      - '.github/scripts/check_scrape_health.py'
+      - '.github/scripts/test_scrape_health.py'
       - '.github/workflows/validate.yml'
 
 jobs:
@@ -72,3 +76,5 @@ jobs:
         run: python .github/scripts/test_workable.py
       - name: Test US location rules
         run: python .github/scripts/test_us_location.py
+      - name: Scrape health tests
+        run: python .github/scripts/test_scrape_health.py
