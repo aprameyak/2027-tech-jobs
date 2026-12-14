@@ -1,6 +1,6 @@
 # ☀️ Summer 2027 Internships
 
-6233 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+6228 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
@@ -193,7 +193,6 @@
 | ↳ | Summer 2027 Artificial Intelligence/Machine Learning Associate Internship | Chantilly, VA | Undergrad | [Apply](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Chantilly/Summer-2027-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ233852?utm_source=aprameyak) | Dec 10 |
 | General Dynamics Mission Systems | Software Engineering Intern | Dedham, MA | Undergrad | [Apply](https://careers-gdms.icims.com/jobs/88962/software-engineering-intern/job?utm_source=aprameyak) | Dec 10 |
 | ↳ | Test Automation Engineering Intern | Scottsdale, AZ | Undergrad | [Apply](https://careers-gdms.icims.com/jobs/88072/test-automation-engineering-intern/job?utm_source=aprameyak) | Dec 10 |
-| ↳ | Software Intern Engineer for Crypto and Cross Domain Solutions | Scottsdale, AZ | Undergrad | [Apply](https://careers-gdms.icims.com/jobs/88302/software-intern-engineer-for-crypto-and-cross-domain-solutions/job?utm_source=aprameyak) | Dec 10 |
 | GM Financial | Intern- IAM QA | Arlington, TX | Undergrad | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261329?utm_source=aprameyak) | Dec 10 |
 | Goaly | Applied AI Engineer Intern — Summer 2027 | Palo Alto, CA | Undergrad | [Apply](https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db/application?utm_source=aprameyak) | Dec 10 |
 | ↳ | AI Research Scientist Intern - Summer 2027 (PHD/MS) | Palo Alto, CA | PhD | [Apply](https://jobs.ashbyhq.com/goaly/4d3afb75-c653-4064-94c8-3c12b2259363/application?utm_source=aprameyak) | Dec 10 |
@@ -243,9 +242,6 @@
 | ↳ | Web Development Intern | Remote (US) | Undergrad | [Apply](https://neboagency.applytojob.com/apply/AFMqe9Jb7b/Web-Development-Intern?utm_source=aprameyak) | Dec 10 |
 | Nokia | Quantum Information Research Intern | Remote (US) | Undergrad | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42688?utm_source=aprameyak) | Dec 10 |
 | Octaura | Intern, Security Engineering | New York, NY | Undergrad | [Apply](https://job-boards.greenhouse.io/octaura/jobs/4960463007?utm_source=aprameyak) | Dec 10 |
-| Persona AI | Intern, Reinforcement Learning Engineer | Pensacola, FL | Undergrad | [Apply](https://jobs.ashbyhq.com/persona.ai/2a136483-0d0c-4de3-a433-d4878b75dfcb/application?utm_source=aprameyak) | Dec 10 |
-| ↳ | Intern, Perception Engineer | <details><summary>**2 locations**</summary>Pensacola, FL</br>Houston, TX</details> | Undergrad | [Apply](https://jobs.ashbyhq.com/persona.ai/6ba25521-d9d2-481a-bb68-5385f1939f38/application?utm_source=aprameyak) | Dec 10 |
-| ↳ | Intern, Data Collection Engineer | Houston, TX | Undergrad | [Apply](https://jobs.ashbyhq.com/persona.ai/bc92ddf0-dbdf-4a4f-af0b-6f321005eff5/application?utm_source=aprameyak) | Dec 10 |
 | Publicis Groupe | Identity Analytics Intern - Summer 2027 | Chicago, IL | Undergrad | [Apply](https://publicisgroupe.jibeapply.com/jobs/182970?lang=en-us) | Dec 10 |
 | ↳ | PhD Data Visualization Intern - Summer 2027 | <details><summary>**5 locations**</summary>Chicago, IL</br>Westminster, CO</br>Atlanta, GA</br>Boston, MA</br>Irving, TX</details> | PhD | [Apply](https://publicisgroupe.jibeapply.com/jobs/182963?lang=en-us) | Dec 10 |
 | Richmond National | Cyber Security Internship | Remote (US) | Undergrad | [Apply](https://richmondnationalservices.applytojob.com/apply/JSuB24Aasv/Cyber-Security-Internship?utm_source=aprameyak) | Dec 10 |
@@ -422,8 +418,7 @@
 | ↳ | Field Engineering Intern | Salt Lake City, UT | Undergrad | [Apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165843169?utm_source=aprameyak) | Dec 8 |
 | ↳ | Field Engineering Intern | Commerce City, CO | Undergrad | [Apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165834969?utm_source=aprameyak) | Dec 8 |
 | Vertex Pharmaceuticals | Summer 2027 Intern, Statistical Programming | Boston, MA | Undergrad | [Apply](https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_intern/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411?utm_source=aprameyak) | Dec 8 |
-| ViaSat | Cybersecurity Software Engineer Intern | Carlsbad, CA | Undergrad | [Apply](https://careers.viasat.com/jobs/11402?lang=en-us) | Dec 8 |
-| ↳ | Cybersecurity Software Engineer Intern | Carlsbad, CA | Undergrad | [Apply](https://careers.viasat.com/jobs/10907?lang=en-us) | Dec 8 |
+| ViaSat | Cybersecurity Software Engineer Intern | Carlsbad, CA | Undergrad | [Apply](https://careers.viasat.com/jobs/10907?lang=en-us) | Dec 8 |
 | Waymo | 2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer | Mountain View, CA | PhD | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8458009) | Dec 8 |
 | ↳ | 2027 Summer Intern, BS/MS, Machine Learning Engineer | Mountain View, CA | Undergrad | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8464008) | Dec 8 |
 | Woven by Toyota | Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship) | Palo Alto, CA | Undergrad | [Apply](https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd?utm_source=aprameyak) | Dec 8 |

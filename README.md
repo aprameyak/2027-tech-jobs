@@ -4,9 +4,9 @@ Tech internships, off-cycle roles, and new grad positions for 2027 in the US, Ca
 
 **Browse the searchable site:** [2027techjobs.aprameyakannan.com](https://2027techjobs.aprameyakannan.com/)
 
-- [☀️ Summer 2027 Internships](./SUMMER.md) (6233)
-- [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1355)
-- [🎓 New Grad 2027](./NEWGRAD.md) (2092)
+- [☀️ Summer 2027 Internships](./SUMMER.md) (6228)
+- [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1354)
+- [🎓 New Grad 2027](./NEWGRAD.md) (2088)
 
 ## Legend
 
@@ -20,7 +20,7 @@ Found a role we're missing? [Open an issue](https://github.com/aprameyak/2027-te
 
 ## ☀️ Summer 2027 Internships
 
-Showing newest **75** of **6233** listings · [View full table](./SUMMER.md)
+Showing newest **75** of **6228** listings · [View full table](./SUMMER.md)
 
 <!-- TABLE_START summer -->
 
@@ -105,7 +105,7 @@ Showing newest **75** of **6233** listings · [View full table](./SUMMER.md)
 
 ## 🔄 Off-Cycle Internships & Co-ops
 
-Showing newest **75** of **1355** listings · [View full table](./OFFCYCLE.md)
+Showing newest **75** of **1354** listings · [View full table](./OFFCYCLE.md)
 
 <!-- TABLE_START offcycle -->
 
@@ -137,8 +137,7 @@ Showing newest **75** of **1355** listings · [View full table](./OFFCYCLE.md)
 | Montgomery Investment Technology, Inc. | Computer Programming Internship Winter 2027 | Remote (US) | Winter 2027 | Undergrad | <a href="https://fintools.applytojob.com/apply/o7r6gV8IMh/Computer-Programming-Internship-Winter-2027?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | The Walt Disney Company | Antipiracy Technical Intern, Spring 2027 | Burbank, CA | Spring 2027 | Undergrad | <a href="https://disney.wd5.myworkdayjobs.com/en-US/disneycareerdc/job/Burbank-CA-USA/Antipiracy-Technical-Intern--Spring-2027_10162685?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | UMG Contingent Worker Company | BI Analyst Co-op | Remote (US) | Co-op | Undergrad | <a href="https://umusic.wd5.myworkdayjobs.com/en-US/umgpp/job/Remote-Massachusetts/BI-Analyst-Co-op_UMG-28052?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
-| Rivian | Technical Product Management Intern - Product Management Product Development (Spring 2027 Co-Op) | Palo Alto, CA | Co-op | Undergrad | <a href="https://careers.rivian.com/jobs/33793?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 9 |
-| ↳ | Engineering Intern - ML Compilers (Spring 2027 Co-op) | Palo Alto, CA | Co-op | Undergrad | <a href="https://careers.rivian.com/jobs/33829?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 9 |
+| Rivian | Engineering Intern - ML Compilers (Spring 2027 Co-op) | Palo Alto, CA | Co-op | Undergrad | <a href="https://careers.rivian.com/jobs/33829?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 9 |
 | Rochester Regional Health | RIT Co-op: Web Applications | <details><summary>**2 locations**</summary>Riedman - Remote, United States</br>Riedman Campus, United States</details> | Co-op | Undergrad | <a href="https://rrhs.wd5.myworkdayjobs.com/en-US/RRH/job/Riedman---Remote/RIT-Co-op--Web-Applications_REQ_233333?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 9 |
 | University of Nevada, Reno | Student Worker - Junior Web Developer | University of Nevada, Reno - Main Campus, United States | Co-op | Undergrad | <a href="https://nshe.wd1.myworkdayjobs.com/en-US/UNR-external/job/University-of-Nevada-Reno---Main-Campus/Student-Worker---Junior-Web-Developer_R0154512?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 9 |
 | ASML | Internship/Co-op: Data Engineer | San Diego, CA | Co-op | Undergrad | <a href="https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship-Co-op--Data-Engineer_J-00360239?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 8 |
@@ -186,11 +185,12 @@ Showing newest **75** of **1355** listings · [View full table](./OFFCYCLE.md)
 | Bank of Montreal | Software Engineer, Winter 2027 (Co-op/Internship) -4 months | San Ramon, CA | Co-op | Undergrad | <a href="https://bmo.wd3.myworkdayjobs.com/en-US/Privileged/job/San-Ramon-CA-USA/Software-Engineer--Winter-2027--Co-op-Internship---4-months_R260031974?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 3 |
 | Boston Properties | IT Data Services Co-Op | Boston, MA | Co-op | Undergrad | <a href="https://edxn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/26192?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 3 |
 | Composio | Forward Deployed Engineering Internship (Fall 2026 & Winter 2027) | San Francisco, CA | Winter 2027 | Undergrad | <a href="https://jobs.ashbyhq.com/composio/6b742321-a1e6-46d7-88d1-103bae44df23/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 3 |
+| DataVisor | Software Engineer Internship - Winter 2027 | Remote (Canada) | Winter 2027 | Undergrad | <a href="https://apply.workable.com/datavisor-jobs/j/2FB6A93BF6/"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 3 |
 <!-- TABLE_END offcycle -->
 
 ## 🎓 New Grad 2027
 
-Showing newest **75** of **2092** listings · [View full table](./NEWGRAD.md)
+Showing newest **75** of **2088** listings · [View full table](./NEWGRAD.md)
 
 <!-- TABLE_START newgrad -->
 
@@ -235,7 +235,6 @@ Showing newest **75** of **2092** listings · [View full table](./NEWGRAD.md)
 | Epiq Systems | Associate Platform Engineer | Tampa, FL |  | Undergrad | <a href="https://epiqsystems.wd503.myworkdayjobs.com/en-US/Epiq_Careers/job/Tampa-FL/Associate-Platform-Engineer_R0035191?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Infinitive | Consultant, Business Analysis (2027) | Remote (US) |  | Undergrad | <a href="https://infinitive.applytojob.com/apply/ClkUX1XrBl/Consultant-Business-Analysis-2027?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | ↳ | Consultant, Technology (2027) | Remote (US) |  | Undergrad | <a href="https://infinitive.applytojob.com/apply/oxNOKtQIux/Consultant-Technology-2027?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
-| ManTech | Junior Data Analyst | Remote (US) |  | Undergrad | <a href="https://careers.mantech.com/en_US/careers/JobDetail/Junior-Data-Analyst/67459"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Montgomery Investment Technology, Inc. | Quantitative Finance Analyst 2027 | Remote (US) |  | Undergrad | <a href="https://fintools.applytojob.com/apply/ewazvYEwOK/Quantitative-Finance-Analyst-2027?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | OTR Solutions 🛂 | Junior Salesforce Platform Engineer | Roswell, GA |  | Undergrad | <a href="https://job-boards.greenhouse.io/otrcapital1/jobs/8978284002?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Parasail | Forward Deploy Engineer, Model Inference (New Graduate '27) | San Mateo, CA |  | Undergrad | <a href="https://jobs.ashbyhq.com/parasail/da595923-4e35-4ba1-875d-383276069cf7/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
@@ -269,8 +268,9 @@ Showing newest **75** of **2092** listings · [View full table](./NEWGRAD.md)
 | ↳ | 2027 University Graduate - Machine Learning Engineer | San Jose, CA | Spring 2027 | Undergrad | <a href="https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 8 |
 | ↳ | 2027 University Graduate - Research Scientist/Engineerr | Seattle, WA | Spring 2027 | Undergrad | <a href="https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 8 |
 | Aechelon Technology | Associate Platform Engineer | South San Francisco, CA |  | Undergrad | <a href="https://job-boards.greenhouse.io/aechelontechnology/jobs/5407414008?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 8 |
-| Cotiviti | Associate Software Engineer | Remote (US) |  | Undergrad | <a href="https://careers-cotiviti.icims.com/jobs/22412/associate-software-engineer/job?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 8 |
 | Eurofins | Entry Level Business Application Specialist | Lancaster, PA |  | Undergrad | <a href="https://jobs.smartrecruiters.com/Eurofins/744000165819082?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 8 |
+| GRVTY | Junior Software Engineer | <details><summary>**2 locations**</summary>Denver, CO</br>Sterling, VA</details> |  | Undergrad | <a href="https://job-boards.greenhouse.io/grvty/jobs/4540894009?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 8 |
+| ↳ | Junior Software Engineer | Cambridge, MA |  | Undergrad | <a href="https://job-boards.greenhouse.io/grvty/jobs/4541078009?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 8 |
 <!-- TABLE_END newgrad -->
 
 ## License
