@@ -47,8 +47,14 @@ def check_ukg(entry: dict) -> tuple[str, bool, str]:
                     time.sleep(3 * (attempt + 1))
                     continue
                 return name, False, last_err
-            total = (r.json() or {}).get('totalCount')
-            return name, True, f'total={total}'
+            body = r.json() or {}
+            if 'totalCount' not in body:
+                last_err = 'HTTP 200 but response is missing totalCount (soft 404)'
+                if attempt < 3:
+                    time.sleep(3 * (attempt + 1))
+                    continue
+                return name, False, last_err
+            return name, True, f"total={body['totalCount']}"
         except Exception as e:
             last_err = str(e)
             if attempt < 3:
@@ -68,8 +74,10 @@ def check_bamboo(entry: dict) -> tuple[str, bool, str]:
         )
         if r.status_code != 200:
             return name, False, f'HTTP {r.status_code}'
-        n = len((r.json() or {}).get('result') or [])
-        return name, True, f'jobs={n}'
+        body = r.json() or {}
+        if 'result' not in body:
+            return name, False, 'HTTP 200 but response is missing result (soft 404)'
+        return name, True, f"jobs={len(body['result'] or [])}"
     except Exception as e:
         return name, False, str(e)
 

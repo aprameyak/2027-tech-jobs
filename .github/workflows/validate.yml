@@ -24,6 +24,8 @@ on:
       - '.github/scripts/test_us_location.py'
       - '.github/scripts/check_scrape_health.py'
       - '.github/scripts/test_scrape_health.py'
+      - '.github/scripts/check_ats_boards.py'
+      - '.github/scripts/test_check_ats_boards.py'
       - '.github/workflows/validate.yml'
   pull_request:
     branches: [main]
@@ -48,6 +50,8 @@ on:
       - '.github/scripts/test_us_location.py'
       - '.github/scripts/check_scrape_health.py'
       - '.github/scripts/test_scrape_health.py'
+      - '.github/scripts/check_ats_boards.py'
+      - '.github/scripts/test_check_ats_boards.py'
       - '.github/workflows/validate.yml'
 
 jobs:
@@ -78,3 +82,5 @@ jobs:
         run: python .github/scripts/test_us_location.py
       - name: Scrape health tests
         run: python .github/scripts/test_scrape_health.py
+      - name: ATS board health check tests
+        run: python .github/scripts/test_check_ats_boards.py
