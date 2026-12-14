@@ -171,6 +171,7 @@ Bill.com
 BillionToOne
 Binance.US
 BitGo
+Bitwarden
 BlackEdge Capital
 Blackhawk Network Holdings
 BlackRock
@@ -324,6 +325,7 @@ CoStar Group
 Cotiviti
 COUNTRY Financial
 Coupa Software
+Coursera
 CoVar
 Coveo
 Cox Enterprises
@@ -347,6 +349,7 @@ D3
 Dairyland Power Cooperative
 Danaher Corporation
 Dark Wolf Solutions
+Dashlane
 Databricks
 Datadog
 Datalab USA
@@ -655,6 +658,8 @@ IXL Learning
 J.M. Smucker
 Jabil
 Jane Street
+JetBrains
+JFrog
 Jobsbridge
 Johns Manville
 Johnson & Johnson
@@ -696,6 +701,7 @@ Labelbox
 Lambda
 Land O'Lakes
 Last Energy
+LastPass
 Latent Defense
 Later
 LaunchDarkly
