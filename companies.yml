@@ -351,6 +351,8 @@ greenhouse:
   slug: "solutions"
 - name: Cadwell
   slug: "cadwell"
+- name: Calendly
+  slug: "calendly"
 - name: Cambridge Consultants
   slug: "cambridgeconsultantslimited"
 - name: Cambridge Mobile Telematics
@@ -477,6 +479,8 @@ greenhouse:
   slug: "constructionresources"
 - name: Consumer Reports
   slug: "consumerreports"
+- name: Contentful
+  slug: "contentful"
 - name: Convene
   slug: "convene"
 - name: Cook Systems
@@ -607,6 +611,8 @@ greenhouse:
   slug: "efficientcomputer"
 - name: Eikon Therapeutics
   slug: "eikontherapeutics"
+- name: Elastic
+  slug: "elastic"
 - name: Elevations Credit Union
   slug: "elevationscreditunion"
 - name: Elwood Technologies
@@ -683,6 +689,8 @@ greenhouse:
   slug: "fartherfinance"
 - name: Fashion Nova
   slug: "fashionnova"
+- name: Fastly
+  slug: "fastly"
 - name: Federato
   slug: "federato"
 - name: Fervo Energy
@@ -1205,6 +1213,8 @@ greenhouse:
   slug: "networkbio"
 - name: Neuralink
   slug: "neuralink"
+- name: New Relic
+  slug: "newrelic"
 - name: New York ISO
   slug: "nyisocoops"
 - name: New York ISO
