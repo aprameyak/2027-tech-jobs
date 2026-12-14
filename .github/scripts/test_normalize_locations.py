@@ -72,6 +72,12 @@ class NormalizeLocationTests(unittest.TestCase):
         self.check('Canada', 'Remote (Canada)')
         self.check('Remote (Canada)', 'Remote (Canada)')
 
+    def test_hybrid_and_shorthand_combos(self):
+        self.check('Remote / NYC', 'Remote (US); New York, NY')
+        self.check('NYC / Remote', 'New York, NY; Remote (US)')
+        self.check('Bay Area (Hybrid)', 'San Francisco, CA')
+        self.check('Bay Area', 'San Francisco, CA')
+
     def test_uk_is_valid(self):
         self.check('London, UK', 'London, UK')
         self.assertTrue(is_clean('Glasgow, UK'))

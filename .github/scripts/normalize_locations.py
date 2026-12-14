@@ -54,6 +54,7 @@ CITY_ALIASES = {
     'kitchener': 'Kitchener, ON', 'calgary': 'Calgary, AB', 'edmonton': 'Edmonton, AB',
     'burnaby': 'Burnaby, BC', 'san francisco bay area': 'San Francisco, CA',
     'south sf': 'South San Francisco, CA', 'south san francisco': 'South San Francisco, CA', 'greater chicago area': 'Chicago, IL',
+    'bay area': 'San Francisco, CA',
     'los angeles - greater area': 'Los Angeles, CA', 'redwood city': 'Redwood City, CA',
 }
 ALIAS_TOKENS = ('NYC', 'SF', 'LA', 'DC')
@@ -242,7 +243,7 @@ def normalize_location(loc):
     pieces = []
     loc = re.sub(r'^\d+\s+locations?\s*', '', loc.strip(), flags=re.I)
     loc = re.sub(r'(\d\s*(?:NE|NW|SE|SW));', r'\1', loc)
-    for chunk in re.split(r';|\n|\s+or\s+(?=[^,;]+,\s*[A-Z]{2}\b)', loc):
+    for chunk in re.split(r';|\n|\s+/\s+|\s+or\s+(?=[^,;]+,\s*[A-Z]{2}\b)', loc):
         pieces.extend(_split_glued(chunk.strip()))
     out, ok = [], True
     for p in pieces:
