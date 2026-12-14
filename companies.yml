@@ -279,6 +279,8 @@ greenhouse:
   slug: "bitgo"
 - name: Bitmovin
   slug: "bitmovin"
+- name: Bitwarden
+  slug: "bitwarden"
 - name: BlackEdge Capital
   slug: "blackedgecapital"
 - name: BlackSky
@@ -493,6 +495,8 @@ greenhouse:
   slug: "cortland"
 - name: Courier Health
   slug: "courierhealth"
+- name: Coursera
+  slug: "coursera"
 - name: CoVar
   slug: "covar"
 - name: Coveo
@@ -511,6 +515,8 @@ greenhouse:
   slug: "d3"
 - name: Dark Wolf Solutions
   slug: "darkwolfsolutions"
+- name: Dashlane
+  slug: "dashlane"
 - name: Data Systems Analysts
   slug: "datasystemsanalystsinc"
 - name: Databricks
@@ -993,6 +999,10 @@ greenhouse:
   slug: "janestreet"
 - name: Jencap
   slug: "jencapinc"
+- name: JetBrains
+  slug: "jetbrains"
+- name: JFrog
+  slug: "jfrog"
 - name: Jomboy Media
   slug: "jomboymedia"
 - name: Judi Health
@@ -1045,6 +1055,8 @@ greenhouse:
   slug: "langanengineeringandenvironmentalservicesllc"
 - name: Lasko Products
   slug: "laskoproducts"
+- name: LastPass
+  slug: "lastpass"
 - name: Later
   slug: "later"
 - name: Latitude AI
