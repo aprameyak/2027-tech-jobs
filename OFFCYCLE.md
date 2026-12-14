@@ -1,6 +1,6 @@
 # 🔄 Off-Cycle Internships & Co-ops
 
-1355 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1354 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START offcycle -->
 
@@ -32,8 +32,7 @@
 | Montgomery Investment Technology, Inc. | Computer Programming Internship Winter 2027 | Remote (US) | Winter 2027 | Undergrad | [Apply](https://fintools.applytojob.com/apply/o7r6gV8IMh/Computer-Programming-Internship-Winter-2027?utm_source=aprameyak) | Dec 10 |
 | The Walt Disney Company | Antipiracy Technical Intern, Spring 2027 | Burbank, CA | Spring 2027 | Undergrad | [Apply](https://disney.wd5.myworkdayjobs.com/en-US/disneycareerdc/job/Burbank-CA-USA/Antipiracy-Technical-Intern--Spring-2027_10162685?utm_source=aprameyak) | Dec 10 |
 | UMG Contingent Worker Company | BI Analyst Co-op | Remote (US) | Co-op | Undergrad | [Apply](https://umusic.wd5.myworkdayjobs.com/en-US/umgpp/job/Remote-Massachusetts/BI-Analyst-Co-op_UMG-28052?utm_source=aprameyak) | Dec 10 |
-| Rivian | Technical Product Management Intern - Product Management Product Development (Spring 2027 Co-Op) | Palo Alto, CA | Co-op | Undergrad | [Apply](https://careers.rivian.com/jobs/33793?lang=en-us) | Dec 9 |
-| ↳ | Engineering Intern - ML Compilers (Spring 2027 Co-op) | Palo Alto, CA | Co-op | Undergrad | [Apply](https://careers.rivian.com/jobs/33829?lang=en-us) | Dec 9 |
+| Rivian | Engineering Intern - ML Compilers (Spring 2027 Co-op) | Palo Alto, CA | Co-op | Undergrad | [Apply](https://careers.rivian.com/jobs/33829?lang=en-us) | Dec 9 |
 | Rochester Regional Health | RIT Co-op: Web Applications | <details><summary>**2 locations**</summary>Riedman - Remote, United States</br>Riedman Campus, United States</details> | Co-op | Undergrad | [Apply](https://rrhs.wd5.myworkdayjobs.com/en-US/RRH/job/Riedman---Remote/RIT-Co-op--Web-Applications_REQ_233333?utm_source=aprameyak) | Dec 9 |
 | University of Nevada, Reno | Student Worker - Junior Web Developer | University of Nevada, Reno - Main Campus, United States | Co-op | Undergrad | [Apply](https://nshe.wd1.myworkdayjobs.com/en-US/UNR-external/job/University-of-Nevada-Reno---Main-Campus/Student-Worker---Junior-Web-Developer_R0154512?utm_source=aprameyak) | Dec 9 |
 | ASML | Internship/Co-op: Data Engineer | San Diego, CA | Co-op | Undergrad | [Apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship-Co-op--Data-Engineer_J-00360239?utm_source=aprameyak) | Dec 8 |
