@@ -64743,8 +64743,10 @@
   },
   "government affairs & policy intern": {
     "t": false,
-    "c": "stale",
-    "v": ""
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "s"
   },
   "2027 public affairs summer internship - early careers": {
     "t": false,
