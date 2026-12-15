@@ -22969,9 +22969,9 @@
     "b": "s"
   },
   "senior product manager, monetization": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -36015,9 +36015,10 @@
     "b": "s"
   },
   "program manager, security business enablement": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
     "b": "s"
   },
   "program manager, solutions architecture (gtm transformation)": {
@@ -67122,8 +67123,9 @@
   },
   "junior production support/sre analyst ": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
     "b": "s"
   },
   "analog and mixed-signal ic design engineer intern ": {
