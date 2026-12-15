@@ -1,11 +1,16 @@
 # 🎓 New Grad 2027
 
-2090 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+2095 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| CACI | Junior Software Engineer - Cybersecurity R&D | Florham Park, NJ |  | Undergrad | [Apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Florham-Park-NJ-US/Junior-Software-Engineer---Cybersecurity-R-D_335944?utm_source=aprameyak) | Dec 15 |
+| Provectus | Junior AI Engineer | New York, NY |  | Undergrad | [Apply](https://jobs.lever.co/provectus/0ace7e70-b83d-44e1-b895-b9176662fbf2?utm_source=aprameyak) | Dec 15 |
+| SAIC | Entry-Level Java Developer | Ashburn, VA |  | Undergrad | [Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619997?utm_source=aprameyak) | Dec 15 |
+| Simpson Strong-Tie | Associate Equipment Software Engineer (Early Career / New Graduate) | US - Fulton MO 3100 Site 1, United States |  | Undergrad | [Apply](https://strongtie.wd1.myworkdayjobs.com/en-US/external/job/US---Fulton-MO-3100-Site-1/Equipment-Software-Engineer_R8127?utm_source=aprameyak) | Dec 15 |
+| Wolverine Trading | Entry Level C++ Software Engineer (December 2026 Graduates) | Chicago, IL |  | Undergrad | [Apply](https://careers.wolve.com/en/postings/942c46cb-5ba6-4902-b2e2-b982335603f7) | Dec 15 |
 | ABB | Discovery Information Systems Track - 2027 | Cary, NC |  | Masters | [Apply](https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/USA-NC-Cary/Discovery-Information-Systems-Track---2027_JR00050513?utm_source=aprameyak) | Dec 14 |
 | Ciena | Solutions Engineering & Introduction - New Grad | Ottawa, ON |  | Undergrad | [Apply](https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/Solutions-Engineering---Introduction---New-Grad_R032118?utm_source=aprameyak) | Dec 14 |
 | The Boeing Company | Associate Software Test Engineer | Kent, WA |  | Undergrad | [Apply](https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Kent-WA/Associate-Software-Test-Engineer_JR2026531709?utm_source=aprameyak) | Dec 13 |
