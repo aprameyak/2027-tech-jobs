@@ -7658,8 +7658,8 @@
   },
   "senior software engineer, platform security": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
@@ -29921,8 +29921,9 @@
   },
   "senior site reliability engineer (auth0)": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
     "b": "s"
   },
   "senior site reliability engineer, kubernetes w/ active ts/sci": {
@@ -49940,8 +49941,9 @@
   },
   "staff software engineer, core services - valorant": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
     "b": "s"
   },
   "staff  software engineer - data foundations": {
