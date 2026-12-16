@@ -66799,8 +66799,9 @@
   },
   "data science phd intern": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
     "b": "s"
   },
   "associate product manager, new grad (2027 start)": {
