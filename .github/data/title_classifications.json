@@ -68937,9 +68937,10 @@
   },
   "2027 finance internship program": {
     "t": false,
-    "c": "stale",
-    "v": "",
-    "a": 0
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "s"
   },
   "2027 finance program": {
     "t": false,
@@ -72496,8 +72497,10 @@
   },
   "intern - mask technology": {
     "t": false,
-    "c": "stale",
-    "v": ""
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "s"
   },
   "prudential: 2027 corporate, risk management internship program": {
     "t": false,
