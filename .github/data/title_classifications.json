@@ -182819,5 +182819,24 @@
     "c": "high",
     "v": "cs-is-v4",
     "a": 0
+  },
+  "machine learning resident - client: lemmer spray systems ltd. (12 month term)": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "s"
+  },
+  "ai literacy specialist": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "mlops developer ii": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
   }
 }
