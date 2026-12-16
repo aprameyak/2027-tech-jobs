@@ -183479,5 +183479,25 @@
     "c": "medium",
     "v": "cs-is-v4",
     "a": 0
+  },
+  "sr. software engineer - bi": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "s"
+  },
+  "plant intern - georgia": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "s"
+  },
+  "supervisor, financial services regulatory and surveillance systems": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
   }
 }
