@@ -1,11 +1,23 @@
 # 🎓 New Grad 2027
 
-2095 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+2107 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| BNY | Associate, Data Analyst & BI | New York, NY |  | Undergrad | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/83523?utm_source=aprameyak) | Dec 16 |
+| DMC Engineering | Entry Level Software Engineer (Texas A&M Spring 2027) | <details><summary>**2 locations**</summary>Chicago, IL</br>Seattle, WA</details> | Spring 2027 | Undergrad | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5511361008?utm_source=aprameyak) | Dec 16 |
+| ManTech | Associate Software Engineer | Remote (US) |  | Undergrad | [Apply](https://careers.mantech.com/en_US/careers/JobDetail/Associate-Software-Engineer/67589) | Dec 16 |
+| ↳ | Associate Software Engineer | Remote (US) |  | Undergrad | [Apply](https://careers.mantech.com/en_US/careers/JobDetail/Associate-Software-Engineer/67590) | Dec 16 |
+| MITRE | Associate Software Engineer | Bedford, MA |  | Undergrad | [Apply](https://mitre.wd5.myworkdayjobs.com/MITRE/job/Bedford-MA/Associate-Software-Engineer_R118031/apply?utm_source=aprameyak) | Dec 16 |
+| Morningstar | Associate Software Engineer | Chicago, IL |  | Undergrad | [Apply](https://morningstar.wd5.myworkdayjobs.com/en-US/confidential/job/Chicago/Associate-Software-Engineer_AP-25460954-2?utm_source=aprameyak) | Dec 16 |
+| Roblox | [2027] Engine Software Engineer, Early Career | San Mateo, CA | Spring 2027 | Undergrad | [Apply](https://careers.roblox.com/jobs/8435831?gh_jid=8435831) | Dec 16 |
+| ↳ | [2027] Frontend Software Engineer, Early Career | San Mateo, CA | Spring 2027 | Undergrad | [Apply](https://careers.roblox.com/jobs/8430269?gh_jid=8430269) | Dec 16 |
+| ↳ | [2027] Machine Learning Engineer, Early Career | San Mateo, CA | Spring 2027 | Undergrad | [Apply](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) | Dec 16 |
+| ↳ | [2027] Security Software Engineer, Early Career | San Mateo, CA | Spring 2027 | Undergrad | [Apply](https://careers.roblox.com/jobs/8431693?gh_jid=8431693) | Dec 16 |
+| ↳ | [2027] Software Engineer, Rendering - Early Career | Vancouver, BC | Spring 2027 | Undergrad | [Apply](https://careers.roblox.com/jobs/8435829?gh_jid=8435829) | Dec 16 |
+| Shield AI | Junior 3D Graphics Software Engineer - KS | Overland Park, KS |  | Undergrad | [Apply](https://jobs.ashbyhq.com/shield/bc09cfab-c16d-4996-9a75-f61a509f077a/application?utm_source=aprameyak) | Dec 16 |
 | CACI | Junior Software Engineer - Cybersecurity R&D | Florham Park, NJ |  | Undergrad | [Apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Florham-Park-NJ-US/Junior-Software-Engineer---Cybersecurity-R-D_335944?utm_source=aprameyak) | Dec 15 |
 | Provectus | Junior AI Engineer | New York, NY |  | Undergrad | [Apply](https://jobs.lever.co/provectus/0ace7e70-b83d-44e1-b895-b9176662fbf2?utm_source=aprameyak) | Dec 15 |
 | SAIC | Entry-Level Java Developer | Ashburn, VA |  | Undergrad | [Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619997?utm_source=aprameyak) | Dec 15 |

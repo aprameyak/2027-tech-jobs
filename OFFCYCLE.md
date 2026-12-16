@@ -1,11 +1,12 @@
 # 🔄 Off-Cycle Internships & Co-ops
 
-1356 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1357 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START offcycle -->
 
 | Company | Role | Location | Season / Term | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | ------------- | --------- | ---------------- | ----------- |
+| Novelis | Analytics & Data Consumption Co-op | Kennesaw, GA | Co-op | Undergrad | [Apply](https://careers-novelis.icims.com/jobs/54350/analytics-%26-data-consumption-co-op/job?utm_source=aprameyak) | Dec 16 |
 | General Dynamics Information Technology | Summer 2026 Artificial Intelligence/Machine Learning Associate Internship | Falls Church, VA | Summer 2026 | Undergrad | [Apply](https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-VA-Falls-Church/Summer-2026-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ232949-2?utm_source=aprameyak) | Dec 15 |
 | General Dynamics Information Technology | Summer 2026 Artificial Intelligence/Machine Learning Associate Internship | Falls Church, VA | Summer 2026 | Undergrad | [Apply](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2026-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ232949-1?utm_source=aprameyak) | Dec 14 |
 | CDPHP | College Intern - Spring 2027 - Data Platform Administration | <details><summary>**6 locations**</summary>Rochester, United States</br>Buffalo, United States</br>Utica, United States</br>Dewitt, United States</br>Binghamton, United States</br>Albany, United States</details> | Spring 2027 | Undergrad | [Apply](https://lthc.wd1.myworkdayjobs.com/en-US/CDPHPCareers/job/Rochester/College-Intern---Spring-2027---Data-Platform-Administration_JR104462-1?utm_source=aprameyak) | Dec 13 |
