@@ -1,11 +1,13 @@
 # 🔄 Off-Cycle Internships & Co-ops
 
-1357 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1359 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START offcycle -->
 
 | Company | Role | Location | Season / Term | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | ------------- | --------- | ---------------- | ----------- |
+| CSL | ECP Co-Op - Data Engineering | Americas, US-PA, King of Prussia, CSL Behring, United States | Co-op | Undergrad | [Apply](https://csl.wd1.myworkdayjobs.com/en-US/CSL_External/job/Americas-US-PA-King-of-Prussia-CSL-Behring/ECP-Co-Op---Data-Engineering_R-294916?utm_source=aprameyak) | Dec 16 |
+| Nightwing | Software Developer Intern/Coop | AL600: Boulevard South, AL | Co-op | Undergrad | [Apply](https://nwis.wd12.myworkdayjobs.com/en-US/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348?utm_source=aprameyak) | Dec 16 |
 | Novelis | Analytics & Data Consumption Co-op | Kennesaw, GA | Co-op | Undergrad | [Apply](https://careers-novelis.icims.com/jobs/54350/analytics-%26-data-consumption-co-op/job?utm_source=aprameyak) | Dec 16 |
 | General Dynamics Information Technology | Summer 2026 Artificial Intelligence/Machine Learning Associate Internship | Falls Church, VA | Summer 2026 | Undergrad | [Apply](https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-VA-Falls-Church/Summer-2026-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ232949-2?utm_source=aprameyak) | Dec 15 |
 | General Dynamics Information Technology | Summer 2026 Artificial Intelligence/Machine Learning Associate Internship | Falls Church, VA | Summer 2026 | Undergrad | [Apply](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2026-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ232949-1?utm_source=aprameyak) | Dec 14 |
