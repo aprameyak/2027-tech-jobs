@@ -40181,9 +40181,10 @@
     "b": "s"
   },
   "senior consulting project manager": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
     "b": "s"
   },
   "account based renewals rep, dach": {
