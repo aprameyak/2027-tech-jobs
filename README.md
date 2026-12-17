@@ -4,9 +4,9 @@ Tech internships, off-cycle roles, and new grad positions for 2027 in the US, Ca
 
 **Browse the searchable site:** [2027techjobs.aprameyakannan.com](https://2027techjobs.aprameyakannan.com/)
 
-- [☀️ Summer 2027 Internships](./SUMMER.md) (6415)
-- [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1360)
-- [🎓 New Grad 2027](./NEWGRAD.md) (2120)
+- [☀️ Summer 2027 Internships](./SUMMER.md) (6421)
+- [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1361)
+- [🎓 New Grad 2027](./NEWGRAD.md) (2123)
 
 ## Legend
 
@@ -20,12 +20,13 @@ Found a role we're missing? [Open an issue](https://github.com/aprameyak/2027-te
 
 ## ☀️ Summer 2027 Internships
 
-Showing newest **75** of **6415** listings · [View full table](./SUMMER.md)
+Showing newest **75** of **6421** listings · [View full table](./SUMMER.md)
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
+| ASML | Internship - Data Science & Computer Vision | San Diego, CA | Undergrad | <a href="https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship---Data-Science---Computer-Vision_J-00361796?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | AutoNation | Workforce Analytics Intern | AutoNation Business Operations Support, United States | Undergrad | <a href="https://autonation.wd5.myworkdayjobs.com/en-US/Careers/job/AutoNation-Business-Operations-Support/Workforce-Analytics-Intern_JR2026153953?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Brown Brothers Harriman | 2027 Technology Summer Internship – Infrastructure Engineering | <details><summary>**2 locations**</summary>Boston, MA</br>Jersey City, NJ</details> | Undergrad | <a href="https://bbh.wd5.myworkdayjobs.com/en-US/BBH/job/Boston/XMLNAME-2027-Technology-Summer-Internship---Infrastructure-Engineering_73878?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | CACI | Application Developer Intern - Summer 2027 | King George, VA | Undergrad | <a href="https://caci.wd1.myworkdayjobs.com/en-US/external/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
@@ -34,16 +35,21 @@ Showing newest **75** of **6415** listings · [View full table](./SUMMER.md)
 | Equinix | Forward Deployment Engineering Intern | <details><summary>**2 locations**</summary>Redwood City, CA</br>Chicago, IL</details> | Undergrad | <a href="https://equinix.wd1.myworkdayjobs.com/en-US/External/job/Redwood-City/Forward-Deployment-Engineering-Intern_JR-165052-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Figure AI | Middleware Intern [Summer 2027] | San Jose, CA | Undergrad | <a href="https://job-boards.greenhouse.io/figureai/jobs/4736967006?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | ↳ | Test Automation Intern [Summer 2027] | San Jose, CA | Undergrad | <a href="https://job-boards.greenhouse.io/figureai/jobs/4736958006?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
+| Halifax Health | IT Intern | Daytona Beach, FL | Undergrad | <a href="https://halifaxhealth.wd12.myworkdayjobs.com/en-US/halifaxhealth/job/US-FL-Daytona-Beach/IT-Intern_JR106112?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Handshake | Software Engineer Intern | San Francisco, CA | Undergrad | <a href="https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Interdigital | Intern, WIFI - Wireless Researcher | <details><summary>**2 locations**</summary>Melville, NY</br>CAD_Montreal</details> | Undergrad | <a href="https://interdigital.wd5.myworkdayjobs.com/en-US/InterDigital_Intern/job/Melville-NY/Intern--WIFI---Wireless-Researcher_REQ26-1182?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Invesco | Early Career Intern – Offensive Security | Houston, TX | Undergrad | <a href="https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Houston-Texas/Early-Career-Intern---Offensive-Security_R-16145-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
+| ↳ | Early Career Intern – Offensive Security | Houston, TX | Undergrad | <a href="https://invesco.wd1.myworkdayjobs.com/en-US/IVZearlycareers/job/Houston-Texas/Early-Career-Intern---Offensive-Security_R-16145?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Lucid Motors | Intern, IT Strategy Analyst, Summer 2027 | Newark, CA | Undergrad | <a href="https://lucidmotors.com/careers/search/5290756007?gh_jid=5290756007"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
+| Mayo Clinic | Intern - IT Supplier Management - Hybrid | Rochester, MN | Undergrad | <a href="https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/398117?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
+| Nissan Global | IT Collaboration Tools Intern - Summer 2027 - Franklin, TN | Franklin, TN | Undergrad | <a href="https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/IT-Collaboration-Tools-Intern---Summer-2027---Franklin--TN_R00214213?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Panasonic | Data Analytics, Cloud Applications, and AI Intern | Newark, NJ | Undergrad | <a href="https://careers.na.panasonic.com/jobs/56831?lang=en-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | PTC | Onshape Security Engineering Intern (Summer 2027) | Boston, MA | Undergrad | <a href="https://ptc.wd1.myworkdayjobs.com/en-US/ptc/job/Boston-MA-USA/Onshape-Security-Engineering-Intern--Summer-2027-_JR113303?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Salesforce | Summer 2027 Intern - Slack Research, PhD | San Francisco, CA | PhD | <a href="https://salesforce.wd12.myworkdayjobs.com/en-US/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--PhD_JR371622?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Slack | Summer 2027 Intern - Slack Research, PhD | San Francisco, CA | PhD | <a href="https://salesforce.wd12.myworkdayjobs.com/en-US/Slack/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--PhD_JR371622-3?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | State Street | Software Engineer (Intergration Services) - Full-time Internship (Jan - June 2027) | Quincy, MA | Undergrad | <a href="https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/Software-Engineer--Intergration-Services----Full-time-Internship--Jan---June-2027-_R-801234?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | ↳ | Software Engineering Intern - Full-time Internship (Jan - June 2027) | Quincy, MA | Undergrad | <a href="https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801236?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
+| The New York Times | Cybersecurity Intern | New York, NY | Undergrad | <a href="https://job-boards.greenhouse.io/thenewyorktimes/jobs/4765079005?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Uhaul | Software Development Spring Internship | Phoenix, AZ | Undergrad | <a href="https://uhaul.wd1.myworkdayjobs.com/en-US/UhaulJobs/job/Phoenix-Arizona/Software-Development-Spring-Internship_R261023?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | AbbVie | 2027 Bioinformatics Intern - Spatial Transcriptomics & LLM-based Spatial-Analysis (PhD) | South San Francisco, CA | PhD | <a href="https://jobs.smartrecruiters.com/AbbVie/3743990017473736?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | Acumatica | Intern Developer/ Stagiaire développeur | Montreal, QC | Undergrad | <a href="https://jobs.smartrecruiters.com/Acumatica/744000167242234?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
@@ -95,22 +101,17 @@ Showing newest **75** of **6415** listings · [View full table](./SUMMER.md)
 | Micron Technology | Intern - Product Development AI | Boise, ID | Undergrad | <a href="https://micron.wd1.myworkdayjobs.com/en-US/External/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | ↳ | Intern - Technology, AMAIS | Boise, ID | Undergrad | <a href="https://micron.wd1.myworkdayjobs.com/en-US/External/job/Boise-ID---Main-Site/Intern--Technology---AMAIS_JR118214?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | ↳ | Intern - Segment Marketing Data Analyst | San Jose, CA | Undergrad | <a href="https://micron.wd1.myworkdayjobs.com/en-US/External/job/San-Jose-CA/Intern---Segment-Marketing-Data-Analyst_JR116851?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
-| Microsoft | Research Intern - AI GPU Optimization for Inference | Redmond, WA | Undergrad | <a href="https://apply.careers.microsoft.com/careers/job/1970393557138831"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
-| ↳ | Research Intern - Efficient AI | Redmond, WA | Undergrad | <a href="https://apply.careers.microsoft.com/careers/job/1970393557139312"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
-| ↳ | Security Research: Internship Opportunities, SPEAR Team | Redmond, WA | Undergrad | <a href="https://apply.careers.microsoft.com/careers/job/1970393557114594"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
-| Nokia | Bell Labs Machine Learning & AI Intern | Remote (US) | Undergrad | <a href="https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42732?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
-| Northrop Grumman | 2027 Network Automation Intern | Redondo Beach, CA | Undergrad | <a href="https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-California-Redondo-Beach/XMLNAME-2027-Network-Automation-Intern_R10262921?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
-| ↳ | 2027 Software Engineer Intern - Baltimore MD | Linthicum, MD | Undergrad | <a href="https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Software-Engineer-Intern---Baltimore-MD_R10264008?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 <!-- TABLE_END summer -->
 
 ## 🔄 Off-Cycle Internships & Co-ops
 
-Showing newest **75** of **1360** listings · [View full table](./OFFCYCLE.md)
+Showing newest **75** of **1361** listings · [View full table](./OFFCYCLE.md)
 
 <!-- TABLE_START offcycle -->
 
 | Company | Role | Location | Season / Term | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | ------------- | --------- | ---------------- | ----------- |
+| Bracco | Product Support Engineering Co-op | Eden Prairie, MN | Co-op | Undergrad | <a href="https://bracco.wd103.myworkdayjobs.com/en-US/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Product-Support-Engineering-Co-op_JR100325?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | CSL | ECP Co-Op - Data Engineering | Americas, US-PA, King of Prussia, CSL Behring, United States | Co-op | Undergrad | <a href="https://csl.wd1.myworkdayjobs.com/en-US/CSL_External/job/Americas-US-PA-King-of-Prussia-CSL-Behring/ECP-Co-Op---Data-Engineering_R-294916?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | Nightwing | Software Developer Intern/Coop | AL600: Boulevard South, AL | Co-op | Undergrad | <a href="https://nwis.wd12.myworkdayjobs.com/en-US/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | Novelis | Analytics & Data Consumption Co-op | Kennesaw, GA | Co-op | Undergrad | <a href="https://careers-novelis.icims.com/jobs/54350/analytics-%26-data-consumption-co-op/job?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
@@ -185,21 +186,23 @@ Showing newest **75** of **1360** listings · [View full table](./OFFCYCLE.md)
 | Risepoint | Analytics Solutions Co-Op | Remote (US) | Co-op | Undergrad | <a href="https://risepoint.wd503.myworkdayjobs.com/en-US/Risepoint/job/US---Remote/Analytics-Solutions-Co-Op_JR101354?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 4 |
 | ↳ | Analytics Engineering Co-Op | Remote (US) | Co-op | Undergrad | <a href="https://risepoint.wd503.myworkdayjobs.com/en-US/Risepoint/job/US---Remote/Analytics-Engineering-Co-Op_JR101355?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 4 |
 | The Exploration Company | Spring 2027 Internship (Software) | Los Angeles, CA | Spring 2027 | Undergrad | <a href="https://jobs.ashbyhq.com/the-exploration-company/e23f19f1-b5fa-408a-822c-c6c37631a2fe/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 4 |
-| Acceldata | Software Engineering Co-op | Kitchener, ON | Co-op | Undergrad | <a href="https://jobs.lever.co/acceldata/3b6d3dfe-5e49-41c9-98a5-f732fa63fdf4?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 3 |
 <!-- TABLE_END offcycle -->
 
 ## 🎓 New Grad 2027
 
-Showing newest **75** of **2120** listings · [View full table](./NEWGRAD.md)
+Showing newest **75** of **2123** listings · [View full table](./NEWGRAD.md)
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
 | Accenture Federal Services | Junior Cloud Infrastructure Engineer | Colorado Springs, CO |  | Undergrad | <a href="https://boards.greenhouse.io/accenturefederalservices/jobs/4736930006?gh_jid=4736930006&utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
+| Adobe | 2027 University Graduate - Research Scientist | San Jose, CA | Spring 2027 | Undergrad | <a href="https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173591?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
+| ↳ | 2027 University Graduate - Associate Product Designer | San Francisco, CA | Spring 2027 | Undergrad | <a href="https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/XMLNAME-2027-University-Graduate---Associate-Product-Designer_R173572?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | CACI | Junior Systems Engineer | Sarasota, FL |  | Masters | <a href="https://caci.wd1.myworkdayjobs.com/en-US/external/job/Sarasota-FL-US/Junior-Systems-Engineer_335876?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | GlobalFoundries | Systems Engineer (2027 New College Graduate) | Richardson, TX | Spring 2027 | Masters | <a href="https://globalfoundries.wd1.myworkdayjobs.com/en-US/External/job/USA---Texas---Richardson/Systems-Engineer--2027-New-College-Graduate-_JR-2604084?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Hewlett Packard (HP) | Software Product Manager Graduate Roles - HP Solutions (HPS) | <details><summary>**2 locations**</summary>Fort Collins, CO</br>Spring, TX</details> |  | Undergrad | <a href="https://hp.wd5.myworkdayjobs.com/en-US/EXTEU-AC-CareerSite/job/Fort-Collins-Colorado-United-States/Software-Product-Manager-Graduate-Roles---HP-Solutions--HPS-_3168008?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
+| Odyssey Systems | Junior Systems Engineer | Hanscom AFB, MA |  | Masters | <a href="https://careers-odysseyconsult.icims.com/jobs/8072/junior-systems-engineer/job?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 17 |
 | Anduril | 2027 New Grad Product Manager | <details><summary>**2 locations**</summary>Costa Mesa, CA</br>Washington, DC</details> | Spring 2027 | Undergrad | <a href="https://boards.greenhouse.io/andurilindustries/jobs/5277788007?gh_jid=5277788007&utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | BNY | Associate, Data Analyst & BI | New York, NY |  | Undergrad | <a href="https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/83523?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
 | DMC Engineering | Entry Level Software Engineer (Texas A&M Spring 2027) | <details><summary>**2 locations**</summary>Chicago, IL</br>Seattle, WA</details> | Spring 2027 | Undergrad | <a href="https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5511361008?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 16 |
@@ -268,9 +271,6 @@ Showing newest **75** of **2120** listings · [View full table](./NEWGRAD.md)
 | Infinitive | Consultant, Business Analysis (2027) | Remote (US) |  | Undergrad | <a href="https://infinitive.applytojob.com/apply/ClkUX1XrBl/Consultant-Business-Analysis-2027?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | ↳ | Consultant, Technology (2027) | Remote (US) |  | Undergrad | <a href="https://infinitive.applytojob.com/apply/oxNOKtQIux/Consultant-Technology-2027?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Montgomery Investment Technology, Inc. | Quantitative Finance Analyst 2027 | Remote (US) |  | Undergrad | <a href="https://fintools.applytojob.com/apply/ewazvYEwOK/Quantitative-Finance-Analyst-2027?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
-| OTR Solutions 🛂 | Junior Salesforce Platform Engineer | Roswell, GA |  | Undergrad | <a href="https://job-boards.greenhouse.io/otrcapital1/jobs/8978284002?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
-| Parasail | Forward Deploy Engineer, Model Inference (New Graduate '27) | San Mateo, CA |  | Undergrad | <a href="https://jobs.ashbyhq.com/parasail/da595923-4e35-4ba1-875d-383276069cf7/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
-| Schnucks | Junior Software Engineer | Schnucks Store Support Center (Corporate Office), United States |  | Undergrad | <a href="https://schnucks.wd5.myworkdayjobs.com/en-US/SchnucksCareers/job/Schnucks-Store-Support-Center-Corporate-Office/Junior-Software-Engineer_R-0045538?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 <!-- TABLE_END newgrad -->
 
 ## License
