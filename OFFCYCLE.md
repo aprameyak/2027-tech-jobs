@@ -1,6 +1,6 @@
 # 🔄 Off-Cycle Internships & Co-ops
 
-1359 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1360 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START offcycle -->
 
@@ -9,6 +9,7 @@
 | CSL | ECP Co-Op - Data Engineering | Americas, US-PA, King of Prussia, CSL Behring, United States | Co-op | Undergrad | [Apply](https://csl.wd1.myworkdayjobs.com/en-US/CSL_External/job/Americas-US-PA-King-of-Prussia-CSL-Behring/ECP-Co-Op---Data-Engineering_R-294916?utm_source=aprameyak) | Dec 16 |
 | Nightwing | Software Developer Intern/Coop | AL600: Boulevard South, AL | Co-op | Undergrad | [Apply](https://nwis.wd12.myworkdayjobs.com/en-US/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348?utm_source=aprameyak) | Dec 16 |
 | Novelis | Analytics & Data Consumption Co-op | Kennesaw, GA | Co-op | Undergrad | [Apply](https://careers-novelis.icims.com/jobs/54350/analytics-%26-data-consumption-co-op/job?utm_source=aprameyak) | Dec 16 |
+| SWBC | IT Intern - Business Continuity & Disaster Recovery (Spring 2027) | San Antonio, TX | Spring 2027 | Undergrad | [Apply](https://swbc.wd1.myworkdayjobs.com/en-US/swbccareers/job/San-Antonio-TX/IT-Intern---Business-Continuity---Disaster-Recovery--Spring-2027-_R0015917-1?utm_source=aprameyak) | Dec 16 |
 | General Dynamics Information Technology | Summer 2026 Artificial Intelligence/Machine Learning Associate Internship | Falls Church, VA | Summer 2026 | Undergrad | [Apply](https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-VA-Falls-Church/Summer-2026-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ232949-2?utm_source=aprameyak) | Dec 15 |
 | General Dynamics Information Technology | Summer 2026 Artificial Intelligence/Machine Learning Associate Internship | Falls Church, VA | Summer 2026 | Undergrad | [Apply](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2026-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ232949-1?utm_source=aprameyak) | Dec 14 |
 | CDPHP | College Intern - Spring 2027 - Data Platform Administration | <details><summary>**6 locations**</summary>Rochester, United States</br>Buffalo, United States</br>Utica, United States</br>Dewitt, United States</br>Binghamton, United States</br>Albany, United States</details> | Spring 2027 | Undergrad | [Apply](https://lthc.wd1.myworkdayjobs.com/en-US/CDPHPCareers/job/Rochester/College-Intern---Spring-2027---Data-Platform-Administration_JR104462-1?utm_source=aprameyak) | Dec 13 |

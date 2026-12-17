@@ -1,17 +1,21 @@
 # 🎓 New Grad 2027
 
-2114 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+2118 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| CACI | Junior Systems Engineer | Sarasota, FL |  | Masters | [Apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Sarasota-FL-US/Junior-Systems-Engineer_335876?utm_source=aprameyak) | Dec 17 |
+| GlobalFoundries | Systems Engineer (2027 New College Graduate) | Richardson, TX | Spring 2027 | Masters | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/en-US/External/job/USA---Texas---Richardson/Systems-Engineer--2027-New-College-Graduate-_JR-2604084?utm_source=aprameyak) | Dec 17 |
+| Anduril | 2027 New Grad Product Manager | <details><summary>**2 locations**</summary>Costa Mesa, CA</br>Washington, DC</details> | Spring 2027 | Undergrad | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5277788007?gh_jid=5277788007&utm_source=aprameyak) | Dec 16 |
 | BNY | Associate, Data Analyst & BI | New York, NY |  | Undergrad | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/83523?utm_source=aprameyak) | Dec 16 |
 | DMC Engineering | Entry Level Software Engineer (Texas A&M Spring 2027) | <details><summary>**2 locations**</summary>Chicago, IL</br>Seattle, WA</details> | Spring 2027 | Undergrad | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5511361008?utm_source=aprameyak) | Dec 16 |
 | Johns Hopkins Applied Physics Laboratory | PhD Graduate - Quantum Algorithms Researcher | Laurel, MD |  | PhD | [Apply](https://careers.jhuapl.edu/jobs/61486?lang=en-us) | Dec 16 |
 | ManTech | Associate Software Engineer | Remote (US) |  | Undergrad | [Apply](https://careers.mantech.com/en_US/careers/JobDetail/Associate-Software-Engineer/67589) | Dec 16 |
 | ↳ | Associate Software Engineer | Remote (US) |  | Undergrad | [Apply](https://careers.mantech.com/en_US/careers/JobDetail/Associate-Software-Engineer/67590) | Dec 16 |
 | MITRE | Associate Software Engineer | Bedford, MA |  | Undergrad | [Apply](https://mitre.wd5.myworkdayjobs.com/MITRE/job/Bedford-MA/Associate-Software-Engineer_R118031/apply?utm_source=aprameyak) | Dec 16 |
+| ↳ | Associate Data Scientist | McLean, VA |  | Undergrad | [Apply](https://mitre.wd5.myworkdayjobs.com/MITRE/job/McLean-VA/Associate-Data-Scientist_R117471-2/apply?utm_source=aprameyak) | Dec 16 |
 | Morningstar | Associate Software Engineer | Chicago, IL |  | Undergrad | [Apply](https://morningstar.wd5.myworkdayjobs.com/en-US/confidential/job/Chicago/Associate-Software-Engineer_AP-25460954-2?utm_source=aprameyak) | Dec 16 |
 | Northrop Grumman | 2027 Associate Software Systems Engineer – Engineering Knowledge Systems - Linthicum MD | Linthicum, MD | Spring 2027 | Masters | [Apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Associate-Software-Systems-Engineer---Engineering-Knowledge-Systems---Linthicum-MD_R10264117?utm_source=aprameyak) | Dec 16 |
 | ↳ | 2027 Associate Software Engineer/Software Engineer - Manhattan Beach CA (AHT) | Manhattan Beach, CA | Spring 2027 | Undergrad | [Apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-California-Manhattan-Beach/Configurable-On-Board-Router--COR--Team---Software-Engineer--AHT-_R10247177?utm_source=aprameyak) | Dec 16 |
