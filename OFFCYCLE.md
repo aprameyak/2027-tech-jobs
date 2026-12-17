@@ -1,12 +1,13 @@
 # 🔄 Off-Cycle Internships & Co-ops
 
-1361 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1362 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START offcycle -->
 
 | Company | Role | Location | Season / Term | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | ------------- | --------- | ---------------- | ----------- |
 | Bracco | Product Support Engineering Co-op | Eden Prairie, MN | Co-op | Undergrad | [Apply](https://bracco.wd103.myworkdayjobs.com/en-US/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Product-Support-Engineering-Co-op_JR100325?utm_source=aprameyak) | Dec 17 |
+| Honeywell | Full Stack Software Engineer Co-op - Masters (Atlanta, GA) | Atlanta, GA | Co-op | Masters | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159306?utm_source=aprameyak) | Dec 17 |
 | CSL | ECP Co-Op - Data Engineering | Americas, US-PA, King of Prussia, CSL Behring, United States | Co-op | Undergrad | [Apply](https://csl.wd1.myworkdayjobs.com/en-US/CSL_External/job/Americas-US-PA-King-of-Prussia-CSL-Behring/ECP-Co-Op---Data-Engineering_R-294916?utm_source=aprameyak) | Dec 16 |
 | Nightwing | Software Developer Intern/Coop | AL600: Boulevard South, AL | Co-op | Undergrad | [Apply](https://nwis.wd12.myworkdayjobs.com/en-US/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348?utm_source=aprameyak) | Dec 16 |
 | Novelis | Analytics & Data Consumption Co-op | Kennesaw, GA | Co-op | Undergrad | [Apply](https://careers-novelis.icims.com/jobs/54350/analytics-%26-data-consumption-co-op/job?utm_source=aprameyak) | Dec 16 |
