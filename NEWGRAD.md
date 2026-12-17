@@ -1,13 +1,15 @@
 # 🎓 New Grad 2027
 
-2118 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+2120 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| Accenture Federal Services | Junior Cloud Infrastructure Engineer | Colorado Springs, CO |  | Undergrad | [Apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4736930006?gh_jid=4736930006&utm_source=aprameyak) | Dec 17 |
 | CACI | Junior Systems Engineer | Sarasota, FL |  | Masters | [Apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Sarasota-FL-US/Junior-Systems-Engineer_335876?utm_source=aprameyak) | Dec 17 |
 | GlobalFoundries | Systems Engineer (2027 New College Graduate) | Richardson, TX | Spring 2027 | Masters | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/en-US/External/job/USA---Texas---Richardson/Systems-Engineer--2027-New-College-Graduate-_JR-2604084?utm_source=aprameyak) | Dec 17 |
+| Hewlett Packard (HP) | Software Product Manager Graduate Roles - HP Solutions (HPS) | <details><summary>**2 locations**</summary>Fort Collins, CO</br>Spring, TX</details> |  | Undergrad | [Apply](https://hp.wd5.myworkdayjobs.com/en-US/EXTEU-AC-CareerSite/job/Fort-Collins-Colorado-United-States/Software-Product-Manager-Graduate-Roles---HP-Solutions--HPS-_3168008?utm_source=aprameyak) | Dec 17 |
 | Anduril | 2027 New Grad Product Manager | <details><summary>**2 locations**</summary>Costa Mesa, CA</br>Washington, DC</details> | Spring 2027 | Undergrad | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5277788007?gh_jid=5277788007&utm_source=aprameyak) | Dec 16 |
 | BNY | Associate, Data Analyst & BI | New York, NY |  | Undergrad | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/83523?utm_source=aprameyak) | Dec 16 |
 | DMC Engineering | Entry Level Software Engineer (Texas A&M Spring 2027) | <details><summary>**2 locations**</summary>Chicago, IL</br>Seattle, WA</details> | Spring 2027 | Undergrad | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5511361008?utm_source=aprameyak) | Dec 16 |

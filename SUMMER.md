@@ -1,20 +1,29 @@
 # ☀️ Summer 2027 Internships
 
-6406 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+6415 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
+| AutoNation | Workforce Analytics Intern | AutoNation Business Operations Support, United States | Undergrad | [Apply](https://autonation.wd5.myworkdayjobs.com/en-US/Careers/job/AutoNation-Business-Operations-Support/Workforce-Analytics-Intern_JR2026153953?utm_source=aprameyak) | Dec 17 |
 | Brown Brothers Harriman | 2027 Technology Summer Internship – Infrastructure Engineering | <details><summary>**2 locations**</summary>Boston, MA</br>Jersey City, NJ</details> | Undergrad | [Apply](https://bbh.wd5.myworkdayjobs.com/en-US/BBH/job/Boston/XMLNAME-2027-Technology-Summer-Internship---Infrastructure-Engineering_73878?utm_source=aprameyak) | Dec 17 |
 | CACI | Application Developer Intern - Summer 2027 | King George, VA | Undergrad | [Apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149?utm_source=aprameyak) | Dec 17 |
 | ↳ | Cyber Security Intern - Summer 2027 | Sterling, VA | Undergrad | [Apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Sterling-VA-US/Cyber-Security-Intern---Summer-2027_336141?utm_source=aprameyak) | Dec 17 |
 | ↳ | Software Development/Engineer Intern - Summer 2027 | Remote (US) | Undergrad | [Apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_334752?utm_source=aprameyak) | Dec 17 |
 | Equinix | Forward Deployment Engineering Intern | <details><summary>**2 locations**</summary>Redwood City, CA</br>Chicago, IL</details> | Undergrad | [Apply](https://equinix.wd1.myworkdayjobs.com/en-US/External/job/Redwood-City/Forward-Deployment-Engineering-Intern_JR-165052-1?utm_source=aprameyak) | Dec 17 |
+| Figure AI | Middleware Intern [Summer 2027] | San Jose, CA | Undergrad | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736967006?utm_source=aprameyak) | Dec 17 |
+| ↳ | Test Automation Intern [Summer 2027] | San Jose, CA | Undergrad | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736958006?utm_source=aprameyak) | Dec 17 |
+| Handshake | Software Engineer Intern | San Francisco, CA | Undergrad | [Apply](https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774/application?utm_source=aprameyak) | Dec 17 |
 | Interdigital | Intern, WIFI - Wireless Researcher | <details><summary>**2 locations**</summary>Melville, NY</br>CAD_Montreal</details> | Undergrad | [Apply](https://interdigital.wd5.myworkdayjobs.com/en-US/InterDigital_Intern/job/Melville-NY/Intern--WIFI---Wireless-Researcher_REQ26-1182?utm_source=aprameyak) | Dec 17 |
+| Invesco | Early Career Intern – Offensive Security | Houston, TX | Undergrad | [Apply](https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Houston-Texas/Early-Career-Intern---Offensive-Security_R-16145-1?utm_source=aprameyak) | Dec 17 |
+| Lucid Motors | Intern, IT Strategy Analyst, Summer 2027 | Newark, CA | Undergrad | [Apply](https://lucidmotors.com/careers/search/5290756007?gh_jid=5290756007) | Dec 17 |
+| Panasonic | Data Analytics, Cloud Applications, and AI Intern | Newark, NJ | Undergrad | [Apply](https://careers.na.panasonic.com/jobs/56831?lang=en-us) | Dec 17 |
 | PTC | Onshape Security Engineering Intern (Summer 2027) | Boston, MA | Undergrad | [Apply](https://ptc.wd1.myworkdayjobs.com/en-US/ptc/job/Boston-MA-USA/Onshape-Security-Engineering-Intern--Summer-2027-_JR113303?utm_source=aprameyak) | Dec 17 |
 | Salesforce | Summer 2027 Intern - Slack Research, PhD | San Francisco, CA | PhD | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--PhD_JR371622?utm_source=aprameyak) | Dec 17 |
 | Slack | Summer 2027 Intern - Slack Research, PhD | San Francisco, CA | PhD | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/Slack/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--PhD_JR371622-3?utm_source=aprameyak) | Dec 17 |
+| State Street | Software Engineer (Intergration Services) - Full-time Internship (Jan - June 2027) | Quincy, MA | Undergrad | [Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/Software-Engineer--Intergration-Services----Full-time-Internship--Jan---June-2027-_R-801234?utm_source=aprameyak) | Dec 17 |
+| ↳ | Software Engineering Intern - Full-time Internship (Jan - June 2027) | Quincy, MA | Undergrad | [Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801236?utm_source=aprameyak) | Dec 17 |
 | Uhaul | Software Development Spring Internship | Phoenix, AZ | Undergrad | [Apply](https://uhaul.wd1.myworkdayjobs.com/en-US/UhaulJobs/job/Phoenix-Arizona/Software-Development-Spring-Internship_R261023?utm_source=aprameyak) | Dec 17 |
 | AbbVie | 2027 Bioinformatics Intern - Spatial Transcriptomics & LLM-based Spatial-Analysis (PhD) | South San Francisco, CA | PhD | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017473736?utm_source=aprameyak) | Dec 16 |
 | Acumatica | Intern Developer/ Stagiaire développeur | Montreal, QC | Undergrad | [Apply](https://jobs.smartrecruiters.com/Acumatica/744000167242234?utm_source=aprameyak) | Dec 16 |
