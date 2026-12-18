@@ -1,11 +1,24 @@
 # ☀️ Summer 2027 Internships
 
-6436 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+6449 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
+| Corsair | Data Scientist Intern | Milpitas, CA | Undergrad | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061?utm_source=aprameyak) | Dec 18 |
+| PhysicsX | Research Scientist Intern - Summer 2027 | New York, NY | Undergrad | [Apply](https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5083341101?utm_source=aprameyak) | Dec 18 |
+| Pika | Growth Analytics Intern, Applied AI | Palo Alto, CA | Undergrad | [Apply](https://jobs.ashbyhq.com/pika/07a2b29b-2b3e-49ab-8faf-83a63b796153/application?utm_source=aprameyak) | Dec 18 |
+| Planet | Intern, Edge AI | San Francisco, CA | Undergrad | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458821?utm_source=aprameyak) | Dec 18 |
+| ↳ | Intern, Geometric Software Engineer | San Francisco, CA | Undergrad | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458485?utm_source=aprameyak) | Dec 18 |
+| ↳ | Intern, GTM Business Systems & Automation | San Francisco, CA | Masters | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8448331?utm_source=aprameyak) | Dec 18 |
+| ↳ | Intern, Radiometry Software Engineering - Calibration & Validation | San Francisco, CA | Undergrad | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8496900?utm_source=aprameyak) | Dec 18 |
+| Roblox | [2027] Analytics Data Product Intern | San Mateo, CA | Undergrad | [Apply](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) | Dec 18 |
+| Rockwell Automation | Consulting Analyst Intern (LCS) | <details><summary>**2 locations**</summary>Colorado, United States</br>Milwaukee, WI</details> | Undergrad | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external_rockwell_automation/job/Colorado-United-States/Consulting-Analyst-Intern--LCS-_R26-5073-1?utm_source=aprameyak) | Dec 18 |
+| ↳ | Intern, AI Software Engineering (June-August 2027) | <details><summary>**2 locations**</summary>Mayfield Heights, OH</br>Milwaukee, WI</details> | Undergrad | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external_rockwell_automation/job/Mayfield-Heights-Ohio-United-States/Intern--AI-Software-Engineering--June-August-2027-_R26-6980-1?utm_source=aprameyak) | Dec 18 |
+| Samsung | Product Management Intern | Plano, TX | Undergrad | [Apply](https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Product-Management-Intern_R122859?utm_source=aprameyak) | Dec 18 |
+| Schonfeld Strategic Advisors | 2027 Quantitative Research Intern | Greenwich, CT | Undergrad | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8498386?utm_source=aprameyak) | Dec 18 |
+| ↳ | 2027 Software Engineering Intern | Greenwich, CT | Undergrad | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8498389?utm_source=aprameyak) | Dec 18 |
 | Amazon | Technical Program Manager Intern 2027 | Seattle, WA | Undergrad | [Apply](https://www.amazon.jobs/en/jobs/10589099/technical-program-manager-intern-2027) | Dec 17 |
 | ASML | Internship - Data Science & Computer Vision | San Diego, CA | Undergrad | [Apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship---Data-Science---Computer-Vision_J-00361796?utm_source=aprameyak) | Dec 17 |
 | AutoNation | Workforce Analytics Intern | AutoNation Business Operations Support, United States | Undergrad | [Apply](https://autonation.wd5.myworkdayjobs.com/en-US/Careers/job/AutoNation-Business-Operations-Support/Workforce-Analytics-Intern_JR2026153953?utm_source=aprameyak) | Dec 17 |
