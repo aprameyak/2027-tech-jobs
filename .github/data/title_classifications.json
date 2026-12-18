@@ -186873,5 +186873,24 @@
     "v": "cs-is-v4",
     "a": 1,
     "b": "s"
+  },
+  "intern - marketing analytics/business intelligence": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "s"
+  },
+  "senior scientific ai eng": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "copper cutter - data - 3rd shift": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
   }
 }
