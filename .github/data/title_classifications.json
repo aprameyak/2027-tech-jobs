@@ -17821,9 +17821,10 @@
     "b": "s"
   },
   "specialist solutions architect - data engineering & warehousing": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
     "b": "s"
   },
   "specialist solutions architect - data warehousing (healthcare & life sciences)": {
@@ -28108,9 +28109,10 @@
     "b": "s"
   },
   "senior software engineer, atlas clusters": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
     "b": "s"
   },
   "senior software engineer, atlas clusters fleet management": {
