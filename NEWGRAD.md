@@ -1,12 +1,14 @@
 # 🎓 New Grad 2027
 
-2126 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+2128 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
 | Goaly | AI Infra Engineer -- Early Career | Palo Alto, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/goaly/22f06817-02e4-4e0a-b824-9ac9f6f47265/application?utm_source=aprameyak) | Dec 18 |
+| Northwestern Medicine | Software Developer Associate | Chicago, IL |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167761005?utm_source=aprameyak) | Dec 18 |
+| Protective Life | Associate Data Engineer (Fabric, Power BI, SQL) – P&C Specialty Insurance | New York Metropolitan Area |  | Undergrad | [Apply](https://jobs.lever.co/protective/cda548fc-8f6d-4cf4-82f0-dfcd5025b8b0?utm_source=aprameyak) | Dec 18 |
 | Accenture Federal Services | Junior Cloud Infrastructure Engineer | Colorado Springs, CO |  | Undergrad | [Apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4736930006?gh_jid=4736930006&utm_source=aprameyak) | Dec 17 |
 | Adobe | 2027 University Graduate - Research Scientist | San Jose, CA | Spring 2027 | Undergrad | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173591?utm_source=aprameyak) | Dec 17 |
 | ↳ | 2027 University Graduate - Associate Product Designer | San Francisco, CA | Spring 2027 | Undergrad | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/XMLNAME-2027-University-Graduate---Associate-Product-Designer_R173572?utm_source=aprameyak) | Dec 17 |
