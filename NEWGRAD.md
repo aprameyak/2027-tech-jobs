@@ -1,12 +1,18 @@
 # 🎓 New Grad 2027
 
-2130 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+2136 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| AssetMark | Junior Calculations Software Engineer | Austin, TX |  | Undergrad | [Apply](https://assetmark.wd5.myworkdayjobs.com/en-US/AssetMark_Careers/job/Austin-TX/Junior-Calculations-Software-Engineer_Req-004115?utm_source=aprameyak) | Dec 19 |
+| BCBST | Associate Software Engineer II | Chattanooga, TN |  | Undergrad | [Apply](https://bcbst.wd1.myworkdayjobs.com/en-US/external/job/USA-TN-Chattanooga-Remote/Associate-Software-Engineer-II_R-52243?utm_source=aprameyak) | Dec 19 |
+| Cambium Learning Group | Sr. Test Developer - ELA | Remote (US) |  | Undergrad | [Apply](https://cambiumlearning.wd1.myworkdayjobs.com/en-US/camb/job/Remote/Sr-Test-Developer---ELA_REQ-4751?utm_source=aprameyak) | Dec 19 |
 | Fortinet | Early Careers: Software Engineer – Cloud Platform (FortiSIEM) | Santa Clara, CA |  | Undergrad | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23619?utm_source=aprameyak) | Dec 19 |
+| SteerBridge | Junior Software Engineer | Vienna, VA |  | Undergrad | [Apply](https://jobs.lever.co/steerbridge/1dc234b6-6fc2-4f2f-b713-23eef905d67a?utm_source=aprameyak) | Dec 19 |
+| Syncreon Consulting | Sr. Full Stack Developer - AI/LLM - W2 position | Plano, TX |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/SyncreonConsulting/744000167950539?utm_source=aprameyak) | Dec 19 |
+| ↳ | Infrastructure Solutions Engineering (AI & Automation) | New York, NY |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/SyncreonConsulting/744000167914939?utm_source=aprameyak) | Dec 19 |
 | Anthropic | Associate Applied AI, Rotational Program | San Francisco, CA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5446014008?utm_source=aprameyak) | Dec 18 |
 | Goaly | AI Infra Engineer -- Early Career | Palo Alto, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/goaly/22f06817-02e4-4e0a-b824-9ac9f6f47265/application?utm_source=aprameyak) | Dec 18 |
 | Northwestern Medicine | Software Developer Associate | Chicago, IL |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167761005?utm_source=aprameyak) | Dec 18 |
