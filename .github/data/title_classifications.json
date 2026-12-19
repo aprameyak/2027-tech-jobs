@@ -62819,8 +62819,9 @@
   },
   "jr. software development engineer - seattle/bellevue, wa, jr. developer program": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
     "b": "s"
   },
   "software development engineer internship, guadalajara": {
@@ -62842,8 +62843,9 @@
   },
   "jr. software development engineer - san luis obispo, ca, jr. developer program": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
     "b": "s"
   },
   "senior manager, recruiting, amazon university talent acquisition ": {
