@@ -18,6 +18,8 @@ concurrency:
 
 env:
   PYTHONUNBUFFERED: '1'
+  LLM_API_URL: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions
+  GROQ_MODEL: gemini-3.5-flash-lite
 
 jobs:
   scrape-greenhouse:
