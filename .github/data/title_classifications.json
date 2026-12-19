@@ -10825,8 +10825,9 @@
   },
   "finance systems integration engineer": {
     "t": true,
-    "c": "stale",
+    "c": "low",
     "v": "",
+    "a": 0,
     "b": "s"
   },
   "financial reporting accountant": {
