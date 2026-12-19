@@ -1,14 +1,17 @@
 # ☀️ Summer 2027 Internships
 
-6496 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+6499 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
 | CIBC | 2027 Summer Intern Data Science and Reporting | Chicago, IL | Undergrad | [Apply](https://cibc.wd3.myworkdayjobs.com/en-US/search/job/Chicago-IL/XMLNAME-2027-Summer-Intern--Data-Science-and-Reporting_2620124-1?utm_source=aprameyak) | Dec 19 |
+| Envita Solutions | Data Analyst Operations Intern | Remote (US) | Undergrad | [Apply](https://thgrp.wd12.myworkdayjobs.com/en-US/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938?utm_source=aprameyak) | Dec 19 |
 | Forward Networks | UI Engineer Intern | Santa Clara, CA | Undergrad | [Apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003?utm_source=aprameyak) | Dec 19 |
 | GM Financial | Intern - Software Development Engineer | Irving, TX | Undergrad | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496?utm_source=aprameyak) | Dec 19 |
+| Lanteris Space | Intern, IT Infrastructure | Mountain View, CA | Undergrad | [Apply](https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/Mountain-View-CA/Intern--IT-Infrastructure_R24611?utm_source=aprameyak) | Dec 19 |
+| ↳ | Intern, IT Support | Mountain View, CA | Undergrad | [Apply](https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/Mountain-View-CA/Intern--IT-Support_R24610?utm_source=aprameyak) | Dec 19 |
 | Nokia | Mobile Network System Intern | Remote (US) | Undergrad | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43143?utm_source=aprameyak) | Dec 19 |
 | ↳ | Mobile Network System Intern | Remote (US) | Undergrad | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43144?utm_source=aprameyak) | Dec 19 |
 | OpusClip | Product Manager Intern | Mountain View, CA | Undergrad | [Apply](https://jobs.ashbyhq.com/opusclip/26ae2e7c-2a11-453f-a661-96431051a939/application?utm_source=aprameyak) | Dec 19 |
