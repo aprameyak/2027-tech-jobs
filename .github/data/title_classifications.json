@@ -43968,9 +43968,9 @@
     "b": "s"
   },
   "distributed systems engineer (l4) - data platform": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
