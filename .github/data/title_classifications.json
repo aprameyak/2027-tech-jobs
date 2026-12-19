@@ -36917,8 +36917,9 @@
   },
   "trading systems support analyst": {
     "t": true,
-    "c": "stale",
-    "v": "",
+    "c": "medium",
+    "v": "cs-is-v4",
+    "a": 0,
     "b": "s"
   },
   "account executive 4": {
