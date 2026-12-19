@@ -11,6 +11,10 @@ concurrency:
   group: issue-triage
   cancel-in-progress: false
 
+env:
+  LLM_API_URL: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions
+  GROQ_MODEL: gemini-3.5-flash-lite
+
 jobs:
   triage:
     if: >
