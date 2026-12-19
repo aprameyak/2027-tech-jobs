@@ -1,11 +1,12 @@
 # 🎓 New Grad 2027
 
-2129 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+2130 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| Fortinet | Early Careers: Software Engineer – Cloud Platform (FortiSIEM) | Santa Clara, CA |  | Undergrad | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23619?utm_source=aprameyak) | Dec 19 |
 | Anthropic | Associate Applied AI, Rotational Program | San Francisco, CA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5446014008?utm_source=aprameyak) | Dec 18 |
 | Goaly | AI Infra Engineer -- Early Career | Palo Alto, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/goaly/22f06817-02e4-4e0a-b824-9ac9f6f47265/application?utm_source=aprameyak) | Dec 18 |
 | Northwestern Medicine | Software Developer Associate | Chicago, IL |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167761005?utm_source=aprameyak) | Dec 18 |
