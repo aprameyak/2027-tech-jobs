@@ -1,21 +1,57 @@
 # 🎓 New Grad 2027
 
-3463 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+3499 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| Accenture | Pega Developer | Washington, DC |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/AccentureFederalServices/743999658531953?utm_source=aprameyak) | Dec 19 |
+| ↳ | Java Developer | St. Louis, MO |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/AccentureFederalServices/94751993?utm_source=aprameyak) | Dec 19 |
+| ↳ | Federal Java Developer | Chantilly, VA |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/AccentureFederalServices/93339777?utm_source=aprameyak) | Dec 19 |
+| ↳ | Federal Java Developer | Chantilly, VA |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/AccentureFederalServices/93339535?utm_source=aprameyak) | Dec 19 |
+| ↳ | Java Developer | Washington, DC |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/AccentureFederalServices/93295726?utm_source=aprameyak) | Dec 19 |
+| ↳ | Mobile Web Developer | Chantilly, VA |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/AccentureFederalServices/90552653?utm_source=aprameyak) | Dec 19 |
+| ↳ | Federal - Application Migration Java Developer | Tysons, VA |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/AccentureFederalServices/81570685?utm_source=aprameyak) | Dec 19 |
+| ↳ | Federal - Java Developer, System Analyst | Arlington, VA |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/AccentureFederalServices/81565120?utm_source=aprameyak) | Dec 19 |
+| AgentDynamics 🛂 | Forward Deployed Software Engineer (Early Career) | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/agentdynamics/b96f5d3b-7c7d-4715-b2c5-bddc32e9f346/application?utm_source=aprameyak) | Dec 19 |
 | Apple | Systems Software Engineer | San Diego, CA |  | Undergrad | [Apply](https://jobs.apple.com/en-us/details/200700499) | Dec 19 |
+| Applied Information Sciences | AI assisted Full Stack Developer | Client Site, WA |  | Undergrad | [Apply](https://appliedis.wd5.myworkdayjobs.com/en-US/ais_careers/job/Client-Site---Washington-DC/AI-assisted-Full-Stack-Developer_JR2026001491-1?utm_source=aprameyak) | Dec 19 |
 | AssetMark 🛂 | Junior Calculations Software Engineer | Austin, TX |  | Undergrad | [Apply](https://assetmark.wd5.myworkdayjobs.com/en-US/AssetMark_Careers/job/Austin-TX/Junior-Calculations-Software-Engineer_Req-004115?utm_source=aprameyak) | Dec 19 |
 | BCBST 🛂 | Associate Software Engineer II | Chattanooga, TN |  | Undergrad | [Apply](https://bcbst.wd1.myworkdayjobs.com/en-US/external/job/USA-TN-Chattanooga-Remote/Associate-Software-Engineer-II_R-52243?utm_source=aprameyak) | Dec 19 |
 | Boeing 🇺🇸 | Associate/Entry Level Design, Analysis and Test Engineer | <details><summary>**4 locations**</summary>St Charles, MO</br>Berkeley, MO</br>Mascoutah, IL</br>Hazelwood, MO</details> |  | Undergrad | [Apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-Entry-Level-Design--Analysis-and-Test-Engineer---Sign-on-Bonus-Potential--_JR2026532330?utm_source=aprameyak) | Dec 19 |
 | Cambium Learning Group | Sr. Test Developer - ELA | Remote (US) |  | Undergrad | [Apply](https://cambiumlearning.wd1.myworkdayjobs.com/en-US/camb/job/Remote/Sr-Test-Developer---ELA_REQ-4751?utm_source=aprameyak) | Dec 19 |
+| City of New York | Back-End Programmer/Developer | New York, NY |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/cityofnewyork/3743990017529664?utm_source=aprameyak) | Dec 19 |
+| ↳ | Front-End Programmer/Developer | New York, NY |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/cityofnewyork/3743990017529926?utm_source=aprameyak) | Dec 19 |
+| ↳ | Associate Security Engineer | Brooklyn, NY |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/cityofnewyork/3743990017389836?utm_source=aprameyak) | Dec 19 |
+| ↳ | Java Developer | New York, NY |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/cityofnewyork/3743990017179481?utm_source=aprameyak) | Dec 19 |
+| DFX5 | AI Engineer – Entry Level | Toronto, ON |  | Undergrad | [Apply](https://dfx5hq.bamboohr.com/careers/68?utm_source=aprameyak) | Dec 19 |
+| ↳ | AWS Developer – Entry Level | Toronto, ON |  | Undergrad | [Apply](https://dfx5hq.bamboohr.com/careers/70?utm_source=aprameyak) | Dec 19 |
+| Eyebot | Junior Vision Engineer | Boston, MA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/eyebot/77547a64-219f-4ed1-8aad-461021514cdc/application?utm_source=aprameyak) | Dec 19 |
+| Fannie Mae | DevOps Engineering - Digital Transformation - Associate | Washington DC, DC |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/FannieMae1SB/743999719437156?utm_source=aprameyak) | Dec 19 |
 | Fortinet | Early Careers: Software Engineer – Cloud Platform (FortiSIEM) | Santa Clara, CA |  | Undergrad | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23619?utm_source=aprameyak) | Dec 19 |
+| Geek+ | 2027 New Grad Position - Solutions Engineer | Markham, ON | Spring 2027 | Undergrad | [Apply](https://geekplus.bamboohr.com/careers/408?utm_source=aprameyak) | Dec 19 |
 | General Dynamics Information Technology | AI Engineer Associate | Falls Church, VA |  | Undergrad | [Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/AI-Engineer-Associate_RQ232954-1?utm_source=aprameyak) | Dec 19 |
+| HUD | Forward Deployed Research Engineer | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/hud/4d61c93c-d17e-4ea1-9e17-85ca66a8db79/application?utm_source=aprameyak) | Dec 19 |
+| ICF International | Full Stack Developer — Global Health & AI (REMOTE ROLE) | <details><summary>**2 locations**</summary>Rockville, MD</br>Reston, VA</details> |  | Undergrad | [Apply](https://icf.wd5.myworkdayjobs.com/en-US/icfexternal_career_site/job/Rockville-MD/Full-Stack-Developer---Global-Health---AI--REMOTE-ROLE-_R2603381?utm_source=aprameyak) | Dec 19 |
+| Mubit | Member of Technical Staff, Research Systems | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/mubit/bc5db9c6-5856-4409-8a34-a10ee86f05cd/application?utm_source=aprameyak) | Dec 19 |
+| ↳ | Member of Technical Staff, Platform Research | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/mubit/519bd64c-0cff-47d8-acb0-6dd4dacd5c7b/application?utm_source=aprameyak) | Dec 19 |
+| Philo Labs | Founding Member of Technical Staff, Parallel Universes | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/philolabs/e42eb5f9-0324-43ec-88c8-1c940ff0ce66/application?utm_source=aprameyak) | Dec 19 |
+| ↳ | Founding Member of Technical Staff, Recursive Self-Improvement (RSI) | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/philolabs/694b832c-aac2-4d1e-abec-253156942bee/application?utm_source=aprameyak) | Dec 19 |
+| ↳ | Founding Member of Technical Staff, Infrastructure | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/philolabs/5eabace3-59ee-45dd-9795-4c2be101c296/application?utm_source=aprameyak) | Dec 19 |
+| Radical Health | Member of Technical Staff - SWE | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/radical-health/b45a4041-309a-4086-ad51-ecba054f2d9c/application?utm_source=aprameyak) | Dec 19 |
+| ↳ | Member of Technical Staff - SWE | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/radical-health/37110f32-807f-4d9d-949f-7c9738a9e065/application?utm_source=aprameyak) | Dec 19 |
+| Solace | Junior Software Developer | Ottawa, ON |  | Undergrad | [Apply](https://solace.bamboohr.com/careers/841?utm_source=aprameyak) | Dec 19 |
 | SteerBridge 🇺🇸 | Junior Software Engineer | Vienna, VA |  | Undergrad | [Apply](https://jobs.lever.co/steerbridge/1dc234b6-6fc2-4f2f-b713-23eef905d67a?utm_source=aprameyak) | Dec 19 |
+| Sygaldry Technologies | Research Scientist - Frontier AI/ML & Quantum Algorithms | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/sygaldry-technologies/b3da2027-c22b-4197-93f5-c68e16ec0767/application?utm_source=aprameyak) | Dec 19 |
 | Syncreon Consulting | Sr. Full Stack Developer - AI/LLM - W2 position | Plano, TX |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/SyncreonConsulting/744000167950539?utm_source=aprameyak) | Dec 19 |
 | ↳ | Infrastructure Solutions Engineering (AI & Automation) | New York, NY |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/SyncreonConsulting/744000167914939?utm_source=aprameyak) | Dec 19 |
+| TAP Engineering | Entry Level CNO Developer | Remote (US) |  | Undergrad | [Apply](https://tapengineering.applytojob.com/apply/0O2AeCZSpf/Entry-Level-CNO-Developer?utm_source=aprameyak) | Dec 19 |
+| Vals AI | Member of Technical Staff - Research, AI Safety | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/vals-ai/c39f98f0-8286-4313-9189-a917f5027b7b/application?utm_source=aprameyak) | Dec 19 |
+| ↳ | Member of Technical Staff - Research, Cyber | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/vals-ai/01fd3303-90a1-45a2-8fca-2e7e4e93f3b7/application?utm_source=aprameyak) | Dec 19 |
+| Williams | Accelerated Engineering Development Track - April 2027 Cohort | <details><summary>**2 locations**</summary>OK Tulsa - Headquarters, United States</br>Relocation Eligible, United States</details> |  | Undergrad | [Apply](https://williams.wd5.myworkdayjobs.com/en-US/External/job/OK-Tulsa---Headquarters/Accelerated-Engineering-Development-Track----April-2027-Cohort_R112765?utm_source=aprameyak) | Dec 19 |
+| World Mechanics | Research Scientist (Fundamental Interpretability) | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/worldmechanics/20d9942a-77ea-4c24-919c-7005e8e4dc06/application?utm_source=aprameyak) | Dec 19 |
+| ↳ | Research Scientist (Applied Interpretability) | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/worldmechanics/4e41cb51-e8da-4e8a-bec7-c6f2959a33d1/application?utm_source=aprameyak) | Dec 19 |
 | Amazon | Software Development Engineer – Early Career - Robotics | Toronto, ON | Spring 2027 | Undergrad; Masters | [Apply](https://amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027) | Dec 18 |
 | ↳ | Software Development Engineer New Grad - Product Knowledge Store | Seattle, WA |  | Undergrad | [Apply](https://amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store) | Dec 18 |
 | Anthropic | Associate Applied AI, Rotational Program | San Francisco, CA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5446014008?utm_source=aprameyak) | Dec 18 |

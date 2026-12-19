@@ -1,12 +1,14 @@
 # 🔄 Off-Cycle Internships & Co-ops
 
-1644 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1646 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START offcycle -->
 
 | Company | Role | Location | Season / Term | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | ------------- | --------- | ---------------- | ----------- |
 | Exowatt | Physical Systems & AI Intern - Austin | <details><summary>**2 locations**</summary>Austin, TX</br>Miami, FL</details> | Spring 2027 | Undergrad; Masters; PhD | [Apply](https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply?utm_source=aprameyak) | Dec 19 |
+| Motorola Solutions | Intern - Applications Engineer I - Software (Spring 2027) | Los Angeles, CA | Spring 2027 | Undergrad | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Los-Angeles-CA/Intern---Applications-Engineer-I---Software--Spring-2027-_R71752?utm_source=aprameyak) | Dec 19 |
+| Winklevoss Capital | Software Engineering Intern (Winter 2027) | New York, NY | Winter 2027 | Undergrad | [Apply](https://jobs.ashbyhq.com/winklevosscapital/7f79d424-610f-4948-8582-f4fc353a5b58/application?utm_source=aprameyak) | Dec 19 |
 | AECOM 🇺🇸 | Project Support Intern | Austin, TX | Winter 2027 | Undergrad | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167898229?utm_source=aprameyak) | Dec 18 |
 | Booz Allen | Technologist Intern | Honolulu, HI | Spring 2027 | Masters | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Honolulu-HI/University--2027-Spring-Technologist-Intern_R0255653?utm_source=aprameyak) | Dec 18 |
 | CCC Intelligent Solutions | R&D & Data Science Intern | Chicago, IL | Spring 2027 | Undergrad; Masters; PhD | [Apply](https://cccis.wd1.myworkdayjobs.com/broadbean_external/job/Chicago-Green-St-IL/R-D---Data-Science-Internship-Spring-2027_0015098?utm_source=aprameyak) | Dec 18 |
