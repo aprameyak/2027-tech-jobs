@@ -186908,5 +186908,23 @@
     "v": "cs-is-v4",
     "a": 1,
     "b": "s"
+  },
+  "clinical informatics consultant - intelliscript (remote)": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "business systems analyst - engineering": {
+    "t": true,
+    "c": "medium",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "business systems analyst - manufacturing applications": {
+    "t": true,
+    "c": "medium",
+    "v": "cs-is-v4",
+    "a": 0
   }
 }
