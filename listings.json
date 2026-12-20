@@ -232573,5 +232573,55 @@
     "citizenship": "Unknown",
     "date_added": "2026-12-20",
     "grad_date": ""
+  },
+  {
+    "company": "Sports Info Solutions",
+    "role": "2027 Baseball Data Scout",
+    "location": "Remote (US)",
+    "type": "newgrad",
+    "season": "2027 (New Grad — no specific season)",
+    "education": "Undergrad",
+    "url": "https://sportsinfosolutions1.applytojob.com/apply/WlWiEwuNGJ/2027-Baseball-Data-Scout?utm_source=aprameyak",
+    "sponsorship": "Unknown",
+    "citizenship": "Unknown",
+    "date_added": "2026-12-20",
+    "grad_date": "Spring 2027"
+  },
+  {
+    "company": "Genentech",
+    "role": "Summer Intern -- Computational Chemistry",
+    "location": "South San Francisco, CA",
+    "type": "summer",
+    "season": "Summer 2027",
+    "education": "Undergrad",
+    "url": "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/Summer-Intern----Computational-Chemistry_202612-131520?utm_source=aprameyak",
+    "sponsorship": "Unknown",
+    "citizenship": "Unknown",
+    "date_added": "2026-12-20"
+  },
+  {
+    "company": "WellSky",
+    "role": "Associate Product Manager - Post-Acute EHR",
+    "location": "Overland Park, KS",
+    "type": "newgrad",
+    "season": "2027 (New Grad — no specific season)",
+    "education": "Undergrad",
+    "url": "https://wellsky.wd1.myworkdayjobs.com/en-US/WellSkyCareers/job/Overland-Park-KS/Associate-Solution-Manager---Revenue-Cycle-Management_JR5251?utm_source=aprameyak",
+    "sponsorship": "Unknown",
+    "citizenship": "Unknown",
+    "date_added": "2026-12-20",
+    "grad_date": ""
+  },
+  {
+    "company": "QTS",
+    "role": "Summer 2027 Internship: Utility Engagement Analyst",
+    "location": "US GA Atlanta Metro 1 DC1",
+    "type": "summer",
+    "season": "Summer 2027",
+    "education": "Undergrad",
+    "url": "https://qtsdatacenters.wd5.myworkdayjobs.com/en-US/qts/job/US-GA-Atlanta-Metro-1-DC1/Summer-2027-Internship--Utility-Engagement-Analyst_R2026-2724?utm_source=aprameyak",
+    "sponsorship": "Unknown",
+    "citizenship": "Unknown",
+    "date_added": "2026-12-20"
   }
 ]

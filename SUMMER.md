@@ -1,12 +1,13 @@
 # ☀️ Summer 2027 Internships
 
-8180 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+8182 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
 | CrowdStrike | Privacy Launch Intern (Summer 2027) | <details><summary>**3 locations**</summary>Sunnyvale, CA</br>Austin, TX</br>Arlington, VA</details> | Undergrad | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Sunnyvale-CA/Privacy-Launch-Intern--Summer-2027-_R30580?utm_source=aprameyak) | Dec 20 |
+| Genentech | Summer Intern -- Computational Chemistry | South San Francisco, CA | Undergrad | [Apply](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/Summer-Intern----Computational-Chemistry_202612-131520?utm_source=aprameyak) | Dec 20 |
 | Hewlett Packard (HP) | Software and Engineering Intern Roles - Imaging and Print | Corvallis, OR | Undergrad | [Apply](https://hp.wd5.myworkdayjobs.com/en-US/EXTEU-AC-CareerSite/job/Corvallis-Oregon-United-States/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142?utm_source=aprameyak) | Dec 20 |
 | HNTB | GIS Intern | <details><summary>**2 locations**</summary>Tampa, FL</br>Tallahassee, FL</details> | Undergrad | [Apply](https://hntb.wd5.myworkdayjobs.com/en-US/hntb_careers/job/Tampa-FL/GIS-Intern_R-32235-1?utm_source=aprameyak) | Dec 20 |
 | Learfield | Cybersecurity & Compliance Intern | Dallas, TX | Undergrad | [Apply](https://learfield.wd5.myworkdayjobs.com/en-US/Learfield/job/Dallas-TX/Cybersecurity---Compliance-Intern_R101697?utm_source=aprameyak) | Dec 20 |
@@ -14,6 +15,7 @@
 | MillerKnoll | Tailored Studio Program Management Intern (Engineering) | Holland, MI | Undergrad | [Apply](https://millerknoll.wd1.myworkdayjobs.com/en-US/MillerKnoll/job/MI---Holland/Tailored-Studio-Program-Management-Intern--Engineering-_JR110248-1?utm_source=aprameyak) | Dec 20 |
 | Origin Bank | Enterprise Technology Intern | Ruston, LA | Undergrad | [Apply](https://originbank.wd1.myworkdayjobs.com/en-US/Careers/job/Ruston-LA/Enterprise-Technology-Intern_R-2569-2?utm_source=aprameyak) | Dec 20 |
 | ↳ | Application Development Intern | Ruston, LA | Undergrad | [Apply](https://originbank.wd1.myworkdayjobs.com/en-US/Careers/job/Ruston-LA/Salesforce-Systems-Development-Intern_R-2562?utm_source=aprameyak) | Dec 20 |
+| QTS | Summer 2027 Internship: Utility Engagement Analyst | US GA Atlanta Metro 1 DC1 | Undergrad | [Apply](https://qtsdatacenters.wd5.myworkdayjobs.com/en-US/qts/job/US-GA-Atlanta-Metro-1-DC1/Summer-2027-Internship--Utility-Engagement-Analyst_R2026-2724?utm_source=aprameyak) | Dec 20 |
 | Tactile Medical | Business Process Analyst Intern | Minneapolis, MN | Undergrad | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4532425009?utm_source=aprameyak) | Dec 20 |
 | Tepa Companies | Environmental GIS Intern - Summer 2027 | Denver, CO | Undergrad | [Apply](https://tepa.wd108.myworkdayjobs.com/en-US/tepa/job/Denver-CO/Environmental-GIS-Intern---Summer-2027_R-00277?utm_source=aprameyak) | Dec 20 |
 | Adobe | 2027 Intern - User Researcher | San Jose, CA | Undergrad | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---User-Researcher_R174117?utm_source=aprameyak) | Dec 19 |
