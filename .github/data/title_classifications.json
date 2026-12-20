@@ -10825,10 +10825,10 @@
   },
   "finance systems integration engineer": {
     "t": true,
-    "c": "stale",
-    "v": "",
-    "a": 0,
-    "b": "s"
+    "c": "medium",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "n"
   },
   "financial reporting accountant": {
     "t": false,
