@@ -4,9 +4,9 @@ Tech internships, off-cycle roles, and new grad positions for 2027 in the US, Ca
 
 **Browse the searchable site:** [2027techjobs.aprameyakannan.com](https://2027techjobs.aprameyakannan.com/)
 
-- [☀️ Summer 2027 Internships](./SUMMER.md) (8168)
+- [☀️ Summer 2027 Internships](./SUMMER.md) (8175)
 - [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1646)
-- [🎓 New Grad 2027](./NEWGRAD.md) (3499)
+- [🎓 New Grad 2027](./NEWGRAD.md) (3505)
 
 ## Legend
 
@@ -20,12 +20,17 @@ Found a role we're missing? [Open an issue](https://github.com/aprameyak/2027-te
 
 ## ☀️ Summer 2027 Internships
 
-Showing newest **75** of **8168** listings · [View full table](./SUMMER.md)
+Showing newest **75** of **8175** listings · [View full table](./SUMMER.md)
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
+| HNTB | GIS Intern | <details><summary>**2 locations**</summary>Tampa, FL</br>Tallahassee, FL</details> | Undergrad | <a href="https://hntb.wd5.myworkdayjobs.com/en-US/hntb_careers/job/Tampa-FL/GIS-Intern_R-32235-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
+| Learfield | Cybersecurity & Compliance Intern | Dallas, TX | Undergrad | <a href="https://learfield.wd5.myworkdayjobs.com/en-US/Learfield/job/Dallas-TX/Cybersecurity---Compliance-Intern_R101697?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
+| Marvell Technology | Technical Talent Development Intern, BS/BA - Summer 2027 | Santa Clara, CA | Undergrad | <a href="https://marvell.wd1.myworkdayjobs.com/en-US/marvellcareers/job/Santa-Clara-CA/Technical-Talent-Development-Intern--BS-BA---Summer-2027_2605526-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
+| MillerKnoll | Tailored Studio Program Management Intern (Engineering) | Holland, MI | Undergrad | <a href="https://millerknoll.wd1.myworkdayjobs.com/en-US/MillerKnoll/job/MI---Holland/Tailored-Studio-Program-Management-Intern--Engineering-_JR110248-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
+| Tepa Companies | Environmental GIS Intern - Summer 2027 | Denver, CO | Undergrad | <a href="https://tepa.wd108.myworkdayjobs.com/en-US/tepa/job/Denver-CO/Environmental-GIS-Intern---Summer-2027_R-00277?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | Adobe | 2027 Intern - User Researcher | San Jose, CA | Undergrad | <a href="https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---User-Researcher_R174117?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | Air Space Intelligence 🇺🇸 | Software Engineer Intern (Summer '27) | Boston, MA | Undergrad | <a href="https://jobs.ashbyhq.com/airspace-intelligence.com/210a7893-d9e1-4f75-9efb-cbe7879ed018/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | Alexion 🛂 | Summer 2027 Statistical Programming Intern | Boston, MA | Undergrad | <a href="https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Summer-2027-Statistical-Programming-Intern_R-266761?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
@@ -53,6 +58,8 @@ Showing newest **75** of **8168** listings · [View full table](./SUMMER.md)
 | GAF | HR Analytics & Workforce Planning Intern | Parsippany, NJ | Undergrad | <a href="https://gafsgi.wd5.myworkdayjobs.com/en-US/GAF_Careers/job/Parsippany-NJ/Human-Resources-Intern_26427?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | Geek+ | Solutions Engineer Intern | Markham, ON | Undergrad | <a href="https://geekplus.bamboohr.com/careers/406?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | ↳ | System Engineer Intern | Markham, ON | Undergrad | <a href="https://geekplus.bamboohr.com/careers/407?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
+| Genentech | 2027 Summer Intern - CSCoE - AI for Drug Discovery - Machine Learning Infrastructure | South San Francisco, CA | Undergrad | <a href="https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---CSCoE---AI-for-Drug-Discovery---Machine-Learning-Infrastructure_202612-130847?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
+| ↳ | 2027 Summer Intern - AI Biology & Translation, Data Science & Statistics | South San Francisco, CA | Undergrad | <a href="https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME--2027-Summer-Intern---AI-Biology---Translation--Data-Science---Statistics_202612-131986?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | Generac | Intern IT - Desk Support | Waukesha, WI | Undergrad | <a href="https://generac.wd5.myworkdayjobs.com/en-US/external/job/Waukesha-WI---USA/Intern-IT---Desk-Support_JR19287?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | GM Financial | Intern - Software Development Engineer | Irving, TX | Undergrad | <a href="https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | Great American Insurance Group | Technical Analyst Intern - Summer 2027 | Cincinnati, OH | Undergrad | <a href="https://gaig.wd1.myworkdayjobs.com/en-US/GAIG_External/job/Cincinnati-OH-USA/Technical-Analyst-Intern---Summer-2027_R10015?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
@@ -94,13 +101,6 @@ Showing newest **75** of **8168** listings · [View full table](./SUMMER.md)
 | Starfish Space | Software Engineering Intern | Tukwila, WA | Undergrad | <a href="https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | State Street | Software Engineering Intern - Full-time Internship (Jan - June 2027) | Quincy, MA | Undergrad | <a href="https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801238?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | ↳ | Software Engineering Intern - Full-time Internship (Jan - June 2027) | Quincy, MA | Undergrad | <a href="https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801241?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| ↳ | Software Engineering Intern - Full-time Internship (Jan - June 2027) | Quincy, MA | Undergrad | <a href="https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801237?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| ↳ | Data Engineering & Product, Technology Intern - Full-time Internship (Jan - June 2027) | Boston, MA | Undergrad | <a href="https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Boston-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801274?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| ↳ | Data Engineering & Product, Technology Intern - Full-time Internship (Jan - June 2027) | Quincy, MA | Undergrad | <a href="https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801276?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| ↳ | Software Engineering Intern - Full-time Internship (Jan - June 2027) | Boston, MA | Undergrad | <a href="https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801269-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| ↳ | AI Engineering Intern - Full-time Internship (Jan - June 2027) | Cambridge, MA | Undergrad | <a href="https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Cambridge-Massachusetts/AI-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801273?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| ↳ | Software Engineering Intern - Full-time Internship (Jan - June 2027) | Boston, MA | Undergrad | <a href="https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801272?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| ↳ | Agentic AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027) | Quincy, MA | Undergrad | <a href="https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Burlington-Massachusetts/Agentic-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801277?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 <!-- TABLE_END summer -->
 
 ## 🔄 Off-Cycle Internships & Co-ops
@@ -190,12 +190,18 @@ Showing newest **75** of **1646** listings · [View full table](./OFFCYCLE.md)
 
 ## 🎓 New Grad 2027
 
-Showing newest **75** of **3499** listings · [View full table](./NEWGRAD.md)
+Showing newest **75** of **3505** listings · [View full table](./NEWGRAD.md)
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| Foxconn Industrial Internet | Full Stack Web Developer (WI) | Remote (US) |  | Undergrad | <a href="https://foxconnassemblyllc.applytojob.com/apply/1jbDJkV893/Full-Stack-Web-Developer-WI?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
+| JINGDONG | JD Star Graduate Solutions Associate | Los Angeles, CA |  | Undergrad | <a href="https://jd.wd103.myworkdayjobs.com/en-US/Campus_Career_Site/job/USA-California-Los-Angeles/JD-Star-Graduate-Solutions-Associate_JR104968?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
+| Smartodds | Junior / Mid-level Quant Developer - Quant Research &amp; Execution | Remote (US) |  | Undergrad | <a href="https://smartodds.applytojob.com/apply/8PrM0z30YJ/Junior-Midlevel-Quant-Developer-Quant-Research-Execution?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
+| TAP Engineering | Research Scientist - Advanced Computing | Remote (US) |  | Undergrad | <a href="https://tapengineering.applytojob.com/apply/QcqTACCuLf/Research-Scientist-Advanced-Computing?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
+| ↳ | Research Scientist - Quantum | Remote (US) |  | Undergrad | <a href="https://tapengineering.applytojob.com/apply/KG4M9aqQ62/Research-Scientist-Quantum?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
+| ↳ | Junior Level CNO Developer | Remote (US) |  | Undergrad | <a href="https://tapengineering.applytojob.com/apply/5p6ZgiFgjL/Junior-Level-CNO-Developer?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | Accenture | Pega Developer | Washington, DC |  | Undergrad | <a href="https://jobs.smartrecruiters.com/AccentureFederalServices/743999658531953?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | ↳ | Java Developer | St. Louis, MO |  | Undergrad | <a href="https://jobs.smartrecruiters.com/AccentureFederalServices/94751993?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | ↳ | Federal Java Developer | Chantilly, VA |  | Undergrad | <a href="https://jobs.smartrecruiters.com/AccentureFederalServices/93339777?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
@@ -265,12 +271,6 @@ Showing newest **75** of **3499** listings · [View full table](./NEWGRAD.md)
 | Milliman | Quantitative Analyst | Chicago, IL |  | Undergrad | <a href="https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=d0934886-8cd2-4117-8cff-bc5ba177aec1"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | Nintendo | Associate Engineer | Redmond, WA |  | Undergrad; Masters | <a href="https://careers.nintendo.com/?gh_jid=4557423009"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | Northwestern Medicine | Software Developer Associate | Chicago, IL |  | Undergrad | <a href="https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167761005?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
-| Nutanix | Senior Member of Technical Staff | Vancouver, BC |  | Undergrad; Masters | <a href="https://jobs.jobvite.com/nutanix/job/odl5AfwX?nl=1&nl=1&fr=false"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
-| NVIDIA | Developer Technology Engineer New Grad - AI | <details><summary>**6 locations**</summary>Salt Lake City, UT</br>Austin, TX</br>Redmond, WA</br>Santa Clara, CA</br>Durham, NC</br>Boulder, CO</details> | Spring 2026 | Masters; PhD | <a href="https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
-| ↳ | Developer Technology Engineer, AI (Master's) | <details><summary>**6 locations**</summary>Santa Clara, CA</br>Austin, TX</br>Durham, NC</br>Boulder, CO</br>Redmond, WA</br>Salt Lake City, UT</details> |  | Undergrad | <a href="https://jobs.nvidia.com/careers/job/893393807738"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
-| Procter & Gamble 🛂 | Data Engineer | Cincinnati, OH |  | Undergrad | <a href="https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data-Engineer_R000165031?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
-| Protective Life | Associate Data Engineer (Fabric, Power BI, SQL) – P&C Specialty Insurance | New York Metropolitan Area |  | Undergrad | <a href="https://jobs.lever.co/protective/cda548fc-8f6d-4cf4-82f0-dfcd5025b8b0?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
-| Q2 🛂 | Software Engineer | Austin, TX |  | Undergrad | <a href="https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-13193?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 <!-- TABLE_END newgrad -->
 
 ## License

@@ -1,11 +1,16 @@
 # ☀️ Summer 2027 Internships
 
-8168 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+8175 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
+| HNTB | GIS Intern | <details><summary>**2 locations**</summary>Tampa, FL</br>Tallahassee, FL</details> | Undergrad | [Apply](https://hntb.wd5.myworkdayjobs.com/en-US/hntb_careers/job/Tampa-FL/GIS-Intern_R-32235-1?utm_source=aprameyak) | Dec 20 |
+| Learfield | Cybersecurity & Compliance Intern | Dallas, TX | Undergrad | [Apply](https://learfield.wd5.myworkdayjobs.com/en-US/Learfield/job/Dallas-TX/Cybersecurity---Compliance-Intern_R101697?utm_source=aprameyak) | Dec 20 |
+| Marvell Technology | Technical Talent Development Intern, BS/BA - Summer 2027 | Santa Clara, CA | Undergrad | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/marvellcareers/job/Santa-Clara-CA/Technical-Talent-Development-Intern--BS-BA---Summer-2027_2605526-1?utm_source=aprameyak) | Dec 20 |
+| MillerKnoll | Tailored Studio Program Management Intern (Engineering) | Holland, MI | Undergrad | [Apply](https://millerknoll.wd1.myworkdayjobs.com/en-US/MillerKnoll/job/MI---Holland/Tailored-Studio-Program-Management-Intern--Engineering-_JR110248-1?utm_source=aprameyak) | Dec 20 |
+| Tepa Companies | Environmental GIS Intern - Summer 2027 | Denver, CO | Undergrad | [Apply](https://tepa.wd108.myworkdayjobs.com/en-US/tepa/job/Denver-CO/Environmental-GIS-Intern---Summer-2027_R-00277?utm_source=aprameyak) | Dec 20 |
 | Adobe | 2027 Intern - User Researcher | San Jose, CA | Undergrad | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---User-Researcher_R174117?utm_source=aprameyak) | Dec 19 |
 | Air Space Intelligence 🇺🇸 | Software Engineer Intern (Summer '27) | Boston, MA | Undergrad | [Apply](https://jobs.ashbyhq.com/airspace-intelligence.com/210a7893-d9e1-4f75-9efb-cbe7879ed018/application?utm_source=aprameyak) | Dec 19 |
 | Alexion 🛂 | Summer 2027 Statistical Programming Intern | Boston, MA | Undergrad | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Summer-2027-Statistical-Programming-Intern_R-266761?utm_source=aprameyak) | Dec 19 |
@@ -33,6 +38,8 @@
 | GAF | HR Analytics & Workforce Planning Intern | Parsippany, NJ | Undergrad | [Apply](https://gafsgi.wd5.myworkdayjobs.com/en-US/GAF_Careers/job/Parsippany-NJ/Human-Resources-Intern_26427?utm_source=aprameyak) | Dec 19 |
 | Geek+ | Solutions Engineer Intern | Markham, ON | Undergrad | [Apply](https://geekplus.bamboohr.com/careers/406?utm_source=aprameyak) | Dec 19 |
 | ↳ | System Engineer Intern | Markham, ON | Undergrad | [Apply](https://geekplus.bamboohr.com/careers/407?utm_source=aprameyak) | Dec 19 |
+| Genentech | 2027 Summer Intern - CSCoE - AI for Drug Discovery - Machine Learning Infrastructure | South San Francisco, CA | Undergrad | [Apply](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---CSCoE---AI-for-Drug-Discovery---Machine-Learning-Infrastructure_202612-130847?utm_source=aprameyak) | Dec 19 |
+| ↳ | 2027 Summer Intern - AI Biology & Translation, Data Science & Statistics | South San Francisco, CA | Undergrad | [Apply](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME--2027-Summer-Intern---AI-Biology---Translation--Data-Science---Statistics_202612-131986?utm_source=aprameyak) | Dec 19 |
 | Generac | Intern IT - Desk Support | Waukesha, WI | Undergrad | [Apply](https://generac.wd5.myworkdayjobs.com/en-US/external/job/Waukesha-WI---USA/Intern-IT---Desk-Support_JR19287?utm_source=aprameyak) | Dec 19 |
 | GM Financial | Intern - Software Development Engineer | Irving, TX | Undergrad | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496?utm_source=aprameyak) | Dec 19 |
 | Great American Insurance Group | Technical Analyst Intern - Summer 2027 | Cincinnati, OH | Undergrad | [Apply](https://gaig.wd1.myworkdayjobs.com/en-US/GAIG_External/job/Cincinnati-OH-USA/Technical-Analyst-Intern---Summer-2027_R10015?utm_source=aprameyak) | Dec 19 |

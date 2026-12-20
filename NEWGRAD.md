@@ -1,11 +1,17 @@
 # 🎓 New Grad 2027
 
-3499 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+3505 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| Foxconn Industrial Internet | Full Stack Web Developer (WI) | Remote (US) |  | Undergrad | [Apply](https://foxconnassemblyllc.applytojob.com/apply/1jbDJkV893/Full-Stack-Web-Developer-WI?utm_source=aprameyak) | Dec 20 |
+| JINGDONG | JD Star Graduate Solutions Associate | Los Angeles, CA |  | Undergrad | [Apply](https://jd.wd103.myworkdayjobs.com/en-US/Campus_Career_Site/job/USA-California-Los-Angeles/JD-Star-Graduate-Solutions-Associate_JR104968?utm_source=aprameyak) | Dec 20 |
+| Smartodds | Junior / Mid-level Quant Developer - Quant Research &amp; Execution | Remote (US) |  | Undergrad | [Apply](https://smartodds.applytojob.com/apply/8PrM0z30YJ/Junior-Midlevel-Quant-Developer-Quant-Research-Execution?utm_source=aprameyak) | Dec 20 |
+| TAP Engineering | Research Scientist - Advanced Computing | Remote (US) |  | Undergrad | [Apply](https://tapengineering.applytojob.com/apply/QcqTACCuLf/Research-Scientist-Advanced-Computing?utm_source=aprameyak) | Dec 20 |
+| ↳ | Research Scientist - Quantum | Remote (US) |  | Undergrad | [Apply](https://tapengineering.applytojob.com/apply/KG4M9aqQ62/Research-Scientist-Quantum?utm_source=aprameyak) | Dec 20 |
+| ↳ | Junior Level CNO Developer | Remote (US) |  | Undergrad | [Apply](https://tapengineering.applytojob.com/apply/5p6ZgiFgjL/Junior-Level-CNO-Developer?utm_source=aprameyak) | Dec 20 |
 | Accenture | Pega Developer | Washington, DC |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/AccentureFederalServices/743999658531953?utm_source=aprameyak) | Dec 19 |
 | ↳ | Java Developer | St. Louis, MO |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/AccentureFederalServices/94751993?utm_source=aprameyak) | Dec 19 |
 | ↳ | Federal Java Developer | Chantilly, VA |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/AccentureFederalServices/93339777?utm_source=aprameyak) | Dec 19 |
