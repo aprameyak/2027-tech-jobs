@@ -195363,5 +195363,18 @@
     "c": "high",
     "v": "cs-is-v4",
     "a": 0
+  },
+  "computational science intern": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "s"
+  },
+  "junior accounting specialist": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
   }
 }
