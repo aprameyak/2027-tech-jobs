@@ -4,9 +4,9 @@ Tech internships, off-cycle roles, and new grad positions for 2027 in the US, Ca
 
 **Browse the searchable site:** [2027techjobs.aprameyakannan.com](https://2027techjobs.aprameyakannan.com/)
 
-- [☀️ Summer 2027 Internships](./SUMMER.md) (8202)
+- [☀️ Summer 2027 Internships](./SUMMER.md) (8210)
 - [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1647)
-- [🎓 New Grad 2027](./NEWGRAD.md) (3509)
+- [🎓 New Grad 2027](./NEWGRAD.md) (3511)
 
 ## Legend
 
@@ -20,13 +20,21 @@ Found a role we're missing? [Open an issue](https://github.com/aprameyak/2027-te
 
 ## ☀️ Summer 2027 Internships
 
-Showing newest **75** of **8202** listings · [View full table](./SUMMER.md)
+Showing newest **75** of **8210** listings · [View full table](./SUMMER.md)
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
 | AbbVie | 2027 Business Technology Solutions Intern - Data & Software Engineering (Undergraduate) | North Chicago, IL | Undergrad | <a href="https://jobs.smartrecruiters.com/AbbVie/3743990017553036?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
+| American Family Insurance Group | Summer 2027 Intern- Enterprise Platform Functions | MA Boston | Undergrad | <a href="https://amfam.wd1.myworkdayjobs.com/en-US/AmFamGroupInternCareers/job/MA-Boston/Summer-2027-Intern--Enterprise-Platform-Functions_R39434?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
+| GE Vernova | GE Vernova Manufacturing Systems & SAP Integration Internship - Summer 2027 | Charleroi USA | Masters | <a href="https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Charleroi-USA/GE-Vernova-Manufacturing-Systems---SAP-Integration-Internship---Summer-2027_R5059709-2?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
+| ↳ | GE Vernova Hermes_MES_Implementation Internship - Summer 2027 | Charleroi USA | Undergrad | <a href="https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Charleroi-USA/GE-Vernova-Hermes-MES-Implementation-Internship---Summer-2027_R5059703-2?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
+| ↳ | GE Vernova Engineering Automation Internship - Summer 2027 | Charleroi USA | Undergrad | <a href="https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Charleroi-USA/GE-Vernova-Engineering-Automation-Internship---Summer-2027_R5059697-2?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
+| ↳ | GE Vernova Manufacturing Quality & Digital Work Instructions Internship - Summer 2027 | Charleroi USA | Undergrad | <a href="https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Charleroi-USA/GE-Vernova-Manufacturing-Quality---Digital-Work-Instructions-Internship---Summer-2027_R5059702-2?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
+| ↳ | GE Vernova MES Implementation & Manufacturing Data Internship - Summer 2027 | Charleroi USA | Undergrad | <a href="https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Charleroi-USA/GE-Vernova-MES-Implementation---Manufacturing-Data-Internship---Summer-2027_R5059700-2?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
+| ↳ | GE Vernova Robotics & Manufacturing Automation Internship - Summer 2027 | Charleroi USA | Undergrad | <a href="https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Charleroi-USA/GE-Vernova-Robotics---Manufacturing-Automation-Internship---Summer-2027_R5059698-2?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
+| General Dynamics Information Technology | GDIT Summer Internship Program – Summer 2027 Business Analysis Associate Internship | Falls Church, VA | Undergrad | <a href="https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Business-Analysis-Associate-Internship_RQ233970?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | IJM | Program Innovation & Design Intern - Summer 2027 | Hybrid, VA | Undergrad | <a href="https://ijm.wd5.myworkdayjobs.com/en-US/careers-ijm/job/Virginia---Hybrid/Innovation---Design-Intern---Summer-2027_R-02748?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | KLA | Software Engineering Intern | Milpitas, CA | Undergrad | <a href="https://kla.wd1.myworkdayjobs.com/en-US/UR/job/Milpitas-CA/Software-Engineering-Intern_2642953?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | ↳ | Software Engineering Intern – Tooling Analytics & Automation | <details><summary>**2 locations**</summary>Ann Arbor, MI</br>Phoenix, AZ</details> | Undergrad | <a href="https://kla.wd1.myworkdayjobs.com/en-US/UR/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
@@ -93,14 +101,6 @@ Showing newest **75** of **8202** listings · [View full table](./SUMMER.md)
 | Guardify | Product and User Experience Design Intern | Omaha, NE | Undergrad | <a href="https://guardify.recruitee.com/o/product-and-user-experience-design-intern"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | ↳ | Software Engineering Intern | Omaha, NE | Undergrad | <a href="https://guardify.recruitee.com/o/software-engineering-intern-1"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | HP | Software and Engineering Intern Roles - Imaging and Print | Corvallis, OR | Undergrad | <a href="https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Corvallis-Oregon-United-States/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| HUD | Research Engineer Intern (Summer 2027) | San Francisco, CA | Undergrad | <a href="https://jobs.ashbyhq.com/hud/5e86e5e2-6b0a-41fd-b186-631b267a9cb6/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| ↳ | GTM Engineer Intern (Summer 2027) | San Francisco, CA | Undergrad | <a href="https://jobs.ashbyhq.com/hud/85307abc-060e-4dd1-9b49-d5e018da2b70/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| Illinois Tool Works | DevOps Summer Intern 2027 | Job Posting Location Only, FL | Undergrad | <a href="https://itw.wd5.myworkdayjobs.com/en-US/external/job/Remote-FL---Job-Posting-Location-Only/DevOps-Summer-Intern-2027_JR11780?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| iManage | Applied AI Intern | Chicago, IL | Undergrad | <a href="https://job-boards.greenhouse.io/imanage/jobs/4551811009?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| Kawartha Dairy | IT Summer Student | Bobcaygeon, ON | Undergrad | <a href="https://kawartha.bamboohr.com/careers/689?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| Kontoor Brands | Summer Intern - SIOP Analytics | Greensboro, NC | Undergrad | <a href="https://kbi.wd5.myworkdayjobs.com/en-US/Kontoor/job/Greensboro-NC/Summer-Intern---SIOP-Analytics_R-20261216-0013?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| Lanteris Space 🛂 | Intern, IT Infrastructure | Mountain View, CA | Undergrad | <a href="https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/Mountain-View-CA/Intern--IT-Infrastructure_R24611?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| ↳ | Intern, IT Support | Mountain View, CA | Undergrad | <a href="https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/Mountain-View-CA/Intern--IT-Support_R24610?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 <!-- TABLE_END summer -->
 
 ## 🔄 Off-Cycle Internships & Co-ops
@@ -190,13 +190,15 @@ Showing newest **75** of **1647** listings · [View full table](./OFFCYCLE.md)
 
 ## 🎓 New Grad 2027
 
-Showing newest **75** of **3509** listings · [View full table](./NEWGRAD.md)
+Showing newest **75** of **3511** listings · [View full table](./NEWGRAD.md)
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
 | Leidos | Entry-Level Computer Scientist | Huntsville, AL |  | Undergrad | <a href="https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Entry-Level-Computer-Scientist_R-00198985?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
+| M&T Bank | 2027 Technology Development Program - Patch Management & Runbook | Buffalo, NY | Spring 2027 | Undergrad | <a href="https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Patch-Management---Runbook_R92530?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
+| Mercor | Member of Technical Staff, Enterprise Evals Platform | New York, NY |  | Undergrad | <a href="https://jobs.ashbyhq.com/mercor/505df33d-4051-41b7-baa1-82723f3c1229/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | Daimler Truck | Junior Full Stack Developer / BSA - CHEC | Fort Mill, SC |  | Undergrad | <a href="https://dtna.wd5.myworkdayjobs.com/en-US/dtna_external/job/Fort-Mill-SC-US/Junior-Full-Stack-Developer---BSA---CHEC_DT-21129?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | Foxconn Industrial Internet | Full Stack Web Developer (WI) | Remote (US) |  | Undergrad | <a href="https://foxconnassemblyllc.applytojob.com/apply/1jbDJkV893/Full-Stack-Web-Developer-WI?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | JINGDONG | JD Star Graduate Solutions Associate | Los Angeles, CA |  | Undergrad | <a href="https://jd.wd103.myworkdayjobs.com/en-US/Campus_Career_Site/job/USA-California-Los-Angeles/JD-Star-Graduate-Solutions-Associate_JR104968?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
@@ -269,8 +271,6 @@ Showing newest **75** of **3509** listings · [View full table](./NEWGRAD.md)
 | ↳ | New Grad: Software Engineer | San Francisco, CA |  | Undergrad | <a href="https://jobs.ashbyhq.com/hedge/de6b724a-38f4-42cb-aeef-6ebe9c03f5cc?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | Inferact | Member of Technical Staff - Post-Training Infrastructure | <details><summary>**2 locations**</summary>San Francisco, CA</br>Remote (US)</details> |  | Undergrad | <a href="https://jobs.ashbyhq.com/inferact/cd7571a3-4c85-4321-aaa0-e9c3134e8b3c/application?embed=true&utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | Infleqtion 🛂 | Quantum Software Engineer - Compiler & Control Systems | Chicago, IL |  | Undergrad | <a href="https://apply.workable.com/infleqtion/j/DA0D4B3975/apply"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
-| Jack Henry | Software Engineer | <details><summary>**8 locations**</summary>Allen, TX</br>Louisville, KY</br>Birmingham, AL</br>Cedar Falls, IA</br>Charlotte, NC</br>Monett, MO</br>Springfield, MO</br>Overland Park, KS</details> |  | Undergrad | <a href="https://jackhenry.avature.net/careers/JobDetail/17794"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
-| ↳ | Software Engineer Early Career | <details><summary>**2 locations**</summary>Monett, MO</br>Springfield, MO</details> |  | Undergrad | <a href="https://jackhenry.avature.net/careers/JobDetail/17462"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 <!-- TABLE_END newgrad -->
 
 ## License

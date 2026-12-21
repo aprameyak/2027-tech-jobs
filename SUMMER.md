@@ -1,12 +1,20 @@
 # ☀️ Summer 2027 Internships
 
-8202 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+8210 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
 | AbbVie | 2027 Business Technology Solutions Intern - Data & Software Engineering (Undergraduate) | North Chicago, IL | Undergrad | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017553036?utm_source=aprameyak) | Dec 21 |
+| American Family Insurance Group | Summer 2027 Intern- Enterprise Platform Functions | MA Boston | Undergrad | [Apply](https://amfam.wd1.myworkdayjobs.com/en-US/AmFamGroupInternCareers/job/MA-Boston/Summer-2027-Intern--Enterprise-Platform-Functions_R39434?utm_source=aprameyak) | Dec 21 |
+| GE Vernova | GE Vernova Manufacturing Systems & SAP Integration Internship - Summer 2027 | Charleroi USA | Masters | [Apply](https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Charleroi-USA/GE-Vernova-Manufacturing-Systems---SAP-Integration-Internship---Summer-2027_R5059709-2?utm_source=aprameyak) | Dec 21 |
+| ↳ | GE Vernova Hermes_MES_Implementation Internship - Summer 2027 | Charleroi USA | Undergrad | [Apply](https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Charleroi-USA/GE-Vernova-Hermes-MES-Implementation-Internship---Summer-2027_R5059703-2?utm_source=aprameyak) | Dec 21 |
+| ↳ | GE Vernova Engineering Automation Internship - Summer 2027 | Charleroi USA | Undergrad | [Apply](https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Charleroi-USA/GE-Vernova-Engineering-Automation-Internship---Summer-2027_R5059697-2?utm_source=aprameyak) | Dec 21 |
+| ↳ | GE Vernova Manufacturing Quality & Digital Work Instructions Internship - Summer 2027 | Charleroi USA | Undergrad | [Apply](https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Charleroi-USA/GE-Vernova-Manufacturing-Quality---Digital-Work-Instructions-Internship---Summer-2027_R5059702-2?utm_source=aprameyak) | Dec 21 |
+| ↳ | GE Vernova MES Implementation & Manufacturing Data Internship - Summer 2027 | Charleroi USA | Undergrad | [Apply](https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Charleroi-USA/GE-Vernova-MES-Implementation---Manufacturing-Data-Internship---Summer-2027_R5059700-2?utm_source=aprameyak) | Dec 21 |
+| ↳ | GE Vernova Robotics & Manufacturing Automation Internship - Summer 2027 | Charleroi USA | Undergrad | [Apply](https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Charleroi-USA/GE-Vernova-Robotics---Manufacturing-Automation-Internship---Summer-2027_R5059698-2?utm_source=aprameyak) | Dec 21 |
+| General Dynamics Information Technology | GDIT Summer Internship Program – Summer 2027 Business Analysis Associate Internship | Falls Church, VA | Undergrad | [Apply](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Business-Analysis-Associate-Internship_RQ233970?utm_source=aprameyak) | Dec 21 |
 | IJM | Program Innovation & Design Intern - Summer 2027 | Hybrid, VA | Undergrad | [Apply](https://ijm.wd5.myworkdayjobs.com/en-US/careers-ijm/job/Virginia---Hybrid/Innovation---Design-Intern---Summer-2027_R-02748?utm_source=aprameyak) | Dec 21 |
 | KLA | Software Engineering Intern | Milpitas, CA | Undergrad | [Apply](https://kla.wd1.myworkdayjobs.com/en-US/UR/job/Milpitas-CA/Software-Engineering-Intern_2642953?utm_source=aprameyak) | Dec 21 |
 | ↳ | Software Engineering Intern – Tooling Analytics & Automation | <details><summary>**2 locations**</summary>Ann Arbor, MI</br>Phoenix, AZ</details> | Undergrad | [Apply](https://kla.wd1.myworkdayjobs.com/en-US/UR/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517?utm_source=aprameyak) | Dec 21 |
