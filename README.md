@@ -4,9 +4,9 @@ Tech internships, off-cycle roles, and new grad positions for 2027 in the US, Ca
 
 **Browse the searchable site:** [2027techjobs.aprameyakannan.com](https://2027techjobs.aprameyakannan.com/)
 
-- [☀️ Summer 2027 Internships](./SUMMER.md) (8192)
-- [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1646)
-- [🎓 New Grad 2027](./NEWGRAD.md) (3508)
+- [☀️ Summer 2027 Internships](./SUMMER.md) (8202)
+- [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1647)
+- [🎓 New Grad 2027](./NEWGRAD.md) (3509)
 
 ## Legend
 
@@ -20,12 +20,22 @@ Found a role we're missing? [Open an issue](https://github.com/aprameyak/2027-te
 
 ## ☀️ Summer 2027 Internships
 
-Showing newest **75** of **8192** listings · [View full table](./SUMMER.md)
+Showing newest **75** of **8202** listings · [View full table](./SUMMER.md)
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
+| AbbVie | 2027 Business Technology Solutions Intern - Data & Software Engineering (Undergraduate) | North Chicago, IL | Undergrad | <a href="https://jobs.smartrecruiters.com/AbbVie/3743990017553036?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
+| IJM | Program Innovation & Design Intern - Summer 2027 | Hybrid, VA | Undergrad | <a href="https://ijm.wd5.myworkdayjobs.com/en-US/careers-ijm/job/Virginia---Hybrid/Innovation---Design-Intern---Summer-2027_R-02748?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
+| KLA | Software Engineering Intern | Milpitas, CA | Undergrad | <a href="https://kla.wd1.myworkdayjobs.com/en-US/UR/job/Milpitas-CA/Software-Engineering-Intern_2642953?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
+| ↳ | Software Engineering Intern – Tooling Analytics & Automation | <details><summary>**2 locations**</summary>Ann Arbor, MI</br>Phoenix, AZ</details> | Undergrad | <a href="https://kla.wd1.myworkdayjobs.com/en-US/UR/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
+| RTX | Networking Research Graduate Intern (Onsite) | Cambridge, MA | Undergrad | <a href="https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-Research-Graduate-Intern--Onsite-_01892577?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
+| ↳ | Software Engineering Intern (Summer 2027) | Cedar Rapids, IA | Undergrad | <a href="https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Software-Engineering-Intern--Summer-2027-_01888146-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
+| ↳ | F135 EDSI SRI/IEG Summer Intern 2027 - Onsite | East Hartford, CT | Undergrad | <a href="https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/F135-EDSI-SRI-IEG-Summer-Intern_01888022?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
+| ↳ | Advanced Technology AISS Engineering Intern (Summer 2027) (Onsite) | Tewksbury, MA | Undergrad | <a href="https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Technology-AISS-Engineering-Intern--Summer-2027---Onsite-_01893750?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
+| Santander | 2027 Technology Risk Management Summer Intern | Dallas, TX | Undergrad | <a href="https://santander.wd3.myworkdayjobs.com/en-US/SantanderCareers/job/Dallas/XMLNAME-2027-Technology-Risk-Management-Summer-Intern_Req1642709?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
+| Sysco | Software Dev Engineer Intern | Sysco Corporate, United States | Undergrad | <a href="https://sysco.wd5.myworkdayjobs.com/en-US/SyscoCareers/job/Sysco-Corporate/Software-Dev-Engineer-Intern_R263660?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | AstraZeneca | Analytical Bioinformatic Intern | Gaithersburg, MD | Undergrad | <a href="https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Gaithersburg---MD/Analytical-Bioinformatic-Intern_R-266969?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | CACI | Cyber Engineering Intern - Summer 2027 | Aberdeen Proving Ground, MD | Undergrad | <a href="https://caci.wd1.myworkdayjobs.com/en-US/external/job/Aberdeen-Proving-Ground-MD-US/Cyber-Engineering-Intern---Summer-2027_336283?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | CrowdStrike | Privacy Launch Intern (Summer 2027) | <details><summary>**3 locations**</summary>Sunnyvale, CA</br>Austin, TX</br>Arlington, VA</details> | Undergrad | <a href="https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Sunnyvale-CA/Privacy-Launch-Intern--Summer-2027-_R30580?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
@@ -91,26 +101,17 @@ Showing newest **75** of **8192** listings · [View full table](./SUMMER.md)
 | Kontoor Brands | Summer Intern - SIOP Analytics | Greensboro, NC | Undergrad | <a href="https://kbi.wd5.myworkdayjobs.com/en-US/Kontoor/job/Greensboro-NC/Summer-Intern---SIOP-Analytics_R-20261216-0013?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | Lanteris Space 🛂 | Intern, IT Infrastructure | Mountain View, CA | Undergrad | <a href="https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/Mountain-View-CA/Intern--IT-Infrastructure_R24611?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | ↳ | Intern, IT Support | Mountain View, CA | Undergrad | <a href="https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/Mountain-View-CA/Intern--IT-Support_R24610?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| Lucid Motors | AME Intern - Tech Developmnent | Phoenix, AZ | Undergrad | <a href="https://lucidmotors.com/careers/search/5290815007?gh_jid=5290815007"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| Michaels Stores | Intern - Software Engineering | Irving-Irving Corporate Office-3939 West John Carpenter Freeway, United States | Undergrad | <a href="https://michaels.wd5.myworkdayjobs.com/en-US/external/job/Irving-Irving-Corporate-Office-3939-West-John-Carpenter-Freeway/Intern---Software-Engineering_R00328731?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| Microsoft | Research Intern - AI Systems Architecture & Codesign | Mountain View, CA | Masters | <a href="https://apply.careers.microsoft.com/careers/job/1970393557140508"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| ↳ | Applied Science: PhD Internship Opportunities - Multiple Locations | Redmond, WA | PhD | <a href="https://apply.careers.microsoft.com/careers/job/1970393556986140"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| MillerKnoll | Product Design Intern | Stamford, CT | Undergrad | <a href="https://millerknoll.wd1.myworkdayjobs.com/en-US/MillerKnoll/job/CT---Stamford/Product-Design-Intern_JR110255-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| Motorola Solutions | Upgrade Operations Engineering 2027 Intern | Greater Chicago Area, More... | Undergrad | <a href="https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Greater-Chicago-Area/Upgrade-Operations-Engineering-2027-Intern_R71544-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| ↳ | Public Safety Product Operations Intern - Summer 2027 Internship | Chicago, IL | Undergrad | <a href="https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Chicago-IL/Public-Safety-Product-Operations-Intern---Summer-2027-Internship_R70225?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| ↳ | Upgrade Operations Engineering Intern - Summer 2027 | Greater Chicago Area, More... | Undergrad | <a href="https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Greater-Chicago-Area/Upgrade-Operations-Engineering-Intern---Summer-2027_R71548?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| ↳ | Upgrade Operations Engineering Intern - Summer 2027 | Greater Chicago Area, More... | Undergrad | <a href="https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Greater-Chicago-Area/Upgrade-Operations-Engineering-Intern---Summer-2027_R71547?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| ↳ | Presale Business Manager - Summer 2027 Internship | Linthicum, MD | Undergrad | <a href="https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Linthicum-MD/Presale-Business-Manager---Summer-2027-Internship_R69724?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 <!-- TABLE_END summer -->
 
 ## 🔄 Off-Cycle Internships & Co-ops
 
-Showing newest **75** of **1646** listings · [View full table](./OFFCYCLE.md)
+Showing newest **75** of **1647** listings · [View full table](./OFFCYCLE.md)
 
 <!-- TABLE_START offcycle -->
 
 | Company | Role | Location | Season / Term | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | ------------- | --------- | ---------------- | ----------- |
+| BlackRock | 2027 Spring/Summer Drexel Co-op | DEL-Wilmington - 100 Bellevue Parkway | Co-op | Undergrad | <a href="https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Early_Careers_Program/job/DEL-Wilmington---100-Bellevue-Parkway/XMLNAME-2027-Spring-Summer-Drexel-Co-op_R267080?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | Exowatt | Physical Systems & AI Intern - Austin | <details><summary>**2 locations**</summary>Austin, TX</br>Miami, FL</details> | Spring 2027 | Undergrad; Masters; PhD | <a href="https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | Motorola Solutions | Intern - Applications Engineer I - Software (Spring 2027) | Los Angeles, CA | Spring 2027 | Undergrad | <a href="https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Los-Angeles-CA/Intern---Applications-Engineer-I---Software--Spring-2027-_R71752?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | Winklevoss Capital | Software Engineering Intern (Winter 2027) | New York, NY | Winter 2027 | Undergrad | <a href="https://jobs.ashbyhq.com/winklevosscapital/7f79d424-610f-4948-8582-f4fc353a5b58/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
@@ -185,17 +186,17 @@ Showing newest **75** of **1646** listings · [View full table](./OFFCYCLE.md)
 | Montgomery Investment Technology, Inc. | Computer Programming Internship Winter 2027 | Remote (US) | Winter 2027 | Undergrad | <a href="https://fintools.applytojob.com/apply/o7r6gV8IMh/Computer-Programming-Internship-Winter-2027?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | Rivian | Data Analytics Intern | Champaign, IL | Spring 2027 | Undergrad; Masters | <a href="https://careers.rivian.com/jobs/41266?icims=1&lang=en-us&utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | The Walt Disney Company | Antipiracy Technical Intern, Spring 2027 | Burbank, CA | Spring 2027 | Undergrad | <a href="https://disney.wd5.myworkdayjobs.com/en-US/disneycareerdc/job/Burbank-CA-USA/Antipiracy-Technical-Intern--Spring-2027_10162685?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
-| UMG Contingent Worker Company | BI Analyst Co-op | Remote (US) | Co-op | Undergrad | <a href="https://umusic.wd5.myworkdayjobs.com/en-US/umgpp/job/Remote-Massachusetts/BI-Analyst-Co-op_UMG-28052?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 <!-- TABLE_END offcycle -->
 
 ## 🎓 New Grad 2027
 
-Showing newest **75** of **3508** listings · [View full table](./NEWGRAD.md)
+Showing newest **75** of **3509** listings · [View full table](./NEWGRAD.md)
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| Leidos | Entry-Level Computer Scientist | Huntsville, AL |  | Undergrad | <a href="https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Entry-Level-Computer-Scientist_R-00198985?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | Daimler Truck | Junior Full Stack Developer / BSA - CHEC | Fort Mill, SC |  | Undergrad | <a href="https://dtna.wd5.myworkdayjobs.com/en-US/dtna_external/job/Fort-Mill-SC-US/Junior-Full-Stack-Developer---BSA---CHEC_DT-21129?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | Foxconn Industrial Internet | Full Stack Web Developer (WI) | Remote (US) |  | Undergrad | <a href="https://foxconnassemblyllc.applytojob.com/apply/1jbDJkV893/Full-Stack-Web-Developer-WI?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | JINGDONG | JD Star Graduate Solutions Associate | Los Angeles, CA |  | Undergrad | <a href="https://jd.wd103.myworkdayjobs.com/en-US/Campus_Career_Site/job/USA-California-Los-Angeles/JD-Star-Graduate-Solutions-Associate_JR104968?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
@@ -270,7 +271,6 @@ Showing newest **75** of **3508** listings · [View full table](./NEWGRAD.md)
 | Infleqtion 🛂 | Quantum Software Engineer - Compiler & Control Systems | Chicago, IL |  | Undergrad | <a href="https://apply.workable.com/infleqtion/j/DA0D4B3975/apply"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | Jack Henry | Software Engineer | <details><summary>**8 locations**</summary>Allen, TX</br>Louisville, KY</br>Birmingham, AL</br>Cedar Falls, IA</br>Charlotte, NC</br>Monett, MO</br>Springfield, MO</br>Overland Park, KS</details> |  | Undergrad | <a href="https://jackhenry.avature.net/careers/JobDetail/17794"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 | ↳ | Software Engineer Early Career | <details><summary>**2 locations**</summary>Monett, MO</br>Springfield, MO</details> |  | Undergrad | <a href="https://jackhenry.avature.net/careers/JobDetail/17462"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
-| Johnson Controls 🛂 | Nextgen Software Engineer | <details><summary>**2 locations**</summary>Milwaukee, WI</br>Westford, MA</details> |  | Undergrad | <a href="https://jci.wd5.myworkdayjobs.com/JCI/job/Westford-Massachusetts-United-States-of-America/NextGen-Software-Engineer_WD30288273?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 18 |
 <!-- TABLE_END newgrad -->
 
 ## License

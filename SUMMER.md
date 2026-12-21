@@ -1,11 +1,21 @@
 # ☀️ Summer 2027 Internships
 
-8192 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+8202 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
+| AbbVie | 2027 Business Technology Solutions Intern - Data & Software Engineering (Undergraduate) | North Chicago, IL | Undergrad | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017553036?utm_source=aprameyak) | Dec 21 |
+| IJM | Program Innovation & Design Intern - Summer 2027 | Hybrid, VA | Undergrad | [Apply](https://ijm.wd5.myworkdayjobs.com/en-US/careers-ijm/job/Virginia---Hybrid/Innovation---Design-Intern---Summer-2027_R-02748?utm_source=aprameyak) | Dec 21 |
+| KLA | Software Engineering Intern | Milpitas, CA | Undergrad | [Apply](https://kla.wd1.myworkdayjobs.com/en-US/UR/job/Milpitas-CA/Software-Engineering-Intern_2642953?utm_source=aprameyak) | Dec 21 |
+| ↳ | Software Engineering Intern – Tooling Analytics & Automation | <details><summary>**2 locations**</summary>Ann Arbor, MI</br>Phoenix, AZ</details> | Undergrad | [Apply](https://kla.wd1.myworkdayjobs.com/en-US/UR/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517?utm_source=aprameyak) | Dec 21 |
+| RTX | Networking Research Graduate Intern (Onsite) | Cambridge, MA | Undergrad | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-Research-Graduate-Intern--Onsite-_01892577?utm_source=aprameyak) | Dec 21 |
+| ↳ | Software Engineering Intern (Summer 2027) | Cedar Rapids, IA | Undergrad | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Software-Engineering-Intern--Summer-2027-_01888146-1?utm_source=aprameyak) | Dec 21 |
+| ↳ | F135 EDSI SRI/IEG Summer Intern 2027 - Onsite | East Hartford, CT | Undergrad | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/F135-EDSI-SRI-IEG-Summer-Intern_01888022?utm_source=aprameyak) | Dec 21 |
+| ↳ | Advanced Technology AISS Engineering Intern (Summer 2027) (Onsite) | Tewksbury, MA | Undergrad | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Technology-AISS-Engineering-Intern--Summer-2027---Onsite-_01893750?utm_source=aprameyak) | Dec 21 |
+| Santander | 2027 Technology Risk Management Summer Intern | Dallas, TX | Undergrad | [Apply](https://santander.wd3.myworkdayjobs.com/en-US/SantanderCareers/job/Dallas/XMLNAME-2027-Technology-Risk-Management-Summer-Intern_Req1642709?utm_source=aprameyak) | Dec 21 |
+| Sysco | Software Dev Engineer Intern | Sysco Corporate, United States | Undergrad | [Apply](https://sysco.wd5.myworkdayjobs.com/en-US/SyscoCareers/job/Sysco-Corporate/Software-Dev-Engineer-Intern_R263660?utm_source=aprameyak) | Dec 21 |
 | AstraZeneca | Analytical Bioinformatic Intern | Gaithersburg, MD | Undergrad | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Gaithersburg---MD/Analytical-Bioinformatic-Intern_R-266969?utm_source=aprameyak) | Dec 20 |
 | CACI | Cyber Engineering Intern - Summer 2027 | Aberdeen Proving Ground, MD | Undergrad | [Apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Aberdeen-Proving-Ground-MD-US/Cyber-Engineering-Intern---Summer-2027_336283?utm_source=aprameyak) | Dec 20 |
 | CrowdStrike | Privacy Launch Intern (Summer 2027) | <details><summary>**3 locations**</summary>Sunnyvale, CA</br>Austin, TX</br>Arlington, VA</details> | Undergrad | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Sunnyvale-CA/Privacy-Launch-Intern--Summer-2027-_R30580?utm_source=aprameyak) | Dec 20 |
