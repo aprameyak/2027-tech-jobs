@@ -26,6 +26,7 @@ on:
       - '.github/scripts/test_scrape_health.py'
       - '.github/scripts/check_ats_boards.py'
       - '.github/scripts/test_check_ats_boards.py'
+      - '.github/scripts/test_unreachable_hosts.py'
       - '.github/workflows/validate.yml'
   pull_request:
     branches: [main]
@@ -52,6 +53,7 @@ on:
       - '.github/scripts/test_scrape_health.py'
       - '.github/scripts/check_ats_boards.py'
       - '.github/scripts/test_check_ats_boards.py'
+      - '.github/scripts/test_unreachable_hosts.py'
       - '.github/workflows/validate.yml'
 
 jobs:
@@ -84,3 +86,5 @@ jobs:
         run: python .github/scripts/test_scrape_health.py
       - name: ATS board health check tests
         run: python .github/scripts/test_check_ats_boards.py
+      - name: Unreachable host tests
+        run: python .github/scripts/test_unreachable_hosts.py
