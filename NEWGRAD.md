@@ -1,13 +1,21 @@
 # 🎓 New Grad 2027
 
-3518 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+3526 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| CACI | Junior Cyber Security Engineer | Colorado Springs, CO |  | Undergrad | [Apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Colorado-Springs-CO-US/Junior-Cyber-Security-Engineer_336420?utm_source=aprameyak) | Dec 22 |
 | CapTech Consulting | Data Engineering Associate Consultant (Graduating Dec 2026 - Summer 2027) | Richmond, VA | Summer 2027 | Undergrad | [Apply](https://jobs.smartrecruiters.com/CapTechConsulting/744000168303097?utm_source=aprameyak) | Dec 22 |
+| Clera | Member of Technical Staff, Computer Vision | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/Clera/368e4aec-3e09-4648-91b9-d0888320e32b/application?utm_source=aprameyak) | Dec 22 |
+| DNV | Junior Software Developer | Corvallis, OR |  | Undergrad | [Apply](https://ecyq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8319?utm_source=aprameyak) | Dec 22 |
+| Fortinet | Early Careers: Software Engineer – FortiSIEM Threat Detection & Integration | Sunnyvale, CA |  | Undergrad | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24582?utm_source=aprameyak) | Dec 22 |
+| John Wiley & Sons | Associate Software Engineer - Build & Release Engineer | Remote (US) |  | Undergrad | [Apply](https://wiley.wd1.myworkdayjobs.com/en-US/wiley_careers/job/Remote-CO-USA/Associate-Software-Engineer---Build---Release-Engineer_R2601602?utm_source=aprameyak) | Dec 22 |
+| Juniper Networks | Process & Operations Transformation Graduate | Spring, TX |  | Undergrad | [Apply](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Spring-Texas-United-States-of-America/Process---Operations-Transformation-Graduate_1216983-1?utm_source=aprameyak) | Dec 22 |
+| Profound | Member of Technical Staff, Analytics Engineer, Marketing | New York, NY |  | Undergrad | [Apply](https://jobs.ashbyhq.com/Profound/90ce74e3-90f7-46a8-a997-062d8d23954b/application?utm_source=aprameyak) | Dec 22 |
 | SAIC | Junior Software Engineer | Reston, VA |  | Undergrad | [Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620148?utm_source=aprameyak) | Dec 22 |
+| SSI | Product Developer (AI Focused) | Remote (US) |  | Undergrad | [Apply](https://ssicorporate.bamboohr.com/careers/98?utm_source=aprameyak) | Dec 22 |
 | Greenwood Village South | Data Engineering Associate | Des Moines, IA |  | Undergrad | [Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/42985?utm_source=aprameyak) | Dec 21 |
 | Hard Rock Digital | QA Automation Engineer - Quantitative Sports | Remote (US) |  | Undergrad | [Apply](https://hardrockdigital.recruitee.com/o/qa-automation-engineer-quantitative-sports) | Dec 21 |
 | ION Group | Product Management Analyst, 2027 Leadership Development Program, Uniondale | Uniondale, NY |  | Undergrad | [Apply](https://jobs.lever.co/ion/47f3dd5c-a704-4682-a65e-db6454d02836?utm_source=aprameyak) | Dec 21 |

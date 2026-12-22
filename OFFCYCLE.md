@@ -1,11 +1,12 @@
 # 🔄 Off-Cycle Internships & Co-ops
 
-1647 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1648 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START offcycle -->
 
 | Company | Role | Location | Season / Term | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | ------------- | --------- | ---------------- | ----------- |
+| CDPHP | College Intern - Spring 2027 - Salesforce Administration | <details><summary>**6 locations**</summary>Rochester, United States</br>Buffalo, United States</br>Utica, United States</br>Dewitt, United States</br>Binghamton, United States</br>Albany, United States</details> | Spring 2027 | Undergrad | [Apply](https://lthc.wd1.myworkdayjobs.com/en-US/CDPHPCareers/job/Rochester/College-Intern---Spring-2027---Salesforce-Administration_JR104471-3?utm_source=aprameyak) | Dec 22 |
 | BlackRock | 2027 Spring/Summer Drexel Co-op | DEL-Wilmington - 100 Bellevue Parkway | Co-op | Undergrad | [Apply](https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Early_Careers_Program/job/DEL-Wilmington---100-Bellevue-Parkway/XMLNAME-2027-Spring-Summer-Drexel-Co-op_R267080?utm_source=aprameyak) | Dec 21 |
 | Exowatt | Physical Systems & AI Intern - Austin | <details><summary>**2 locations**</summary>Austin, TX</br>Miami, FL</details> | Spring 2027 | Undergrad; Masters; PhD | [Apply](https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply?utm_source=aprameyak) | Dec 19 |
 | Motorola Solutions | Intern - Applications Engineer I - Software (Spring 2027) | Los Angeles, CA | Spring 2027 | Undergrad | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Los-Angeles-CA/Intern---Applications-Engineer-I---Software--Spring-2027-_R71752?utm_source=aprameyak) | Dec 19 |
