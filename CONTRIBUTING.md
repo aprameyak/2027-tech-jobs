@@ -91,6 +91,30 @@ Out of scope: embedded/firmware, hardware, mechanical/electrical/civil engineeri
 
 ---
 
+## Checking listings locally
+
+From the repository root, run the [listing validator](.github/scripts/validate_listings.py) before opening a PR:
+
+```bash
+python3 .github/scripts/validate_listings.py
+```
+
+This checks local data, including duplicate URLs and mismatches between a role's season and table. It reports violations by company and role and exits with status 1 if any are found. Fix the reported entries and run it again.
+
+### Optional live link check
+
+The [link checker](.github/scripts/check_links.py) contacts external sites. It can clear URLs for closed roles, correct URLs and rebuild the tables. Run it in a disposable copy of the repository with your proposed changes. Use a Python environment with `requests` installed.
+
+```bash
+python3 .github/scripts/check_links.py
+git diff --stat
+git diff -- listings.json
+```
+
+Review each change before copying any fixes back to your branch. A listing submission does not need unrelated closures.
+
+---
+
 ## Submitting a Pull Request
 
 1. **Fork** this repository.
