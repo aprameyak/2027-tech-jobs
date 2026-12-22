@@ -35514,8 +35514,8 @@
     "company": "NVIDIA",
     "role": "NVIDIA Spring 2027 Internships: Developer and Performance Technology",
     "location": "Santa Clara, CA",
-    "type": "summer",
-    "season": "Summer 2027",
+    "type": "offcycle",
+    "season": "Spring 2027",
     "education": "Undergrad",
     "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/NVIDIA-Spring-2027-Internships--Developer-and-Performance-Technology_JR2023499?utm_source=aprameyak",
     "sponsorship": "Unknown",
@@ -58708,8 +58708,8 @@
     "company": "Baker Hughes",
     "role": "Intern - Engineering & Technology - Spring 2027 Opportunities",
     "location": "SUGAR LAND- WEST AIRPORT BLVD, TX",
-    "type": "summer",
-    "season": "Summer 2027",
+    "type": "offcycle",
+    "season": "Spring 2027",
     "education": "Undergrad",
     "url": "",
     "sponsorship": "Unknown",
@@ -66463,8 +66463,8 @@
     "company": "MetOx International",
     "role": "Data Science Intern - Spring 2027",
     "location": "Houston, TX",
-    "type": "summer",
-    "season": "Summer 2027",
+    "type": "offcycle",
+    "season": "Spring 2027",
     "education": "Undergrad",
     "url": "",
     "sponsorship": "Unknown",
@@ -98842,18 +98842,6 @@
     "grad_date": ""
   },
   {
-    "company": "GuideWell Mutual",
-    "role": "Enterprise Analytics - Summer 2027 Internship",
-    "location": "Jacksonville, FL",
-    "type": "summer",
-    "season": "Summer 2027",
-    "education": "Undergrad",
-    "url": "https://fa-etum-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41879?utm_source=aprameyak",
-    "sponsorship": "Unknown",
-    "citizenship": "Unknown",
-    "date_added": "2026-09-20"
-  },
-  {
     "company": "Fortinet",
     "role": "AI Intern",
     "location": "Sunnyvale, CA",
@@ -130910,7 +130898,7 @@
     "date_added": "2026-10-31"
   },
   {
-    "company": "General Intuition &amp; Medal",
+    "company": "General Intuition & Medal",
     "role": "Technical Interns and New Grads",
     "location": "New York, NY",
     "type": "summer",
@@ -134070,8 +134058,8 @@
     "company": "Tevora",
     "role": "Cybersecurity Internship Winter 2027 - Threat",
     "location": "Irvine, CA",
-    "type": "summer",
-    "season": "Summer 2027",
+    "type": "offcycle",
+    "season": "Winter 2027",
     "education": "Undergrad",
     "url": "https://jobs.lever.co/tevora/1048eaf2-66b6-466d-bb59-8a75d7f5c968?utm_source=aprameyak",
     "sponsorship": "Unknown",
@@ -140630,7 +140618,7 @@
   },
   {
     "company": "KLA",
-    "role": "Applications Engineering  Intern",
+    "role": "Applications Engineering Intern",
     "location": "Milpitas, CA",
     "type": "summer",
     "season": "Summer 2027",
@@ -141799,7 +141787,7 @@
   },
   {
     "company": "Sia Partners",
-    "role": "Junior Consultant - Cybersecurity & AI Trust ",
+    "role": "Junior Consultant - Cybersecurity & AI Trust",
     "location": "Remote (US)",
     "type": "summer",
     "season": "Summer 2027",
@@ -143047,7 +143035,7 @@
   },
   {
     "company": "Jobs for Humanity",
-    "role": " Systems Engineer, New College Grad – 2026 (LATAM)",
+    "role": "Systems Engineer, New College Grad – 2026 (LATAM)",
     "location": "Remote (US)",
     "type": "newgrad",
     "season": "2027 (New Grad — no specific season)",
@@ -143160,7 +143148,7 @@
   },
   {
     "company": "ASML",
-    "role": "Internship -  Machine Learning and image-based EUV system setup",
+    "role": "Internship - Machine Learning and image-based EUV system setup",
     "location": "San Diego, CA",
     "type": "summer",
     "season": "Summer 2027",
@@ -143599,7 +143587,7 @@
   },
   {
     "company": "Teledyne",
-    "role": " Software Engineering Coop",
+    "role": "Software Engineering Coop",
     "location": "Waterloo, ON",
     "type": "offcycle",
     "season": "Co-op",
@@ -144434,7 +144422,7 @@
   },
   {
     "company": "Acumatica",
-    "role": "Intern Developer/ Stagiaire développeur ",
+    "role": "Intern Developer/ Stagiaire développeur",
     "location": "Montreal, QC",
     "type": "summer",
     "season": "Summer 2027",
@@ -145819,7 +145807,7 @@
   },
   {
     "company": "Capco",
-    "role": "Technical Consulting Intern ",
+    "role": "Technical Consulting Intern",
     "location": "Toronto, ON",
     "type": "summer",
     "season": "Summer 2027",
@@ -145916,7 +145904,7 @@
   },
   {
     "company": "Samsara",
-    "role": "Software Engineering Internship - San Francisco ",
+    "role": "Software Engineering Internship - San Francisco",
     "location": "San Francisco, CA",
     "type": "summer",
     "season": "Summer 2027",
@@ -146012,7 +146000,7 @@
   },
   {
     "company": "Waymo",
-    "role": "2027 Summer Intern, Machine Learning, MS/PhD, Simulation Realism (World Model) ",
+    "role": "2027 Summer Intern, Machine Learning, MS/PhD, Simulation Realism (World Model)",
     "location": "Mountain View, CA",
     "type": "summer",
     "season": "Summer 2027",
@@ -146048,7 +146036,7 @@
   },
   {
     "company": "Clean Harbors",
-    "role": "Process Technology Intern Industrial Services  | Summer 2027",
+    "role": "Process Technology Intern Industrial Services | Summer 2027",
     "location": "Crossville, IL",
     "type": "summer",
     "season": "Summer 2027",
@@ -146270,7 +146258,7 @@
   },
   {
     "company": "Bosch",
-    "role": "Motorsport Software and Data Analytics Graduate Intern ",
+    "role": "Motorsport Software and Data Analytics Graduate Intern",
     "location": "Farmington Hills, MI",
     "type": "summer",
     "season": "Summer 2027",
@@ -147300,7 +147288,7 @@
   },
   {
     "company": "Bosch",
-    "role": "Research Scientist- Robotics AI ",
+    "role": "Research Scientist- Robotics AI",
     "location": "Sunnyvale, CA",
     "type": "newgrad",
     "season": "2027 (New Grad — no specific season)",
@@ -147426,7 +147414,7 @@
   },
   {
     "company": "Corgan",
-    "role": "Project Specialist, Architecture | 2026  New Grad - Abilene Data Centers",
+    "role": "Project Specialist, Architecture | 2026 New Grad - Abilene Data Centers",
     "location": "Abilene, TX",
     "type": "newgrad",
     "season": "2027 (New Grad — no specific season)",
@@ -148202,7 +148190,7 @@
   },
   {
     "company": "Walmart",
-    "role": "(USA) Summer 2027 Corporate Intern:  Development and Design Project Integration Intern",
+    "role": "(USA) Summer 2027 Corporate Intern: Development and Design Project Integration Intern",
     "location": "(USA) Always AR Bentonville Home Office",
     "type": "summer",
     "season": "Summer 2027",
@@ -148214,7 +148202,7 @@
   },
   {
     "company": "Walmart",
-    "role": "(USA) Summer 2027 Corporate Intern:  Last Mile Delivery Data Science Intern",
+    "role": "(USA) Summer 2027 Corporate Intern: Last Mile Delivery Data Science Intern",
     "location": "(USA) J Street Offices, Suite #2 AR BENTONVILLE Home Office",
     "type": "summer",
     "season": "Summer 2027",
@@ -148226,7 +148214,7 @@
   },
   {
     "company": "Walmart",
-    "role": "(USA) Summer 2027 Corporate Intern:  Last Mile Delivery Shopper Experience Intern",
+    "role": "(USA) Summer 2027 Corporate Intern: Last Mile Delivery Shopper Experience Intern",
     "location": "(USA) Together Building AR Bentonville Home Office",
     "type": "summer",
     "season": "Summer 2027",
@@ -149174,7 +149162,7 @@
   },
   {
     "company": "Syncreon Consulting",
-    "role": " Infrastructure Solutions Engineering (AI & Automation) - Java, Spring Boot, Python, APIs",
+    "role": "Infrastructure Solutions Engineering (AI & Automation) - Java, Spring Boot, Python, APIs",
     "location": "New York, NY",
     "type": "newgrad",
     "season": "2027 (New Grad — no specific season)",
@@ -149417,7 +149405,7 @@
   },
   {
     "company": "Enova",
-    "role": "Analytics Internship Summer 2027 (Hybrid) ",
+    "role": "Analytics Internship Summer 2027 (Hybrid)",
     "location": "Chicago, IL",
     "type": "summer",
     "season": "Summer 2027",
@@ -149913,7 +149901,7 @@
   },
   {
     "company": "Altera",
-    "role": "Software Engineer -  Intern",
+    "role": "Software Engineer - Intern",
     "location": "Toronto, ON",
     "type": "summer",
     "season": "Summer 2027",
@@ -149999,7 +149987,7 @@
   },
   {
     "company": "Carnegie Mellon University",
-    "role": "Advanced Computing Lab Intern  (Summer 2027)",
+    "role": "Advanced Computing Lab Intern (Summer 2027)",
     "location": "Pittsburgh, PA",
     "type": "summer",
     "season": "Summer 2027",
@@ -150024,7 +150012,7 @@
   },
   {
     "company": "Carnegie Mellon University",
-    "role": "Advanced Computing Lab Intern  (Summer 2027)",
+    "role": "Advanced Computing Lab Intern (Summer 2027)",
     "location": "Pittsburgh, PA",
     "type": "summer",
     "season": "Summer 2027",
@@ -150244,7 +150232,7 @@
   },
   {
     "company": "Northrop Grumman",
-    "role": "2027 -  Associate Cyber Software Engineer - San Antonio TX",
+    "role": "2027 - Associate Cyber Software Engineer - San Antonio TX",
     "location": "San Antonio, TX",
     "type": "newgrad",
     "season": "2027 (New Grad — no specific season)",
@@ -150669,7 +150657,7 @@
   },
   {
     "company": "Wellmark",
-    "role": "Data Science Associate - FEP ",
+    "role": "Data Science Associate - FEP",
     "location": "Des Moines, IA",
     "type": "newgrad",
     "season": "2027 (New Grad — no specific season)",
@@ -150743,7 +150731,7 @@
   },
   {
     "company": "Amgen",
-    "role": "Undergraduate  Co-op Student – Software Engineer – Large Molecule Discovery - Technology",
+    "role": "Undergraduate Co-op Student – Software Engineer – Large Molecule Discovery - Technology",
     "location": "Burnaby, BC",
     "type": "offcycle",
     "season": "Co-op",
@@ -151070,7 +151058,7 @@
   },
   {
     "company": "AECOM",
-    "role": "Entry-Level GIS Specialist ",
+    "role": "Entry-Level GIS Specialist",
     "location": "Honolulu, HI",
     "type": "newgrad",
     "season": "2027 (New Grad — no specific season)",
@@ -151396,7 +151384,7 @@
   },
   {
     "company": "Brex",
-    "role": "Software Engineer, Intern  (Summer 2027)",
+    "role": "Software Engineer, Intern (Summer 2027)",
     "location": "San Francisco, CA",
     "type": "summer",
     "season": "Summer 2027",
@@ -152238,7 +152226,7 @@
   },
   {
     "company": "ServiceNow",
-    "role": "Assoc Detection Engineering Intern ",
+    "role": "Assoc Detection Engineering Intern",
     "location": "Kirkland, WA",
     "type": "summer",
     "season": "Summer 2027",
@@ -152250,7 +152238,7 @@
   },
   {
     "company": "ServiceNow",
-    "role": "Assoc Security Engineering & Automation Intern ",
+    "role": "Assoc Security Engineering & Automation Intern",
     "location": "Santa Clara, CA",
     "type": "summer",
     "season": "Summer 2027",
@@ -152286,7 +152274,7 @@
   },
   {
     "company": "Syncreon Consulting",
-    "role": " Infrastructure Solutions Engineering (AI & Automation) - Java, Spring Boot, Python, APIs",
+    "role": "Infrastructure Solutions Engineering (AI & Automation) - Java, Spring Boot, Python, APIs",
     "location": "New York, NY",
     "type": "newgrad",
     "season": "2027 (New Grad — no specific season)",
@@ -152568,7 +152556,7 @@
   },
   {
     "company": "Eversource Energy",
-    "role": "2027 Summer:  Grid Operations Technology Intern",
+    "role": "2027 Summer: Grid Operations Technology Intern",
     "location": "Windsor, CT",
     "type": "summer",
     "season": "Summer 2027",
@@ -152717,7 +152705,7 @@
   },
   {
     "company": "Lightmatter",
-    "role": " Quality & Reliability, Intern Summer 2027",
+    "role": "Quality & Reliability, Intern Summer 2027",
     "location": "Mountain View, CA",
     "type": "summer",
     "season": "Summer 2027",
@@ -152827,7 +152815,7 @@
   },
   {
     "company": "Acumatica",
-    "role": "Intern Developer/ Stagiaire développeur ",
+    "role": "Intern Developer/ Stagiaire développeur",
     "location": "Montreal, QC",
     "type": "summer",
     "season": "Summer 2027",
@@ -153045,7 +153033,7 @@
   },
   {
     "company": "CareSource",
-    "role": "2027 Summer Internship Program  - Provider Analytics AI Intern",
+    "role": "2027 Summer Internship Program - Provider Analytics AI Intern",
     "location": "Remote (US)",
     "type": "summer",
     "season": "Summer 2027",
@@ -153334,7 +153322,7 @@
   },
   {
     "company": "SharkNinja",
-    "role": " Spring 2027: Early Talent Access CO-OP (January to June) ",
+    "role": "Spring 2027: Early Talent Access CO-OP (January to June)",
     "location": "Needham, MA",
     "type": "offcycle",
     "season": "Spring 2027",
@@ -153481,7 +153469,7 @@
   },
   {
     "company": "ServiceNow",
-    "role": "Sr Inbound Product Manager Intern (MBA Summer 2027) ",
+    "role": "Sr Inbound Product Manager Intern (MBA Summer 2027)",
     "location": "San Diego, CA",
     "type": "summer",
     "season": "Summer 2027",
@@ -153505,7 +153493,7 @@
   },
   {
     "company": "ServiceNow",
-    "role": "Security Engineering & Automation Intern ",
+    "role": "Security Engineering & Automation Intern",
     "location": "Kirkland, WA",
     "type": "summer",
     "season": "Summer 2027",
@@ -154343,7 +154331,7 @@
   },
   {
     "company": "Addepar",
-    "role": "Technical Product Management Intern (ADX) - Summer 2027 ",
+    "role": "Technical Product Management Intern (ADX) - Summer 2027",
     "location": "New York, NY",
     "type": "summer",
     "season": "Summer 2027",
@@ -154686,7 +154674,7 @@
   },
   {
     "company": "RR Donnelley",
-    "role": "Associate Software Developer (Manufacturing) ",
+    "role": "Associate Software Developer (Manufacturing)",
     "location": "Houston, TX",
     "type": "newgrad",
     "season": "2027 (New Grad — no specific season)",
@@ -154844,7 +154832,7 @@
   },
   {
     "company": "Bosch",
-    "role": "AI Application Intern (8 months/40 hours per week) ",
+    "role": "AI Application Intern (8 months/40 hours per week)",
     "location": "Farmington Hills, MI",
     "type": "summer",
     "season": "Summer 2027",
@@ -154856,7 +154844,7 @@
   },
   {
     "company": "Syncreon Consulting",
-    "role": " Infrastructure Solutions Engineering (AI & Automation) - Java, Spring Boot, Python, APIs",
+    "role": "Infrastructure Solutions Engineering (AI & Automation) - Java, Spring Boot, Python, APIs",
     "location": "New York, NY",
     "type": "newgrad",
     "season": "2027 (New Grad — no specific season)",
@@ -155072,7 +155060,7 @@
   },
   {
     "company": "Sony Pictures Imageworks",
-    "role": "Infrastructure - Développeur(euse) de logiciel/ Infrastructure - Associate Software Developer ",
+    "role": "Infrastructure - Développeur(euse) de logiciel/ Infrastructure - Associate Software Developer",
     "location": "Montreal, QC",
     "type": "newgrad",
     "season": "2027 (New Grad — no specific season)",
@@ -155098,7 +155086,7 @@
   },
   {
     "company": "Oracle",
-    "role": "OCI Intern Conversion - Undergrad Software Engineer Full-Time  - Nashville, TN - February 2027",
+    "role": "OCI Intern Conversion - Undergrad Software Engineer Full-Time - Nashville, TN - February 2027",
     "location": "Nashville, TN",
     "type": "summer",
     "season": "Summer 2027",
@@ -155196,7 +155184,7 @@
   },
   {
     "company": "SAS",
-    "role": "Summer 2027 –  IoT Analytics Intern (Master's)",
+    "role": "Summer 2027 – IoT Analytics Intern (Master's)",
     "location": "Cary, NC",
     "type": "summer",
     "season": "Summer 2027",
@@ -155318,7 +155306,7 @@
   },
   {
     "company": "Bosch",
-    "role": "Robot Learning Research Intern ",
+    "role": "Robot Learning Research Intern",
     "location": "Pittsburgh, PA",
     "type": "summer",
     "season": "Summer 2027",
@@ -155682,7 +155670,7 @@
   },
   {
     "company": "Pebl",
-    "role": "ENGINTS1 - DevSecOps Intern ",
+    "role": "ENGINTS1 - DevSecOps Intern",
     "location": "Palo Alto, CA",
     "type": "summer",
     "season": "Summer 2027",
@@ -155948,7 +155936,7 @@
   },
   {
     "company": "QuEra Computing",
-    "role": "Intern, Quantum Calibrations, Quantum Computing Services ",
+    "role": "Intern, Quantum Calibrations, Quantum Computing Services",
     "location": "Boston, MA",
     "type": "summer",
     "season": "Summer 2027",
@@ -156392,7 +156380,7 @@
   },
   {
     "company": "LinkedIn",
-    "role": "AI/ML Engineer Intern, Master's - Summer 2027 (Mountain View, CA) ",
+    "role": "AI/ML Engineer Intern, Master's - Summer 2027 (Mountain View, CA)",
     "location": "Mountain View, CA",
     "type": "summer",
     "season": "Summer 2027",
@@ -156852,7 +156840,7 @@
   },
   {
     "company": "Sanofi",
-    "role": "2027 Digital Graduate Program, Product Analyst ",
+    "role": "2027 Digital Graduate Program, Product Analyst",
     "location": "Toronto, ON",
     "type": "newgrad",
     "season": "2027 (New Grad — no specific season)",
@@ -159382,7 +159370,7 @@
   },
   {
     "company": "Integra FEC",
-    "role": "(SPRING) Data Analyst Intern ",
+    "role": "(SPRING) Data Analyst Intern",
     "location": "Austin, TX",
     "type": "summer",
     "season": "Summer 2027",
@@ -159406,7 +159394,7 @@
   },
   {
     "company": "Integra FEC",
-    "role": "(SUMMER) Data Analyst Intern ",
+    "role": "(SUMMER) Data Analyst Intern",
     "location": "Austin, TX",
     "type": "summer",
     "season": "Summer 2027",
@@ -159430,7 +159418,7 @@
   },
   {
     "company": "Integra FEC",
-    "role": "(SPRING) Data Analyst Intern ",
+    "role": "(SPRING) Data Analyst Intern",
     "location": "Austin, TX",
     "type": "summer",
     "season": "Summer 2027",
@@ -159454,7 +159442,7 @@
   },
   {
     "company": "Integra FEC",
-    "role": "(SUMMER) Data Analyst Intern ",
+    "role": "(SUMMER) Data Analyst Intern",
     "location": "Austin, TX",
     "type": "summer",
     "season": "Summer 2027",
@@ -159503,7 +159491,7 @@
   },
   {
     "company": "Anduril",
-    "role": "2027 Early Career Software Engineer ",
+    "role": "2027 Early Career Software Engineer",
     "location": "Atlanta, GA; Boston, MA; Broomfield, CO; Colorado Springs, CO; Costa Mesa, CA; Fort Collins, CO; Irvine, CA; Reston, VA; Seattle, WA",
     "type": "newgrad",
     "season": "2027 (New Grad — no specific season)",
@@ -159832,7 +159820,7 @@
   },
   {
     "company": "PsiQuantum",
-    "role": "Intern, Quantum Architecture ",
+    "role": "Intern, Quantum Architecture",
     "location": "Remote (US)",
     "type": "summer",
     "season": "Summer 2027",
@@ -159881,7 +159869,7 @@
   },
   {
     "company": "WhiteWater Midstream",
-    "role": "Trading Operations Intern -  Summer 2027",
+    "role": "Trading Operations Intern - Summer 2027",
     "location": "Austin, TX",
     "type": "summer",
     "season": "Summer 2027",
@@ -160394,7 +160382,7 @@
   },
   {
     "company": "Axtria",
-    "role": "Junior AI Engineer – GenAI &amp; Agentic AI Platform",
+    "role": "Junior AI Engineer – GenAI & Agentic AI Platform",
     "location": "Remote (US)",
     "type": "newgrad",
     "season": "2027 (New Grad — no specific season)",
@@ -160419,20 +160407,8 @@
     "grad_date": ""
   },
   {
-    "company": "Black Cape",
-    "role": "US Military Skillbridge Internship (Software Engineer)_Arlington, VA",
-    "location": "Remote (US)",
-    "type": "summer",
-    "season": "Summer 2027",
-    "education": "Undergrad",
-    "url": "https://blackcape.applytojob.com/apply/7o6mmAYryt/US-Military-Skillbridge-Internship-Software-EngineerArlington-VA?utm_source=aprameyak",
-    "sponsorship": "Unknown",
-    "citizenship": "Unknown",
-    "date_added": "2026-11-23"
-  },
-  {
     "company": "Calyx Containers",
-    "role": "Junior Software Developer – Print &amp; Packaging",
+    "role": "Junior Software Developer – Print & Packaging",
     "location": "Remote (US)",
     "type": "newgrad",
     "season": "2027 (New Grad — no specific season)",
@@ -160623,7 +160599,7 @@
   },
   {
     "company": "Akuna Capital OCI",
-    "role": "Junior Quantitative Developer & Strategist 2027 | Harvard ",
+    "role": "Junior Quantitative Developer & Strategist 2027 | Harvard",
     "location": "Chicago, IL",
     "type": "newgrad",
     "season": "2027 (New Grad — no specific season)",
@@ -160649,7 +160625,7 @@
   },
   {
     "company": "Akuna Capital OCI",
-    "role": "Junior Quantitative Developer & Strategist - 2027 | University of Chicago ",
+    "role": "Junior Quantitative Developer & Strategist - 2027 | University of Chicago",
     "location": "Chicago, IL",
     "type": "newgrad",
     "season": "2027 (New Grad — no specific season)",
@@ -160771,7 +160747,7 @@
   },
   {
     "company": "Atoms AI",
-    "role": "Software Engineering Intern - 2027 Winter Term ",
+    "role": "Software Engineering Intern - 2027 Winter Term",
     "location": "Los Angeles, CA",
     "type": "summer",
     "season": "Summer 2027",
@@ -161536,7 +161512,7 @@
   },
   {
     "company": "Astera Labs Early Career",
-    "role": "Platform Solutions Product Management Intern ",
+    "role": "Platform Solutions Product Management Intern",
     "location": "Cary, NC",
     "type": "summer",
     "season": "Summer 2027",
@@ -161599,7 +161575,7 @@
   },
   {
     "company": "Atoms AI",
-    "role": "AI Research Intern  (BS/MS)",
+    "role": "AI Research Intern (BS/MS)",
     "location": "Mountain View, CA",
     "type": "summer",
     "season": "Summer 2027",
@@ -161698,7 +161674,7 @@
   },
   {
     "company": "C3.ai Jobs",
-    "role": "Forward Deployed Engineer,  New Grad 2027",
+    "role": "Forward Deployed Engineer, New Grad 2027",
     "location": "Redwood City, CA",
     "type": "newgrad",
     "season": "2027 (New Grad — no specific season)",
@@ -161858,7 +161834,7 @@
   },
   {
     "company": "Method",
-    "role": "Residency Internship Program - Product Management ",
+    "role": "Residency Internship Program - Product Management",
     "location": "Charlotte, NY",
     "type": "summer",
     "season": "Summer 2027",
@@ -162498,18 +162474,6 @@
     "grad_date": ""
   },
   {
-    "company": "Innovative Systems",
-    "role": "Intern/Co-op- Summer 2027 - Software Engineering",
-    "location": "Remote (US)",
-    "type": "summer",
-    "season": "Summer 2027",
-    "education": "Undergrad",
-    "url": "https://innovativesystems.applytojob.com/apply/nPMqeNSQOo/InternCoop-Summer-2027-Software-Engineering?utm_source=aprameyak",
-    "sponsorship": "Unknown",
-    "citizenship": "Unknown",
-    "date_added": "2026-11-24"
-  },
-  {
     "company": "Intelliforce-IT Solutions Group",
     "role": "Junior Software Engineer (Prime)",
     "location": "Remote (US)",
@@ -162521,18 +162485,6 @@
     "citizenship": "Unknown",
     "date_added": "2026-11-24",
     "grad_date": ""
-  },
-  {
-    "company": "IntelliGenesis",
-    "role": "Applied Data Scientist Internship (DoW SkillBridge)",
-    "location": "Remote (US)",
-    "type": "summer",
-    "season": "Summer 2027",
-    "education": "Undergrad",
-    "url": "https://intelligenesis.applytojob.com/apply/synY3toJUH/Applied-Data-Scientist-Internship-DoW-SkillBridge?utm_source=aprameyak",
-    "sponsorship": "Unknown",
-    "citizenship": "Unknown",
-    "date_added": "2026-11-24"
   },
   {
     "company": "IntelliGenesis",
@@ -163432,7 +163384,7 @@
   },
   {
     "company": "SambaNova Systems",
-    "role": "AI Performance Engineer Intern ",
+    "role": "AI Performance Engineer Intern",
     "location": "Austin, TX; San Jose, CA",
     "type": "summer",
     "season": "Summer 2027",
@@ -163444,7 +163396,7 @@
   },
   {
     "company": "SambaNova Systems",
-    "role": "Compiler Engineer Intern ",
+    "role": "Compiler Engineer Intern",
     "location": "Austin, TX; San Jose, CA",
     "type": "summer",
     "season": "Summer 2027",
@@ -163664,7 +163616,7 @@
   },
   {
     "company": "SambaNova Systems",
-    "role": "Machine Learning Engineer Intern ",
+    "role": "Machine Learning Engineer Intern",
     "location": "Austin, TX; San Jose, CA",
     "type": "summer",
     "season": "Summer 2027",
@@ -163860,7 +163812,7 @@
   },
   {
     "company": "Atoms AI",
-    "role": "Software Engineering Intern - 2027 Summer Term ",
+    "role": "Software Engineering Intern - 2027 Summer Term",
     "location": "San Francisco, CA",
     "type": "summer",
     "season": "Summer 2027",
@@ -163872,7 +163824,7 @@
   },
   {
     "company": "Atoms",
-    "role": "Software Engineering Intern - 2027 Summer Term ",
+    "role": "Software Engineering Intern - 2027 Summer Term",
     "location": "San Francisco, CA",
     "type": "summer",
     "season": "Summer 2027",
@@ -163908,7 +163860,7 @@
   },
   {
     "company": "Rivet Industries",
-    "role": "Intern, XR Team (Winter/Spring 2027) ",
+    "role": "Intern, XR Team (Winter/Spring 2027)",
     "location": "Bellevue, WA",
     "type": "offcycle",
     "season": "Spring 2027",
@@ -164066,7 +164018,7 @@
   },
   {
     "company": "Rivet Industries",
-    "role": "Software Engineer, XR Team (New Grads) ",
+    "role": "Software Engineer, XR Team (New Grads)",
     "location": "Bellevue, WA",
     "type": "newgrad",
     "season": "2027 (New Grad — no specific season)",
@@ -164176,7 +164128,7 @@
   },
   {
     "company": "Moloco",
-    "role": "Machine Learning Engineer Intern (2027 Summer U.S.)   ",
+    "role": "Machine Learning Engineer Intern (2027 Summer U.S.)",
     "location": "Menlo Park, CA; Seattle, WA",
     "type": "summer",
     "season": "Summer 2027",
@@ -164188,7 +164140,7 @@
   },
   {
     "company": "Moloco",
-    "role": "Software Engineer Intern (2027 Summer U.S.)   ",
+    "role": "Software Engineer Intern (2027 Summer U.S.)",
     "location": "Menlo Park, CA; Seattle, WA",
     "type": "summer",
     "season": "Summer 2027",
@@ -164309,7 +164261,7 @@
   },
   {
     "company": "Snorkel AI",
-    "role": "Research Internship —  Frontier Benchmarks & Environments ",
+    "role": "Research Internship — Frontier Benchmarks & Environments",
     "location": "San Francisco, CA",
     "type": "summer",
     "season": "Summer 2027",
@@ -165217,7 +165169,7 @@
   },
   {
     "company": "Aechelon Technology",
-    "role": "Junior 3D Graphics Software Engineer ",
+    "role": "Junior 3D Graphics Software Engineer",
     "location": "Overland Park, KS",
     "type": "newgrad",
     "season": "2027 (New Grad — no specific season)",
@@ -165411,7 +165363,7 @@
   },
   {
     "company": "DMC Engineering",
-    "role": "Entry Level Software Engineer ",
+    "role": "Entry Level Software Engineer",
     "location": "Chicago, IL; Seattle, WA",
     "type": "newgrad",
     "season": "2027 (New Grad — no specific season)",
@@ -165941,7 +165893,7 @@
   },
   {
     "company": "SageSure",
-    "role": "Data Science Intern ",
+    "role": "Data Science Intern",
     "location": "Jersey City, NJ",
     "type": "summer",
     "season": "Summer 2027",
@@ -165953,7 +165905,7 @@
   },
   {
     "company": "SageSure",
-    "role": "Data Science Product Analyst Intern ",
+    "role": "Data Science Product Analyst Intern",
     "location": "Fairfield, CA",
     "type": "summer",
     "season": "Summer 2027",
@@ -165965,7 +165917,7 @@
   },
   {
     "company": "SageSure",
-    "role": "Data Scientist Intern ",
+    "role": "Data Scientist Intern",
     "location": "Cheshire, CT; Jersey City, NJ",
     "type": "summer",
     "season": "Summer 2027",
@@ -166027,7 +165979,7 @@
   },
   {
     "company": "Udig",
-    "role": "Software Engineering Intern ",
+    "role": "Software Engineering Intern",
     "location": "Nashville, TN; Richmond, VA",
     "type": "summer",
     "season": "Summer 2027",
@@ -168080,18 +168032,6 @@
     "date_added": "2026-12-02"
   },
   {
-    "company": "Prospect Equities",
-    "role": "Backend / Frontend Developer Intern",
-    "location": "Remote (US)",
-    "type": "summer",
-    "season": "Summer 2027",
-    "education": "Undergrad",
-    "url": "https://prospectequities.applytojob.com/apply/XTbzSAcNtg/Backend-Frontend-Developer-Intern?utm_source=aprameyak",
-    "sponsorship": "Unknown",
-    "citizenship": "Unknown",
-    "date_added": "2026-12-02"
-  },
-  {
     "company": "Rodriguez Services",
     "role": "2027 Full-Stack Software Engineer Internship",
     "location": "Remote (US)",
@@ -168105,7 +168045,7 @@
   },
   {
     "company": "SimIS",
-    "role": "Junior Software Developer - Modeling &amp; Simulation",
+    "role": "Junior Software Developer - Modeling & Simulation",
     "location": "Remote (US)",
     "type": "newgrad",
     "season": "2027 (New Grad — no specific season)",
@@ -168218,7 +168158,7 @@
   },
   {
     "company": "ZS",
-    "role": "Advanced Data Science Associate - Intern (North America - University Students)",
+    "role": "Advanced Data Science Associate - Intern (North America - University Students)",
     "location": "Princeton, NJ; Bellevue, WA; South San Francisco, CA; Chicago, IL",
     "type": "summer",
     "season": "Summer 2027",
@@ -168255,7 +168195,7 @@
   },
   {
     "company": "Qualcomm",
-    "role": "FY27 Intern - AI Software Engineering Co-op  - Canada (4 months)",
+    "role": "FY27 Intern - AI Software Engineering Co-op - Canada (4 months)",
     "location": "Toronto, ON",
     "type": "offcycle",
     "season": "Co-op",
@@ -169151,7 +169091,7 @@
   },
   {
     "company": "Tenet Healthcare",
-    "role": "Data Engineer Intern  – Summer 2027 – Onsite in Dallas, TX",
+    "role": "Data Engineer Intern – Summer 2027 – Onsite in Dallas, TX",
     "location": "Dallas, TX",
     "type": "summer",
     "season": "Summer 2027",
@@ -170085,7 +170025,7 @@
   },
   {
     "company": "Etched",
-    "role": "IA Research Engineer Intern ",
+    "role": "IA Research Engineer Intern",
     "location": "San Jose, CA",
     "type": "summer",
     "season": "Summer 2027",
@@ -170377,7 +170317,7 @@
   },
   {
     "company": "Skyband Systems",
-    "role": "Summer 2027 Internship: Software Engineering ",
+    "role": "Summer 2027 Internship: Software Engineering",
     "location": "Kirkland, WA",
     "type": "summer",
     "season": "Summer 2027",
@@ -170547,7 +170487,7 @@
   },
   {
     "company": "Headlands Technologies",
-    "role": "Quantitative Researcher – New Grad ",
+    "role": "Quantitative Researcher – New Grad",
     "location": "Amsterdam; Chicago, IL; London; New York, NY",
     "type": "newgrad",
     "season": "2027 (New Grad — no specific season)",
@@ -171128,7 +171068,7 @@
   },
   {
     "company": "Staples",
-    "role": "Software Engineer Intern -  Enterprise Product & Pricing Platforms",
+    "role": "Software Engineer Intern - Enterprise Product & Pricing Platforms",
     "location": "Framingham, MA",
     "type": "summer",
     "season": "Summer 2027",
@@ -172579,7 +172519,7 @@
   },
   {
     "company": "ZettaSquared",
-    "role": "Forward Engineer / AI Developer  - College Graduate Program",
+    "role": "Forward Engineer / AI Developer - College Graduate Program",
     "location": "Houston, TX",
     "type": "newgrad",
     "season": "2027 (New Grad — no specific season)",
@@ -172593,7 +172533,7 @@
   {
     "company": "IMC Trading",
     "role": "2027 IMC PhD Fellowship",
-    "location": "Amsterdam, Netherlands; Chicago, United States; Hong Kong, Hong Kong; London, United Kingdom; New York, United States; Sydney,  Australia",
+    "location": "Amsterdam, Netherlands; Chicago, United States; Hong Kong, Hong Kong; London, United Kingdom; New York, United States; Sydney, Australia",
     "type": "offcycle",
     "season": "Co-op",
     "education": "PhD",
@@ -172738,7 +172678,7 @@
   },
   {
     "company": "Oracle",
-    "role": "OCI Intern Conversion - Undergrad Software Engineer Full-Time  - Nashville, TN - Summer 2027",
+    "role": "OCI Intern Conversion - Undergrad Software Engineer Full-Time - Nashville, TN - Summer 2027",
     "location": "Nashville, TN",
     "type": "summer",
     "season": "Summer 2027",
@@ -173300,7 +173240,7 @@
   },
   {
     "company": "Space Dynamics Laboratory",
-    "role": "Applied Scientific AI &amp; Machine Learning Internship",
+    "role": "Applied Scientific AI & Machine Learning Internship",
     "location": "Remote (US)",
     "type": "summer",
     "season": "Summer 2027",
@@ -174663,7 +174603,7 @@
   },
   {
     "company": "Tanium",
-    "role": "Product Management Intern – Summer 2027",
+    "role": "Product Management Intern – Summer 2027",
     "location": "Addison, TX; Bellevue, WA; Durham, NC; Walnut Creek, CA",
     "type": "summer",
     "season": "Summer 2027",
@@ -175399,7 +175339,7 @@
   {
     "company": "General Dynamics Information Technology",
     "role": "Security Technical Intern",
-    "location": "USA MD Windsor Mill  - 2270 Rolling Run Dr (MDS070)",
+    "location": "USA MD Windsor Mill - 2270 Rolling Run Dr (MDS070)",
     "type": "summer",
     "season": "Summer 2027",
     "education": "Undergrad",
@@ -175809,7 +175749,7 @@
   },
   {
     "company": "RTX",
-    "role": "Intern Summer 2027 -  Engineering - Agile Software Development - Onsite",
+    "role": "Intern Summer 2027 - Engineering - Agile Software Development - Onsite",
     "location": "East Hartford, CT",
     "type": "summer",
     "season": "Summer 2027",
@@ -175821,7 +175761,7 @@
   },
   {
     "company": "RTX",
-    "role": "Part Time Co-op – Software Engineer  (Remote)",
+    "role": "Part Time Co-op – Software Engineer (Remote)",
     "location": "Richardson, TX",
     "type": "offcycle",
     "season": "Co-op",
@@ -179547,7 +179487,7 @@
   },
   {
     "company": "NCR Voyix",
-    "role": "Software Engineer Intern  ",
+    "role": "Software Engineer Intern",
     "location": "ATLANTA, GA",
     "type": "summer",
     "season": "Summer 2027",
@@ -179608,7 +179548,7 @@
   },
   {
     "company": "Signet Jewelers",
-    "role": "Information Security Compliance Intern (Akron/Hybrid )",
+    "role": "Information Security Compliance Intern (Akron/Hybrid )",
     "location": "Support Center, OH",
     "type": "summer",
     "season": "Summer 2027",
@@ -179692,7 +179632,7 @@
   },
   {
     "company": "General Dynamics Information Technology",
-    "role": "Summer 2027 Quality Assurance Associate  Intern",
+    "role": "Summer 2027 Quality Assurance Associate Intern",
     "location": "Falls Church, VA",
     "type": "summer",
     "season": "Summer 2027",
@@ -179764,7 +179704,7 @@
   },
   {
     "company": "General Dynamics Information Technology",
-    "role": "Summer 2027 Software Development Internship  ",
+    "role": "Summer 2027 Software Development Internship",
     "location": "Falls Church, VA",
     "type": "summer",
     "season": "Summer 2027",
@@ -180455,7 +180395,7 @@
   },
   {
     "company": "GRVTY",
-    "role": "AI Scientist Intern ",
+    "role": "AI Scientist Intern",
     "location": "Cambridge, MA",
     "type": "summer",
     "season": "Summer 2027",
@@ -180575,7 +180515,7 @@
   },
   {
     "company": "Prolific",
-    "role": "Psychology - Graduates - AI Training ",
+    "role": "Psychology - Graduates - AI Training",
     "location": "Remote (US)",
     "type": "newgrad",
     "season": "2027 (New Grad — no specific season)",
@@ -181360,7 +181300,7 @@
   },
   {
     "company": "GRVTY",
-    "role": "Junior Software Engineer ",
+    "role": "Junior Software Engineer",
     "location": "Cambridge, MA",
     "type": "newgrad",
     "season": "2027 (New Grad — no specific season)",
@@ -182109,7 +182049,7 @@
   },
   {
     "company": "CAE",
-    "role": "C-GSS-156  Supplier Data Agent Intern",
+    "role": "C-GSS-156 Supplier Data Agent Intern",
     "location": "Montreal, QC",
     "type": "summer",
     "season": "Summer 2027",
@@ -183535,18 +183475,6 @@
     "date_added": "2026-12-10"
   },
   {
-    "company": "METECS",
-    "role": "Summer Software Internship",
-    "location": "Remote (US)",
-    "type": "summer",
-    "season": "Summer 2027",
-    "education": "Undergrad",
-    "url": "https://metecs.applytojob.com/apply/XTBhKHIVhQ/Summer-Software-Internship?utm_source=aprameyak",
-    "sponsorship": "Unknown",
-    "citizenship": "Unknown",
-    "date_added": "2026-12-10"
-  },
-  {
     "company": "Montgomery Investment Technology, Inc.",
     "role": "Computer Programming Internship Winter 2027",
     "location": "Remote (US)",
@@ -183621,7 +183549,7 @@
   },
   {
     "company": "Southern Mississippi Trading",
-    "role": "AI &amp; Business Analytics Intern",
+    "role": "AI & Business Analytics Intern",
     "location": "Remote (US)",
     "type": "summer",
     "season": "Summer 2027",
@@ -184299,7 +184227,7 @@
   },
   {
     "company": "Southwest Power Pool",
-    "role": "Summer 2027  IT Corporate Applications Internship – Programmer/Developer",
+    "role": "Summer 2027 IT Corporate Applications Internship – Programmer/Developer",
     "location": "Little Rock, AR",
     "type": "summer",
     "season": "Summer 2027",
@@ -184540,7 +184468,7 @@
   },
   {
     "company": "General Dynamics Information Technology",
-    "role": "GDIT Summer Internship Program - Summer 2027 Software Development Internship  ",
+    "role": "GDIT Summer Internship Program - Summer 2027 Software Development Internship",
     "location": "Chantilly, VA",
     "type": "summer",
     "season": "Summer 2027",
@@ -185491,7 +185419,7 @@
   },
   {
     "company": "Atoms",
-    "role": "AI Research Intern  (BS/MS)",
+    "role": "AI Research Intern (BS/MS)",
     "location": "Mountain View, CA",
     "type": "summer",
     "season": "Summer 2027",
@@ -185692,7 +185620,7 @@
   },
   {
     "company": "Space Kinetic",
-    "role": "Summer 2027 Software Engineering Development Program (3 Months - Path to Hire) ",
+    "role": "Summer 2027 Software Engineering Development Program (3 Months - Path to Hire)",
     "location": "El Segundo, CA",
     "type": "summer",
     "season": "Summer 2027",
@@ -187058,7 +186986,7 @@
   },
   {
     "company": "Hewlett Packard Enterprise",
-    "role": "Software Development Intern, AI-Assisted Development (Summer 2027)  /  Stagiaire en développement de  logiciel, développement assisté par l’IA (Été 2027)",
+    "role": "Software Development Intern, AI-Assisted Development (Summer 2027) / Stagiaire en développement de logiciel, développement assisté par l’IA (Été 2027)",
     "location": "St. Laurent, QC",
     "type": "summer",
     "season": "Summer 2027",
@@ -187552,7 +187480,7 @@
   },
   {
     "company": "Mistral AI",
-    "role": "Applied Scientist  (Internship)",
+    "role": "Applied Scientist (Internship)",
     "location": "San Francisco, CA",
     "type": "summer",
     "season": "Summer 2027",
@@ -187588,7 +187516,7 @@
   },
   {
     "company": "mthree",
-    "role": "Junior Production Support/SRE Analyst ",
+    "role": "Junior Production Support/SRE Analyst",
     "location": "Halifax, NS; Toronto, ON",
     "type": "summer",
     "season": "Summer 2027",
@@ -187600,7 +187528,7 @@
   },
   {
     "company": "Orennia",
-    "role": "Analytics Intern ",
+    "role": "Analytics Intern",
     "location": "Calgary, AB",
     "type": "summer",
     "season": "Summer 2027",
@@ -187746,7 +187674,7 @@
   },
   {
     "company": "NBCUniversal",
-    "role": "KVDA  Tech Ops Internship",
+    "role": "KVDA Tech Ops Internship",
     "location": "San Antonio, TX",
     "type": "summer",
     "season": "Summer 2027",
@@ -188169,7 +188097,7 @@
   },
   {
     "company": "CIBC",
-    "role": "2027 Summer Intern  Data Science and Reporting",
+    "role": "2027 Summer Intern Data Science and Reporting",
     "location": "Chicago, IL",
     "type": "summer",
     "season": "Summer 2027",
@@ -188693,7 +188621,7 @@
   },
   {
     "company": "Acumatica",
-    "role": "Intern Developer/ Stagiaire développeur ",
+    "role": "Intern Developer/ Stagiaire développeur",
     "location": "Montreal, QC",
     "type": "summer",
     "season": "Summer 2027",
@@ -190348,7 +190276,7 @@
   },
   {
     "company": "Planet",
-    "role": " Intern, GTM Business Systems & Automation",
+    "role": "Intern, GTM Business Systems & Automation",
     "location": "San Francisco, CA",
     "type": "summer",
     "season": "Summer 2027",
@@ -190709,7 +190637,7 @@
   },
   {
     "company": "Northwestern Medicine",
-    "role": " Software Developer Associate ",
+    "role": "Software Developer Associate",
     "location": "Chicago, IL",
     "type": "newgrad",
     "season": "2027 (New Grad — no specific season)",
@@ -190734,7 +190662,7 @@
   },
   {
     "company": "Netflix",
-    "role": "Internet Measurement Research Intern - OpenConnect Edge & Traffic Control,  Summer 2027",
+    "role": "Internet Measurement Research Intern - OpenConnect Edge & Traffic Control, Summer 2027",
     "location": "Los Gatos, CA",
     "type": "summer",
     "season": "Summer 2027",
@@ -190903,7 +190831,7 @@
   },
   {
     "company": "Tanium",
-    "role": "AI Data Scientist Intern - Summer 2027 ",
+    "role": "AI Data Scientist Intern - Summer 2027",
     "location": "Durham, NC; Emeryville, CA",
     "type": "summer",
     "season": "Summer 2027",
@@ -191072,7 +191000,7 @@
   },
   {
     "company": "CIBC",
-    "role": "2027 Summer Intern  Data Science and Reporting",
+    "role": "2027 Summer Intern Data Science and Reporting",
     "location": "Chicago, IL",
     "type": "summer",
     "season": "Summer 2027",
@@ -231760,7 +231688,7 @@
   },
   {
     "company": "Farm Credit Bank of Texas",
-    "role": "Data Engineer Intern - Cloud Data Platform, ML & AI ",
+    "role": "Data Engineer Intern - Cloud Data Platform, ML & AI",
     "location": "Austin, TX",
     "type": "summer",
     "season": "Summer 2027",
@@ -232243,7 +232171,7 @@
   },
   {
     "company": "Williams",
-    "role": "Accelerated Engineering Development Track -  April 2027 Cohort",
+    "role": "Accelerated Engineering Development Track - April 2027 Cohort",
     "location": "OK Tulsa - Headquarters, United States; Relocation Eligible, United States",
     "type": "newgrad",
     "season": "2027 (New Grad — no specific season)",
@@ -232354,7 +232282,7 @@
   },
   {
     "company": "Smartodds",
-    "role": "Junior / Mid-level Quant Developer - Quant Research &amp; Execution",
+    "role": "Junior / Mid-level Quant Developer - Quant Research & Execution",
     "location": "Remote (US)",
     "type": "newgrad",
     "season": "2027 (New Grad — no specific season)",
@@ -232418,7 +232346,7 @@
   },
   {
     "company": "Genentech",
-    "role": " 2027 Summer Intern - AI Biology & Translation, Data Science & Statistics",
+    "role": "2027 Summer Intern - AI Biology & Translation, Data Science & Statistics",
     "location": "South San Francisco, CA",
     "type": "summer",
     "season": "Summer 2027",

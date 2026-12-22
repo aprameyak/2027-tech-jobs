@@ -4,8 +4,8 @@ Tech internships, off-cycle roles, and new grad positions for 2027 in the US, Ca
 
 **Browse the searchable site:** [2027techjobs.aprameyakannan.com](https://2027techjobs.aprameyakannan.com/)
 
-- [☀️ Summer 2027 Internships](./SUMMER.md) (8278)
-- [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1648)
+- [☀️ Summer 2027 Internships](./SUMMER.md) (8270)
+- [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1650)
 - [🎓 New Grad 2027](./NEWGRAD.md) (3526)
 
 ## Legend
@@ -20,7 +20,7 @@ Found a role we're missing? [Open an issue](https://github.com/aprameyak/2027-te
 
 ## ☀️ Summer 2027 Internships
 
-Showing newest **75** of **8278** listings · [View full table](./SUMMER.md)
+Showing newest **75** of **8270** listings · [View full table](./SUMMER.md)
 
 <!-- TABLE_START summer -->
 
@@ -105,7 +105,7 @@ Showing newest **75** of **8278** listings · [View full table](./SUMMER.md)
 
 ## 🔄 Off-Cycle Internships & Co-ops
 
-Showing newest **75** of **1648** listings · [View full table](./OFFCYCLE.md)
+Showing newest **75** of **1650** listings · [View full table](./OFFCYCLE.md)
 
 <!-- TABLE_START offcycle -->
 
@@ -217,7 +217,7 @@ Showing newest **75** of **3526** listings · [View full table](./NEWGRAD.md)
 | Daimler Truck | Junior Full Stack Developer / BSA - CHEC | Fort Mill, SC |  | Undergrad | <a href="https://dtna.wd5.myworkdayjobs.com/en-US/dtna_external/job/Fort-Mill-SC-US/Junior-Full-Stack-Developer---BSA---CHEC_DT-21129?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | Foxconn Industrial Internet | Full Stack Web Developer (WI) | Remote (US) |  | Undergrad | <a href="https://foxconnassemblyllc.applytojob.com/apply/1jbDJkV893/Full-Stack-Web-Developer-WI?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | JINGDONG | JD Star Graduate Solutions Associate | Los Angeles, CA |  | Undergrad | <a href="https://jd.wd103.myworkdayjobs.com/en-US/Campus_Career_Site/job/USA-California-Los-Angeles/JD-Star-Graduate-Solutions-Associate_JR104968?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
-| Smartodds | Junior / Mid-level Quant Developer - Quant Research &amp; Execution | Remote (US) |  | Undergrad | <a href="https://smartodds.applytojob.com/apply/8PrM0z30YJ/Junior-Midlevel-Quant-Developer-Quant-Research-Execution?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
+| Smartodds | Junior / Mid-level Quant Developer - Quant Research & Execution | Remote (US) |  | Undergrad | <a href="https://smartodds.applytojob.com/apply/8PrM0z30YJ/Junior-Midlevel-Quant-Developer-Quant-Research-Execution?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | Sports Info Solutions | 2027 Baseball Data Scout | Remote (US) | Spring 2027 | Undergrad | <a href="https://sportsinfosolutions1.applytojob.com/apply/WlWiEwuNGJ/2027-Baseball-Data-Scout?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | TAP Engineering | Research Scientist - Advanced Computing | Remote (US) |  | Undergrad | <a href="https://tapengineering.applytojob.com/apply/QcqTACCuLf/Research-Scientist-Advanced-Computing?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | ↳ | Research Scientist - Quantum | Remote (US) |  | Undergrad | <a href="https://tapengineering.applytojob.com/apply/KG4M9aqQ62/Research-Scientist-Quantum?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |

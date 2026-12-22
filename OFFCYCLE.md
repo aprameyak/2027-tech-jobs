@@ -1,6 +1,6 @@
 # 🔄 Off-Cycle Internships & Co-ops
 
-1648 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1650 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START offcycle -->
 
@@ -601,7 +601,8 @@
 | Solink | Software Engineer Co-op, Apps | Ottawa, ON | Co-op | Undergrad | [Apply](https://jobs.ashbyhq.com/solink/c973029a-83fa-449e-b4a9-0a1514165430/application?utm_source=aprameyak) | Oct 31 |
 | ↳ | Software Engineer Co-op, Agents | Remote (Canada) | Co-op | Undergrad | [Apply](https://jobs.ashbyhq.com/solink/8493613d-ea47-4182-ac0b-f5f24d11f49e/application?utm_source=aprameyak) | Oct 31 |
 | Tenet3 | Software Developer (Full Stack) Intern (Spring 2027) | Dayton, OH | Spring 2027 | Undergrad | [Apply](https://job-boards.greenhouse.io/tenet3/jobs/8878874002?utm_source=aprameyak) | Oct 31 |
-| Tevora | Cybersecurity Internship Winter 2027 - Enterprise Risk Management | Irvine, CA | Winter 2027 | Undergrad | [Apply](https://jobs.lever.co/tevora/6038cf01-750c-44dd-8f8d-86e20b22c73c?utm_source=aprameyak) | Oct 31 |
+| Tevora | Cybersecurity Internship Winter 2027 - Threat | Irvine, CA | Winter 2027 | Undergrad | [Apply](https://jobs.lever.co/tevora/1048eaf2-66b6-466d-bb59-8a75d7f5c968?utm_source=aprameyak) | Oct 31 |
+| ↳ | Cybersecurity Internship Winter 2027 - Enterprise Risk Management | Irvine, CA | Winter 2027 | Undergrad | [Apply](https://jobs.lever.co/tevora/6038cf01-750c-44dd-8f8d-86e20b22c73c?utm_source=aprameyak) | Oct 31 |
 | ↳ | Cybersecurity Internship Winter 2027 - Federal | Fairfax, VA | Winter 2027 | Undergrad | [Apply](https://jobs.lever.co/tevora/6d569b10-339d-4b86-9ae1-17ee462948a1?utm_source=aprameyak) | Oct 31 |
 | ↳ | Cybersecurity Internship Winter 2027 - Healthcare | Irvine, CA | Winter 2027 | Undergrad | [Apply](https://jobs.lever.co/tevora/8732b469-4b50-4d5f-b75f-cee074ebfb22?utm_source=aprameyak) | Oct 31 |
 | ↳ | Cybersecurity Internship Winter 2027 - International Organization for Standardization (ISO) | Irvine, CA | Winter 2027 | Undergrad | [Apply](https://jobs.lever.co/tevora/461e8bec-806c-4de1-8ace-0f0246b06def?utm_source=aprameyak) | Oct 31 |
@@ -1563,6 +1564,7 @@
 | Johnson & Johnson | Software Engineering Co-Op | Cincinnati, OH | Co-op | Undergrad | [Apply](https://jj.wd5.myworkdayjobs.com/jj/job/Cincinnati-Ohio-United-States-of-America/Software-Engineering-Co-Op--Spring-2027_R-095741?utm_source=aprameyak) | Aug 29 |
 | ↳ | Data Science Co-Op | Cincinnati, OH | Co-op | Undergrad | [Apply](https://jj.wd5.myworkdayjobs.com/jj/job/Cincinnati-Ohio-United-States-of-America/Data-Science-Co-Op--Spring-2027_R-095743?utm_source=aprameyak) | Aug 29 |
 | fab2 | Automation Software Engineering Intern | <details><summary>**2 locations**</summary>Austin, TX</br>San Francisco, CA</details> | Winter 2027 | Undergrad | [Apply](https://jobs.ashbyhq.com/Fab2/f38b33e7-149e-45b2-b03f-fb8c1b437765?utm_source=aprameyak) | Aug 28 |
+| NVIDIA | NVIDIA Spring 2027 Internships: Developer and Performance Technology | Santa Clara, CA | Spring 2027 | Undergrad | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/NVIDIA-Spring-2027-Internships--Developer-and-Performance-Technology_JR2023499?utm_source=aprameyak) | Aug 28 |
 | Specter Aerospace | Full Stack Developer Co-op | <details><summary>**2 locations**</summary>Boston, MA</br>Peabody, MA</details> | Co-op | Undergrad | [Apply](https://specteraerospace.bamboohr.com/careers/122/) | Aug 28 |
 | Skyworks | Power Amplifier IC Design Co-op | Irvine, CA | Spring 2027 | Masters; PhD | [Apply](https://careers.skyworksinc.com/job/Irvine-Power-Amplifier-IC-Design-Co-Op-(WinterSpring-2027)-CA-92617/1423918700/?ats=successfactors) | Aug 27 |
 | Brunswick | Mercury Marine: Power BI/Ops Analytics Co-op | Fond du Lac, WI | Co-op | Undergrad | [Apply](https://brunswick.wd1.myworkdayjobs.com/en-US/search/job/Fond-du-Lac-WI/Mercury-Marine--Power-BI-Ops-Analytics-Co-op_JR-051236?utm_source=aprameyak) | Aug 25 |
