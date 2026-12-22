@@ -2198,6 +2198,8 @@ def scrape_oracle(company, host, site_number, keywords=None):
                 time.sleep(0.2)
             except Exception as e:
                 print(f'  [{company}] Oracle error ({search_term}): {e}')
+                if isinstance(e, requests.ConnectionError):
+                    return jobs
                 break
 
     return jobs
@@ -2495,6 +2497,8 @@ def scrape_icims(company, host, keywords=None):
                 time.sleep(0.15)
             except Exception as e:
                 print(f'  [{company}] iCIMS error for "{keyword}" page {page}: {e}')
+                if isinstance(e, requests.ConnectionError):
+                    return jobs
                 break
 
     return jobs
@@ -2596,6 +2600,8 @@ def scrape_avature(company, portal, keywords=None):
             time.sleep(0.2)
         except Exception as e:
             print(f'  [{company}] Avature error for "{keyword}": {e}')
+            if isinstance(e, requests.ConnectionError):
+                return jobs
 
     return jobs
 
