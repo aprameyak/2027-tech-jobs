@@ -1,11 +1,13 @@
 # 🎓 New Grad 2027
 
-3516 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+3518 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| CapTech Consulting | Data Engineering Associate Consultant (Graduating Dec 2026 - Summer 2027) | Richmond, VA | Summer 2027 | Undergrad | [Apply](https://jobs.smartrecruiters.com/CapTechConsulting/744000168303097?utm_source=aprameyak) | Dec 22 |
+| SAIC | Junior Software Engineer | Reston, VA |  | Undergrad | [Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620148?utm_source=aprameyak) | Dec 22 |
 | Greenwood Village South | Data Engineering Associate | Des Moines, IA |  | Undergrad | [Apply](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/42985?utm_source=aprameyak) | Dec 21 |
 | Hard Rock Digital | QA Automation Engineer - Quantitative Sports | Remote (US) |  | Undergrad | [Apply](https://hardrockdigital.recruitee.com/o/qa-automation-engineer-quantitative-sports) | Dec 21 |
 | ION Group | Product Management Analyst, 2027 Leadership Development Program, Uniondale | Uniondale, NY |  | Undergrad | [Apply](https://jobs.lever.co/ion/47f3dd5c-a704-4682-a65e-db6454d02836?utm_source=aprameyak) | Dec 21 |
