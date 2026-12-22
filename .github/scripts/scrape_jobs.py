@@ -1479,13 +1479,24 @@ def with_aprameyak_utm(url):
     except Exception:
         return url
 
+def clean_job_text(job):
+    return {
+        **job,
+        'title': ' '.join(_html.unescape(job['title']).split()),
+        'company': ' '.join(_html.unescape(job['company']).split()),
+    }
+
+
 def build_entry(job):
+    job = clean_job_text(job)
     listing_type, season = infer_listing_type(job['title'])
     education = infer_education_level(job['title'])
     location = normalize_location(job.get('location', ''))
     table = table_for_listing(listing_type, season)
     title_l = job['title'].lower()
     claude_table = _board_cache.get(title_l)
+    if claude_table == 'summer' and season in ('Spring 2027', 'Winter 2027') and 'summer' not in title_l:
+        claude_table = 'offcycle'
     if claude_table in ('summer', 'offcycle', 'newgrad'):
         table = claude_table
         if table == 'summer':
@@ -1534,6 +1545,7 @@ def build_entry(job):
 
 def add_job_directly(job, listings_file, rebuild=True):
     try:
+        job = clean_job_text(job)
         listing_type, season = infer_listing_type(job['title'])
         education = infer_education_level(job['title'])
         location = normalize_location(job.get('location', ''))
@@ -1541,6 +1553,8 @@ def add_job_directly(job, listings_file, rebuild=True):
         table = table_for_listing(listing_type, season)
         tl = job['title'].lower()
         claude_table = _board_cache.get(tl)
+        if claude_table == 'summer' and season in ('Spring 2027', 'Winter 2027') and 'summer' not in tl:
+            claude_table = 'offcycle'
         if claude_table in ('summer', 'offcycle', 'newgrad'):
             table = claude_table
             if table == 'summer':
