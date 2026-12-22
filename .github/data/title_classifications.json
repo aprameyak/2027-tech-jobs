@@ -4331,8 +4331,9 @@
   },
   "mission integration lead": {
     "t": false,
-    "c": "stale",
-    "v": ""
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
   },
   "mission operations engineer": {
     "t": true,
@@ -31625,9 +31626,10 @@
     "b": "s"
   },
   "principal engineer, online systems": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
     "b": "s"
   },
   "principal machine learning engineer, ads delivery": {
