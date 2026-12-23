@@ -197931,5 +197931,18 @@
     "c": "high",
     "v": "cs-is-v4",
     "a": 0
+  },
+  "machine learning resident - xevyo - 12 month term": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "s"
+  },
+  "director, business development - u.s. air force": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
   }
 }
