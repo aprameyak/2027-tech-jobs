@@ -1,11 +1,13 @@
 # 🎓 New Grad 2027
 
-3526 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+3528 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| AbbVie | Stage d’été 2027 pour nouveaux diplômés | Montreal, QC |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017595064?utm_source=aprameyak) | Dec 22 |
+| Avery Dennison | Associate Product Manager, Media Solutions | Remote (US) |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/AveryDennison/744000168625859?utm_source=aprameyak) | Dec 22 |
 | CACI | Junior Cyber Security Engineer | Colorado Springs, CO |  | Undergrad | [Apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Colorado-Springs-CO-US/Junior-Cyber-Security-Engineer_336420?utm_source=aprameyak) | Dec 22 |
 | CapTech Consulting | Data Engineering Associate Consultant (Graduating Dec 2026 - Summer 2027) | Richmond, VA | Summer 2027 | Undergrad | [Apply](https://jobs.smartrecruiters.com/CapTechConsulting/744000168303097?utm_source=aprameyak) | Dec 22 |
 | Clera | Member of Technical Staff, Computer Vision | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/Clera/368e4aec-3e09-4648-91b9-d0888320e32b/application?utm_source=aprameyak) | Dec 22 |
