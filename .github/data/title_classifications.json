@@ -71296,8 +71296,10 @@
   },
   "2027 commercial leader program intern - therapeutics (mba)": {
     "t": false,
-    "c": "stale",
-    "v": ""
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "s"
   },
   "mission operator - entry level": {
     "t": false,
