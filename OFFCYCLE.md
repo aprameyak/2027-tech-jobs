@@ -1,11 +1,13 @@
 # 🔄 Off-Cycle Internships & Co-ops
 
-1654 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1656 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START offcycle -->
 
 | Company | Role | Location | Season / Term | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | ------------- | --------- | ---------------- | ----------- |
+| Sun Life | Student, Data Analyst (Summer-Fall 2027) | <details><summary>**3 locations**</summary>Waterloo, ON</br>Sun Life Toronto One York</br>Sun Life Montreal Metcalfe</details> | Fall 2027 | Undergrad | [Apply](https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313?utm_source=aprameyak) | Dec 23 |
+| ↳ | Student, Associate Software Engineer (Mainframe) (Winter 2027) | Waterloo, ON | Winter 2027 | Undergrad | [Apply](https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Associate-Software-Engineer--Winter-2027-_JR00127614?utm_source=aprameyak) | Dec 23 |
 | CDPHP | College Intern - Spring 2027 - Salesforce Administration | <details><summary>**6 locations**</summary>Rochester, United States</br>Buffalo, United States</br>Utica, United States</br>Dewitt, United States</br>Binghamton, United States</br>Albany, United States</details> | Spring 2027 | Undergrad | [Apply](https://lthc.wd1.myworkdayjobs.com/en-US/CDPHPCareers/job/Rochester/College-Intern---Spring-2027---Salesforce-Administration_JR104471-3?utm_source=aprameyak) | Dec 22 |
 | Encepta | Software Developer Co-op | Burnaby, BC | Co-op | Undergrad | [Apply](https://encepta.bamboohr.com/careers/189?utm_source=aprameyak) | Dec 22 |
 | ↳ | Data Architecture Co-op | Burnaby, BC | Co-op | Undergrad | [Apply](https://encepta.bamboohr.com/careers/190?utm_source=aprameyak) | Dec 22 |

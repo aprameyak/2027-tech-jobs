@@ -5,7 +5,7 @@ Tech internships, off-cycle roles, and new grad positions for 2027 in the US, Ca
 **Browse the searchable site:** [2027techjobs.aprameyakannan.com](https://2027techjobs.aprameyakannan.com/)
 
 - [☀️ Summer 2027 Internships](./SUMMER.md) (8280)
-- [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1654)
+- [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1656)
 - [🎓 New Grad 2027](./NEWGRAD.md) (3528)
 
 ## Legend
@@ -105,12 +105,14 @@ Showing newest **75** of **8280** listings · [View full table](./SUMMER.md)
 
 ## 🔄 Off-Cycle Internships & Co-ops
 
-Showing newest **75** of **1654** listings · [View full table](./OFFCYCLE.md)
+Showing newest **75** of **1656** listings · [View full table](./OFFCYCLE.md)
 
 <!-- TABLE_START offcycle -->
 
 | Company | Role | Location | Season / Term | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | ------------- | --------- | ---------------- | ----------- |
+| Sun Life | Student, Data Analyst (Summer-Fall 2027) | <details><summary>**3 locations**</summary>Waterloo, ON</br>Sun Life Toronto One York</br>Sun Life Montreal Metcalfe</details> | Fall 2027 | Undergrad | <a href="https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
+| ↳ | Student, Associate Software Engineer (Mainframe) (Winter 2027) | Waterloo, ON | Winter 2027 | Undergrad | <a href="https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Associate-Software-Engineer--Winter-2027-_JR00127614?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | CDPHP | College Intern - Spring 2027 - Salesforce Administration | <details><summary>**6 locations**</summary>Rochester, United States</br>Buffalo, United States</br>Utica, United States</br>Dewitt, United States</br>Binghamton, United States</br>Albany, United States</details> | Spring 2027 | Undergrad | <a href="https://lthc.wd1.myworkdayjobs.com/en-US/CDPHPCareers/job/Rochester/College-Intern---Spring-2027---Salesforce-Administration_JR104471-3?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | Encepta | Software Developer Co-op | Burnaby, BC | Co-op | Undergrad | <a href="https://encepta.bamboohr.com/careers/189?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | ↳ | Data Architecture Co-op | Burnaby, BC | Co-op | Undergrad | <a href="https://encepta.bamboohr.com/careers/190?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
@@ -184,8 +186,6 @@ Showing newest **75** of **1654** listings · [View full table](./OFFCYCLE.md)
 | Watts Water | Product Management Co-op, Jan-June 2027 | Menomonee Falls, WI | Co-op | Undergrad | <a href="https://wattswater.wd5.myworkdayjobs.com/en-US/external/job/Menomonee-Falls-WI/Product-Management-Co-op--Jan-June-2027_10017702-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | Axcelis | Data Scientist Co-op | Beverly, MA | Co-op | Undergrad | <a href="https://axcelis.wd1.myworkdayjobs.com/en-US/axcelis/job/Beverly-MA/Data-Scientist-Co-op_12184?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 | CDPHP | College Intern - AI Engineering | <details><summary>**6 locations**</summary>Rochester, NY</br>De Witt, NY</br>Utica, NY</br>Albany, NY</br>Binghamton, NY</br>Buffalo, NY</details> | Spring 2027 | Undergrad | <a href="https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
-| City of Philadelphia | Mixed Income Housing Intern | Philadelphia, PA | Spring 2027 | Undergrad | <a href="https://jobs.smartrecruiters.com/CityofPhiladelphia/744000167730049?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
-| Excellus BCBS | College Intern - Spring 2027 - AI Engineering (Multiple Openings Available) | <details><summary>**6 locations**</summary>Rochester, United States</br>Buffalo, United States</br>Utica, United States</br>Dewitt, United States</br>Binghamton, United States</br>Albany, United States</details> | Spring 2027 | Undergrad | <a href="https://lthc.wd1.myworkdayjobs.com/en-US/excellusbcbscareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463-2?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 10 |
 <!-- TABLE_END offcycle -->
 
 ## 🎓 New Grad 2027
