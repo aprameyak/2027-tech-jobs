@@ -1,11 +1,14 @@
 # 🔄 Off-Cycle Internships & Co-ops
 
-1656 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1659 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START offcycle -->
 
 | Company | Role | Location | Season / Term | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | ------------- | --------- | ---------------- | ----------- |
+| BDO Canada | Co-op or Intern, Cybersecurity - May 2027 | Toronto, ON | Co-op | Undergrad | [Apply](https://bdo.wd3.myworkdayjobs.com/en-US/BDO/job/Toronto---Wellington-St/Co-op-or-Intern--Cybersecurity---May-2027_JR7556?utm_source=aprameyak) | Dec 23 |
+| ↳ | Co-op or Intern, Functional Consulting (Business Applications & Application Engineering) - May 2027 | <details><summary>**3 locations**</summary>Toronto, ON</br>Calgary, AB</br>Ottawa, ON</details> | Co-op | Undergrad | [Apply](https://bdo.wd3.myworkdayjobs.com/en-US/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Functional-Consulting--Business-Applications---Application-Engineering----May-2027_JR7557?utm_source=aprameyak) | Dec 23 |
+| ↳ | Co-op or Intern, Technical Consulting (Data Engineering, DevOps Engineering, Full Stack Development) - May 2027 | <details><summary>**4 locations**</summary>Toronto, ON</br>Calgary, AB</br>Vancouver, BC</br>Ottawa, ON</details> | Co-op | Undergrad | [Apply](https://bdo.wd3.myworkdayjobs.com/en-US/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558?utm_source=aprameyak) | Dec 23 |
 | Sun Life | Student, Data Analyst (Summer-Fall 2027) | <details><summary>**3 locations**</summary>Waterloo, ON</br>Sun Life Toronto One York</br>Sun Life Montreal Metcalfe</details> | Fall 2027 | Undergrad | [Apply](https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313?utm_source=aprameyak) | Dec 23 |
 | ↳ | Student, Associate Software Engineer (Mainframe) (Winter 2027) | Waterloo, ON | Winter 2027 | Undergrad | [Apply](https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Associate-Software-Engineer--Winter-2027-_JR00127614?utm_source=aprameyak) | Dec 23 |
 | CDPHP | College Intern - Spring 2027 - Salesforce Administration | <details><summary>**6 locations**</summary>Rochester, United States</br>Buffalo, United States</br>Utica, United States</br>Dewitt, United States</br>Binghamton, United States</br>Albany, United States</details> | Spring 2027 | Undergrad | [Apply](https://lthc.wd1.myworkdayjobs.com/en-US/CDPHPCareers/job/Rochester/College-Intern---Spring-2027---Salesforce-Administration_JR104471-3?utm_source=aprameyak) | Dec 22 |

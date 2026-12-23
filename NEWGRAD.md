@@ -1,12 +1,21 @@
 # 🎓 New Grad 2027
 
-3530 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+3539 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| Cognitiv | Machine Learning Engineer, Features: New Grad (2027) | San Mateo, CA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/cognitiv/jobs/4567394009?utm_source=aprameyak) | Dec 23 |
+| Credence | ServiceNow Developer | McLean, VA |  | Undergrad | [Apply](https://apply.workable.com/credence/j/1C67F03F8C/) | Dec 23 |
+| Databricks | AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027) | <details><summary>**2 locations**</summary>New York, NY</br>San Francisco, CA</details> |  | PhD | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) | Dec 23 |
+| Datalab USA | Production Programmer - Entry Level SQL Developer 122326 | Germantown, MD |  | Undergrad | [Apply](https://jobs.lever.co/datalabusa/48aee321-77e5-41f2-b847-06274c190c28?utm_source=aprameyak) | Dec 23 |
 | Marvell Technology | Accelerated Computing Solutions Analyst - Early Career | Santa Clara, CA |  | Undergrad | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/marvellcareers/job/Santa-Clara-CA/Accelerated-Computing-Solutions-Analyst---Early-Career_2601165-1?utm_source=aprameyak) | Dec 23 |
+| National Interstate Insurance | Associate Data Scientist - 2027 Graduate Development Program | Richfield, OH | Spring 2027 | Undergrad | [Apply](https://gaig.wd1.myworkdayjobs.com/en-US/National_Interstate_External/job/Richfield-OH-USA/Associate-Data-Scientist---2027-Graduate-Development-Program_R10019?utm_source=aprameyak) | Dec 23 |
+| Saalex | Full Stack/Backend Developer | Reston, VA |  | Undergrad | [Apply](https://apply.workable.com/saalex/j/670F783B3B/) | Dec 23 |
+| ↳ | Model Context Protocol (MCP) Developer | Reston, VA |  | Undergrad | [Apply](https://apply.workable.com/saalex/j/5FE7901247/) | Dec 23 |
+| SHI International | Associate Solutions Engineer - AI | Piscataway, NJ |  | Undergrad | [Apply](https://shi.wd12.myworkdayjobs.com/en-US/shicareers/job/Piscataway-NJ-USA/Associate-Solutions-Engineer---AI_JR4065?utm_source=aprameyak) | Dec 23 |
+| Smiths Detection Group | Customer Reliability Engineer or Technical Specialist (Entry-Level) | Pasadena, TX |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/SmithsGroup2/744000168798308?utm_source=aprameyak) | Dec 23 |
 | Vantor 🇺🇸 | Junior DevSecOps Engineer (TS/SCI) | Herndon, VA |  | Undergrad | [Apply](https://maxar.wd1.myworkdayjobs.com/en-US/Vantor/job/Herndon-VA/Junior-DevSecOps-Engineer--TS-SCI-_R25037-3?utm_source=aprameyak) | Dec 23 |
 | AbbVie | Stage d’été 2027 pour nouveaux diplômés | Montreal, QC |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017595064?utm_source=aprameyak) | Dec 22 |
 | Avery Dennison | Associate Product Manager, Media Solutions | Remote (US) |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/AveryDennison/744000168625859?utm_source=aprameyak) | Dec 22 |
