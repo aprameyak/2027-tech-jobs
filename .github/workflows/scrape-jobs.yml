@@ -112,11 +112,10 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
-      max-parallel: 1
       matrix:
-        shard: [0, 1, 2]
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
     concurrency:
-      group: scrape-workday-cxs
+      group: scrape-workday-cxs-${{ matrix.shard }}
       cancel-in-progress: false
     permissions:
       contents: write
@@ -135,7 +134,7 @@ jobs:
           BOARD_GROUP: workday
           WORKDAY_MAX_WORKERS: '2'
           WORKDAY_SHARD: ${{ matrix.shard }}
-          WORKDAY_SHARD_COUNT: '3'
+          WORKDAY_SHARD_COUNT: '8'
           WORKDAY_TIME_BUDGET_SEC: '2700'
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           PRIORITY_ALERT_WEBHOOK_URL: ${{ secrets.PRIORITY_ALERT_WEBHOOK_URL }}
