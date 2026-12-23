@@ -1,11 +1,19 @@
 # ☀️ Summer 2027 Internships
 
-8280 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+8288 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
+| Genentech | 2027 Summer Intern - Computational Biology and Medicine (gRED) | South San Francisco, CA | Undergrad | [Apply](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Biology-and-Medicine--gRED-_202612-132617?utm_source=aprameyak) | Dec 23 |
+| ↳ | 2027 Summer Intern - BioAnalytical Sciences / RBIO Project Management & AI Operations | South San Francisco, CA | Undergrad | [Apply](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1?utm_source=aprameyak) | Dec 23 |
+| ↳ | 2027 Summer Intern - Functional Genomics | South San Francisco, CA | Undergrad | [Apply](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Functional-Genomics_202612-132769?utm_source=aprameyak) | Dec 23 |
+| General Dynamics Information Technology | Technical Intern (Seasonal) | Falls Church, VA | Undergrad | [Apply](https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-VA-Falls-Church/Technical-Intern--Seasonal-_RQ230257-3?utm_source=aprameyak) | Dec 23 |
+| ↳ | GDIT Summer Internship Program – Summer 2027 Data Analytics Associate Internship | Falls Church, VA | Undergrad | [Apply](https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1?utm_source=aprameyak) | Dec 23 |
+| ↳ | Technical Intern (Seasonal) | Falls Church, VA | Undergrad | [Apply](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Falls-Church/Technical-Intern--Seasonal-_RQ230257?utm_source=aprameyak) | Dec 23 |
+| Kontoor Brands | Summer Intern, Information Security | Greensboro, NC | Undergrad | [Apply](https://kbi.wd5.myworkdayjobs.com/en-US/Kontoor/job/Greensboro-NC/Summer-Intern--Information-Security_R-20261218-0014?utm_source=aprameyak) | Dec 23 |
+| Sompo International Holdings | Cyber Underwriting Intern | <details><summary>**3 locations**</summary>New York, NY</br>San Francisco, CA</br>Chicago, IL</details> | Undergrad | [Apply](https://endurance.wd103.myworkdayjobs.com/en-US/SompoInternational/job/New-York-City-New-York/Cyber-Underwriting-Intern_R4660?utm_source=aprameyak) | Dec 23 |
 | AccuWeather | Forecasting Intern, State College, PA | State College, PA | Undergrad | [Apply](https://job-boards.greenhouse.io/accuweather/jobs/8509829?utm_source=aprameyak) | Dec 22 |
 | AeroVironment | Software Engineering Intern | Moorpark, CA | Undergrad | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Moorpark-CA/Software-Engineering-Intern_8620?utm_source=aprameyak) | Dec 22 |
 | ↳ | Software Engineering Intern - Underwater Robotics | Pottstown, PA | Undergrad | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626?utm_source=aprameyak) | Dec 22 |
