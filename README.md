@@ -4,9 +4,9 @@ Tech internships, off-cycle roles, and new grad positions for 2027 in the US, Ca
 
 **Browse the searchable site:** [2027techjobs.aprameyakannan.com](https://2027techjobs.aprameyakannan.com/)
 
-- [☀️ Summer 2027 Internships](./SUMMER.md) (8288)
+- [☀️ Summer 2027 Internships](./SUMMER.md) (8292)
 - [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1656)
-- [🎓 New Grad 2027](./NEWGRAD.md) (3529)
+- [🎓 New Grad 2027](./NEWGRAD.md) (3530)
 
 ## Legend
 
@@ -20,7 +20,7 @@ Found a role we're missing? [Open an issue](https://github.com/aprameyak/2027-te
 
 ## ☀️ Summer 2027 Internships
 
-Showing newest **75** of **8288** listings · [View full table](./SUMMER.md)
+Showing newest **75** of **8292** listings · [View full table](./SUMMER.md)
 
 <!-- TABLE_START summer -->
 
@@ -32,8 +32,12 @@ Showing newest **75** of **8288** listings · [View full table](./SUMMER.md)
 | General Dynamics Information Technology | Technical Intern (Seasonal) | Falls Church, VA | Undergrad | <a href="https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-VA-Falls-Church/Technical-Intern--Seasonal-_RQ230257-3?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | ↳ | GDIT Summer Internship Program – Summer 2027 Data Analytics Associate Internship | Falls Church, VA | Undergrad | <a href="https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | ↳ | Technical Intern (Seasonal) | Falls Church, VA | Undergrad | <a href="https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Falls-Church/Technical-Intern--Seasonal-_RQ230257?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
+| Idaho National Laboratory | Research Excellence Student Programs Intern - Summer 2027 | Idaho Falls, ID | Masters | <a href="https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/intern/job/2573?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | Kontoor Brands | Summer Intern, Information Security | Greensboro, NC | Undergrad | <a href="https://kbi.wd5.myworkdayjobs.com/en-US/Kontoor/job/Greensboro-NC/Summer-Intern--Information-Security_R-20261218-0014?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
+| Ryan | Summer 2027 Intern, Business Solutions | Vancouver, BC | Undergrad | <a href="https://ryan.wd1.myworkdayjobs.com/en-US/RyanCareers/job/Mississauga/Summer-2027-Intern--Business-Solutions_R0020837-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
+| Samsung | Business Innovation Intern | Plano, TX | Undergrad | <a href="https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Business-Innovation-Intern_R122891?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | Sompo International Holdings | Cyber Underwriting Intern | <details><summary>**3 locations**</summary>New York, NY</br>San Francisco, CA</br>Chicago, IL</details> | Undergrad | <a href="https://endurance.wd103.myworkdayjobs.com/en-US/SompoInternational/job/New-York-City-New-York/Cyber-Underwriting-Intern_R4660?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
+| Tencent | Researcher Intern | Palo Alto, CA | Undergrad | <a href="https://tencent.wd1.myworkdayjobs.com/en-US/tencent_careers/job/US-California-Palo-Alto/Researcher-Intern_R108545-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | AccuWeather | Forecasting Intern, State College, PA | State College, PA | Undergrad | <a href="https://job-boards.greenhouse.io/accuweather/jobs/8509829?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | AeroVironment | Software Engineering Intern | Moorpark, CA | Undergrad | <a href="https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Moorpark-CA/Software-Engineering-Intern_8620?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | ↳ | Software Engineering Intern - Underwater Robotics | Pottstown, PA | Undergrad | <a href="https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
@@ -97,10 +101,6 @@ Showing newest **75** of **8288** listings · [View full table](./SUMMER.md)
 | Centerfield | Software Engineer Intern (6-Month) | Los Angeles, CA | Undergrad | <a href="https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | Copart | Software Engineering Intern | Dallas, TX | Undergrad | <a href="https://copart.wd12.myworkdayjobs.com/en-US/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | GE Vernova | GE Vernova Manufacturing Systems & SAP Integration Internship - Summer 2027 | Charleroi USA | Masters | <a href="https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Charleroi-USA/GE-Vernova-Manufacturing-Systems---SAP-Integration-Internship---Summer-2027_R5059709-2?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
-| ↳ | GE Vernova Hermes_MES_Implementation Internship - Summer 2027 | Charleroi USA | Undergrad | <a href="https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Charleroi-USA/GE-Vernova-Hermes-MES-Implementation-Internship---Summer-2027_R5059703-2?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
-| ↳ | GE Vernova Engineering Automation Internship - Summer 2027 | Charleroi USA | Undergrad | <a href="https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Charleroi-USA/GE-Vernova-Engineering-Automation-Internship---Summer-2027_R5059697-2?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
-| ↳ | GE Vernova Manufacturing Quality & Digital Work Instructions Internship - Summer 2027 | Charleroi USA | Undergrad | <a href="https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Charleroi-USA/GE-Vernova-Manufacturing-Quality---Digital-Work-Instructions-Internship---Summer-2027_R5059702-2?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
-| ↳ | GE Vernova MES Implementation & Manufacturing Data Internship - Summer 2027 | Charleroi USA | Undergrad | <a href="https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Charleroi-USA/GE-Vernova-MES-Implementation---Manufacturing-Data-Internship---Summer-2027_R5059700-2?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 <!-- TABLE_END summer -->
 
 ## 🔄 Off-Cycle Internships & Co-ops
@@ -190,13 +190,14 @@ Showing newest **75** of **1656** listings · [View full table](./OFFCYCLE.md)
 
 ## 🎓 New Grad 2027
 
-Showing newest **75** of **3529** listings · [View full table](./NEWGRAD.md)
+Showing newest **75** of **3530** listings · [View full table](./NEWGRAD.md)
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
 | Marvell Technology | Accelerated Computing Solutions Analyst - Early Career | Santa Clara, CA |  | Undergrad | <a href="https://marvell.wd1.myworkdayjobs.com/en-US/marvellcareers/job/Santa-Clara-CA/Accelerated-Computing-Solutions-Analyst---Early-Career_2601165-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
+| Vantor 🇺🇸 | Junior DevSecOps Engineer (TS/SCI) | Herndon, VA |  | Undergrad | <a href="https://maxar.wd1.myworkdayjobs.com/en-US/Vantor/job/Herndon-VA/Junior-DevSecOps-Engineer--TS-SCI-_R25037-3?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | AbbVie | Stage d’été 2027 pour nouveaux diplômés | Montreal, QC |  | Undergrad | <a href="https://jobs.smartrecruiters.com/AbbVie/3743990017595064?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | Avery Dennison | Associate Product Manager, Media Solutions | Remote (US) |  | Undergrad | <a href="https://jobs.smartrecruiters.com/AveryDennison/744000168625859?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | CACI | Junior Cyber Security Engineer | Colorado Springs, CO |  | Undergrad | <a href="https://caci.wd1.myworkdayjobs.com/en-US/external/job/Colorado-Springs-CO-US/Junior-Cyber-Security-Engineer_336420?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
@@ -270,7 +271,6 @@ Showing newest **75** of **3529** listings · [View full table](./NEWGRAD.md)
 | Vals AI | Member of Technical Staff - Research, AI Safety | San Francisco, CA |  | Undergrad | <a href="https://jobs.ashbyhq.com/vals-ai/c39f98f0-8286-4313-9189-a917f5027b7b/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | ↳ | Member of Technical Staff - Research, Cyber | San Francisco, CA |  | Undergrad | <a href="https://jobs.ashbyhq.com/vals-ai/01fd3303-90a1-45a2-8fca-2e7e4e93f3b7/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | Williams | Accelerated Engineering Development Track - April 2027 Cohort | <details><summary>**2 locations**</summary>OK Tulsa - Headquarters, United States</br>Relocation Eligible, United States</details> |  | Undergrad | <a href="https://williams.wd5.myworkdayjobs.com/en-US/External/job/OK-Tulsa---Headquarters/Accelerated-Engineering-Development-Track----April-2027-Cohort_R112765?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| World Mechanics | Research Scientist (Fundamental Interpretability) | San Francisco, CA |  | Undergrad | <a href="https://jobs.ashbyhq.com/worldmechanics/20d9942a-77ea-4c24-919c-7005e8e4dc06/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 <!-- TABLE_END newgrad -->
 
 ## License

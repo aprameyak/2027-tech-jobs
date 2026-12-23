@@ -1,12 +1,13 @@
 # 🎓 New Grad 2027
 
-3529 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+3530 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
 | Marvell Technology | Accelerated Computing Solutions Analyst - Early Career | Santa Clara, CA |  | Undergrad | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/marvellcareers/job/Santa-Clara-CA/Accelerated-Computing-Solutions-Analyst---Early-Career_2601165-1?utm_source=aprameyak) | Dec 23 |
+| Vantor 🇺🇸 | Junior DevSecOps Engineer (TS/SCI) | Herndon, VA |  | Undergrad | [Apply](https://maxar.wd1.myworkdayjobs.com/en-US/Vantor/job/Herndon-VA/Junior-DevSecOps-Engineer--TS-SCI-_R25037-3?utm_source=aprameyak) | Dec 23 |
 | AbbVie | Stage d’été 2027 pour nouveaux diplômés | Montreal, QC |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017595064?utm_source=aprameyak) | Dec 22 |
 | Avery Dennison | Associate Product Manager, Media Solutions | Remote (US) |  | Undergrad | [Apply](https://jobs.smartrecruiters.com/AveryDennison/744000168625859?utm_source=aprameyak) | Dec 22 |
 | CACI | Junior Cyber Security Engineer | Colorado Springs, CO |  | Undergrad | [Apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Colorado-Springs-CO-US/Junior-Cyber-Security-Engineer_336420?utm_source=aprameyak) | Dec 22 |

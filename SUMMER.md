@@ -1,6 +1,6 @@
 # ☀️ Summer 2027 Internships
 
-8288 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+8292 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
@@ -12,8 +12,12 @@
 | General Dynamics Information Technology | Technical Intern (Seasonal) | Falls Church, VA | Undergrad | [Apply](https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-VA-Falls-Church/Technical-Intern--Seasonal-_RQ230257-3?utm_source=aprameyak) | Dec 23 |
 | ↳ | GDIT Summer Internship Program – Summer 2027 Data Analytics Associate Internship | Falls Church, VA | Undergrad | [Apply](https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1?utm_source=aprameyak) | Dec 23 |
 | ↳ | Technical Intern (Seasonal) | Falls Church, VA | Undergrad | [Apply](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Falls-Church/Technical-Intern--Seasonal-_RQ230257?utm_source=aprameyak) | Dec 23 |
+| Idaho National Laboratory | Research Excellence Student Programs Intern - Summer 2027 | Idaho Falls, ID | Masters | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/intern/job/2573?utm_source=aprameyak) | Dec 23 |
 | Kontoor Brands | Summer Intern, Information Security | Greensboro, NC | Undergrad | [Apply](https://kbi.wd5.myworkdayjobs.com/en-US/Kontoor/job/Greensboro-NC/Summer-Intern--Information-Security_R-20261218-0014?utm_source=aprameyak) | Dec 23 |
+| Ryan | Summer 2027 Intern, Business Solutions | Vancouver, BC | Undergrad | [Apply](https://ryan.wd1.myworkdayjobs.com/en-US/RyanCareers/job/Mississauga/Summer-2027-Intern--Business-Solutions_R0020837-1?utm_source=aprameyak) | Dec 23 |
+| Samsung | Business Innovation Intern | Plano, TX | Undergrad | [Apply](https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Business-Innovation-Intern_R122891?utm_source=aprameyak) | Dec 23 |
 | Sompo International Holdings | Cyber Underwriting Intern | <details><summary>**3 locations**</summary>New York, NY</br>San Francisco, CA</br>Chicago, IL</details> | Undergrad | [Apply](https://endurance.wd103.myworkdayjobs.com/en-US/SompoInternational/job/New-York-City-New-York/Cyber-Underwriting-Intern_R4660?utm_source=aprameyak) | Dec 23 |
+| Tencent | Researcher Intern | Palo Alto, CA | Undergrad | [Apply](https://tencent.wd1.myworkdayjobs.com/en-US/tencent_careers/job/US-California-Palo-Alto/Researcher-Intern_R108545-1?utm_source=aprameyak) | Dec 23 |
 | AccuWeather | Forecasting Intern, State College, PA | State College, PA | Undergrad | [Apply](https://job-boards.greenhouse.io/accuweather/jobs/8509829?utm_source=aprameyak) | Dec 22 |
 | AeroVironment | Software Engineering Intern | Moorpark, CA | Undergrad | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Moorpark-CA/Software-Engineering-Intern_8620?utm_source=aprameyak) | Dec 22 |
 | ↳ | Software Engineering Intern - Underwater Robotics | Pottstown, PA | Undergrad | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626?utm_source=aprameyak) | Dec 22 |
