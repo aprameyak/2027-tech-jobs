@@ -65095,10 +65095,11 @@
     "a": 0
   },
   "accelerated computing solutions analyst - early career": {
-    "t": false,
-    "c": "stale",
-    "v": "",
-    "a": 0
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "n"
   },
   "marketing intern": {
     "t": false,
