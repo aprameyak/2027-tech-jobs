@@ -48,6 +48,18 @@ class UsLocationTests(unittest.TestCase):
         ):
             self.assertTrue(is_us_location(loc), loc)
 
+    def test_empty_and_explicit_non_us_marker_are_rejected(self):
+        for loc in ('', '   ', None, 'Plano [non-us:CA]'):
+            self.assertFalse(is_us_location(loc), loc)
+
+    def test_city_and_state_abbreviations_are_us(self):
+        for loc in ('Austin, TX', 'Seattle, WA', 'Boston, MA, USA'):
+            self.assertTrue(is_us_location(loc), loc)
+
+    def test_remote_outside_north_america_is_rejected(self):
+        for loc in ('Remote - India', 'Remote, UK', 'Remote (Germany)'):
+            self.assertFalse(is_us_location(loc), loc)
+
     def test_structured_country_wins(self):
         self.assertTrue(is_us_location(location_from_structured('Hybrid', 'United States')))
         self.assertTrue(is_us_location(location_from_structured('Somewhere', 'US')))
