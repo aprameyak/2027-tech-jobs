@@ -4,7 +4,7 @@ Tech internships, off-cycle roles, and new grad positions for 2027 in the US, Ca
 
 **Browse the searchable site:** [2027techjobs.aprameyakannan.com](https://2027techjobs.aprameyakannan.com/)
 
-- [☀️ Summer 2027 Internships](./SUMMER.md) (8346)
+- [☀️ Summer 2027 Internships](./SUMMER.md) (8347)
 - [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1663)
 - [🎓 New Grad 2027](./NEWGRAD.md) (3549)
 
@@ -20,7 +20,7 @@ Found a role we're missing? [Open an issue](https://github.com/aprameyak/2027-te
 
 ## ☀️ Summer 2027 Internships
 
-Showing newest **75** of **8346** listings · [View full table](./SUMMER.md)
+Showing newest **75** of **8347** listings · [View full table](./SUMMER.md)
 
 <!-- TABLE_START summer -->
 
@@ -32,6 +32,7 @@ Showing newest **75** of **8346** listings · [View full table](./SUMMER.md)
 | Amazon | Security Engineer Internship – 2027 (US) | Seattle, WA | Undergrad | <a href="https://www.amazon.jobs/en/jobs/10557133/security-engineer-internship-2027-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | ↳ | 2027 Quantum Science Internship - PhD, Quantum Technologies team | Pasadena, CA | PhD | <a href="https://www.amazon.jobs/en/jobs/10556930/2027-quantum-science-internship-phd-quantum-technologies-team"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | ↳ | 2027 Quantum Science Internship - Masters, Quantum Technologies team | Pasadena, CA | Masters | <a href="https://www.amazon.jobs/en/jobs/10598841/2027-quantum-science-internship-masters-quantum-technologies-team"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
+| ↳ | 2027 Data Science Internship - United States, PhD or Masters Student | Seattle, WA | Masters | <a href="https://www.amazon.jobs/en/jobs/10556927/2027-data-science-internship-united-states-phd-or-masters-student"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | Amcor | Automation Intern | RPSNA Evansville, IN | Undergrad | <a href="https://amcor.wd5.myworkdayjobs.com/en-US/amcor_external_career_site/job/RPSNA-Evansville-EVV-IN/Automation-Intern_REQ_99463?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | Analog Devices | Product Applications Intern | <details><summary>**3 locations**</summary>Wilmington, MA</br>San Jose, CA</br>Durham, NC</details> | Undergrad | <a href="https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Product-Applications-Intern_R266140?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | ASML | Internship - Sustaining Operations & Digital Solutions Specialist | Chandler, AZ | Undergrad | <a href="https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/Chandler-AZ-USA/Internship---Sustaining-Operations---Digital-Solutions-Specialist_J-00357869?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
@@ -100,7 +101,6 @@ Showing newest **75** of **8346** listings · [View full table](./SUMMER.md)
 | AirCapture | Technical Program Management Intern | Berkeley, CA | Undergrad | <a href="https://job-boards.greenhouse.io/aircapture/jobs/4737862006?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | Amentum | Intern - Software Engineer Summer Intern | Huntsville, AL | Undergrad | <a href="https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | American Family Insurance Group | Summer 2027 Intern - Mac Support & Administration | MA Boston | Undergrad | <a href="https://amfam.wd1.myworkdayjobs.com/en-US/Careers/job/WI-Madison/Summer-2027-Intern---Mac-Support---Administration_R39918?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
-| Amii | Machine Learning Resident - MTE Logistix / SMAC (12 month term) | Edmonton, AB | Undergrad | <a href="https://amii.bamboohr.com/careers/261?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 <!-- TABLE_END summer -->
 
 ## 🔄 Off-Cycle Internships & Co-ops
