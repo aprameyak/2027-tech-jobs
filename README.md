@@ -6,7 +6,7 @@ Tech internships, off-cycle roles, and new grad positions for 2027 in the US, Ca
 
 - [☀️ Summer 2027 Internships](./SUMMER.md) (8327)
 - [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1661)
-- [🎓 New Grad 2027](./NEWGRAD.md) (3543)
+- [🎓 New Grad 2027](./NEWGRAD.md) (3544)
 
 ## Legend
 
@@ -190,7 +190,7 @@ Showing newest **75** of **1661** listings · [View full table](./OFFCYCLE.md)
 
 ## 🎓 New Grad 2027
 
-Showing newest **75** of **3543** listings · [View full table](./NEWGRAD.md)
+Showing newest **75** of **3544** listings · [View full table](./NEWGRAD.md)
 
 <!-- TABLE_START newgrad -->
 
@@ -200,6 +200,7 @@ Showing newest **75** of **3543** listings · [View full table](./NEWGRAD.md)
 | ↳ | Cloud Developer – Junior - (Team 03) | Washington, DC |  | Undergrad | <a href="https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-DC-Washington/Cloud-Developer---Junior----Team-03-_R0179088?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | ↳ | Cloud Developer – Junior - (Team 03) | Washington, DC |  | Undergrad | <a href="https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-DC-Washington/Cloud-Developer---Junior----Team-03-_R0179089?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | ↳ | SW Developer - Junior (Team 09) | Washington, DC |  | Undergrad | <a href="https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-DC-Washington/SW-Developer---Junior--Team-09-_R0179086?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
+| Schnucks | Junior Full Stack Developer | Schnucks Store Support Center (Corporate Office), United States |  | Undergrad | <a href="https://schnucks.wd5.myworkdayjobs.com/en-US/SchnucksCareers/job/Schnucks-Store-Support-Center-Corporate-Office/Junior-Full-Stack-Developer_R-0045537?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | Cognitiv | Machine Learning Engineer, Features: New Grad (2027) | San Mateo, CA |  | Undergrad | <a href="https://job-boards.greenhouse.io/cognitiv/jobs/4567394009?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | Credence | ServiceNow Developer | McLean, VA |  | Undergrad | <a href="https://apply.workable.com/credence/j/1C67F03F8C/"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | Databricks | AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027) | <details><summary>**2 locations**</summary>New York, NY</br>San Francisco, CA</details> |  | PhD | <a href="https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
@@ -270,7 +271,6 @@ Showing newest **75** of **3543** listings · [View full table](./NEWGRAD.md)
 | ICF International | Full Stack Developer — Global Health & AI (REMOTE ROLE) | <details><summary>**2 locations**</summary>Rockville, MD</br>Reston, VA</details> |  | Undergrad | <a href="https://icf.wd5.myworkdayjobs.com/en-US/icfexternal_career_site/job/Rockville-MD/Full-Stack-Developer---Global-Health---AI--REMOTE-ROLE-_R2603381?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | Mubit | Member of Technical Staff, Research Systems | San Francisco, CA |  | Undergrad | <a href="https://jobs.ashbyhq.com/mubit/bc5db9c6-5856-4409-8a34-a10ee86f05cd/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | ↳ | Member of Technical Staff, Platform Research | San Francisco, CA |  | Undergrad | <a href="https://jobs.ashbyhq.com/mubit/519bd64c-0cff-47d8-acb0-6dd4dacd5c7b/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| Philo Labs | Founding Member of Technical Staff, Parallel Universes | San Francisco, CA |  | Undergrad | <a href="https://jobs.ashbyhq.com/philolabs/e42eb5f9-0324-43ec-88c8-1c940ff0ce66/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 <!-- TABLE_END newgrad -->
 
 ## License
