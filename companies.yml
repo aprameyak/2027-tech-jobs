@@ -17706,8 +17706,6 @@ careers_portal:
   host: "careers.medpace.com"
 - name: Noblis
   host: "careers.noblis.org"
-- name: Panasonic
-  host: "careers.na.panasonic.com"
 - name: Planview
   host: "careers.planview.com"
 - name: Publicis Groupe
