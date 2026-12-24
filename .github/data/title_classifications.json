@@ -198546,5 +198546,18 @@
     "c": "high",
     "v": "cs-is-v4",
     "a": 0
+  },
+  "sc32p2 information scientist - organic chemist": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "it security specialist": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "n"
   }
 }
