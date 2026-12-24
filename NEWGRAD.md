@@ -1,11 +1,15 @@
 # 🎓 New Grad 2027
 
-3539 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+3543 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| Amentum | SW Developer - Junior (Team 09) | Washington, DC |  | Undergrad | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-DC-Washington/SW-Developer---Junior--Team-09-_R0179083?utm_source=aprameyak) | Dec 24 |
+| ↳ | Cloud Developer – Junior - (Team 03) | Washington, DC |  | Undergrad | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-DC-Washington/Cloud-Developer---Junior----Team-03-_R0179088?utm_source=aprameyak) | Dec 24 |
+| ↳ | Cloud Developer – Junior - (Team 03) | Washington, DC |  | Undergrad | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-DC-Washington/Cloud-Developer---Junior----Team-03-_R0179089?utm_source=aprameyak) | Dec 24 |
+| ↳ | SW Developer - Junior (Team 09) | Washington, DC |  | Undergrad | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-DC-Washington/SW-Developer---Junior--Team-09-_R0179086?utm_source=aprameyak) | Dec 24 |
 | Cognitiv | Machine Learning Engineer, Features: New Grad (2027) | San Mateo, CA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/cognitiv/jobs/4567394009?utm_source=aprameyak) | Dec 23 |
 | Credence | ServiceNow Developer | McLean, VA |  | Undergrad | [Apply](https://apply.workable.com/credence/j/1C67F03F8C/) | Dec 23 |
 | Databricks | AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027) | <details><summary>**2 locations**</summary>New York, NY</br>San Francisco, CA</details> |  | PhD | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) | Dec 23 |

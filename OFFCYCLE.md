@@ -1,11 +1,13 @@
 # 🔄 Off-Cycle Internships & Co-ops
 
-1659 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1661 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START offcycle -->
 
 | Company | Role | Location | Season / Term | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | ------------- | --------- | ---------------- | ----------- |
+| Nexstar | Spring 2027 Unpaid Digital Intern | <details><summary>**2 locations**</summary>DC-Washington</br>2121 Wisconsin Ave NW (Nexstar-WDCW), United States</details> | Spring 2027 | Undergrad | [Apply](https://nexstar.wd5.myworkdayjobs.com/en-US/nexstar/job/DC-Washington2121-Wisconsin-Ave-NW-Nexstar-WDCW/Spring-2027-Unpaid-Digital-Intern_REQ-44017-1?utm_source=aprameyak) | Dec 24 |
+| Semtech | Salesforce QA & Data Analyst Co-Op | Burlington, ON | Co-op | Undergrad | [Apply](https://semtech.wd1.myworkdayjobs.com/en-US/SemtechCareers/job/CAN---Burlington-ON/Salesforce-QA---Data-Analyst-Co-Op_REQ3767?utm_source=aprameyak) | Dec 24 |
 | BDO Canada | Co-op or Intern, Cybersecurity - May 2027 | Toronto, ON | Co-op | Undergrad | [Apply](https://bdo.wd3.myworkdayjobs.com/en-US/BDO/job/Toronto---Wellington-St/Co-op-or-Intern--Cybersecurity---May-2027_JR7556?utm_source=aprameyak) | Dec 23 |
 | ↳ | Co-op or Intern, Functional Consulting (Business Applications & Application Engineering) - May 2027 | <details><summary>**3 locations**</summary>Toronto, ON</br>Calgary, AB</br>Ottawa, ON</details> | Co-op | Undergrad | [Apply](https://bdo.wd3.myworkdayjobs.com/en-US/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Functional-Consulting--Business-Applications---Application-Engineering----May-2027_JR7557?utm_source=aprameyak) | Dec 23 |
 | ↳ | Co-op or Intern, Technical Consulting (Data Engineering, DevOps Engineering, Full Stack Development) - May 2027 | <details><summary>**4 locations**</summary>Toronto, ON</br>Calgary, AB</br>Vancouver, BC</br>Ottawa, ON</details> | Co-op | Undergrad | [Apply](https://bdo.wd3.myworkdayjobs.com/en-US/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558?utm_source=aprameyak) | Dec 23 |
