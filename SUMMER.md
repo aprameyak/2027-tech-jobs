@@ -1,6 +1,6 @@
 # ☀️ Summer 2027 Internships
 
-8326 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+8327 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
@@ -13,6 +13,7 @@
 | CoServ | Systems Administrator Intern | Corinth, TX | Masters | [Apply](https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=67ca883c-ac9b-426a-be79-853b7f72abc1&utm_source=aprameyak) | Dec 24 |
 | Crane Co. | Operations Analyst Intern | Lynnwood, WA | Undergrad | [Apply](https://cranecompany.wd5.myworkdayjobs.com/en-US/Careers/job/Lynnwood-Washington/Operations-Analyst-Intern_JR103198?utm_source=aprameyak) | Dec 24 |
 | Evolve Technology | ML Engineer Intern, Edge AI & Model Optimization (Summer 27) | Waltham, MA | Undergrad | [Apply](https://apply.workable.com/evolv-technology/j/46D1F60503/) | Dec 24 |
+| Intuitive | AI Research Intern | Sunnyvale, CA | Undergrad | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000168821019?utm_source=aprameyak) | Dec 24 |
 | Samsung Research America | 2027 Summer Intern, Security Research Engineer (KNOX) | Mountain View, CA | Undergrad | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993554002?utm_source=aprameyak) | Dec 24 |
 | Silna Health | AI Deployment Analyst Intern | New York, NY | Undergrad | [Apply](https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?utm_source=aprameyak) | Dec 24 |
 | Weave | Data Engineer Intern | Weave - Headquarters (Lehi, UT) | Undergrad | [Apply](https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8/application?utm_source=aprameyak) | Dec 24 |

@@ -4,7 +4,7 @@ Tech internships, off-cycle roles, and new grad positions for 2027 in the US, Ca
 
 **Browse the searchable site:** [2027techjobs.aprameyakannan.com](https://2027techjobs.aprameyakannan.com/)
 
-- [☀️ Summer 2027 Internships](./SUMMER.md) (8326)
+- [☀️ Summer 2027 Internships](./SUMMER.md) (8327)
 - [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1661)
 - [🎓 New Grad 2027](./NEWGRAD.md) (3543)
 
@@ -20,7 +20,7 @@ Found a role we're missing? [Open an issue](https://github.com/aprameyak/2027-te
 
 ## ☀️ Summer 2027 Internships
 
-Showing newest **75** of **8326** listings · [View full table](./SUMMER.md)
+Showing newest **75** of **8327** listings · [View full table](./SUMMER.md)
 
 <!-- TABLE_START summer -->
 
@@ -33,6 +33,7 @@ Showing newest **75** of **8326** listings · [View full table](./SUMMER.md)
 | CoServ | Systems Administrator Intern | Corinth, TX | Masters | <a href="https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=67ca883c-ac9b-426a-be79-853b7f72abc1&utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | Crane Co. | Operations Analyst Intern | Lynnwood, WA | Undergrad | <a href="https://cranecompany.wd5.myworkdayjobs.com/en-US/Careers/job/Lynnwood-Washington/Operations-Analyst-Intern_JR103198?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | Evolve Technology | ML Engineer Intern, Edge AI & Model Optimization (Summer 27) | Waltham, MA | Undergrad | <a href="https://apply.workable.com/evolv-technology/j/46D1F60503/"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
+| Intuitive | AI Research Intern | Sunnyvale, CA | Undergrad | <a href="https://jobs.smartrecruiters.com/Intuitive/744000168821019?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | Samsung Research America | 2027 Summer Intern, Security Research Engineer (KNOX) | Mountain View, CA | Undergrad | <a href="https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993554002?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | Silna Health | AI Deployment Analyst Intern | New York, NY | Undergrad | <a href="https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | Weave | Data Engineer Intern | Weave - Headquarters (Lehi, UT) | Undergrad | <a href="https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
@@ -100,7 +101,6 @@ Showing newest **75** of **8326** listings · [View full table](./SUMMER.md)
 | Jonas Software | AI Software Engineering Intern | Markham, ON | Undergrad | <a href="https://talentmanagementsolution.wd3.myworkdayjobs.com/en-US/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI-Software-Engineering-Intern_R55999-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | Kodiak Robotics | Software Internships - General Application | Mountain View, CA | Undergrad | <a href="https://job-boards.greenhouse.io/kodiak/jobs/4560162009?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | ManTech | C++ Developer Intern | Remote (US) | Undergrad | <a href="https://careers.mantech.com/en_US/careers/JobDetail/C-Developer-Intern/67703"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
-| Medical Mutual of Ohio | IT 2027 Summer Internship | Cleveland, OH | Undergrad | <a href="https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail?opportunityId=0bd8d648-3a8e-4cf7-993d-ec3ba1175733&utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 <!-- TABLE_END summer -->
 
 ## 🔄 Off-Cycle Internships & Co-ops
