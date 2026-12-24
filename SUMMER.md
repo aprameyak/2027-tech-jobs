@@ -1,6 +1,6 @@
 # ☀️ Summer 2027 Internships
 
-8350 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+8351 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
@@ -16,6 +16,7 @@
 | ↳ | 2027 Applied Science Internship - Computer Vision - United States, PhD Student Science Recruiting | Seattle, WA | PhD | [Apply](https://www.amazon.jobs/en/jobs/10564601/2027-applied-science-internship-computer-vision-united-states-phd-student-science-recruiting) | Dec 24 |
 | ↳ | 2027 Applied Science Internship - Automated Reasoning - United States, PhD Student Science Recruiting, Automated Reasoning | Seattle, WA | PhD | [Apply](https://www.amazon.jobs/en/jobs/10552930/2027-applied-science-internship-automated-reasoning-united-states-phd-student-science-recruiting-automated-reasoning) | Dec 24 |
 | ↳ | 2027 Applied Science Internship - Recommender Systems/ Information Retrieval (Machine Learning) - United States, PhD Student Science Recruiting | Seattle, WA | PhD | [Apply](https://www.amazon.jobs/en/jobs/10564598/2027-applied-science-internship-recommender-systems-information-retrieval-machine-learning-united-states-phd-student-science-recruiting) | Dec 24 |
+| ↳ | 2027 Applied Science Internship - United States, PhD Student Science Recruiting Frontier AI & Robotics, Frontier AI & Robotics | San Francisco, CA | PhD | [Apply](https://www.amazon.jobs/en/jobs/10564600/2027-applied-science-internship-united-states-phd-student-science-recruiting-frontier-ai-robotics-frontier-ai-robotics) | Dec 24 |
 | Amcor | Automation Intern | RPSNA Evansville, IN | Undergrad | [Apply](https://amcor.wd5.myworkdayjobs.com/en-US/amcor_external_career_site/job/RPSNA-Evansville-EVV-IN/Automation-Intern_REQ_99463?utm_source=aprameyak) | Dec 24 |
 | Analog Devices | Product Applications Intern | <details><summary>**3 locations**</summary>Wilmington, MA</br>San Jose, CA</br>Durham, NC</details> | Undergrad | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Product-Applications-Intern_R266140?utm_source=aprameyak) | Dec 24 |
 | ASML | Internship - Sustaining Operations & Digital Solutions Specialist | Chandler, AZ | Undergrad | [Apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/Chandler-AZ-USA/Internship---Sustaining-Operations---Digital-Solutions-Specialist_J-00357869?utm_source=aprameyak) | Dec 24 |
