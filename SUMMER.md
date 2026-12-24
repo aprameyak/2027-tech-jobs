@@ -1,6 +1,6 @@
 # ☀️ Summer 2027 Internships
 
-8327 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+8335 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
@@ -9,13 +9,21 @@
 | Abridge | Research Scientist Intern | New York, NY | Undergrad | [Apply](https://jobs.ashbyhq.com/Abridge/6c83323b-1d45-4da2-aa14-962dfaab5ce6/application?utm_source=aprameyak) | Dec 24 |
 | Adobe | 2027 Intern - GTM AI Engineer Intern | San Jose, CA | Undergrad | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509?utm_source=aprameyak) | Dec 24 |
 | ↳ | 2027 Intern - GTM AI Product Management Intern | San Jose, CA | Undergrad | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510?utm_source=aprameyak) | Dec 24 |
+| Amcor | Automation Intern | RPSNA Evansville, IN | Undergrad | [Apply](https://amcor.wd5.myworkdayjobs.com/en-US/amcor_external_career_site/job/RPSNA-Evansville-EVV-IN/Automation-Intern_REQ_99463?utm_source=aprameyak) | Dec 24 |
 | Banner Engineering | Operations Program Analyst Intern | Minneapolis, MN | Undergrad | [Apply](https://recruiting.ultipro.com/ban1010/JobBoard/e9066a66-c3b9-e25c-d036-116705c05e46/OpportunityDetail?opportunityId=da9395ce-103d-472f-b15e-9f3970fc3a22&utm_source=aprameyak) | Dec 24 |
+| CME Group | Market Regulation - Data Investigations Intern - Summer 2027 | Chicago, IL | Undergrad | [Apply](https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Market-Regulation---Data-Investigations-Intern---Summer-2027_35165?utm_source=aprameyak) | Dec 24 |
 | CoServ | Systems Administrator Intern | Corinth, TX | Masters | [Apply](https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=67ca883c-ac9b-426a-be79-853b7f72abc1&utm_source=aprameyak) | Dec 24 |
 | Crane Co. | Operations Analyst Intern | Lynnwood, WA | Undergrad | [Apply](https://cranecompany.wd5.myworkdayjobs.com/en-US/Careers/job/Lynnwood-Washington/Operations-Analyst-Intern_JR103198?utm_source=aprameyak) | Dec 24 |
+| Cummins | Technical Information Systems Summer Internship Positions | Columbus, IN | Masters | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444488?utm_source=aprameyak) | Dec 24 |
+| ↳ | Information Technology Summer Internship Positions | Columbus, IN | Undergrad | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444402?utm_source=aprameyak) | Dec 24 |
 | Evolve Technology | ML Engineer Intern, Edge AI & Model Optimization (Summer 27) | Waltham, MA | Undergrad | [Apply](https://apply.workable.com/evolv-technology/j/46D1F60503/) | Dec 24 |
+| Genentech | 2027 Summer Intern - AI Foundational Research (AIBT, DELTA) | South San Francisco, CA | Undergrad | [Apply](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-Foundational-Research--AIBT--DELTA-_202612-132642-1?utm_source=aprameyak) | Dec 24 |
 | Intuitive | AI Research Intern | Sunnyvale, CA | Undergrad | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000168821019?utm_source=aprameyak) | Dec 24 |
 | Samsung Research America | 2027 Summer Intern, Security Research Engineer (KNOX) | Mountain View, CA | Undergrad | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993554002?utm_source=aprameyak) | Dec 24 |
+| Sierra Nevada Corp | AI Intern (Summer 2027) | Lone Tree, CO | Undergrad | [Apply](https://snc.wd1.myworkdayjobs.com/en-US/SNC_External_Career_Site/job/Lone-Tree-CO/AI-Intern--Summer-2027-_R0031254?utm_source=aprameyak) | Dec 24 |
 | Silna Health | AI Deployment Analyst Intern | New York, NY | Undergrad | [Apply](https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?utm_source=aprameyak) | Dec 24 |
+| State Street | Software Engineer/AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027) | <details><summary>**2 locations**</summary>Boston, MA</br>Quincy, MA</details> | Undergrad | [Apply](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460?utm_source=aprameyak) | Dec 24 |
+| Takeda | 2027 Summer Internship Program: Manufacturing Science AI/ML Intern | Round Lake, IL | Undergrad | [Apply](https://takeda.wd502.myworkdayjobs.com/en-US/external/job/USA---IL---Round-Lake---Drug-Delivery/XMLNAME-2027-Summer-Internship-Program--Manufacturing-Science-AI-ML-Intern_R0193740?utm_source=aprameyak) | Dec 24 |
 | Weave | Data Engineer Intern | Weave - Headquarters (Lehi, UT) | Undergrad | [Apply](https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8/application?utm_source=aprameyak) | Dec 24 |
 | Advance Auto Parts | Cybersecurity Intern | Raleigh, NC | Undergrad | [Apply](https://advanceauto.wd5.myworkdayjobs.com/en-US/advanceexternalcareers/job/Raleigh-NC/Cybersecurity-Intern_R-0624727?utm_source=aprameyak) | Dec 23 |
 | ↳ | IT Network Intern | Raleigh, NC | Undergrad | [Apply](https://advanceauto.wd5.myworkdayjobs.com/en-US/advanceexternalcareers/job/Raleigh-NC/IT-Network-Intern_R-0624724?utm_source=aprameyak) | Dec 23 |
