@@ -25,8 +25,6 @@ greenhouse:
   slug: "atek"
 - name: Abacus Insights
   slug: "abacusinsights"
-- name: Abnormal Security
-  slug: "abnormalsecurity"
 - name: Absolics
   slug: "absolicsinc"
 - name: Accenture Federal Services
@@ -107,8 +105,6 @@ greenhouse:
   slug: "amarok"
 - name: Ambiq
   slug: "ambiqmicroinc"
-- name: AMCA
-  slug: "amca"
 - name: AMEND Consulting
   slug: "amendconsulting"
 - name: American Institutes for Research
@@ -131,8 +127,6 @@ greenhouse:
   slug: "aon3d"
 - name: APCON
   slug: "apcon"
-- name: Apera AI
-  slug: "aperaaiinc"
 - name: Aperia Technologies
   slug: "aperiatechnologies"
 - name: Appian
@@ -163,8 +157,6 @@ greenhouse:
   slug: "arizeai"
 - name: Armada
   slug: "armada"
-- name: Armadin
-  slug: "armadin"
 - name: Artefact
   slug: "artefactlinkedin"
 - name: Artefact
@@ -209,8 +201,6 @@ greenhouse:
   slug: "attotude"
 - name: Audax Group
   slug: "audaxgroup"
-- name: Aurora Innovation
-  slug: "aurorainnovation"
 - name: Authentic Brands Group
   slug: "authenticbrandsgroup"
 - name: Authentic Insurance
@@ -301,8 +291,6 @@ greenhouse:
   slug: "blockchain"
 - name: Bloomberg Philanthropies
   slug: "bloombergdotorg"
-- name: Bloxd
-  slug: "bloxd"
 - name: Blue Sky Innovators
   slug: "blueskyinnovators"
 - name: BlueLabs Analytics
@@ -467,8 +455,6 @@ greenhouse:
   slug: "cnssummerassociates"
 - name: Cohere Health
   slug: "coherehealth"
-- name: Cohesity
-  slug: "cohesityuniversityhiring"
 - name: Coinbase
   slug: "coinbase"
 - name: CommerceIQ
@@ -503,12 +489,8 @@ greenhouse:
   slug: "cortland"
 - name: Courier Health
   slug: "courierhealth"
-- name: Coursera
-  slug: "coursera"
 - name: CoVar
   slug: "covar"
-- name: Coveo
-  slug: "coveo"
 - name: CPI Security
   slug: "cpisecurity"
 - name: Cresta
@@ -549,8 +531,6 @@ greenhouse:
   slug: "decibio"
 - name: DeepLocal
   slug: "deeplocal"
-- name: Defense Unicorns
-  slug: "defenseunicorns"
 - name: Deliveroo
   slug: "deliveroo"
 - name: DensityAI
@@ -599,8 +579,6 @@ greenhouse:
   slug: "doublegood"
 - name: Doximity
   slug: "doximity"
-- name: DriveWealth
-  slug: "drivewealth"
 - name: Dropbox
   slug: "dropbox"
 - name: DRW
@@ -817,8 +795,6 @@ greenhouse:
   slug: "globalwebindex"
 - name: Globalization Partners
   slug: "globalizationpartners"
-- name: GlossGenius
-  slug: "glossgenius"
 - name: Glydways
   slug: "glydways"
 - name: GoDaddy
@@ -829,8 +805,6 @@ greenhouse:
   slug: "goldenpetbrands"
 - name: Goodfire
   slug: "goodfire"
-- name: GoPro
-  slug: "goprocareers"
 - name: Gotion
   slug: "gotion"
 - name: Grafana Labs
@@ -865,8 +839,6 @@ greenhouse:
   slug: "gusto"
 - name: Haize Labs
   slug: "haizelabs"
-- name: Hankook Tire America
-  slug: "hankooktireamericacorp"
 - name: Harbinger Motors
   slug: "harbingermotors"
 - name: Harbor
@@ -919,8 +891,6 @@ greenhouse:
   slug: "hyannisportresearch"
 - name: HPS Investment Partners
   slug: "hpsinterns"
-- name: HubSpot
-  slug: "hubspot"
 - name: Hudl
   slug: "hudl"
 - name: Human Interest
@@ -945,8 +915,6 @@ greenhouse:
   slug: "ieqcapital"
 - name: IEX
   slug: "iex-interns"
-- name: iHerb
-  slug: "iherb"
 - name: iManage
   slug: "imanage"
 - name: Imbue
@@ -995,8 +963,6 @@ greenhouse:
   slug: "eginterns"
 - name: InterSystems
   slug: "intersystems"
-- name: Interwell Health
-  slug: "interwellhealth"
 - name: Intrinsic
   slug: "intrinsicrobotics"
 - name: Inversion Space
@@ -1323,16 +1289,12 @@ greenhouse:
   slug: "okta"
 - name: OKX
   slug: "okx"
-- name: Old Mission Capital
-  slug: "oldmissioncapital"
 - name: Olsson
   slug: "olsson"
 - name: Omada Health
   slug: "omadahealth"
 - name: Omen AI
   slug: "omenai"
-- name: Omnicom Health
-  slug: "omnicomhealth"
 - name: Onapsis
   slug: "onapsis"
 - name: OneEthos
@@ -1457,8 +1419,6 @@ greenhouse:
   slug: "point72"
 - name: Poshmark
   slug: "poshmark"
-- name: Postman
-  slug: "postman"
 - name: Postscript
   slug: "postscript"
 - name: PQShield
@@ -1473,8 +1433,6 @@ greenhouse:
   slug: "premierautomation"
 - name: Presence
   slug: "presencelearning"
-- name: Pretium
-  slug: "pretiuminternships2027"
 - name: ProCogia
   slug: "procogia"
 - name: Proconex
@@ -1495,8 +1453,6 @@ greenhouse:
   slug: "psiquantum"
 - name: Pure Storage
   slug: "purestorage"
-- name: Quadrillion
-  slug: "quadrillion-labs"
 - name: Qualtrics
   slug: "qualtrics"
 - name: Quantiq
@@ -1525,8 +1481,6 @@ greenhouse:
   slug: "radixuniversity"
 - name: Raft Company Website
   slug: "raft"
-- name: RapDev
-  slug: "rapdev"
 - name: Re:Build Manufacturing
   slug: "rebuildmanufacturing"
 - name: Reach3 Insights
@@ -1635,8 +1589,6 @@ greenhouse:
   slug: "secretariatadvisorsllc"
 - name: Self Financial
   slug: "selffinancial"
-- name: SentinelOne
-  slug: "sentinelone"
 - name: SESCO
   slug: "sesco"
 - name: Seurat Technologies
@@ -1649,8 +1601,6 @@ greenhouse:
   slug: "sharkninjaoperatingllc"
 - name: Sharp Electronics
   slug: "sharpelectronics"
-- name: SHEIN
-  slug: "shein"
 - name: Sigma Computing
   slug: "sigmacomputing"
 - name: Signifyd
@@ -1837,8 +1787,6 @@ greenhouse:
   slug: "thinkcellsoftware"
 - name: Third Bridge Group
   slug: "thirdbridge"
-- name: ThreatLocker
-  slug: "threatlocker"
 - name: Tint
   slug: "tintai"
 - name: Toast
@@ -1909,8 +1857,6 @@ greenhouse:
   slug: "ujet"
 - name: Ultima Genomics
   slug: "ultimagenomics"
-- name: Unlimited Technology
-  slug: "unlimitedtechnology"
 - name: Upstart
   slug: "upstart"
 - name: US Conec
@@ -1957,8 +1903,6 @@ greenhouse:
   slug: "vikingglobalinvestors"
 - name: Virtu Financial
   slug: "virtu"
-- name: Visier Solutions
-  slug: "visiersolutionsinc"
 - name: Vmax
   slug: "vmax"
 - name: Voloridge Investment Management
@@ -2019,8 +1963,6 @@ greenhouse:
   slug: "wppmedia"
 - name: Wurl
   slug: "wurljobs"
-- name: xAI
-  slug: "xai"
 - name: Xaira Therapeutics
   slug: "xairatherapeutics"
 - name: Xantium
@@ -14169,8 +14111,6 @@ ashby:
   slug: "adaption"
 - name: Adaptive Security
   slug: "adaptivesecurity"
-- name: Aditude
-  slug: "aditude"
 - name: AeroVect
   slug: "AeroVect"
 - name: Aescape
@@ -14203,8 +14143,6 @@ ashby:
   slug: "allica-bank"
 - name: Alljoined
   slug: "alljoined"
-- name: Alloy
-  slug: "alloy"
 - name: AlphaLife Sciences
   slug: "alphalifesci"
 - name: ALSO
@@ -14217,8 +14155,6 @@ ashby:
   slug: "ambrook"
 - name: AMI
   slug: "ami"
-- name: Amperity
-  slug: "amperity"
 - name: Amplify
   slug: "amplify"
 - name: Amplitude
@@ -14243,14 +14179,10 @@ ashby:
   slug: "anysignal"
 - name: Apex
   slug: "apex-technology-inc"
-- name: Apiphany
-  slug: "apiphany"
 - name: Applied Intuition
   slug: "applied"
 - name: Aptura
   slug: "aptura"
-- name: Arch
-  slug: "arch.co"
 - name: Architect Labs
   slug: "architect"
 - name: Archy
@@ -14319,8 +14251,6 @@ ashby:
   slug: "bayesianhealth"
 - name: Beacon AI
   slug: "beaconai"
-- name: Beacon Software
-  slug: "beaconsoftware"
 - name: Beamery
   slug: "beamery"
 - name: Bedrock Robotics
@@ -14367,16 +14297,10 @@ ashby:
   slug: "bree"
 - name: Bridge Neurotech
   slug: "bridgeneurotech"
-- name: Bridger
-  slug: "bridger"
-- name: Brightstar.AI
-  slug: "brightstar-ai"
 - name: BRINC Drones
   slug: "brinc"
 - name: BRM
   slug: "brm.ai"
-- name: Browserbase
-  slug: "browserbase"
 - name: Build AI
   slug: "build-ai"
 - name: Candid Health
@@ -14481,16 +14405,12 @@ ashby:
   slug: "confluent"
 - name: Constellation Space
   slug: "constellationspace"
-- name: Context
-  slug: "context"
 - name: Contoro
   slug: "contoro"
 - name: Conveo
   slug: "conveo"
 - name: Coram AI
   slug: "coram-ai"
-- name: Corvus Robotics
-  slug: "corvus-robotics"
 - name: Coverdash
   slug: "coverdash"
 - name: CoW DAO
@@ -14507,8 +14427,6 @@ ashby:
   slug: "crusoe"
 - name: CTGT
   slug: "ctgt"
-- name: Cursor
-  slug: "cursor"
 - name: CuspAI
   slug: "cuspai"
 - name: Cylake
@@ -14549,8 +14467,6 @@ ashby:
   slug: "distyl"
 - name: Ditto
   slug: "ditto"
-- name: Ditto AI
-  slug: "dittoai"
 - name: dmodel
   slug: "dmodel"
 - name: Docker
@@ -14569,8 +14485,6 @@ ashby:
   slug: "dyna-robotics"
 - name: E Source Companies
   slug: "e-source"
-- name: Egra
-  slug: "egra"
 - name: Eight Sleep
   slug: "eightsleep"
 - name: Ekho
@@ -14615,8 +14529,6 @@ ashby:
   slug: "ether.fi"
 - name: ETHGlobal
   slug: "ethglobal"
-- name: Eulerity
-  slug: "eulerity"
 - name: Eventual
   slug: "eventualcomputing"
 - name: Exa
@@ -14647,8 +14559,6 @@ ashby:
   slug: "fellowai"
 - name: Figure
   slug: "figure"
-- name: Firetiger
-  slug: "firetiger"
 - name: Fireworks AI
   slug: "fireworks"
 - name: First Resonance
@@ -14659,8 +14569,6 @@ ashby:
   slug: "flashpoint.io"
 - name: Flint
   slug: "flint"
-- name: Flock Safety
-  slug: "flock-safety"
 - name: Flock Safety
   slug: "flock%20safety"
 - name: Flow Engineering
@@ -14713,8 +14621,6 @@ ashby:
   slug: "G2"
 - name: Gamechanger
   slug: "gamechanger"
-- name: Gatik
-  slug: "gatik"
 - name: Gearset
   slug: "gearset"
 - name: Gecko Robotics
@@ -14773,8 +14679,6 @@ ashby:
   slug: "gridcare"
 - name: Gritt Robotics
   slug: "gritt"
-- name: Group One Trading
-  slug: "group1trading"
 - name: Grow Therapy
   slug: "grow-therapy"
 - name: Gumloop
@@ -14893,8 +14797,6 @@ ashby:
   slug: "instil"
 - name: Integrate
   slug: "integrate"
-- name: Interaction
-  slug: "interaction"
 - name: interface.ai
   slug: "interface-ai"
 - name: Interplay
@@ -14953,8 +14855,6 @@ ashby:
   slug: "kong"
 - name: kos.ai
   slug: "kos.ai"
-- name: Kraken
-  slug: "kraken"
 - name: Krew
   slug: "krew"
 - name: Kustomer
@@ -14981,8 +14881,6 @@ ashby:
   slug: "legal-500"
 - name: Leland
   slug: "leland"
-- name: Lendable
-  slug: "lendable"
 - name: LG Ad Solutions
   slug: "lgads"
 - name: Light
@@ -15033,8 +14931,6 @@ ashby:
   slug: "machinacognita"
 - name: Madhive
   slug: "madhive"
-- name: Magical
-  slug: "magical"
 - name: Maigrate
   slug: "maigrate"
 - name: MaintainX
@@ -15055,8 +14951,6 @@ ashby:
   slug: "matx"
 - name: Maxima
   slug: "maxima"
-- name: Maximor AI
-  slug: "maximor"
 - name: Maxinsights
   slug: "maxinsights"
 - name: Maya HTT
@@ -15089,8 +14983,6 @@ ashby:
   slug: "meter"
 - name: Meticulous
   slug: "meticulous"
-- name: MetroStar
-  slug: "metrostarsystems"
 - name: Mind Robotics
   slug: "mindrobotics"
 - name: Mintlify
@@ -15115,8 +15007,6 @@ ashby:
   slug: "monday.com"
 - name: Monogram
   slug: "monogram"
-- name: Morris Health Technologies
-  slug: "morrishealthtech"
 - name: Morse Micro
   slug: "morse-micro"
 - name: Moss
@@ -15215,8 +15105,6 @@ ashby:
   slug: "odysseyml"
 - name: Old Mission Capital
   slug: "old-mission-capital"
-- name: Oligo Space
-  slug: "oligo"
 - name: OLIX
   slug: "olix"
 - name: Ollama
@@ -15271,8 +15159,6 @@ ashby:
   slug: "pangramlabs"
 - name: PAR Tech
   slug: "PAR%20Technology"
-- name: Parabola
-  slug: "parabola-io"
 - name: Paradigm
   slug: "paradigm"
 - name: Parafin
@@ -15395,8 +15281,6 @@ ashby:
   slug: "qualified-health-pbc"
 - name: Quanta
   slug: "quanta"
-- name: Quantbot Technologies
-  slug: "quantbot"
 - name: Quantcast
   slug: "quantcast"
 - name: Quantexa
@@ -15409,8 +15293,6 @@ ashby:
   slug: "quora"
 - name: Radiant
   slug: "radiant-industries"
-- name: Radiant Nuclear
-  slug: "radiantnuclear"
 - name: Radical Health
   slug: "radical-health"
 - name: Ramiel Capital
@@ -15455,8 +15337,6 @@ ashby:
   slug: "remarcable-inc"
 - name: Remedy Scientific
   slug: "Remedy%20Scientific"
-- name: Remodel Health
-  slug: "remodelhealth"
 - name: Replit
   slug: "replit"
 - name: Rescale
@@ -15491,8 +15371,6 @@ ashby:
   slug: "Roadrunner"
 - name: Roam
   slug: "tryroam"
-- name: Rokt
-  slug: "Rokt"
 - name: Rollout
   slug: "rollout"
 - name: Roserocket
@@ -15573,8 +15451,6 @@ ashby:
   slug: "slingshotai"
 - name: Smarkets
   slug: "smarkets"
-- name: SMX
-  slug: "smxtech"
 - name: Snowflake
   slug: "snowflake"
 - name: Socure
@@ -15601,8 +15477,6 @@ ashby:
   slug: "spectral%20labs"
 - name: Speechmatics
   slug: "speechmatics"
-- name: SpreeAI
-  slug: "spreeai"
 - name: SpruceID
   slug: "spruceid"
 - name: Stand Insurance
@@ -15621,8 +15495,6 @@ ashby:
   slug: "strala-ai"
 - name: STRATOS Technologies
   slug: "stratos"
-- name: Substrate Bio
-  slug: "ai-bio"
 - name: Subtotal
   slug: "subtotal"
 - name: Sunday Robotics
@@ -15691,8 +15563,6 @@ ashby:
   slug: "designrulesco"
 - name: The Exploration Company
   slug: "the-exploration-company"
-- name: The Robotics Company
-  slug: "the-robotics-company"
 - name: Thoughtworks
   slug: "thoughtworks"
 - name: Thumbtack
@@ -15780,8 +15650,6 @@ ashby:
 - name: Varick Agents
   slug: "varick-agents"
 - name: Veeda AI
-  slug: "veeda-labs"
-- name: Veeda AI
   slug: "veeda-ai"
 - name: Vega Investment Technologies
   slug: "vega"
@@ -15791,8 +15659,6 @@ ashby:
   slug: "vercel"
 - name: Veritus
   slug: "veritus"
-- name: Verne Robotics
-  slug: "Verne%20Robotics"
 - name: Verse Medical
   slug: "versemedical"
 - name: Viggle AI
@@ -15835,8 +15701,6 @@ ashby:
   slug: "webfx"
 - name: Western Magnetics
   slug: "westmag"
-- name: Whatnot
-  slug: "whatnot"
 - name: Windborne Systems
   slug: "windborne-systems"
 - name: Winklevoss Capital
