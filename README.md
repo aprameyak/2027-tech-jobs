@@ -4,7 +4,7 @@ Tech internships, off-cycle roles, and new grad positions for 2027 in the US, Ca
 
 **Browse the searchable site:** [2027techjobs.aprameyakannan.com](https://2027techjobs.aprameyakannan.com/)
 
-- [☀️ Summer 2027 Internships](./SUMMER.md) (8350)
+- [☀️ Summer 2027 Internships](./SUMMER.md) (8351)
 - [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1663)
 - [🎓 New Grad 2027](./NEWGRAD.md) (3550)
 
@@ -20,7 +20,7 @@ Found a role we're missing? [Open an issue](https://github.com/aprameyak/2027-te
 
 ## ☀️ Summer 2027 Internships
 
-Showing newest **75** of **8350** listings · [View full table](./SUMMER.md)
+Showing newest **75** of **8351** listings · [View full table](./SUMMER.md)
 
 <!-- TABLE_START summer -->
 
@@ -36,6 +36,7 @@ Showing newest **75** of **8350** listings · [View full table](./SUMMER.md)
 | ↳ | 2027 Applied Science Internship - Computer Vision - United States, PhD Student Science Recruiting | Seattle, WA | PhD | <a href="https://www.amazon.jobs/en/jobs/10564601/2027-applied-science-internship-computer-vision-united-states-phd-student-science-recruiting"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | ↳ | 2027 Applied Science Internship - Automated Reasoning - United States, PhD Student Science Recruiting, Automated Reasoning | Seattle, WA | PhD | <a href="https://www.amazon.jobs/en/jobs/10552930/2027-applied-science-internship-automated-reasoning-united-states-phd-student-science-recruiting-automated-reasoning"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | ↳ | 2027 Applied Science Internship - Recommender Systems/ Information Retrieval (Machine Learning) - United States, PhD Student Science Recruiting | Seattle, WA | PhD | <a href="https://www.amazon.jobs/en/jobs/10564598/2027-applied-science-internship-recommender-systems-information-retrieval-machine-learning-united-states-phd-student-science-recruiting"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
+| ↳ | 2027 Applied Science Internship - United States, PhD Student Science Recruiting Frontier AI & Robotics, Frontier AI & Robotics | San Francisco, CA | PhD | <a href="https://www.amazon.jobs/en/jobs/10564600/2027-applied-science-internship-united-states-phd-student-science-recruiting-frontier-ai-robotics-frontier-ai-robotics"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | Amcor | Automation Intern | RPSNA Evansville, IN | Undergrad | <a href="https://amcor.wd5.myworkdayjobs.com/en-US/amcor_external_career_site/job/RPSNA-Evansville-EVV-IN/Automation-Intern_REQ_99463?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | Analog Devices | Product Applications Intern | <details><summary>**3 locations**</summary>Wilmington, MA</br>San Jose, CA</br>Durham, NC</details> | Undergrad | <a href="https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Product-Applications-Intern_R266140?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | ASML | Internship - Sustaining Operations & Digital Solutions Specialist | Chandler, AZ | Undergrad | <a href="https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/Chandler-AZ-USA/Internship---Sustaining-Operations---Digital-Solutions-Specialist_J-00357869?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
@@ -100,7 +101,6 @@ Showing newest **75** of **8350** listings · [View full table](./SUMMER.md)
 | AeroVironment | Software Engineering Intern | Moorpark, CA | Undergrad | <a href="https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Moorpark-CA/Software-Engineering-Intern_8620?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | ↳ | Software Engineering Intern - Underwater Robotics | Pottstown, PA | Undergrad | <a href="https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | ↳ | Digital Business Technology Infrastructure (DBT) Intern | Germantown, MD | Undergrad | <a href="https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Germantown-MD/Digital-Business-Technology-Infrastructure--DBT--Intern_8883?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
-| Airbnb | Data Science Intern, Guest & Host (PhD) | San Francisco, CA | PhD | <a href="https://careers.airbnb.com/positions/8506861?gh_jid=8506861"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 <!-- TABLE_END summer -->
 
 ## 🔄 Off-Cycle Internships & Co-ops
