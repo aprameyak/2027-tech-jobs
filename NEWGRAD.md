@@ -1,6 +1,6 @@
 # 🎓 New Grad 2027
 
-3545 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+3548 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
@@ -11,7 +11,10 @@
 | ↳ | Cloud Developer – Junior - (Team 03) | Washington, DC |  | Undergrad | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-DC-Washington/Cloud-Developer---Junior----Team-03-_R0179089?utm_source=aprameyak) | Dec 24 |
 | ↳ | SW Developer - Junior (Team 09) | Washington, DC |  | Undergrad | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-DC-Washington/SW-Developer---Junior--Team-09-_R0179086?utm_source=aprameyak) | Dec 24 |
 | BMO Financial Group | Developer - Data, AI, Platform & Support | Toronto, ON |  | Undergrad | [Apply](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Developer---Data--AI--Platform---Support_R260031252?utm_source=aprameyak) | Dec 24 |
+| Clera | Member of Technical Staff, Applied AI | New York, NY |  | Undergrad | [Apply](https://jobs.ashbyhq.com/Clera/3a369799-5b5d-46c0-b63c-5dfb54f6f678/application?utm_source=aprameyak) | Dec 24 |
+| ↳ | Member of Technical Staff, Security | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/Clera/8203dbc6-5da3-407c-8a78-48937277b06e/application?utm_source=aprameyak) | Dec 24 |
 | Schnucks | Junior Full Stack Developer | Schnucks Store Support Center (Corporate Office), United States |  | Undergrad | [Apply](https://schnucks.wd5.myworkdayjobs.com/en-US/SchnucksCareers/job/Schnucks-Store-Support-Center-Corporate-Office/Junior-Full-Stack-Developer_R-0045537?utm_source=aprameyak) | Dec 24 |
+| Weekday AI | Lean 4 Developer | Remote (US) |  | Undergrad | [Apply](https://apply.workable.com/weekday-1/j/2A4FFEAC86/) | Dec 24 |
 | Cognitiv | Machine Learning Engineer, Features: New Grad (2027) | San Mateo, CA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/cognitiv/jobs/4567394009?utm_source=aprameyak) | Dec 23 |
 | Credence | ServiceNow Developer | McLean, VA |  | Undergrad | [Apply](https://apply.workable.com/credence/j/1C67F03F8C/) | Dec 23 |
 | Databricks | AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027) | <details><summary>**2 locations**</summary>New York, NY</br>San Francisco, CA</details> |  | PhD | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) | Dec 23 |
