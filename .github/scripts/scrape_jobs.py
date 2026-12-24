@@ -3170,7 +3170,7 @@ def scrape_linkedin_apify(company, company_id):
                 timeout=90,
             )
             if resp.status_code not in (200, 201):
-                print(f'  [{company}] Apify LinkedIn HTTP {resp.status_code} for "{keyword}"')
+                print(f'  [{company}] Apify LinkedIn HTTP {resp.status_code} for "{keyword}": {resp.text[:200]}')
                 continue
             items = resp.json()
             if not isinstance(items, list):
