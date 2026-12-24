@@ -235353,5 +235353,17 @@
     "citizenship": "Unknown",
     "date_added": "2026-12-24",
     "grad_date": "Spring 2027"
+  },
+  {
+    "company": "Amazon",
+    "role": "2027 Applied Science Internship - Computer Vision - United States, PhD Student Science Recruiting",
+    "location": "Seattle, WA",
+    "type": "summer",
+    "season": "Summer 2027",
+    "education": "PhD",
+    "url": "https://www.amazon.jobs/en/jobs/10564601/2027-applied-science-internship-computer-vision-united-states-phd-student-science-recruiting",
+    "sponsorship": "Unknown",
+    "citizenship": "Unknown",
+    "date_added": "2026-12-24"
   }
 ]
