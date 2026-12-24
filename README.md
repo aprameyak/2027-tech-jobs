@@ -6,7 +6,7 @@ Tech internships, off-cycle roles, and new grad positions for 2027 in the US, Ca
 
 - [☀️ Summer 2027 Internships](./SUMMER.md) (8351)
 - [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1663)
-- [🎓 New Grad 2027](./NEWGRAD.md) (3550)
+- [🎓 New Grad 2027](./NEWGRAD.md) (3551)
 
 ## Legend
 
@@ -190,7 +190,7 @@ Showing newest **75** of **1663** listings · [View full table](./OFFCYCLE.md)
 
 ## 🎓 New Grad 2027
 
-Showing newest **75** of **3550** listings · [View full table](./NEWGRAD.md)
+Showing newest **75** of **3551** listings · [View full table](./NEWGRAD.md)
 
 <!-- TABLE_START newgrad -->
 
@@ -198,6 +198,7 @@ Showing newest **75** of **3550** listings · [View full table](./NEWGRAD.md)
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
 | Amazon | Product Manager Technical (PMT) - 2027 | Seattle, WA |  | Undergrad | <a href="https://www.amazon.jobs/en/jobs/10509770/product-manager-technical-pmt-2027"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | ↳ | Software Development Engineer, AWS Data Services, Early Career - 2027 (US) | Seattle, WA | Spring 2027 | Undergrad | <a href="https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
+| ↳ | Technical Operations Engineer, Early Career - 2027 | Arlington, VA | Spring 2027 | Undergrad | <a href="https://www.amazon.jobs/en/jobs/10636529"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | Amentum | SW Developer - Junior (Team 09) | Washington, DC |  | Undergrad | <a href="https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-DC-Washington/SW-Developer---Junior--Team-09-_R0179083?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | ↳ | Cloud Developer – Junior - (Team 03) | Washington, DC |  | Undergrad | <a href="https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-DC-Washington/Cloud-Developer---Junior----Team-03-_R0179088?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | ↳ | Cloud Developer – Junior - (Team 03) | Washington, DC |  | Undergrad | <a href="https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-DC-Washington/Cloud-Developer---Junior----Team-03-_R0179089?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
@@ -270,7 +271,6 @@ Showing newest **75** of **3550** listings · [View full table](./NEWGRAD.md)
 | ↳ | AWS Developer – Entry Level | Toronto, ON |  | Undergrad | <a href="https://dfx5hq.bamboohr.com/careers/70?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | Eyebot | Junior Vision Engineer | Boston, MA |  | Undergrad | <a href="https://jobs.ashbyhq.com/eyebot/77547a64-219f-4ed1-8aad-461021514cdc/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | Fannie Mae | DevOps Engineering - Digital Transformation - Associate | Washington DC, DC |  | Undergrad | <a href="https://jobs.smartrecruiters.com/FannieMae1SB/743999719437156?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| Fortinet | Early Careers: Software Engineer – Cloud Platform (FortiSIEM) | Santa Clara, CA |  | Undergrad | <a href="https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23619?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 <!-- TABLE_END newgrad -->
 
 ## License
