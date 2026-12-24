@@ -127,7 +127,8 @@ def load_listings():
 
 def save_listings(listings):
     with open(LISTINGS_FILE, 'w') as f:
-        json.dump(listings, f, indent=2)
+        json.dump(listings, f, indent=2, ensure_ascii=False)
+        f.write('\n')
 
 def normalize_location(location):
                                                                       

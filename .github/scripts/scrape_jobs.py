@@ -1625,7 +1625,8 @@ def add_job_directly(job, listings_file, rebuild=True):
         listings.append(entry)
         tmp = listings_path.with_suffix('.tmp')
         with open(tmp, 'w') as f:
-            json.dump(listings, f, indent=2)
+            json.dump(listings, f, indent=2, ensure_ascii=False)
+            f.write('\n')
         tmp.replace(listings_path)
         print(f'  [direct] Added: {entry["company"]} — {entry["role"]}')
 
