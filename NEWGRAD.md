@@ -1,12 +1,13 @@
 # 🎓 New Grad 2027
 
-3549 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+3550 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
 | Amazon | Product Manager Technical (PMT) - 2027 | Seattle, WA |  | Undergrad | [Apply](https://www.amazon.jobs/en/jobs/10509770/product-manager-technical-pmt-2027) | Dec 24 |
+| ↳ | Software Development Engineer, AWS Data Services, Early Career - 2027 (US) | Seattle, WA | Spring 2027 | Undergrad | [Apply](https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us) | Dec 24 |
 | Amentum | SW Developer - Junior (Team 09) | Washington, DC |  | Undergrad | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-DC-Washington/SW-Developer---Junior--Team-09-_R0179083?utm_source=aprameyak) | Dec 24 |
 | ↳ | Cloud Developer – Junior - (Team 03) | Washington, DC |  | Undergrad | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-DC-Washington/Cloud-Developer---Junior----Team-03-_R0179088?utm_source=aprameyak) | Dec 24 |
 | ↳ | Cloud Developer – Junior - (Team 03) | Washington, DC |  | Undergrad | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-DC-Washington/Cloud-Developer---Junior----Team-03-_R0179089?utm_source=aprameyak) | Dec 24 |

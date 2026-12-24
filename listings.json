@@ -235340,5 +235340,18 @@
     "sponsorship": "Unknown",
     "citizenship": "Unknown",
     "date_added": "2026-12-24"
+  },
+  {
+    "company": "Amazon",
+    "role": "Software Development Engineer, AWS Data Services, Early Career - 2027 (US)",
+    "location": "Seattle, WA",
+    "type": "newgrad",
+    "season": "2027 (New Grad — no specific season)",
+    "education": "Undergrad",
+    "url": "https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us",
+    "sponsorship": "Unknown",
+    "citizenship": "Unknown",
+    "date_added": "2026-12-24",
+    "grad_date": "Spring 2027"
   }
 ]
