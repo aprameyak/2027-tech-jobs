@@ -764,7 +764,8 @@ def main():
             )
         tmp = listings_file.with_suffix('.tmp')
         with open(tmp, 'w') as f:
-            json.dump(listings, f, indent=2)
+            json.dump(listings, f, indent=2, ensure_ascii=False)
+            f.write('\n')
         tmp.replace(listings_file)
         print(f'\nMarked {dead_count} dead, fixed {fixed_count} URL(s)')
         result = subprocess.run(

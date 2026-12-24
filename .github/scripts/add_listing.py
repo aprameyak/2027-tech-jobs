@@ -361,7 +361,8 @@ def main():
         entry['grad_date'] = infer_grad_date(entry['role'], entry.get('url', ''))
     listings.append(entry)
     with open(LISTINGS_FILE, 'w') as f:
-        json.dump(listings, f, indent=2)
+        json.dump(listings, f, indent=2, ensure_ascii=False)
+        f.write('\n')
 
     print(f'Successfully updated {table_file} and listings.json')
 
