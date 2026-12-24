@@ -4,7 +4,7 @@ Tech internships, off-cycle roles, and new grad positions for 2027 in the US, Ca
 
 **Browse the searchable site:** [2027techjobs.aprameyakannan.com](https://2027techjobs.aprameyakannan.com/)
 
-- [☀️ Summer 2027 Internships](./SUMMER.md) (8343)
+- [☀️ Summer 2027 Internships](./SUMMER.md) (8344)
 - [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1663)
 - [🎓 New Grad 2027](./NEWGRAD.md) (3549)
 
@@ -20,7 +20,7 @@ Found a role we're missing? [Open an issue](https://github.com/aprameyak/2027-te
 
 ## ☀️ Summer 2027 Internships
 
-Showing newest **75** of **8343** listings · [View full table](./SUMMER.md)
+Showing newest **75** of **8344** listings · [View full table](./SUMMER.md)
 
 <!-- TABLE_START summer -->
 
@@ -29,6 +29,7 @@ Showing newest **75** of **8343** listings · [View full table](./SUMMER.md)
 | Abridge | Research Scientist Intern | New York, NY | Undergrad | <a href="https://jobs.ashbyhq.com/Abridge/6c83323b-1d45-4da2-aa14-962dfaab5ce6/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | Adobe | 2027 Intern - GTM AI Engineer Intern | San Jose, CA | Undergrad | <a href="https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | ↳ | 2027 Intern - GTM AI Product Management Intern | San Jose, CA | Undergrad | <a href="https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
+| Amazon | Security Engineer Internship – 2027 (US) | Seattle, WA | Undergrad | <a href="https://www.amazon.jobs/en/jobs/10557133/security-engineer-internship-2027-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | Amcor | Automation Intern | RPSNA Evansville, IN | Undergrad | <a href="https://amcor.wd5.myworkdayjobs.com/en-US/amcor_external_career_site/job/RPSNA-Evansville-EVV-IN/Automation-Intern_REQ_99463?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | Analog Devices | Product Applications Intern | <details><summary>**3 locations**</summary>Wilmington, MA</br>San Jose, CA</br>Durham, NC</details> | Undergrad | <a href="https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Product-Applications-Intern_R266140?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | ASML | Internship - Sustaining Operations & Digital Solutions Specialist | Chandler, AZ | Undergrad | <a href="https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/Chandler-AZ-USA/Internship---Sustaining-Operations---Digital-Solutions-Specialist_J-00357869?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
@@ -100,7 +101,6 @@ Showing newest **75** of **8343** listings · [View full table](./SUMMER.md)
 | Amii | Machine Learning Resident - MTE Logistix / SMAC (12 month term) | Edmonton, AB | Undergrad | <a href="https://amii.bamboohr.com/careers/261?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | ↳ | Machine Learning Resident - Rifco (12 month term) | Edmonton, AB | Undergrad | <a href="https://amii.bamboohr.com/careers/262?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | ASML | Internship - Software Engineer | Wilton, CT | Undergrad | <a href="https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/Wilton-CT-USA/Internship---Software-Engineer_J-00362361?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
-| ↳ | Internship-Algorithm Apps Engineer | San Jose, CA | Undergrad | <a href="https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Jose-CA-USA/Internship-Algoritm-Apps-Engineer_J-00361586?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 <!-- TABLE_END summer -->
 
 ## 🔄 Off-Cycle Internships & Co-ops
