@@ -110,12 +110,8 @@ jobs:
   scrape-workday:
     if: ${{ github.event_name != 'workflow_dispatch' || github.event.inputs.board_group == '' || github.event.inputs.board_group == 'workday' }}
     runs-on: ubuntu-latest
-    strategy:
-      fail-fast: false
-      matrix:
-        shard: [0, 1, 2, 3, 4, 5, 6, 7]
     concurrency:
-      group: scrape-workday-cxs-${{ matrix.shard }}
+      group: scrape-workday-cxs
       cancel-in-progress: false
     permissions:
       contents: write
@@ -128,18 +124,19 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install requests pyyaml
-      - name: Scrape Workday shard ${{ matrix.shard }}
+      - name: Scrape Workday
         timeout-minutes: 55
         env:
           BOARD_GROUP: workday
           WORKDAY_MAX_WORKERS: '2'
-          WORKDAY_SHARD: ${{ matrix.shard }}
-          WORKDAY_SHARD_COUNT: '8'
+          WORKDAY_SHARD_COUNT: '6'
+          WORKDAY_GLOBAL_INTERVAL: '1.5'
           WORKDAY_TIME_BUDGET_SEC: '2700'
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           PRIORITY_ALERT_WEBHOOK_URL: ${{ secrets.PRIORITY_ALERT_WEBHOOK_URL }}
         run: |
           set -o pipefail
+          export WORKDAY_SHARD=$((GITHUB_RUN_NUMBER % 6))
           python .github/scripts/scrape_jobs.py 2>&1 | tee "$RUNNER_TEMP/scrape.log"
       - name: Commit data files
         if: success() || failure()
@@ -159,7 +156,7 @@ jobs:
             [ -e "$f" ] && git add "$f"
           done
           if ! git diff --staged --quiet; then
-            git commit -m "scraper data: workday shard ${{ matrix.shard }}"
+            git commit -m "scraper data: workday"
             for i in 1 2 3 4 5; do git pull --rebase -X ours && git push && break; sleep $((i*5)); done
           fi
       - name: Scrape health
