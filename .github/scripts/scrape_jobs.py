@@ -78,7 +78,7 @@ _llm_session.mount(
 _workday_gate = threading.Lock()
 _workday_global_next = 0.0
 _workday_hosts = {}
-_WORKDAY_GLOBAL_INTERVAL = float(os.environ.get('WORKDAY_GLOBAL_INTERVAL', '0.2'))
+_WORKDAY_GLOBAL_INTERVAL = 0.2
 _WORKDAY_INTERVAL_START = 0.35
 _WORKDAY_INTERVAL_MIN = 0.25
 _WORKDAY_INTERVAL_MAX = 8.0
