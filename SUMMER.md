@@ -1,6 +1,6 @@
 # ☀️ Summer 2027 Internships
 
-8346 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+8347 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
@@ -12,6 +12,7 @@
 | Amazon | Security Engineer Internship – 2027 (US) | Seattle, WA | Undergrad | [Apply](https://www.amazon.jobs/en/jobs/10557133/security-engineer-internship-2027-us) | Dec 24 |
 | ↳ | 2027 Quantum Science Internship - PhD, Quantum Technologies team | Pasadena, CA | PhD | [Apply](https://www.amazon.jobs/en/jobs/10556930/2027-quantum-science-internship-phd-quantum-technologies-team) | Dec 24 |
 | ↳ | 2027 Quantum Science Internship - Masters, Quantum Technologies team | Pasadena, CA | Masters | [Apply](https://www.amazon.jobs/en/jobs/10598841/2027-quantum-science-internship-masters-quantum-technologies-team) | Dec 24 |
+| ↳ | 2027 Data Science Internship - United States, PhD or Masters Student | Seattle, WA | Masters | [Apply](https://www.amazon.jobs/en/jobs/10556927/2027-data-science-internship-united-states-phd-or-masters-student) | Dec 24 |
 | Amcor | Automation Intern | RPSNA Evansville, IN | Undergrad | [Apply](https://amcor.wd5.myworkdayjobs.com/en-US/amcor_external_career_site/job/RPSNA-Evansville-EVV-IN/Automation-Intern_REQ_99463?utm_source=aprameyak) | Dec 24 |
 | Analog Devices | Product Applications Intern | <details><summary>**3 locations**</summary>Wilmington, MA</br>San Jose, CA</br>Durham, NC</details> | Undergrad | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Product-Applications-Intern_R266140?utm_source=aprameyak) | Dec 24 |
 | ASML | Internship - Sustaining Operations & Digital Solutions Specialist | Chandler, AZ | Undergrad | [Apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/Chandler-AZ-USA/Internship---Sustaining-Operations---Digital-Solutions-Specialist_J-00357869?utm_source=aprameyak) | Dec 24 |
