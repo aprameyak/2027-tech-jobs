@@ -198854,5 +198854,12 @@
     "v": "cs-is-v4",
     "a": 1,
     "b": "n"
+  },
+  "machine learning resident - bioaro (12 month term)": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "s"
   }
 }
