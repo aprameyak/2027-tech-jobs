@@ -1,11 +1,18 @@
 # ☀️ Summer 2027 Internships
 
-8351 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+8358 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
+| Amazon | Product Manager Technical (PMT) Intern - Summer 2027 | Vancouver, BC | Undergrad | [Apply](https://www.amazon.jobs/en/jobs/10637588/product-manager-technical-pmt-intern-summer-2027) | Dec 25 |
+| Amii | Machine Learning Resident - BioAro (12 month term) | Edmonton, AB | Undergrad | [Apply](https://amii.bamboohr.com/careers/266?utm_source=aprameyak) | Dec 25 |
+| CDPHP | College Intern - Summer 2027 - Business Capability Transformation | <details><summary>**6 locations**</summary>Rochester, United States</br>Buffalo, United States</br>Utica, United States</br>Dewitt, United States</br>Binghamton, United States</br>Albany, United States</details> | Undergrad | [Apply](https://lthc.wd1.myworkdayjobs.com/en-US/CDPHPCareers/job/Rochester/College-Intern---Summer-2027---Business-Capability-Transformation_JR104472?utm_source=aprameyak) | Dec 25 |
+| Kensington | Intern - QA & Support | Toronto, ON | Undergrad | [Apply](https://job-boards.greenhouse.io/kensingtontours/jobs/5323877007?utm_source=aprameyak) | Dec 25 |
+| Nissan Global | Credit Risk Analytics Intern - Summer 2027 - Irving, TX | Irving, TX | Undergrad | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Irving-Texas---United-States-of-America/Credit-Risk-Analytics-Intern---Summer-2027---Irving--TX_R00214224?utm_source=aprameyak) | Dec 25 |
+| ↳ | Digital Business Operations Intern - Summer 2027 - Franklin, TN | Franklin, TN | Undergrad | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Digital-Business-Operations-Intern---Summer-2027---Franklin--TN_R00214216?utm_source=aprameyak) | Dec 25 |
+| SOTI | Software Developer Intern (DevOps) (May 2027 12 Months) | Mississauga, ON | Undergrad | [Apply](https://soti.wd3.myworkdayjobs.com/en-US/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--DevOps---May-2027-12-Months-_R10826-1?utm_source=aprameyak) | Dec 25 |
 | Abridge | Research Scientist Intern | New York, NY | Undergrad | [Apply](https://jobs.ashbyhq.com/Abridge/6c83323b-1d45-4da2-aa14-962dfaab5ce6/application?utm_source=aprameyak) | Dec 24 |
 | Adobe | 2027 Intern - GTM AI Engineer Intern | San Jose, CA | Undergrad | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509?utm_source=aprameyak) | Dec 24 |
 | ↳ | 2027 Intern - GTM AI Product Management Intern | San Jose, CA | Undergrad | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510?utm_source=aprameyak) | Dec 24 |

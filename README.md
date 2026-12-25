@@ -4,9 +4,9 @@ Tech internships, off-cycle roles, and new grad positions for 2027 in the US, Ca
 
 **Browse the searchable site:** [2027techjobs.aprameyakannan.com](https://2027techjobs.aprameyakannan.com/)
 
-- [☀️ Summer 2027 Internships](./SUMMER.md) (8351)
+- [☀️ Summer 2027 Internships](./SUMMER.md) (8358)
 - [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1663)
-- [🎓 New Grad 2027](./NEWGRAD.md) (3551)
+- [🎓 New Grad 2027](./NEWGRAD.md) (3552)
 
 ## Legend
 
@@ -20,12 +20,19 @@ Found a role we're missing? [Open an issue](https://github.com/aprameyak/2027-te
 
 ## ☀️ Summer 2027 Internships
 
-Showing newest **75** of **8351** listings · [View full table](./SUMMER.md)
+Showing newest **75** of **8358** listings · [View full table](./SUMMER.md)
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
+| Amazon | Product Manager Technical (PMT) Intern - Summer 2027 | Vancouver, BC | Undergrad | <a href="https://www.amazon.jobs/en/jobs/10637588/product-manager-technical-pmt-intern-summer-2027"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| Amii | Machine Learning Resident - BioAro (12 month term) | Edmonton, AB | Undergrad | <a href="https://amii.bamboohr.com/careers/266?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| CDPHP | College Intern - Summer 2027 - Business Capability Transformation | <details><summary>**6 locations**</summary>Rochester, United States</br>Buffalo, United States</br>Utica, United States</br>Dewitt, United States</br>Binghamton, United States</br>Albany, United States</details> | Undergrad | <a href="https://lthc.wd1.myworkdayjobs.com/en-US/CDPHPCareers/job/Rochester/College-Intern---Summer-2027---Business-Capability-Transformation_JR104472?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| Kensington | Intern - QA & Support | Toronto, ON | Undergrad | <a href="https://job-boards.greenhouse.io/kensingtontours/jobs/5323877007?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| Nissan Global | Credit Risk Analytics Intern - Summer 2027 - Irving, TX | Irving, TX | Undergrad | <a href="https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Irving-Texas---United-States-of-America/Credit-Risk-Analytics-Intern---Summer-2027---Irving--TX_R00214224?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| ↳ | Digital Business Operations Intern - Summer 2027 - Franklin, TN | Franklin, TN | Undergrad | <a href="https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Digital-Business-Operations-Intern---Summer-2027---Franklin--TN_R00214216?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| SOTI | Software Developer Intern (DevOps) (May 2027 12 Months) | Mississauga, ON | Undergrad | <a href="https://soti.wd3.myworkdayjobs.com/en-US/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--DevOps---May-2027-12-Months-_R10826-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | Abridge | Research Scientist Intern | New York, NY | Undergrad | <a href="https://jobs.ashbyhq.com/Abridge/6c83323b-1d45-4da2-aa14-962dfaab5ce6/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | Adobe | 2027 Intern - GTM AI Engineer Intern | San Jose, CA | Undergrad | <a href="https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | ↳ | 2027 Intern - GTM AI Product Management Intern | San Jose, CA | Undergrad | <a href="https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
@@ -94,13 +101,6 @@ Showing newest **75** of **8351** listings · [View full table](./SUMMER.md)
 | Tencent | Researcher Intern | Palo Alto, CA | Undergrad | <a href="https://tencent.wd1.myworkdayjobs.com/en-US/tencent_careers/job/US-California-Palo-Alto/Researcher-Intern_R108545-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | Veradigm | Business Process Intern | Raleigh, NC | Undergrad | <a href="https://veradigm.wd12.myworkdayjobs.com/en-US/VR/job/Raleigh-NC/Business-Process-Intern_JR11294?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | Wavestone | Internship Summer 2027 – Graduate Level (Technology & Transformation) | Pittsburgh, PA | Undergrad | <a href="https://jobs.smartrecruiters.com/Wavestone1/744000168802079?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
-| ↳ | Internship Summer 2027 - Undergraduate Level (Data & AI) | Pittsburgh, PA | Undergrad | <a href="https://jobs.smartrecruiters.com/Wavestone1/744000168801429?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
-| ↳ | Internship Summer 2027 - Undergraduate Level (Cybersecurity) | Pittsburgh, PA | Undergrad | <a href="https://jobs.smartrecruiters.com/Wavestone1/744000168797987?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
-| ↳ | Internship Summer 2027 - Graduate Level (Business Consulting) | Pittsburgh, PA | Undergrad | <a href="https://jobs.smartrecruiters.com/Wavestone1/744000168796729?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
-| AccuWeather | Forecasting Intern, State College, PA | State College, PA | Undergrad | <a href="https://job-boards.greenhouse.io/accuweather/jobs/8509829?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
-| AeroVironment | Software Engineering Intern | Moorpark, CA | Undergrad | <a href="https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Moorpark-CA/Software-Engineering-Intern_8620?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
-| ↳ | Software Engineering Intern - Underwater Robotics | Pottstown, PA | Undergrad | <a href="https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
-| ↳ | Digital Business Technology Infrastructure (DBT) Intern | Germantown, MD | Undergrad | <a href="https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Germantown-MD/Digital-Business-Technology-Infrastructure--DBT--Intern_8883?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 <!-- TABLE_END summer -->
 
 ## 🔄 Off-Cycle Internships & Co-ops
@@ -190,12 +190,13 @@ Showing newest **75** of **1663** listings · [View full table](./OFFCYCLE.md)
 
 ## 🎓 New Grad 2027
 
-Showing newest **75** of **3551** listings · [View full table](./NEWGRAD.md)
+Showing newest **75** of **3552** listings · [View full table](./NEWGRAD.md)
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| CDPHP | Reimbursement Configuration Programmer Analyst I/II/III/IV | <details><summary>**6 locations**</summary>Rochester HQ, United States</br>Buffalo, United States</br>Utica, United States</br>Dewitt, United States</br>Binghamton, United States</br>Albany, United States</details> |  | Undergrad | <a href="https://lthc.wd1.myworkdayjobs.com/en-US/CDPHPCareers/job/Rochester-HQ/Reimbursement-Configuration-Programmer-Analyst-I-II-III-IV_JR104531?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | Amazon | Product Manager Technical (PMT) - 2027 | Seattle, WA |  | Undergrad | <a href="https://www.amazon.jobs/en/jobs/10509770/product-manager-technical-pmt-2027"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | ↳ | Software Development Engineer, AWS Data Services, Early Career - 2027 (US) | Seattle, WA | Spring 2027 | Undergrad | <a href="https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | ↳ | Technical Operations Engineer, Early Career - 2027 | Arlington, VA | Spring 2027 | Undergrad | <a href="https://www.amazon.jobs/en/jobs/10636529"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
@@ -270,7 +271,6 @@ Showing newest **75** of **3551** listings · [View full table](./NEWGRAD.md)
 | DFX5 | AI Engineer – Entry Level | Toronto, ON |  | Undergrad | <a href="https://dfx5hq.bamboohr.com/careers/68?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | ↳ | AWS Developer – Entry Level | Toronto, ON |  | Undergrad | <a href="https://dfx5hq.bamboohr.com/careers/70?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | Eyebot | Junior Vision Engineer | Boston, MA |  | Undergrad | <a href="https://jobs.ashbyhq.com/eyebot/77547a64-219f-4ed1-8aad-461021514cdc/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| Fannie Mae | DevOps Engineering - Digital Transformation - Associate | Washington DC, DC |  | Undergrad | <a href="https://jobs.smartrecruiters.com/FannieMae1SB/743999719437156?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 <!-- TABLE_END newgrad -->
 
 ## License

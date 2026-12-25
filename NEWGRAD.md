@@ -1,11 +1,12 @@
 # 🎓 New Grad 2027
 
-3551 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+3552 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| CDPHP | Reimbursement Configuration Programmer Analyst I/II/III/IV | <details><summary>**6 locations**</summary>Rochester HQ, United States</br>Buffalo, United States</br>Utica, United States</br>Dewitt, United States</br>Binghamton, United States</br>Albany, United States</details> |  | Undergrad | [Apply](https://lthc.wd1.myworkdayjobs.com/en-US/CDPHPCareers/job/Rochester-HQ/Reimbursement-Configuration-Programmer-Analyst-I-II-III-IV_JR104531?utm_source=aprameyak) | Dec 25 |
 | Amazon | Product Manager Technical (PMT) - 2027 | Seattle, WA |  | Undergrad | [Apply](https://www.amazon.jobs/en/jobs/10509770/product-manager-technical-pmt-2027) | Dec 24 |
 | ↳ | Software Development Engineer, AWS Data Services, Early Career - 2027 (US) | Seattle, WA | Spring 2027 | Undergrad | [Apply](https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us) | Dec 24 |
 | ↳ | Technical Operations Engineer, Early Career - 2027 | Arlington, VA | Spring 2027 | Undergrad | [Apply](https://www.amazon.jobs/en/jobs/10636529) | Dec 24 |
