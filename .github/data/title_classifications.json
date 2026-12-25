@@ -199052,5 +199052,26 @@
     "c": "high",
     "v": "cs-is-v4",
     "a": 0
+  },
+  "devops/data engineer ": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "s"
+  },
+  "full stack software engineer i, partner portal & admin": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "s"
+  },
+  "space flight software engineer ii, re-entry vehicles": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "s"
   }
 }
