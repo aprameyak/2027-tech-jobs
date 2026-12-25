@@ -4,8 +4,8 @@ Tech internships, off-cycle roles, and new grad positions for 2027 in the US, Ca
 
 **Browse the searchable site:** [2027techjobs.aprameyakannan.com](https://2027techjobs.aprameyakannan.com/)
 
-- [☀️ Summer 2027 Internships](./SUMMER.md) (8364)
-- [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1663)
+- [☀️ Summer 2027 Internships](./SUMMER.md) (8373)
+- [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1664)
 - [🎓 New Grad 2027](./NEWGRAD.md) (3552)
 
 ## Legend
@@ -20,7 +20,7 @@ Found a role we're missing? [Open an issue](https://github.com/aprameyak/2027-te
 
 ## ☀️ Summer 2027 Internships
 
-Showing newest **75** of **8364** listings · [View full table](./SUMMER.md)
+Showing newest **75** of **8373** listings · [View full table](./SUMMER.md)
 
 <!-- TABLE_START summer -->
 
@@ -28,13 +28,22 @@ Showing newest **75** of **8364** listings · [View full table](./SUMMER.md)
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
 | Amazon | Product Manager Technical (PMT) Intern - Summer 2027 | Vancouver, BC | Undergrad | <a href="https://www.amazon.jobs/en/jobs/10637588/product-manager-technical-pmt-intern-summer-2027"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | Amii | Machine Learning Resident - BioAro (12 month term) | Edmonton, AB | Undergrad | <a href="https://amii.bamboohr.com/careers/266?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| ASML | Internship - Production Engineer | Wilton, CT | Undergrad | <a href="https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/Wilton-CT-USA/Internship---Production-Engineer_J-00360922?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| Bloom Energy | Stack Engineering Intern | San Jose, CA | Undergrad | <a href="https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/Stack-Engineering-Intern_JR-25866?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| ↳ | System Test Engineering Software Intern | Fremont, CA | Undergrad | <a href="https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | CDPHP | College Intern - Summer 2027 - Business Capability Transformation | <details><summary>**6 locations**</summary>Rochester, United States</br>Buffalo, United States</br>Utica, United States</br>Dewitt, United States</br>Binghamton, United States</br>Albany, United States</details> | Undergrad | <a href="https://lthc.wd1.myworkdayjobs.com/en-US/CDPHPCareers/job/Rochester/College-Intern---Summer-2027---Business-Capability-Transformation_JR104472?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| City of New York | Data Science Graduate Intern | New York, NY | Undergrad | <a href="https://jobs.smartrecruiters.com/cityofnewyork/3743990017624281?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| ↳ | Desktop Support Intern | New York, NY | Undergrad | <a href="https://jobs.smartrecruiters.com/cityofnewyork/3743990017624246?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| ↳ | PTS Public Facing Apps Graduate Intern | New York, NY | Undergrad | <a href="https://jobs.smartrecruiters.com/cityofnewyork/3743990017624201?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | Delta Dental | Internship - Application Development | Okemos, MI | Undergrad | <a href="https://rhsc.wd5.myworkdayjobs.com/en-US/delta_dental_of_michigan/job/Okemos-MI/Internship---Application-Development_JR101586?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| Excellus BCBS | College Intern - Summer 2027 - Business Capability Transformation | <details><summary>**6 locations**</summary>Rochester, United States</br>Buffalo, United States</br>Utica, United States</br>Dewitt, United States</br>Binghamton, United States</br>Albany, United States</details> | Undergrad | <a href="https://lthc.wd1.myworkdayjobs.com/en-US/excellusbcbscareers/job/Rochester/College-Intern---Summer-2027---Business-Capability-Transformation_JR104472-2?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | Faith Technologies | Digital Analyst Intern | Menasha, WI | Undergrad | <a href="https://faithtechnologies.wd1.myworkdayjobs.com/en-US/fti/job/WI---Menasha/Digital-Analyst-Intern_R13511-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | Genentech | 2027 Summer Intern - Functional Genomics (Automation) | South San Francisco, CA | Undergrad | <a href="https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Functional-Genomics--Automation-_202612-133071?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | Illinois Tool Works | Software Development Intern- Summer 2027 | <details><summary>**11 locations**</summary>Work at Home, NY</br>Work at Home, MD</br>Work at Home, PA</br>Work at Home, RI</br>Work at Home, SC</br>Work at Home, VA</br>Work At Home, MA</br>Work At Home, VT</br>Work at Home, NC</br>Work at Home, NH</br>Work at Home, NJ</details> | Undergrad | <a href="https://itw.wd5.myworkdayjobs.com/en-US/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | ↳ | Strategic Market Analyst Graduate Intern - Summer 2027 | Glenview - 60025 - Corporate, United States | Undergrad | <a href="https://itw.wd5.myworkdayjobs.com/en-US/external/job/Glenview---60025---Corporate/Strategic-Market-Analyst-Graduate-Intern---Summer-2027_JR11645?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | ↳ | Software Consultant- Summer 2027 Intern | Job Posting Location Only, TX | Undergrad | <a href="https://itw.wd5.myworkdayjobs.com/en-US/external/job/Remote-TX---Job-Posting-Location-Only/Software-Consultant--Summer-2027-Intern_JR11778?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| Intel | Research PhD Intern - AI Systems | Hillsboro, OR | PhD | <a href="https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Research-PhD-Intern---AI-Systems_JR0289305?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| ↳ | AI/LLM Engineering PhD Intern | Hillsboro, OR | PhD | <a href="https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/AI-LLM-Engineering-PhD-Intern_JR0290233?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | Kensington | Intern - QA & Support | Toronto, ON | Undergrad | <a href="https://job-boards.greenhouse.io/kensingtontours/jobs/5323877007?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | Nissan Global | Credit Risk Analytics Intern - Summer 2027 - Irving, TX | Irving, TX | Undergrad | <a href="https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Irving-Texas---United-States-of-America/Credit-Risk-Analytics-Intern---Summer-2027---Irving--TX_R00214224?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | ↳ | Digital Business Operations Intern - Summer 2027 - Franklin, TN | Franklin, TN | Undergrad | <a href="https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Digital-Business-Operations-Intern---Summer-2027---Franklin--TN_R00214216?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
@@ -92,25 +101,17 @@ Showing newest **75** of **8364** listings · [View full table](./SUMMER.md)
 | Idaho National Laboratory | Research Excellence Student Programs Intern - Summer 2027 | Idaho Falls, ID | Masters | <a href="https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/intern/job/2573?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | Kontoor Brands | Summer Intern, Information Security | Greensboro, NC | Undergrad | <a href="https://kbi.wd5.myworkdayjobs.com/en-US/Kontoor/job/Greensboro-NC/Summer-Intern--Information-Security_R-20261218-0014?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | NetApp | AI Intern | San Jose, CA | Undergrad | <a href="https://netapp.eightfold.ai/careers/job/46316529"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
-| NHA | Data Analytics Intern | Grand Rapids, MI | Undergrad | <a href="https://fa-eotc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/66357?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
-| Penta Group | Media Intelligence Internship | Washington, D.C, New York City, and Remote | Undergrad | <a href="https://jobs.lever.co/pentagrp/f4894e8d-9c43-42ad-bde2-d84b6f45e64a?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
-| PNC | Technology Undergraduate Intern | <details><summary>**2 locations**</summary>Denver, CO</br>Dallas, TX</details> | Undergrad | <a href="https://pnc.wd5.myworkdayjobs.com/en-US/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
-| Qube Research & Technologies | 2027 - Internship, Quantitative Research | Houston, TX | Undergrad | <a href="https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
-| QuEra Computing | Applied AI Engineer-Intern | Boston, MA | Undergrad | <a href="https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
-| Royal Bank of Canada | 2027 Summer - ECOO, Strategic Execution AML Transformation Intern (4 Months) | TORONTO, ON | Undergrad | <a href="https://rbc.wd3.myworkdayjobs.com/en-US/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Strategic-Execution-AML-Transformation-Intern--4-Months-_R-0000195881?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
-| ↳ | 2027 Summer - ECCO, Strategic Execution Program Data & Analytics Intern (4 Months) | TORONTO, ON | Undergrad | <a href="https://rbc.wd3.myworkdayjobs.com/en-US/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer----ECCO--Strategic-Execution-Program-Data---Analytics-Intern--4-Months-_R-0000195673?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
-| Ryan | Summer 2027 Intern, Business Solutions | Vancouver, BC | Undergrad | <a href="https://ryan.wd1.myworkdayjobs.com/en-US/RyanCareers/job/Mississauga/Summer-2027-Intern--Business-Solutions_R0020837-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
-| Samsung | Business Innovation Intern | Plano, TX | Undergrad | <a href="https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Business-Innovation-Intern_R122891?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 <!-- TABLE_END summer -->
 
 ## 🔄 Off-Cycle Internships & Co-ops
 
-Showing newest **75** of **1663** listings · [View full table](./OFFCYCLE.md)
+Showing newest **75** of **1664** listings · [View full table](./OFFCYCLE.md)
 
 <!-- TABLE_START offcycle -->
 
 | Company | Role | Location | Season / Term | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | ------------- | --------- | ---------------- | ----------- |
+| CDPHP | College Intern - Spring 2027 - Telecommunications Team | <details><summary>**6 locations**</summary>Rochester, United States</br>Buffalo, United States</br>Utica, United States</br>Dewitt, United States</br>Binghamton, United States</br>Albany, United States</details> | Spring 2027 | Undergrad | <a href="https://lthc.wd1.myworkdayjobs.com/en-US/CDPHPCareers/job/Rochester/College-Intern---Spring-2027---Telecommunications-Team_JR104522?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | Cummins | Information Technology Co-op Positions | Columbus, IN | Co-op | Undergrad | <a href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444399?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | ↳ | Technical Information Systems - Co-Op Positions | Columbus, IN | Co-op | Masters | <a href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444436?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | Nexstar | Spring 2027 Unpaid Digital Intern | <details><summary>**2 locations**</summary>DC-Washington</br>2121 Wisconsin Ave NW (Nexstar-WDCW), United States</details> | Spring 2027 | Undergrad | <a href="https://nexstar.wd5.myworkdayjobs.com/en-US/nexstar/job/DC-Washington2121-Wisconsin-Ave-NW-Nexstar-WDCW/Spring-2027-Unpaid-Digital-Intern_REQ-44017-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
@@ -185,7 +186,6 @@ Showing newest **75** of **1663** listings · [View full table](./OFFCYCLE.md)
 | Ancestry | AI Discovery Co-Op - Agentic Personalization | Remote (US) | Co-op | Undergrad | <a href="https://ancestry.wd501.myworkdayjobs.com/en-US/Careers/job/Remote/AI-Discovery-Co-Op---Agentic-Personalization_R003511?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | Cboe Global Markets | Data Analyst Intern, Equities Execution Consulting – Winter 2027 (Co-op/Internship), Toronto | Toronto, ON | Co-op | Undergrad | <a href="https://cboe.wd1.myworkdayjobs.com/en-US/external_career_cboe/job/Toronto-Canada/Data-Analyst-Intern--Equities-Execution-Consulting---Winter-2027--Co-op-Internship---Toronto_R-4895?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 | Elk Valley Resources | May 2027 Desktop Support Co-op | Sparwood, BC | Co-op | Undergrad | <a href="https://jobs.lever.co/evr/303e50c4-a186-4eeb-9a02-841b85972c01?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
-| ↳ | May 2027 HRIS Co-op | Vancouver, BC | Co-op | Undergrad | <a href="https://jobs.lever.co/evr/6ed96c2b-0419-4b21-ab6b-cafeb4ccabc6?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 11 |
 <!-- TABLE_END offcycle -->
 
 ## 🎓 New Grad 2027

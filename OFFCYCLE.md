@@ -1,11 +1,12 @@
 # 🔄 Off-Cycle Internships & Co-ops
 
-1663 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1664 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START offcycle -->
 
 | Company | Role | Location | Season / Term | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | ------------- | --------- | ---------------- | ----------- |
+| CDPHP | College Intern - Spring 2027 - Telecommunications Team | <details><summary>**6 locations**</summary>Rochester, United States</br>Buffalo, United States</br>Utica, United States</br>Dewitt, United States</br>Binghamton, United States</br>Albany, United States</details> | Spring 2027 | Undergrad | [Apply](https://lthc.wd1.myworkdayjobs.com/en-US/CDPHPCareers/job/Rochester/College-Intern---Spring-2027---Telecommunications-Team_JR104522?utm_source=aprameyak) | Dec 25 |
 | Cummins | Information Technology Co-op Positions | Columbus, IN | Co-op | Undergrad | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444399?utm_source=aprameyak) | Dec 24 |
 | ↳ | Technical Information Systems - Co-Op Positions | Columbus, IN | Co-op | Masters | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444436?utm_source=aprameyak) | Dec 24 |
 | Nexstar | Spring 2027 Unpaid Digital Intern | <details><summary>**2 locations**</summary>DC-Washington</br>2121 Wisconsin Ave NW (Nexstar-WDCW), United States</details> | Spring 2027 | Undergrad | [Apply](https://nexstar.wd5.myworkdayjobs.com/en-US/nexstar/job/DC-Washington2121-Wisconsin-Ave-NW-Nexstar-WDCW/Spring-2027-Unpaid-Digital-Intern_REQ-44017-1?utm_source=aprameyak) | Dec 24 |
