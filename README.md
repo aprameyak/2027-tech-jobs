@@ -4,7 +4,7 @@ Tech internships, off-cycle roles, and new grad positions for 2027 in the US, Ca
 
 **Browse the searchable site:** [2027techjobs.aprameyakannan.com](https://2027techjobs.aprameyakannan.com/)
 
-- [☀️ Summer 2027 Internships](./SUMMER.md) (8358)
+- [☀️ Summer 2027 Internships](./SUMMER.md) (8364)
 - [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1663)
 - [🎓 New Grad 2027](./NEWGRAD.md) (3552)
 
@@ -20,7 +20,7 @@ Found a role we're missing? [Open an issue](https://github.com/aprameyak/2027-te
 
 ## ☀️ Summer 2027 Internships
 
-Showing newest **75** of **8358** listings · [View full table](./SUMMER.md)
+Showing newest **75** of **8364** listings · [View full table](./SUMMER.md)
 
 <!-- TABLE_START summer -->
 
@@ -29,6 +29,12 @@ Showing newest **75** of **8358** listings · [View full table](./SUMMER.md)
 | Amazon | Product Manager Technical (PMT) Intern - Summer 2027 | Vancouver, BC | Undergrad | <a href="https://www.amazon.jobs/en/jobs/10637588/product-manager-technical-pmt-intern-summer-2027"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | Amii | Machine Learning Resident - BioAro (12 month term) | Edmonton, AB | Undergrad | <a href="https://amii.bamboohr.com/careers/266?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | CDPHP | College Intern - Summer 2027 - Business Capability Transformation | <details><summary>**6 locations**</summary>Rochester, United States</br>Buffalo, United States</br>Utica, United States</br>Dewitt, United States</br>Binghamton, United States</br>Albany, United States</details> | Undergrad | <a href="https://lthc.wd1.myworkdayjobs.com/en-US/CDPHPCareers/job/Rochester/College-Intern---Summer-2027---Business-Capability-Transformation_JR104472?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| Delta Dental | Internship - Application Development | Okemos, MI | Undergrad | <a href="https://rhsc.wd5.myworkdayjobs.com/en-US/delta_dental_of_michigan/job/Okemos-MI/Internship---Application-Development_JR101586?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| Faith Technologies | Digital Analyst Intern | Menasha, WI | Undergrad | <a href="https://faithtechnologies.wd1.myworkdayjobs.com/en-US/fti/job/WI---Menasha/Digital-Analyst-Intern_R13511-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| Genentech | 2027 Summer Intern - Functional Genomics (Automation) | South San Francisco, CA | Undergrad | <a href="https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Functional-Genomics--Automation-_202612-133071?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| Illinois Tool Works | Software Development Intern- Summer 2027 | <details><summary>**11 locations**</summary>Work at Home, NY</br>Work at Home, MD</br>Work at Home, PA</br>Work at Home, RI</br>Work at Home, SC</br>Work at Home, VA</br>Work At Home, MA</br>Work At Home, VT</br>Work at Home, NC</br>Work at Home, NH</br>Work at Home, NJ</details> | Undergrad | <a href="https://itw.wd5.myworkdayjobs.com/en-US/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| ↳ | Strategic Market Analyst Graduate Intern - Summer 2027 | Glenview - 60025 - Corporate, United States | Undergrad | <a href="https://itw.wd5.myworkdayjobs.com/en-US/external/job/Glenview---60025---Corporate/Strategic-Market-Analyst-Graduate-Intern---Summer-2027_JR11645?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
+| ↳ | Software Consultant- Summer 2027 Intern | Job Posting Location Only, TX | Undergrad | <a href="https://itw.wd5.myworkdayjobs.com/en-US/external/job/Remote-TX---Job-Posting-Location-Only/Software-Consultant--Summer-2027-Intern_JR11778?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | Kensington | Intern - QA & Support | Toronto, ON | Undergrad | <a href="https://job-boards.greenhouse.io/kensingtontours/jobs/5323877007?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | Nissan Global | Credit Risk Analytics Intern - Summer 2027 - Irving, TX | Irving, TX | Undergrad | <a href="https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Irving-Texas---United-States-of-America/Credit-Risk-Analytics-Intern---Summer-2027---Irving--TX_R00214224?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | ↳ | Digital Business Operations Intern - Summer 2027 - Franklin, TN | Franklin, TN | Undergrad | <a href="https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Digital-Business-Operations-Intern---Summer-2027---Franklin--TN_R00214216?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
@@ -95,12 +101,6 @@ Showing newest **75** of **8358** listings · [View full table](./SUMMER.md)
 | ↳ | 2027 Summer - ECCO, Strategic Execution Program Data & Analytics Intern (4 Months) | TORONTO, ON | Undergrad | <a href="https://rbc.wd3.myworkdayjobs.com/en-US/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer----ECCO--Strategic-Execution-Program-Data---Analytics-Intern--4-Months-_R-0000195673?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | Ryan | Summer 2027 Intern, Business Solutions | Vancouver, BC | Undergrad | <a href="https://ryan.wd1.myworkdayjobs.com/en-US/RyanCareers/job/Mississauga/Summer-2027-Intern--Business-Solutions_R0020837-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | Samsung | Business Innovation Intern | Plano, TX | Undergrad | <a href="https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Business-Innovation-Intern_R122891?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
-| Samsung Research America | 2027 Summer Intern, Agentic Browser Research Engineer | Mountain View, CA | Undergrad | <a href="https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
-| Sompo International Holdings | Cyber Underwriting Intern | <details><summary>**3 locations**</summary>New York, NY</br>San Francisco, CA</br>Chicago, IL</details> | Undergrad | <a href="https://endurance.wd103.myworkdayjobs.com/en-US/SompoInternational/job/New-York-City-New-York/Cyber-Underwriting-Intern_R4660?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
-| SPS Commerce | Software Engineer Intern | US MN Minneapolis Office, United States | Undergrad | <a href="https://spscommerce.wd108.myworkdayjobs.com/en-US/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
-| Tencent | Researcher Intern | Palo Alto, CA | Undergrad | <a href="https://tencent.wd1.myworkdayjobs.com/en-US/tencent_careers/job/US-California-Palo-Alto/Researcher-Intern_R108545-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
-| Veradigm | Business Process Intern | Raleigh, NC | Undergrad | <a href="https://veradigm.wd12.myworkdayjobs.com/en-US/VR/job/Raleigh-NC/Business-Process-Intern_JR11294?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
-| Wavestone | Internship Summer 2027 – Graduate Level (Technology & Transformation) | Pittsburgh, PA | Undergrad | <a href="https://jobs.smartrecruiters.com/Wavestone1/744000168802079?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 <!-- TABLE_END summer -->
 
 ## 🔄 Off-Cycle Internships & Co-ops

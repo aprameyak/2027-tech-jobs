@@ -1,6 +1,6 @@
 # ☀️ Summer 2027 Internships
 
-8358 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+8364 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
@@ -9,6 +9,12 @@
 | Amazon | Product Manager Technical (PMT) Intern - Summer 2027 | Vancouver, BC | Undergrad | [Apply](https://www.amazon.jobs/en/jobs/10637588/product-manager-technical-pmt-intern-summer-2027) | Dec 25 |
 | Amii | Machine Learning Resident - BioAro (12 month term) | Edmonton, AB | Undergrad | [Apply](https://amii.bamboohr.com/careers/266?utm_source=aprameyak) | Dec 25 |
 | CDPHP | College Intern - Summer 2027 - Business Capability Transformation | <details><summary>**6 locations**</summary>Rochester, United States</br>Buffalo, United States</br>Utica, United States</br>Dewitt, United States</br>Binghamton, United States</br>Albany, United States</details> | Undergrad | [Apply](https://lthc.wd1.myworkdayjobs.com/en-US/CDPHPCareers/job/Rochester/College-Intern---Summer-2027---Business-Capability-Transformation_JR104472?utm_source=aprameyak) | Dec 25 |
+| Delta Dental | Internship - Application Development | Okemos, MI | Undergrad | [Apply](https://rhsc.wd5.myworkdayjobs.com/en-US/delta_dental_of_michigan/job/Okemos-MI/Internship---Application-Development_JR101586?utm_source=aprameyak) | Dec 25 |
+| Faith Technologies | Digital Analyst Intern | Menasha, WI | Undergrad | [Apply](https://faithtechnologies.wd1.myworkdayjobs.com/en-US/fti/job/WI---Menasha/Digital-Analyst-Intern_R13511-1?utm_source=aprameyak) | Dec 25 |
+| Genentech | 2027 Summer Intern - Functional Genomics (Automation) | South San Francisco, CA | Undergrad | [Apply](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Functional-Genomics--Automation-_202612-133071?utm_source=aprameyak) | Dec 25 |
+| Illinois Tool Works | Software Development Intern- Summer 2027 | <details><summary>**11 locations**</summary>Work at Home, NY</br>Work at Home, MD</br>Work at Home, PA</br>Work at Home, RI</br>Work at Home, SC</br>Work at Home, VA</br>Work At Home, MA</br>Work At Home, VT</br>Work at Home, NC</br>Work at Home, NH</br>Work at Home, NJ</details> | Undergrad | [Apply](https://itw.wd5.myworkdayjobs.com/en-US/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781?utm_source=aprameyak) | Dec 25 |
+| ↳ | Strategic Market Analyst Graduate Intern - Summer 2027 | Glenview - 60025 - Corporate, United States | Undergrad | [Apply](https://itw.wd5.myworkdayjobs.com/en-US/external/job/Glenview---60025---Corporate/Strategic-Market-Analyst-Graduate-Intern---Summer-2027_JR11645?utm_source=aprameyak) | Dec 25 |
+| ↳ | Software Consultant- Summer 2027 Intern | Job Posting Location Only, TX | Undergrad | [Apply](https://itw.wd5.myworkdayjobs.com/en-US/external/job/Remote-TX---Job-Posting-Location-Only/Software-Consultant--Summer-2027-Intern_JR11778?utm_source=aprameyak) | Dec 25 |
 | Kensington | Intern - QA & Support | Toronto, ON | Undergrad | [Apply](https://job-boards.greenhouse.io/kensingtontours/jobs/5323877007?utm_source=aprameyak) | Dec 25 |
 | Nissan Global | Credit Risk Analytics Intern - Summer 2027 - Irving, TX | Irving, TX | Undergrad | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Irving-Texas---United-States-of-America/Credit-Risk-Analytics-Intern---Summer-2027---Irving--TX_R00214224?utm_source=aprameyak) | Dec 25 |
 | ↳ | Digital Business Operations Intern - Summer 2027 - Franklin, TN | Franklin, TN | Undergrad | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Digital-Business-Operations-Intern---Summer-2027---Franklin--TN_R00214216?utm_source=aprameyak) | Dec 25 |
