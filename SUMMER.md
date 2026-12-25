@@ -1,6 +1,6 @@
 # ☀️ Summer 2027 Internships
 
-8373 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+8375 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
@@ -15,6 +15,7 @@
 | City of New York | Data Science Graduate Intern | New York, NY | Undergrad | [Apply](https://jobs.smartrecruiters.com/cityofnewyork/3743990017624281?utm_source=aprameyak) | Dec 25 |
 | ↳ | Desktop Support Intern | New York, NY | Undergrad | [Apply](https://jobs.smartrecruiters.com/cityofnewyork/3743990017624246?utm_source=aprameyak) | Dec 25 |
 | ↳ | PTS Public Facing Apps Graduate Intern | New York, NY | Undergrad | [Apply](https://jobs.smartrecruiters.com/cityofnewyork/3743990017624201?utm_source=aprameyak) | Dec 25 |
+| ConnectPrep | Data Analyst Internship | Remote (US) | Undergrad | [Apply](https://apply.workable.com/connectprep/j/620BFD5091/) | Dec 25 |
 | Delta Dental | Internship - Application Development | Okemos, MI | Undergrad | [Apply](https://rhsc.wd5.myworkdayjobs.com/en-US/delta_dental_of_michigan/job/Okemos-MI/Internship---Application-Development_JR101586?utm_source=aprameyak) | Dec 25 |
 | Excellus BCBS | College Intern - Summer 2027 - Business Capability Transformation | <details><summary>**6 locations**</summary>Rochester, United States</br>Buffalo, United States</br>Utica, United States</br>Dewitt, United States</br>Binghamton, United States</br>Albany, United States</details> | Undergrad | [Apply](https://lthc.wd1.myworkdayjobs.com/en-US/excellusbcbscareers/job/Rochester/College-Intern---Summer-2027---Business-Capability-Transformation_JR104472-2?utm_source=aprameyak) | Dec 25 |
 | Faith Technologies | Digital Analyst Intern | Menasha, WI | Undergrad | [Apply](https://faithtechnologies.wd1.myworkdayjobs.com/en-US/fti/job/WI---Menasha/Digital-Analyst-Intern_R13511-1?utm_source=aprameyak) | Dec 25 |
@@ -27,6 +28,7 @@
 | Kensington | Intern - QA & Support | Toronto, ON | Undergrad | [Apply](https://job-boards.greenhouse.io/kensingtontours/jobs/5323877007?utm_source=aprameyak) | Dec 25 |
 | Nissan Global | Credit Risk Analytics Intern - Summer 2027 - Irving, TX | Irving, TX | Undergrad | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Irving-Texas---United-States-of-America/Credit-Risk-Analytics-Intern---Summer-2027---Irving--TX_R00214224?utm_source=aprameyak) | Dec 25 |
 | ↳ | Digital Business Operations Intern - Summer 2027 - Franklin, TN | Franklin, TN | Undergrad | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Digital-Business-Operations-Intern---Summer-2027---Franklin--TN_R00214216?utm_source=aprameyak) | Dec 25 |
+| Rocket Companies | Audio Visual Integration Intern - Summer 2027 | Detroit, MI | Undergrad | [Apply](https://quickenloans.wd5.myworkdayjobs.com/en-US/rocket_careers/job/Detroit-MI/Audio-Visual-Integration-Intern---Summer-2027_R-085543?utm_source=aprameyak) | Dec 25 |
 | SOTI | Software Developer Intern (DevOps) (May 2027 12 Months) | Mississauga, ON | Undergrad | [Apply](https://soti.wd3.myworkdayjobs.com/en-US/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--DevOps---May-2027-12-Months-_R10826-1?utm_source=aprameyak) | Dec 25 |
 | Abridge | Research Scientist Intern | New York, NY | Undergrad | [Apply](https://jobs.ashbyhq.com/Abridge/6c83323b-1d45-4da2-aa14-962dfaab5ce6/application?utm_source=aprameyak) | Dec 24 |
 | Adobe | 2027 Intern - GTM AI Engineer Intern | San Jose, CA | Undergrad | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509?utm_source=aprameyak) | Dec 24 |
