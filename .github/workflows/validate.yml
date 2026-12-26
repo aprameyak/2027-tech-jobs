@@ -88,3 +88,5 @@ jobs:
         run: python .github/scripts/test_check_ats_boards.py
       - name: Unreachable host tests
         run: python .github/scripts/test_unreachable_hosts.py
+      - name: Link status tests
+        run: python .github/scripts/test_link_status.py

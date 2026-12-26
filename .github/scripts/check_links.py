@@ -40,6 +40,9 @@ PLAYWRIGHT_EXTRA_PHRASES = [
     'closed - no longer accepting',
 ]
 
+def is_transient(status):
+    return status == 429 or status >= 500
+
 class PlaywrightChecker:
     def __init__(self):
         self._pw = None
@@ -75,6 +78,8 @@ class PlaywrightChecker:
             page = context.new_page()
             resp = page.goto(url, wait_until='domcontentloaded', timeout=timeout)
 
+            if resp and is_transient(resp.status):
+                return None
             if resp and resp.status >= 400:
                 return False
 
@@ -521,6 +526,9 @@ def check_http_and_content(url):
         print(f'    request error: {e}')
         return None
 
+    if is_transient(r.status_code):
+        print(f'    HTTP {r.status_code}, leaving as is')
+        return None
     if r.status_code >= 400:
         return False
 
@@ -715,7 +723,7 @@ def main():
         nonlocal dead_count, fixed_count
         url = entry['url']
         if not alive:
-            print(f'  DEAD: {entry.get("company")} — {entry["role"][:50]}')
+            print(f'  DEAD: {entry.get("company")} — {entry["role"][:50]} — {url}')
             mark_listing_closed(entry)
             dead_count += 1
         elif resolved != url:
