@@ -235727,5 +235727,30 @@
     "sponsorship": "Unknown",
     "citizenship": "Unknown",
     "date_added": "2026-12-25"
+  },
+  {
+    "company": "Great American Insurance Group",
+    "role": "Associate Data Scientist - 2027 Graduate Development Program",
+    "location": "Richfield, OH",
+    "type": "newgrad",
+    "season": "2027 (New Grad — no specific season)",
+    "education": "Undergrad",
+    "url": "https://gaig.wd1.myworkdayjobs.com/en-US/GAIG_External/job/Richfield-OH-USA/Associate-Data-Scientist---2027-Graduate-Development-Program_R10019-1?utm_source=aprameyak",
+    "sponsorship": "Unknown",
+    "citizenship": "Unknown",
+    "date_added": "2026-12-26",
+    "grad_date": "Spring 2027"
+  },
+  {
+    "company": "Sun Life",
+    "role": "Student, Operational Support and Analytics (Summer 2027)",
+    "location": "Toronto, ON",
+    "type": "summer",
+    "season": "Summer 2027",
+    "education": "Undergrad",
+    "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Toronto-Ontario/Student--Operational-Support-and-Analytics--Summer-2027-_JR00131083?utm_source=aprameyak",
+    "sponsorship": "Unknown",
+    "citizenship": "Unknown",
+    "date_added": "2026-12-26"
   }
 ]

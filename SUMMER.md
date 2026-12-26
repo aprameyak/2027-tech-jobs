@@ -1,11 +1,12 @@
 # ☀️ Summer 2027 Internships
 
-8375 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+8376 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
+| Sun Life | Student, Operational Support and Analytics (Summer 2027) | Toronto, ON | Undergrad | [Apply](https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Toronto-Ontario/Student--Operational-Support-and-Analytics--Summer-2027-_JR00131083?utm_source=aprameyak) | Dec 26 |
 | Amazon | Product Manager Technical (PMT) Intern - Summer 2027 | Vancouver, BC | Undergrad | [Apply](https://www.amazon.jobs/en/jobs/10637588/product-manager-technical-pmt-intern-summer-2027) | Dec 25 |
 | Amii | Machine Learning Resident - BioAro (12 month term) | Edmonton, AB | Undergrad | [Apply](https://amii.bamboohr.com/careers/266?utm_source=aprameyak) | Dec 25 |
 | ASML | Internship - Production Engineer | Wilton, CT | Undergrad | [Apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/Wilton-CT-USA/Internship---Production-Engineer_J-00360922?utm_source=aprameyak) | Dec 25 |
