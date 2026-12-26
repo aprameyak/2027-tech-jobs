@@ -199756,5 +199756,19 @@
     "c": "high",
     "v": "cs-is-v4",
     "a": 0
+  },
+  "data scientist spring co-op 2027": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "o"
+  },
+  "r&d co-op spring 2027": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "o"
   }
 }
