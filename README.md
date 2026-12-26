@@ -6,7 +6,7 @@ Tech internships, off-cycle roles, and new grad positions for 2027 in the US, Ca
 
 - [☀️ Summer 2027 Internships](./SUMMER.md) (8376)
 - [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1664)
-- [🎓 New Grad 2027](./NEWGRAD.md) (3553)
+- [🎓 New Grad 2027](./NEWGRAD.md) (3556)
 
 ## Legend
 
@@ -190,12 +190,15 @@ Showing newest **75** of **1664** listings · [View full table](./OFFCYCLE.md)
 
 ## 🎓 New Grad 2027
 
-Showing newest **75** of **3553** listings · [View full table](./NEWGRAD.md)
+Showing newest **75** of **3556** listings · [View full table](./NEWGRAD.md)
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| CAI | Junior Rhapsody Developer | NJ-CLIENT-STATE, United States |  | Undergrad | <a href="https://cai.wd5.myworkdayjobs.com/en-US/computer_aid/job/NJ-CLIENT-STATE/Junior-Rhapsody-Developer_R9135?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
+| Clera | Forward Deployed Research Engineer | Remote (US) |  | Undergrad | <a href="https://jobs.ashbyhq.com/Clera/23adc9a7-2447-4654-9126-b7b8e525d91c/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
+| ↳ | Founding Member of Technical Staff, Research Engineer, Pre-training | San Francisco, CA |  | Undergrad | <a href="https://jobs.ashbyhq.com/Clera/76d314fd-a362-40b8-aff3-0605023dbe37/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | Great American Insurance Group | Associate Data Scientist - 2027 Graduate Development Program | Richfield, OH | Spring 2027 | Undergrad | <a href="https://gaig.wd1.myworkdayjobs.com/en-US/GAIG_External/job/Richfield-OH-USA/Associate-Data-Scientist---2027-Graduate-Development-Program_R10019-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | CDPHP | Reimbursement Configuration Programmer Analyst I/II/III/IV | <details><summary>**6 locations**</summary>Rochester HQ, United States</br>Buffalo, United States</br>Utica, United States</br>Dewitt, United States</br>Binghamton, United States</br>Albany, United States</details> |  | Undergrad | <a href="https://lthc.wd1.myworkdayjobs.com/en-US/CDPHPCareers/job/Rochester-HQ/Reimbursement-Configuration-Programmer-Analyst-I-II-III-IV_JR104531?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | Amazon | Product Manager Technical (PMT) - 2027 | Seattle, WA |  | Undergrad | <a href="https://www.amazon.jobs/en/jobs/10509770/product-manager-technical-pmt-2027"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
@@ -268,9 +271,6 @@ Showing newest **75** of **3553** listings · [View full table](./NEWGRAD.md)
 | City of New York | Back-End Programmer/Developer | New York, NY |  | Undergrad | <a href="https://jobs.smartrecruiters.com/cityofnewyork/3743990017529664?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | ↳ | Front-End Programmer/Developer | New York, NY |  | Undergrad | <a href="https://jobs.smartrecruiters.com/cityofnewyork/3743990017529926?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | ↳ | Associate Security Engineer | Brooklyn, NY |  | Undergrad | <a href="https://jobs.smartrecruiters.com/cityofnewyork/3743990017389836?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| ↳ | Java Developer | New York, NY |  | Undergrad | <a href="https://jobs.smartrecruiters.com/cityofnewyork/3743990017179481?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| DFX5 | AI Engineer – Entry Level | Toronto, ON |  | Undergrad | <a href="https://dfx5hq.bamboohr.com/careers/68?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| ↳ | AWS Developer – Entry Level | Toronto, ON |  | Undergrad | <a href="https://dfx5hq.bamboohr.com/careers/70?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 <!-- TABLE_END newgrad -->
 
 ## License
