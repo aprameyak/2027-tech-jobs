@@ -1,6 +1,6 @@
 # ☀️ Summer 2027 Internships
 
-8384 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+8387 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
@@ -14,6 +14,9 @@
 | ↳ | Customer Success Launch Intern - TAM (Summer 2027) | Arlington, VA | Undergrad | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Arlington-VA/Customer-Success-Launch-Intern---TAM--Summer-2027-_R31041?utm_source=aprameyak) | Dec 27 |
 | ↳ | Customer Success Launch Intern - Ops (Summer 2027) | Sunnyvale, CA | Undergrad | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Sunnyvale-CA/Customer-Success-Launch-Intern---Ops--Summer-2027-_R31038?utm_source=aprameyak) | Dec 27 |
 | Motorola Solutions | Software System Technologist Intern (Summer 2027 Internship) | Chicago, IL | Undergrad | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Chicago-IL/Software-System-Technologist-Intern--Summer-2027-Internship-_R70840?utm_source=aprameyak) | Dec 27 |
+| Saputo | Intern, Quality Assurance Ops | Georgetown, ON | Undergrad | [Apply](https://saputo.wd5.myworkdayjobs.com/en-US/saputo_external_careers/job/Georgetown-ON/Intern--Quality-Assurance-Ops_JR68926?utm_source=aprameyak) | Dec 27 |
+| TD Synnex | Summer 2027 Internship Program \| Technical, Applied Innovation Track: • Information Technology • Systems and Cloud • Artificial Intelligence | <details><summary>**2 locations**</summary>Greenville, SC</br>Clearwater, FL</details> | Masters | [Apply](https://synnex.wd5.myworkdayjobs.com/en-US/tdsynnexcareers/job/Greenville-SC/Summer-2027-Internship-Program---Technical--Applied-Innovation-Track----Information-Technology---Supply-Chain---Systems-and-Cloud---Artificial-Intelligence_R56571?utm_source=aprameyak) | Dec 27 |
+| ↳ | AI Pioneer Internship Program - Summer 2027 \| Programme de stage Pionniers de l’IA - Été 2027 | Mississauga, ON | Undergrad | [Apply](https://synnex.wd5.myworkdayjobs.com/en-US/tdsynnexcareers/job/Mississauga-Ontario-Canada/AI-Pioneer-Internship-Program---Summer-2027---Programme-de-stage-Pionniers-de-l-IA---t-2027_R59437?utm_source=aprameyak) | Dec 27 |
 | Sun Life | Student, Operational Support and Analytics (Summer 2027) | Toronto, ON | Undergrad | [Apply](https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Toronto-Ontario/Student--Operational-Support-and-Analytics--Summer-2027-_JR00131083?utm_source=aprameyak) | Dec 26 |
 | Amazon | Product Manager Technical (PMT) Intern - Summer 2027 | Vancouver, BC | Undergrad | [Apply](https://www.amazon.jobs/en/jobs/10637588/product-manager-technical-pmt-intern-summer-2027) | Dec 25 |
 | Amii | Machine Learning Resident - BioAro (12 month term) | Edmonton, AB | Undergrad | [Apply](https://amii.bamboohr.com/careers/266?utm_source=aprameyak) | Dec 25 |
