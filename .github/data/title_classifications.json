@@ -200271,5 +200271,23 @@
     "c": "medium",
     "v": "cs-is-v4",
     "a": 0
+  },
+  "senior manager, product manager-retail bank platform enablement": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "manager, product manager-small business bank associate": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "global security specialist": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
   }
 }
