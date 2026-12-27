@@ -1,6 +1,6 @@
 # ☀️ Summer 2027 Internships
 
-8387 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+8388 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
@@ -10,6 +10,7 @@
 | ↳ | Conversational AI & Member Experience Intern | New York, NY | Undergrad | [Apply](https://job-boards.greenhouse.io/clear/jobs/8507036?utm_source=aprameyak) | Dec 27 |
 | ↳ | Product Intern, C1 | New York, NY | Undergrad | [Apply](https://job-boards.greenhouse.io/clear/jobs/8507034?utm_source=aprameyak) | Dec 27 |
 | ↳ | Product Intern, Travel | New York, NY | Undergrad | [Apply](https://job-boards.greenhouse.io/clear/jobs/8507148?utm_source=aprameyak) | Dec 27 |
+| Clera | Product Engineer Intern, Mobile | Remote (US) | Undergrad | [Apply](https://jobs.ashbyhq.com/Clera/07b5eb62-a8b8-418e-87a3-b18a9201b20a/application?utm_source=aprameyak) | Dec 27 |
 | CrowdStrike | Threat Intelligence Launch Intern (Summer 2027) | Arlington, VA | Undergrad | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Arlington-VA/Threat-Intelligence-Launch-Intern--Summer-2027-_R30616?utm_source=aprameyak) | Dec 27 |
 | ↳ | Customer Success Launch Intern - TAM (Summer 2027) | Arlington, VA | Undergrad | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Arlington-VA/Customer-Success-Launch-Intern---TAM--Summer-2027-_R31041?utm_source=aprameyak) | Dec 27 |
 | ↳ | Customer Success Launch Intern - Ops (Summer 2027) | Sunnyvale, CA | Undergrad | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Sunnyvale-CA/Customer-Success-Launch-Intern---Ops--Summer-2027-_R31038?utm_source=aprameyak) | Dec 27 |

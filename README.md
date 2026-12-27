@@ -4,9 +4,9 @@ Tech internships, off-cycle roles, and new grad positions for 2027 in the US, Ca
 
 **Browse the searchable site:** [2027techjobs.aprameyakannan.com](https://2027techjobs.aprameyakannan.com/)
 
-- [☀️ Summer 2027 Internships](./SUMMER.md) (8387)
+- [☀️ Summer 2027 Internships](./SUMMER.md) (8388)
 - [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1664)
-- [🎓 New Grad 2027](./NEWGRAD.md) (3559)
+- [🎓 New Grad 2027](./NEWGRAD.md) (3560)
 
 ## Legend
 
@@ -20,7 +20,7 @@ Found a role we're missing? [Open an issue](https://github.com/aprameyak/2027-te
 
 ## ☀️ Summer 2027 Internships
 
-Showing newest **75** of **8387** listings · [View full table](./SUMMER.md)
+Showing newest **75** of **8388** listings · [View full table](./SUMMER.md)
 
 <!-- TABLE_START summer -->
 
@@ -30,6 +30,7 @@ Showing newest **75** of **8387** listings · [View full table](./SUMMER.md)
 | ↳ | Conversational AI & Member Experience Intern | New York, NY | Undergrad | <a href="https://job-boards.greenhouse.io/clear/jobs/8507036?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 27 |
 | ↳ | Product Intern, C1 | New York, NY | Undergrad | <a href="https://job-boards.greenhouse.io/clear/jobs/8507034?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 27 |
 | ↳ | Product Intern, Travel | New York, NY | Undergrad | <a href="https://job-boards.greenhouse.io/clear/jobs/8507148?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 27 |
+| Clera | Product Engineer Intern, Mobile | Remote (US) | Undergrad | <a href="https://jobs.ashbyhq.com/Clera/07b5eb62-a8b8-418e-87a3-b18a9201b20a/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 27 |
 | CrowdStrike | Threat Intelligence Launch Intern (Summer 2027) | Arlington, VA | Undergrad | <a href="https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Arlington-VA/Threat-Intelligence-Launch-Intern--Summer-2027-_R30616?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 27 |
 | ↳ | Customer Success Launch Intern - TAM (Summer 2027) | Arlington, VA | Undergrad | <a href="https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Arlington-VA/Customer-Success-Launch-Intern---TAM--Summer-2027-_R31041?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 27 |
 | ↳ | Customer Success Launch Intern - Ops (Summer 2027) | Sunnyvale, CA | Undergrad | <a href="https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Sunnyvale-CA/Customer-Success-Launch-Intern---Ops--Summer-2027-_R31038?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 27 |
@@ -100,7 +101,6 @@ Showing newest **75** of **8387** listings · [View full table](./SUMMER.md)
 | Advance Auto Parts | Cybersecurity Intern | Raleigh, NC | Undergrad | <a href="https://advanceauto.wd5.myworkdayjobs.com/en-US/advanceexternalcareers/job/Raleigh-NC/Cybersecurity-Intern_R-0624727?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | ↳ | IT Network Intern | Raleigh, NC | Undergrad | <a href="https://advanceauto.wd5.myworkdayjobs.com/en-US/advanceexternalcareers/job/Raleigh-NC/IT-Network-Intern_R-0624724?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | ↳ | IT & AI Operations Intern | Raleigh, NC | Undergrad | <a href="https://advanceauto.wd5.myworkdayjobs.com/en-US/advanceexternalcareers/job/Raleigh-NC/IT---AI-Operations-Intern_R-0624726?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
-| Amii | Machine Learning Resident - Xevyo - 12 month term | Edmonton, AB | Undergrad | <a href="https://amii.bamboohr.com/careers/263?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 <!-- TABLE_END summer -->
 
 ## 🔄 Off-Cycle Internships & Co-ops
@@ -190,7 +190,7 @@ Showing newest **75** of **1664** listings · [View full table](./OFFCYCLE.md)
 
 ## 🎓 New Grad 2027
 
-Showing newest **75** of **3559** listings · [View full table](./NEWGRAD.md)
+Showing newest **75** of **3560** listings · [View full table](./NEWGRAD.md)
 
 <!-- TABLE_START newgrad -->
 
@@ -199,6 +199,7 @@ Showing newest **75** of **3559** listings · [View full table](./NEWGRAD.md)
 | Hewlett Packard Enterprise | Process & Operations Transformation Graduate | Spring, TX |  | Undergrad | <a href="https://hpe.wd5.myworkdayjobs.com/en-US/acjobsite/job/Spring-Texas-United-States-of-America/Process---Operations-Transformation-Graduate_1216983?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 27 |
 | ↳ | AIOps Product Manager Graduate | Sunnyvale, CA |  | Undergrad | <a href="https://hpe.wd5.myworkdayjobs.com/en-US/acjobsite/job/Sunnyvale-California-United-States-of-America/AIOps-Product-Manager-Graduate_1214043-2?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 27 |
 | Ohio State University | Associate Applications Developer | Columbus Campus, United States |  | Undergrad | <a href="https://osu.wd1.myworkdayjobs.com/en-US/OSUCareers/job/Columbus-Campus/Associate-Applications-Developer_R164928-2?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 27 |
+| Terex | 2027 Engineering Leadership Development Program | <details><summary>**3 locations**</summary>Redmond, WA</br>Moses Lake, WA</br>Bothell, WA</details> | Spring 2027 | Undergrad | <a href="https://terex.wd1.myworkdayjobs.com/en-US/terexcareers/job/US-WA-Redmond/XMLNAME-2027-Engineering-Leadership-Development-Program_REQ-13729-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 27 |
 | CAI | Junior Rhapsody Developer | NJ-CLIENT-STATE, United States |  | Undergrad | <a href="https://cai.wd5.myworkdayjobs.com/en-US/computer_aid/job/NJ-CLIENT-STATE/Junior-Rhapsody-Developer_R9135?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | Clera | Forward Deployed Research Engineer | Remote (US) |  | Undergrad | <a href="https://jobs.ashbyhq.com/Clera/23adc9a7-2447-4654-9126-b7b8e525d91c/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | ↳ | Founding Member of Technical Staff, Research Engineer, Pre-training | San Francisco, CA |  | Undergrad | <a href="https://jobs.ashbyhq.com/Clera/76d314fd-a362-40b8-aff3-0605023dbe37/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
@@ -270,7 +271,6 @@ Showing newest **75** of **3559** listings · [View full table](./NEWGRAD.md)
 | AssetMark 🛂 | Junior Calculations Software Engineer | Austin, TX |  | Undergrad | <a href="https://assetmark.wd5.myworkdayjobs.com/en-US/AssetMark_Careers/job/Austin-TX/Junior-Calculations-Software-Engineer_Req-004115?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | BCBST 🛂 | Associate Software Engineer II | Chattanooga, TN |  | Undergrad | <a href="https://bcbst.wd1.myworkdayjobs.com/en-US/external/job/USA-TN-Chattanooga-Remote/Associate-Software-Engineer-II_R-52243?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | Boeing 🇺🇸 | Associate/Entry Level Design, Analysis and Test Engineer | <details><summary>**4 locations**</summary>St Charles, MO</br>Berkeley, MO</br>Mascoutah, IL</br>Hazelwood, MO</details> |  | Undergrad | <a href="https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-Entry-Level-Design--Analysis-and-Test-Engineer---Sign-on-Bonus-Potential--_JR2026532330?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| Cambium Learning Group | Sr. Test Developer - ELA | Remote (US) |  | Undergrad | <a href="https://cambiumlearning.wd1.myworkdayjobs.com/en-US/camb/job/Remote/Sr-Test-Developer---ELA_REQ-4751?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 <!-- TABLE_END newgrad -->
 
 ## License
