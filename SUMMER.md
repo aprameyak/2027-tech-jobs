@@ -1,11 +1,15 @@
 # ☀️ Summer 2027 Internships
 
-8376 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+8380 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
+| CrowdStrike | Threat Intelligence Launch Intern (Summer 2027) | Arlington, VA | Undergrad | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Arlington-VA/Threat-Intelligence-Launch-Intern--Summer-2027-_R30616?utm_source=aprameyak) | Dec 27 |
+| ↳ | Customer Success Launch Intern - TAM (Summer 2027) | Arlington, VA | Undergrad | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Arlington-VA/Customer-Success-Launch-Intern---TAM--Summer-2027-_R31041?utm_source=aprameyak) | Dec 27 |
+| ↳ | Customer Success Launch Intern - Ops (Summer 2027) | Sunnyvale, CA | Undergrad | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Sunnyvale-CA/Customer-Success-Launch-Intern---Ops--Summer-2027-_R31038?utm_source=aprameyak) | Dec 27 |
+| Motorola Solutions | Software System Technologist Intern (Summer 2027 Internship) | Chicago, IL | Undergrad | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Chicago-IL/Software-System-Technologist-Intern--Summer-2027-Internship-_R70840?utm_source=aprameyak) | Dec 27 |
 | Sun Life | Student, Operational Support and Analytics (Summer 2027) | Toronto, ON | Undergrad | [Apply](https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Toronto-Ontario/Student--Operational-Support-and-Analytics--Summer-2027-_JR00131083?utm_source=aprameyak) | Dec 26 |
 | Amazon | Product Manager Technical (PMT) Intern - Summer 2027 | Vancouver, BC | Undergrad | [Apply](https://www.amazon.jobs/en/jobs/10637588/product-manager-technical-pmt-intern-summer-2027) | Dec 25 |
 | Amii | Machine Learning Resident - BioAro (12 month term) | Edmonton, AB | Undergrad | [Apply](https://amii.bamboohr.com/careers/266?utm_source=aprameyak) | Dec 25 |

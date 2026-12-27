@@ -1,11 +1,12 @@
 # 🎓 New Grad 2027
 
-3556 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+3557 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| Ohio State University | Associate Applications Developer | Columbus Campus, United States |  | Undergrad | [Apply](https://osu.wd1.myworkdayjobs.com/en-US/OSUCareers/job/Columbus-Campus/Associate-Applications-Developer_R164928-2?utm_source=aprameyak) | Dec 27 |
 | CAI | Junior Rhapsody Developer | NJ-CLIENT-STATE, United States |  | Undergrad | [Apply](https://cai.wd5.myworkdayjobs.com/en-US/computer_aid/job/NJ-CLIENT-STATE/Junior-Rhapsody-Developer_R9135?utm_source=aprameyak) | Dec 26 |
 | Clera | Forward Deployed Research Engineer | Remote (US) |  | Undergrad | [Apply](https://jobs.ashbyhq.com/Clera/23adc9a7-2447-4654-9126-b7b8e525d91c/application?utm_source=aprameyak) | Dec 26 |
 | ↳ | Founding Member of Technical Staff, Research Engineer, Pre-training | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/Clera/76d314fd-a362-40b8-aff3-0605023dbe37/application?utm_source=aprameyak) | Dec 26 |

@@ -4,9 +4,9 @@ Tech internships, off-cycle roles, and new grad positions for 2027 in the US, Ca
 
 **Browse the searchable site:** [2027techjobs.aprameyakannan.com](https://2027techjobs.aprameyakannan.com/)
 
-- [☀️ Summer 2027 Internships](./SUMMER.md) (8376)
+- [☀️ Summer 2027 Internships](./SUMMER.md) (8380)
 - [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1664)
-- [🎓 New Grad 2027](./NEWGRAD.md) (3556)
+- [🎓 New Grad 2027](./NEWGRAD.md) (3557)
 
 ## Legend
 
@@ -20,12 +20,16 @@ Found a role we're missing? [Open an issue](https://github.com/aprameyak/2027-te
 
 ## ☀️ Summer 2027 Internships
 
-Showing newest **75** of **8376** listings · [View full table](./SUMMER.md)
+Showing newest **75** of **8380** listings · [View full table](./SUMMER.md)
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
+| CrowdStrike | Threat Intelligence Launch Intern (Summer 2027) | Arlington, VA | Undergrad | <a href="https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Arlington-VA/Threat-Intelligence-Launch-Intern--Summer-2027-_R30616?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 27 |
+| ↳ | Customer Success Launch Intern - TAM (Summer 2027) | Arlington, VA | Undergrad | <a href="https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Arlington-VA/Customer-Success-Launch-Intern---TAM--Summer-2027-_R31041?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 27 |
+| ↳ | Customer Success Launch Intern - Ops (Summer 2027) | Sunnyvale, CA | Undergrad | <a href="https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Sunnyvale-CA/Customer-Success-Launch-Intern---Ops--Summer-2027-_R31038?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 27 |
+| Motorola Solutions | Software System Technologist Intern (Summer 2027 Internship) | Chicago, IL | Undergrad | <a href="https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Chicago-IL/Software-System-Technologist-Intern--Summer-2027-Internship-_R70840?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 27 |
 | Sun Life | Student, Operational Support and Analytics (Summer 2027) | Toronto, ON | Undergrad | <a href="https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Toronto-Ontario/Student--Operational-Support-and-Analytics--Summer-2027-_JR00131083?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | Amazon | Product Manager Technical (PMT) Intern - Summer 2027 | Vancouver, BC | Undergrad | <a href="https://www.amazon.jobs/en/jobs/10637588/product-manager-technical-pmt-intern-summer-2027"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | Amii | Machine Learning Resident - BioAro (12 month term) | Edmonton, AB | Undergrad | <a href="https://amii.bamboohr.com/careers/266?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
@@ -97,10 +101,6 @@ Showing newest **75** of **8376** listings · [View full table](./SUMMER.md)
 | ↳ | 2027 Summer Intern - BioAnalytical Sciences / RBIO Project Management & AI Operations | South San Francisco, CA | Undergrad | <a href="https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | ↳ | 2027 Summer Intern - Functional Genomics | South San Francisco, CA | Undergrad | <a href="https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Functional-Genomics_202612-132769?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | ↳ | 2027 Summer Intern - AI Biology and Translation (AIBT) | South San Francisco, CA | Undergrad | <a href="https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-Biology-and-Translation--AIBT-_202612-133166?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
-| General Dynamics Information Technology | Technical Intern (Seasonal) | Falls Church, VA | Undergrad | <a href="https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-VA-Falls-Church/Technical-Intern--Seasonal-_RQ230257-3?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
-| ↳ | GDIT Summer Internship Program – Summer 2027 Data Analytics Associate Internship | Falls Church, VA | Undergrad | <a href="https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
-| ↳ | Technical Intern (Seasonal) | Falls Church, VA | Undergrad | <a href="https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Falls-Church/Technical-Intern--Seasonal-_RQ230257?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
-| Halma | Jr. IT Support Specialist Intern | Orlando, FL | Undergrad | <a href="https://halma.wd3.myworkdayjobs.com/en-US/Halma/job/Orlando/Jr-IT-Support-Specialist-Intern_JR26_001419-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 <!-- TABLE_END summer -->
 
 ## 🔄 Off-Cycle Internships & Co-ops
@@ -190,12 +190,13 @@ Showing newest **75** of **1664** listings · [View full table](./OFFCYCLE.md)
 
 ## 🎓 New Grad 2027
 
-Showing newest **75** of **3556** listings · [View full table](./NEWGRAD.md)
+Showing newest **75** of **3557** listings · [View full table](./NEWGRAD.md)
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| Ohio State University | Associate Applications Developer | Columbus Campus, United States |  | Undergrad | <a href="https://osu.wd1.myworkdayjobs.com/en-US/OSUCareers/job/Columbus-Campus/Associate-Applications-Developer_R164928-2?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 27 |
 | CAI | Junior Rhapsody Developer | NJ-CLIENT-STATE, United States |  | Undergrad | <a href="https://cai.wd5.myworkdayjobs.com/en-US/computer_aid/job/NJ-CLIENT-STATE/Junior-Rhapsody-Developer_R9135?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | Clera | Forward Deployed Research Engineer | Remote (US) |  | Undergrad | <a href="https://jobs.ashbyhq.com/Clera/23adc9a7-2447-4654-9126-b7b8e525d91c/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
 | ↳ | Founding Member of Technical Staff, Research Engineer, Pre-training | San Francisco, CA |  | Undergrad | <a href="https://jobs.ashbyhq.com/Clera/76d314fd-a362-40b8-aff3-0605023dbe37/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 26 |
@@ -270,7 +271,6 @@ Showing newest **75** of **3556** listings · [View full table](./NEWGRAD.md)
 | Cambium Learning Group | Sr. Test Developer - ELA | Remote (US) |  | Undergrad | <a href="https://cambiumlearning.wd1.myworkdayjobs.com/en-US/camb/job/Remote/Sr-Test-Developer---ELA_REQ-4751?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | City of New York | Back-End Programmer/Developer | New York, NY |  | Undergrad | <a href="https://jobs.smartrecruiters.com/cityofnewyork/3743990017529664?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | ↳ | Front-End Programmer/Developer | New York, NY |  | Undergrad | <a href="https://jobs.smartrecruiters.com/cityofnewyork/3743990017529926?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| ↳ | Associate Security Engineer | Brooklyn, NY |  | Undergrad | <a href="https://jobs.smartrecruiters.com/cityofnewyork/3743990017389836?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 <!-- TABLE_END newgrad -->
 
 ## License
