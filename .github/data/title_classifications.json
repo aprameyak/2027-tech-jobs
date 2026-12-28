@@ -203576,5 +203576,163 @@
     "c": "high",
     "v": "cs-is-v4",
     "a": 0
+  },
+  "data analyst intern, summer 2027 (co-op/internship) - 4 months": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "o"
+  },
+  "data scientist intern, summer 2027 (co-op/internship) - 4 months": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "o"
+  },
+  "junior software developer, summer 2027 (co-op/internship) - 4 months": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "o"
+  },
+  "junior software developer, summer 2027 (co-op/internship) - 8 months": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "o"
+  },
+  "software developer, summer 2027 (co-op/internship) - 12 months": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "o"
+  },
+  "software developer, summer 2027 (co-op/internship) - 4 months": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "o"
+  },
+  "software developer, summer 2027 (co-op/internship) - 8 months": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "o"
+  },
+  "private wealth administrative assistant - kamloops bc, summer 2027 (co-op/internship) - 4 months": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "o"
+  },
+  "private wealth administrative assistant - kelowna bc, summer 2027 (co-op/internship) - 4 months": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "o"
+  },
+  "private wealth administrative assistant - vancouver, summer 2027 (co-op/internship) - 4 months": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "o"
+  },
+  "private wealth administrative assistant - calgary, summer 2027 (co-op/internship) - 4 months": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "o"
+  },
+  "private wealth administrative assistant - edmonton ab, summer 2027 (co-op/internship) - 4 months": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "o"
+  },
+  "agile center of excellence, summer 2027 (co-op/internship) - 4 months": {
+    "t": true,
+    "c": "medium",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "o"
+  },
+  "private wealth administrative assistant - oakville, summer 2027 (co-op/internship) - 4 months": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "o"
+  },
+  "private wealth administrative assistant - winnipeg mb, summer 2027 (co-op/internship) - 4 months": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "o"
+  },
+  "process analyst, summer 2027 (co-op/internship) - 4 months": {
+    "t": true,
+    "c": "medium",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "o"
+  },
+  "product associate, summer 2027 (co-op/internship) - 4 months": {
+    "t": true,
+    "c": "medium",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "o"
+  },
+  "product control analyst, summer 2027 (co-op/internship) - 4 months": {
+    "t": false,
+    "c": "medium",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "o"
+  },
+  "product and strategy intern, summer 2027 (co-op/internship) - 4 months": {
+    "t": false,
+    "c": "medium",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "o"
+  },
+  "senior ai security analyst": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "clinical faculty in sociology: specializing in technology and society (non-tenure track)": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "senior ai software engineer \u2014 t. rowe price labs (nyc)": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "investment ai solutions analyst": {
+    "t": true,
+    "c": "medium",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "n"
   }
 }
