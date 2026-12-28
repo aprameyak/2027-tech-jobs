@@ -203556,5 +203556,25 @@
     "c": "high",
     "v": "cs-is-v4",
     "a": 0
+  },
+  "software developer - ai transformation": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "s"
+  },
+  "software developer - onbase": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "s"
+  },
+  "it security specialist - identity and access management (iam)": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
   }
 }
