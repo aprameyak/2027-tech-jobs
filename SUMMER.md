@@ -1,11 +1,14 @@
 # ☀️ Summer 2027 Internships
 
-8388 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+8391 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
+| BMO Financial Group | AI Intern, Summer 2027 (Internship) - 10 weeks | Chicago, IL | Undergrad | [Apply](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Chicago-IL-USA/AI-Intern--Summer-2027--Internship----10-weeks_R260032351-1?utm_source=aprameyak) | Dec 28 |
+| M&T Bank | 2027 Technology Development Program - Cloud Platform Engineering | Buffalo, NY | Undergrad | [Apply](https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Cloud-Platform-Engineering_R93194?utm_source=aprameyak) | Dec 28 |
+| Marvell Technology | Application Engineer Intern, MS - Summer 2027 | <details><summary>**2 locations**</summary>Santa Clara, CA</br>Westlake Village, CA</details> | Masters | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers2/job/Santa-Clara-CA/Application-Engineer-Intern--MS---Summer-2027_2604509-1?utm_source=aprameyak) | Dec 28 |
 | CLEAR | Brand Protection & Security Intelligence Intern | New York, NY | Undergrad | [Apply](https://job-boards.greenhouse.io/clear/jobs/8506274?utm_source=aprameyak) | Dec 27 |
 | ↳ | Conversational AI & Member Experience Intern | New York, NY | Undergrad | [Apply](https://job-boards.greenhouse.io/clear/jobs/8507036?utm_source=aprameyak) | Dec 27 |
 | ↳ | Product Intern, C1 | New York, NY | Undergrad | [Apply](https://job-boards.greenhouse.io/clear/jobs/8507034?utm_source=aprameyak) | Dec 27 |
