@@ -1,11 +1,14 @@
 # 🎓 New Grad 2027
 
-3560 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+3563 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| Accenture Federal Services | Microsoft Power Platform App Maker (Developer/Engineer) | Washington, DC |  | Undergrad | [Apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4738856006?gh_jid=4738856006&utm_source=aprameyak) | Dec 28 |
+| State of Nebraska | Cloud Stack Developer (Azure) - TechArch | Lincoln, NE |  | Undergrad | [Apply](https://son.wd108.myworkdayjobs.com/en-US/NebraskaStateCareers/job/Lincoln-NE/Cloud-Stack-Developer--Azure----TechArch_JR2026-00031370?utm_source=aprameyak) | Dec 28 |
+| Symbotic | New Grad- Software Engineer, Platform | Wilmington, MA |  | Undergrad | [Apply](https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer---Platform_R8826?utm_source=aprameyak) | Dec 28 |
 | Hewlett Packard Enterprise | Process & Operations Transformation Graduate | Spring, TX |  | Undergrad | [Apply](https://hpe.wd5.myworkdayjobs.com/en-US/acjobsite/job/Spring-Texas-United-States-of-America/Process---Operations-Transformation-Graduate_1216983?utm_source=aprameyak) | Dec 27 |
 | ↳ | AIOps Product Manager Graduate | Sunnyvale, CA |  | Undergrad | [Apply](https://hpe.wd5.myworkdayjobs.com/en-US/acjobsite/job/Sunnyvale-California-United-States-of-America/AIOps-Product-Manager-Graduate_1214043-2?utm_source=aprameyak) | Dec 27 |
 | Ohio State University | Associate Applications Developer | Columbus Campus, United States |  | Undergrad | [Apply](https://osu.wd1.myworkdayjobs.com/en-US/OSUCareers/job/Columbus-Campus/Associate-Applications-Developer_R164928-2?utm_source=aprameyak) | Dec 27 |

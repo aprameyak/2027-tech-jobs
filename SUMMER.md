@@ -1,14 +1,25 @@
 # ☀️ Summer 2027 Internships
 
-8391 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+8402 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
 | BMO Financial Group | AI Intern, Summer 2027 (Internship) - 10 weeks | Chicago, IL | Undergrad | [Apply](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Chicago-IL-USA/AI-Intern--Summer-2027--Internship----10-weeks_R260032351-1?utm_source=aprameyak) | Dec 28 |
+| Canadian Tire | Digital Customer Experience Student - Summer 2027 (4 months) | Oakville, ON | Undergrad | [Apply](https://canadiantirecorporation.wd3.myworkdayjobs.com/en-US/Enterprise_External_Careers_Site/job/Oakville-ON/Digital-Customer-Experience-Student---Summer-2027--4-months-_JR168644?utm_source=aprameyak) | Dec 28 |
+| CareSource | 2027 Summer Internship Program - Finance and Business Analytics Intern | Remote (US) | Undergrad | [Apply](https://caresource.wd1.myworkdayjobs.com/en-US/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Finance-and-Business-Analytics-Intern_R14479?utm_source=aprameyak) | Dec 28 |
+| ↳ | 2027 Summer Internship Program - IT Encounter modernization and Automation | Remote (US) | Undergrad | [Apply](https://caresource.wd1.myworkdayjobs.com/en-US/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786?utm_source=aprameyak) | Dec 28 |
+| Fussball Club Cincinnati LLC (“FC Cincinnati”) | Performance Analyst Intern | Cincinnati, OH | Undergrad | [Apply](https://job-boards.greenhouse.io/fccincinnati/jobs/8243928003?utm_source=aprameyak) | Dec 28 |
 | M&T Bank | 2027 Technology Development Program - Cloud Platform Engineering | Buffalo, NY | Undergrad | [Apply](https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Cloud-Platform-Engineering_R93194?utm_source=aprameyak) | Dec 28 |
 | Marvell Technology | Application Engineer Intern, MS - Summer 2027 | <details><summary>**2 locations**</summary>Santa Clara, CA</br>Westlake Village, CA</details> | Masters | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers2/job/Santa-Clara-CA/Application-Engineer-Intern--MS---Summer-2027_2604509-1?utm_source=aprameyak) | Dec 28 |
+| Microsoft | Research Intern - AI Frameworks | Redmond, WA | Undergrad | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557167996) | Dec 28 |
+| PulteGroup | Product Strategy Intern Summer 2027 (PGP Title) | Coppell, TX | Undergrad | [Apply](https://pultegroup.wd1.myworkdayjobs.com/en-US/PGI/job/Coppell-TX/Product-Strategy-Intern-Summer-2027--PGP-Title-_JR9900?utm_source=aprameyak) | Dec 28 |
+| TMEIC | Intern - Roanoke College Scholar - IS (Summer 2027) - (ET26156) | Roanoke, VA | Undergrad | [Apply](https://apply.workable.com/tmeic-corporation-americas/j/7AE4167707/) | Dec 28 |
+| Trace3 | Program Management Intern | Colorado Springs, CO | Undergrad | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8517788?gh_jid=8517788&utm_source=aprameyak) | Dec 28 |
+| Trinzic | Software Application Developer Intern for GOES-R Series Satellites | Silver Spring, MD | Undergrad | [Apply](https://trinzic.wd115.myworkdayjobs.com/en-US/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002570?utm_source=aprameyak) | Dec 28 |
+| ↳ | Software Application Developer Intern for GOES-R Series Satellites | Silver Spring, MD | Undergrad | [Apply](https://trinzic.wd115.myworkdayjobs.com/en-US/Trinzic_Careers/job/Remote---US/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002568?utm_source=aprameyak) | Dec 28 |
+| ↳ | Software Application Developer Intern for GOES-R Series Satellites | Silver Spring, MD | Undergrad | [Apply](https://trinzic.wd115.myworkdayjobs.com/en-US/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002571?utm_source=aprameyak) | Dec 28 |
 | CLEAR | Brand Protection & Security Intelligence Intern | New York, NY | Undergrad | [Apply](https://job-boards.greenhouse.io/clear/jobs/8506274?utm_source=aprameyak) | Dec 27 |
 | ↳ | Conversational AI & Member Experience Intern | New York, NY | Undergrad | [Apply](https://job-boards.greenhouse.io/clear/jobs/8507036?utm_source=aprameyak) | Dec 27 |
 | ↳ | Product Intern, C1 | New York, NY | Undergrad | [Apply](https://job-boards.greenhouse.io/clear/jobs/8507034?utm_source=aprameyak) | Dec 27 |
