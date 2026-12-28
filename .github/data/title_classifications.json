@@ -203775,5 +203775,30 @@
     "c": "high",
     "v": "cs-is-v4",
     "a": 0
+  },
+  "information technology support 2027 spring intern (part-time) - cmh health": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "s"
+  },
+  "hop program manager": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "itsm srm reliability engineer (p2)": {
+    "t": true,
+    "c": "medium",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "admissions representative": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
   }
 }
