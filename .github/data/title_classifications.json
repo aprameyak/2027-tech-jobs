@@ -203983,5 +203983,17 @@
     "c": "high",
     "v": "cs-is-v4",
     "a": 0
+  },
+  "staff software engineer, next gen data platform": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "senior staff software engineer, codesign and performance": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
   }
 }
