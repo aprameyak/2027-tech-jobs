@@ -204277,5 +204277,18 @@
     "c": "medium",
     "v": "cs-is-v4",
     "a": 0
+  },
+  "it database analyst - oracle e-business suite": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "n"
+  },
+  "junior analyst, game strategy": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
   }
 }
