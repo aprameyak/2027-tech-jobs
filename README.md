@@ -4,9 +4,9 @@ Tech internships, off-cycle roles, and new grad positions for 2027 in the US, Ca
 
 **Browse the searchable site:** [2027techjobs.aprameyakannan.com](https://2027techjobs.aprameyakannan.com/)
 
-- [☀️ Summer 2027 Internships](./SUMMER.md) (8402)
+- [☀️ Summer 2027 Internships](./SUMMER.md) (8415)
 - [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1671)
-- [🎓 New Grad 2027](./NEWGRAD.md) (3563)
+- [🎓 New Grad 2027](./NEWGRAD.md) (3566)
 
 ## Legend
 
@@ -20,12 +20,25 @@ Found a role we're missing? [Open an issue](https://github.com/aprameyak/2027-te
 
 ## ☀️ Summer 2027 Internships
 
-Showing newest **75** of **8402** listings · [View full table](./SUMMER.md)
+Showing newest **75** of **8415** listings · [View full table](./SUMMER.md)
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
+| CareSource | Workforce Analytics Department Intern | Dayton WFH, United States | Undergrad | <a href="https://caresource.wd1.myworkdayjobs.com/en-US/caresource/job/Dayton-WFH/Workforce-Analytics-Department-Intern_R14766?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
+| Cologix | Data Center AI and Software Development Intern | Columbus, OH | Undergrad | <a href="https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
+| ↳ | Summer Internship - Billing Financial Systems | Denver, CO | Undergrad | <a href="https://jobs.lever.co/cologix/696d61e4-09d0-4d9b-9c95-61728d477b50?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
+| ↳ | Summer Internship - IT Helpdesk | Denver, CO | Undergrad | <a href="https://jobs.lever.co/cologix/4a975e22-0aa4-4c90-8fe6-21645f0c2ff6?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
+| ↳ | Summer Internship - IT Project Management / Analyst | Denver, CO | Undergrad | <a href="https://jobs.lever.co/cologix/c94dd807-4b22-47bc-af89-5c1403ff4fb5?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
+| ↳ | Summer Internship: Business Intelligence & Data Analytics | Denver, CO | Undergrad | <a href="https://jobs.lever.co/cologix/f1f41a6a-05d0-45d2-9c69-a32a69b39ade?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
+| ↳ | Summer Internship: Solutions Engineering | Denver, CO | Undergrad | <a href="https://jobs.lever.co/cologix/7b42871a-5a97-45da-997e-b42f4e3f1545?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
+| Institute for Foundation Models | AI Research Intern - Product | Sunnyvale, CA | Undergrad | <a href="https://jobs.lever.co/ifm-us/4438cd6d-44cd-4945-a861-311c0b4015b8?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
+| Intuitive | Reinforcement Learning Engineer Intern | Sunnyvale, CA | Undergrad | <a href="https://jobs.smartrecruiters.com/Intuitive/744000169163197?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
+| Sarasota County | Instruments & Control, SCADA Intern - On-Site Summer 2027 Internship | Bob Office & Warehouse, United States | Undergrad | <a href="https://scgov.wd5.myworkdayjobs.com/en-US/SCGOV/job/Bob-Office--Warehouse/Instruments---Control--SCADA-Intern---On-Site-Summer-2027-Internship_R21192?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
+| The Aerospace Corporation | 2027 Communication and Signals Processing Undergraduate Intern | Chantilly, VA | Undergrad | <a href="https://aero.wd5.myworkdayjobs.com/en-US/external/job/Chantilly-VA/XMLNAME-2027-Communication-and-Signals-Processing-Undergraduate-Intern_R017570?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
+| Trinzic | Software Application Developer Intern for GOES-R Series Satellites | Silver Spring, MD | Undergrad | <a href="https://trinzic.wd115.myworkdayjobs.com/en-US/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002572?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
+| Xpansiv | DevOps Intern (February- April 2027) | New York, NY | Undergrad | <a href="https://jobs.lever.co/Xpansiv%20/08b36c40-254b-4579-b2f2-19463e6ed2c3?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
 | BMO Financial Group | AI Intern, Summer 2027 (Internship) - 10 weeks | Chicago, IL | Undergrad | <a href="https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Chicago-IL-USA/AI-Intern--Summer-2027--Internship----10-weeks_R260032351-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
 | Canadian Tire | Digital Customer Experience Student - Summer 2027 (4 months) | Oakville, ON | Undergrad | <a href="https://canadiantirecorporation.wd3.myworkdayjobs.com/en-US/Enterprise_External_Careers_Site/job/Oakville-ON/Digital-Customer-Experience-Student---Summer-2027--4-months-_JR168644?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
 | CareSource | 2027 Summer Internship Program - Finance and Business Analytics Intern | Remote (US) | Undergrad | <a href="https://caresource.wd1.myworkdayjobs.com/en-US/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Finance-and-Business-Analytics-Intern_R14479?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
@@ -88,19 +101,6 @@ Showing newest **75** of **8402** listings · [View full table](./SUMMER.md)
 | ↳ | 2027 Applied Science Internship - Automated Reasoning - United States, PhD Student Science Recruiting, Automated Reasoning | Seattle, WA | PhD | <a href="https://www.amazon.jobs/en/jobs/10552930/2027-applied-science-internship-automated-reasoning-united-states-phd-student-science-recruiting-automated-reasoning"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | ↳ | 2027 Applied Science Internship - Recommender Systems/ Information Retrieval (Machine Learning) - United States, PhD Student Science Recruiting | Seattle, WA | PhD | <a href="https://www.amazon.jobs/en/jobs/10564598/2027-applied-science-internship-recommender-systems-information-retrieval-machine-learning-united-states-phd-student-science-recruiting"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 | ↳ | 2027 Applied Science Internship - United States, PhD Student Science Recruiting Frontier AI & Robotics, Frontier AI & Robotics | San Francisco, CA | PhD | <a href="https://www.amazon.jobs/en/jobs/10564600/2027-applied-science-internship-united-states-phd-student-science-recruiting-frontier-ai-robotics-frontier-ai-robotics"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
-| Amcor | Automation Intern | RPSNA Evansville, IN | Undergrad | <a href="https://amcor.wd5.myworkdayjobs.com/en-US/amcor_external_career_site/job/RPSNA-Evansville-EVV-IN/Automation-Intern_REQ_99463?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
-| Analog Devices | Product Applications Intern | <details><summary>**3 locations**</summary>Wilmington, MA</br>San Jose, CA</br>Durham, NC</details> | Undergrad | <a href="https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Product-Applications-Intern_R266140?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
-| ASML 🛂 | Internship - Sustaining Operations & Digital Solutions Specialist | Chandler, AZ | Undergrad | <a href="https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/Chandler-AZ-USA/Internship---Sustaining-Operations---Digital-Solutions-Specialist_J-00357869?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
-| ↳ | Internship - DevOps AI Engineer | Wilton, CT | Undergrad | <a href="https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/Wilton-CT-USA/Internship---DevOps-AI-Engineer_J-00356311?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
-| Banner Engineering | Operations Program Analyst Intern | Minneapolis, MN | Undergrad | <a href="https://recruiting.ultipro.com/ban1010/JobBoard/e9066a66-c3b9-e25c-d036-116705c05e46/OpportunityDetail?opportunityId=da9395ce-103d-472f-b15e-9f3970fc3a22&utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
-| CME Group 🛂 | Market Regulation - Data Investigations Intern - Summer 2027 | Chicago, IL | Undergrad | <a href="https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Market-Regulation---Data-Investigations-Intern---Summer-2027_35165?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
-| CoServ | Systems Administrator Intern | Corinth, TX | Masters | <a href="https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=67ca883c-ac9b-426a-be79-853b7f72abc1&utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
-| Crane Co. | Operations Analyst Intern | Lynnwood, WA | Undergrad | <a href="https://cranecompany.wd5.myworkdayjobs.com/en-US/Careers/job/Lynnwood-Washington/Operations-Analyst-Intern_JR103198?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
-| Cummins | Technical Information Systems Summer Internship Positions | Columbus, IN | Masters | <a href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444488?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
-| ↳ | Information Technology Summer Internship Positions | Columbus, IN | Undergrad | <a href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444402?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
-| Evolve Technology | ML Engineer Intern, Edge AI & Model Optimization (Summer 27) | Waltham, MA | Undergrad | <a href="https://apply.workable.com/evolv-technology/j/46D1F60503/"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
-| ↳ | Applied Scientist Intern, CV & Sensor Fusion (Summer 27) | Waltham, MA | Undergrad | <a href="https://apply.workable.com/evolv-technology/j/D87892FB3B/"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
-| Fannie Mae 🛂 | Enterprise - Cybersecurity Program - Intern | Reston, VA | Undergrad | <a href="https://fanniemae.wd1.myworkdayjobs.com/en-US/fanniemaecareers/job/Reston-VA/Enterprise---Cybersecurity-Program---Intern_JR2812-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
 <!-- TABLE_END summer -->
 
 ## 🔄 Off-Cycle Internships & Co-ops
@@ -190,12 +190,15 @@ Showing newest **75** of **1671** listings · [View full table](./OFFCYCLE.md)
 
 ## 🎓 New Grad 2027
 
-Showing newest **75** of **3563** listings · [View full table](./NEWGRAD.md)
+Showing newest **75** of **3566** listings · [View full table](./NEWGRAD.md)
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| Great Southern Wood Preserving | Developer | Abbeville, AL |  | Undergrad | <a href="https://recruiting2.ultipro.com/GRE1058GRES/JobBoard/45bb5d77-f6b4-402a-ab83-43464bee8ea0/OpportunityDetail?opportunityId=b5cb4598-ae6c-42e7-8bf5-696b5021697b&utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
+| Nasdaq | UI Developer \| AI Platform | Atlanta, GA |  | Undergrad | <a href="https://job-boards.greenhouse.io/nasdaq/jobs/4566109009?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
+| Western Alliance Bancorporation | 2027 Commercial Banking Development Program - Credit Analyst - New York City, NY -Technology and Innovation Banking | New York, NY | Spring 2027 | Undergrad | <a href="https://westernalliancebank.wd5.myworkdayjobs.com/en-US/WAB/job/New-York-NY/XMLNAME-2027-Commercial-Banking-Development-Program---Credit-Analyst---New-York-City--NY--Technology-and-Innovation-Banking_R14294-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
 | Accenture Federal Services | Microsoft Power Platform App Maker (Developer/Engineer) | Washington, DC |  | Undergrad | <a href="https://boards.greenhouse.io/accenturefederalservices/jobs/4738856006?gh_jid=4738856006&utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
 | State of Nebraska | Cloud Stack Developer (Azure) - TechArch | Lincoln, NE |  | Undergrad | <a href="https://son.wd108.myworkdayjobs.com/en-US/NebraskaStateCareers/job/Lincoln-NE/Cloud-Stack-Developer--Azure----TechArch_JR2026-00031370?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
 | Symbotic | New Grad- Software Engineer, Platform | Wilmington, MA |  | Undergrad | <a href="https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer---Platform_R8826?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
@@ -268,9 +271,6 @@ Showing newest **75** of **3563** listings · [View full table](./NEWGRAD.md)
 | ↳ | Mobile Web Developer | Chantilly, VA |  | Undergrad | <a href="https://jobs.smartrecruiters.com/AccentureFederalServices/90552653?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | ↳ | Federal - Application Migration Java Developer | Tysons, VA |  | Undergrad | <a href="https://jobs.smartrecruiters.com/AccentureFederalServices/81570685?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 | ↳ | Federal - Java Developer, System Analyst | Arlington, VA |  | Undergrad | <a href="https://jobs.smartrecruiters.com/AccentureFederalServices/81565120?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| AgentDynamics 🛂 | Forward Deployed Software Engineer (Early Career) | San Francisco, CA |  | Undergrad | <a href="https://jobs.ashbyhq.com/agentdynamics/b96f5d3b-7c7d-4715-b2c5-bddc32e9f346/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| Apple | Systems Software Engineer | San Diego, CA |  | Undergrad | <a href="https://jobs.apple.com/en-us/details/200700499"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
-| Applied Information Sciences | AI assisted Full Stack Developer | Client Site, WA |  | Undergrad | <a href="https://appliedis.wd5.myworkdayjobs.com/en-US/ais_careers/job/Client-Site---Washington-DC/AI-assisted-Full-Stack-Developer_JR2026001491-1?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 19 |
 <!-- TABLE_END newgrad -->
 
 ## License

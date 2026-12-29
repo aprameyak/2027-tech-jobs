@@ -1,11 +1,24 @@
 # ☀️ Summer 2027 Internships
 
-8402 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+8415 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
+| CareSource | Workforce Analytics Department Intern | Dayton WFH, United States | Undergrad | [Apply](https://caresource.wd1.myworkdayjobs.com/en-US/caresource/job/Dayton-WFH/Workforce-Analytics-Department-Intern_R14766?utm_source=aprameyak) | Dec 29 |
+| Cologix | Data Center AI and Software Development Intern | Columbus, OH | Undergrad | [Apply](https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9?utm_source=aprameyak) | Dec 29 |
+| ↳ | Summer Internship - Billing Financial Systems | Denver, CO | Undergrad | [Apply](https://jobs.lever.co/cologix/696d61e4-09d0-4d9b-9c95-61728d477b50?utm_source=aprameyak) | Dec 29 |
+| ↳ | Summer Internship - IT Helpdesk | Denver, CO | Undergrad | [Apply](https://jobs.lever.co/cologix/4a975e22-0aa4-4c90-8fe6-21645f0c2ff6?utm_source=aprameyak) | Dec 29 |
+| ↳ | Summer Internship - IT Project Management / Analyst | Denver, CO | Undergrad | [Apply](https://jobs.lever.co/cologix/c94dd807-4b22-47bc-af89-5c1403ff4fb5?utm_source=aprameyak) | Dec 29 |
+| ↳ | Summer Internship: Business Intelligence & Data Analytics | Denver, CO | Undergrad | [Apply](https://jobs.lever.co/cologix/f1f41a6a-05d0-45d2-9c69-a32a69b39ade?utm_source=aprameyak) | Dec 29 |
+| ↳ | Summer Internship: Solutions Engineering | Denver, CO | Undergrad | [Apply](https://jobs.lever.co/cologix/7b42871a-5a97-45da-997e-b42f4e3f1545?utm_source=aprameyak) | Dec 29 |
+| Institute for Foundation Models | AI Research Intern - Product | Sunnyvale, CA | Undergrad | [Apply](https://jobs.lever.co/ifm-us/4438cd6d-44cd-4945-a861-311c0b4015b8?utm_source=aprameyak) | Dec 29 |
+| Intuitive | Reinforcement Learning Engineer Intern | Sunnyvale, CA | Undergrad | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000169163197?utm_source=aprameyak) | Dec 29 |
+| Sarasota County | Instruments & Control, SCADA Intern - On-Site Summer 2027 Internship | Bob Office & Warehouse, United States | Undergrad | [Apply](https://scgov.wd5.myworkdayjobs.com/en-US/SCGOV/job/Bob-Office--Warehouse/Instruments---Control--SCADA-Intern---On-Site-Summer-2027-Internship_R21192?utm_source=aprameyak) | Dec 29 |
+| The Aerospace Corporation | 2027 Communication and Signals Processing Undergraduate Intern | Chantilly, VA | Undergrad | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/external/job/Chantilly-VA/XMLNAME-2027-Communication-and-Signals-Processing-Undergraduate-Intern_R017570?utm_source=aprameyak) | Dec 29 |
+| Trinzic | Software Application Developer Intern for GOES-R Series Satellites | Silver Spring, MD | Undergrad | [Apply](https://trinzic.wd115.myworkdayjobs.com/en-US/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002572?utm_source=aprameyak) | Dec 29 |
+| Xpansiv | DevOps Intern (February- April 2027) | New York, NY | Undergrad | [Apply](https://jobs.lever.co/Xpansiv%20/08b36c40-254b-4579-b2f2-19463e6ed2c3?utm_source=aprameyak) | Dec 29 |
 | BMO Financial Group | AI Intern, Summer 2027 (Internship) - 10 weeks | Chicago, IL | Undergrad | [Apply](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Chicago-IL-USA/AI-Intern--Summer-2027--Internship----10-weeks_R260032351-1?utm_source=aprameyak) | Dec 28 |
 | Canadian Tire | Digital Customer Experience Student - Summer 2027 (4 months) | Oakville, ON | Undergrad | [Apply](https://canadiantirecorporation.wd3.myworkdayjobs.com/en-US/Enterprise_External_Careers_Site/job/Oakville-ON/Digital-Customer-Experience-Student---Summer-2027--4-months-_JR168644?utm_source=aprameyak) | Dec 28 |
 | CareSource | 2027 Summer Internship Program - Finance and Business Analytics Intern | Remote (US) | Undergrad | [Apply](https://caresource.wd1.myworkdayjobs.com/en-US/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Finance-and-Business-Analytics-Intern_R14479?utm_source=aprameyak) | Dec 28 |

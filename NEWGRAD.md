@@ -1,11 +1,14 @@
 # 🎓 New Grad 2027
 
-3563 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+3566 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| Great Southern Wood Preserving | Developer | Abbeville, AL |  | Undergrad | [Apply](https://recruiting2.ultipro.com/GRE1058GRES/JobBoard/45bb5d77-f6b4-402a-ab83-43464bee8ea0/OpportunityDetail?opportunityId=b5cb4598-ae6c-42e7-8bf5-696b5021697b&utm_source=aprameyak) | Dec 29 |
+| Nasdaq | UI Developer \| AI Platform | Atlanta, GA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/nasdaq/jobs/4566109009?utm_source=aprameyak) | Dec 29 |
+| Western Alliance Bancorporation | 2027 Commercial Banking Development Program - Credit Analyst - New York City, NY -Technology and Innovation Banking | New York, NY | Spring 2027 | Undergrad | [Apply](https://westernalliancebank.wd5.myworkdayjobs.com/en-US/WAB/job/New-York-NY/XMLNAME-2027-Commercial-Banking-Development-Program---Credit-Analyst---New-York-City--NY--Technology-and-Innovation-Banking_R14294-1?utm_source=aprameyak) | Dec 29 |
 | Accenture Federal Services | Microsoft Power Platform App Maker (Developer/Engineer) | Washington, DC |  | Undergrad | [Apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4738856006?gh_jid=4738856006&utm_source=aprameyak) | Dec 28 |
 | State of Nebraska | Cloud Stack Developer (Azure) - TechArch | Lincoln, NE |  | Undergrad | [Apply](https://son.wd108.myworkdayjobs.com/en-US/NebraskaStateCareers/job/Lincoln-NE/Cloud-Stack-Developer--Azure----TechArch_JR2026-00031370?utm_source=aprameyak) | Dec 28 |
 | Symbotic | New Grad- Software Engineer, Platform | Wilmington, MA |  | Undergrad | [Apply](https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer---Platform_R8826?utm_source=aprameyak) | Dec 28 |
