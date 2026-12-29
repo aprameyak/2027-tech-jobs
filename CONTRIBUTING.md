@@ -45,6 +45,55 @@ Each entry in `listings.json` must include:
 | `citizenship` | `Yes — U.S. citizenship required`, `No`, or `Unknown` |
 | `date_added` | `YYYY-MM-DD` — set once when first added; do not change on reclassify |
 
+### Date formats
+
+| Where | Format | Example |
+|-------|--------|---------|
+| `date_added` in `listings.json` (you write this) | `YYYY-MM-DD` | `2027-01-05` |
+| `Date Added` column (generated) | `Mon D`, no leading zero | `Jan 5` |
+
+### Application links
+
+In `listings.json`, set `url` to the raw link only, with no Markdown or HTML:
+
+```json
+"url": "https://example.com/careers/jobs/12345"
+```
+
+The rebuild script formats it for you:
+
+| Where | Generated markup |
+|-------|------------------|
+| `SUMMER.md`, `OFFCYCLE.md`, `NEWGRAD.md` | `[Apply](URL)` |
+| `README.md` preview tables | `<a href="URL"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a>` |
+
+### Example listing and table row
+
+Copy this entry into the array in `listings.json` and replace the values:
+
+```json
+{
+  "company": "Example Corp",
+  "role": "Software Engineer Intern",
+  "location": "San Francisco, CA",
+  "type": "summer",
+  "season": "Summer 2027",
+  "education": "Undergrad",
+  "url": "https://example.com/careers/jobs/12345",
+  "sponsorship": "Unknown",
+  "citizenship": "Unknown",
+  "date_added": "2027-01-05"
+}
+```
+
+The rebuild script turns it into this row in `SUMMER.md`. Use it to check your output:
+
+```markdown
+| Example Corp | Software Engineer Intern | San Francisco, CA | Undergrad | [Apply](https://example.com/careers/jobs/12345) | Jan 5 |
+```
+
+`OFFCYCLE.md` adds a `Season / Term` column after `Location` (from `season`). `NEWGRAD.md` adds a `Grad Date` column there instead (from the optional `grad_date` field; blank if not set).
+
 ### Table classification
 
 | `type` | When to use |
