@@ -1,6 +1,6 @@
 # ☀️ Summer 2027 Internships
 
-8415 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+8418 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
@@ -13,9 +13,12 @@
 | ↳ | Summer Internship - IT Project Management / Analyst | Denver, CO | Undergrad | [Apply](https://jobs.lever.co/cologix/c94dd807-4b22-47bc-af89-5c1403ff4fb5?utm_source=aprameyak) | Dec 29 |
 | ↳ | Summer Internship: Business Intelligence & Data Analytics | Denver, CO | Undergrad | [Apply](https://jobs.lever.co/cologix/f1f41a6a-05d0-45d2-9c69-a32a69b39ade?utm_source=aprameyak) | Dec 29 |
 | ↳ | Summer Internship: Solutions Engineering | Denver, CO | Undergrad | [Apply](https://jobs.lever.co/cologix/7b42871a-5a97-45da-997e-b42f4e3f1545?utm_source=aprameyak) | Dec 29 |
+| CoxHealth | General Intern – IT Software Engineer | Springfield, MO | Undergrad | [Apply](https://coxhealth.wd5.myworkdayjobs.com/en-US/CoxHealth_External/job/Springfield-MO/General-Intern---IT-Software-Engineer_R21293-1?utm_source=aprameyak) | Dec 29 |
+| Draper | UI/UX Design Intern (Summer 2027) | Cambridge, MA | Undergrad | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/draper_careers/job/Cambridge-MA/UI-UX-Design-Intern--Summer-2027-_JR003179-1?utm_source=aprameyak) | Dec 29 |
 | Institute for Foundation Models | AI Research Intern - Product | Sunnyvale, CA | Undergrad | [Apply](https://jobs.lever.co/ifm-us/4438cd6d-44cd-4945-a861-311c0b4015b8?utm_source=aprameyak) | Dec 29 |
 | Intuitive | Reinforcement Learning Engineer Intern | Sunnyvale, CA | Undergrad | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000169163197?utm_source=aprameyak) | Dec 29 |
 | Sarasota County | Instruments & Control, SCADA Intern - On-Site Summer 2027 Internship | Bob Office & Warehouse, United States | Undergrad | [Apply](https://scgov.wd5.myworkdayjobs.com/en-US/SCGOV/job/Bob-Office--Warehouse/Instruments---Control--SCADA-Intern---On-Site-Summer-2027-Internship_R21192?utm_source=aprameyak) | Dec 29 |
+| Teledyne | College Intern - Technical | Woodridge, IL | Undergrad | [Apply](https://flir.wd1.myworkdayjobs.com/en-US/flircareers/job/US---Woodridge-IL/College-Intern---Technical_REQ38433?utm_source=aprameyak) | Dec 29 |
 | The Aerospace Corporation | 2027 Communication and Signals Processing Undergraduate Intern | Chantilly, VA | Undergrad | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/external/job/Chantilly-VA/XMLNAME-2027-Communication-and-Signals-Processing-Undergraduate-Intern_R017570?utm_source=aprameyak) | Dec 29 |
 | Trinzic | Software Application Developer Intern for GOES-R Series Satellites | Silver Spring, MD | Undergrad | [Apply](https://trinzic.wd115.myworkdayjobs.com/en-US/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002572?utm_source=aprameyak) | Dec 29 |
 | Xpansiv | DevOps Intern (February- April 2027) | New York, NY | Undergrad | [Apply](https://jobs.lever.co/Xpansiv%20/08b36c40-254b-4579-b2f2-19463e6ed2c3?utm_source=aprameyak) | Dec 29 |
