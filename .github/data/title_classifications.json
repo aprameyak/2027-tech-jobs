@@ -52920,9 +52920,10 @@
     "b": "s"
   },
   "equipment reliability engineer, solar cells (starlink)": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
     "b": "s"
   },
   "equipment reliability engineer (starlink)": {
@@ -55418,9 +55419,9 @@
     "b": "s"
   },
   "principal wi-fi software engineer (starlink)": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
     "a": 0,
     "b": "s"
   },
