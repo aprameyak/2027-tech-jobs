@@ -204433,5 +204433,23 @@
     "c": "high",
     "v": "cs-is-v4",
     "a": 0
+  },
+  "manager, startup & commissioning, americas": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "cnc programmer / machinist": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "software engineer senior (ts/sci with poly required)": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
   }
 }
