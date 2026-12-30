@@ -49,3 +49,12 @@ CLAUDE.md
 .github/scripts/final_correctness_pass.py
 .github/scripts/reconcile_companies.py
 CLAUDE.md
+
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+.wrangler/
