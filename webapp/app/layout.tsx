@@ -2,7 +2,8 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://aprameyak-jobs.vercel.app'),
+  alternates: { canonical: '/' },
+  metadataBase: new URL('https://2027techjobs.aprameyakannan.com'),
   icons: {
     icon: '/favicon.svg',
   },
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
     description:
       'Curated Summer 2027 internships, off-cycle co-ops, and new grad roles in software engineering, PM, data, ML/AI, quant, and cybersecurity. Updated hourly.',
     type: 'website',
-    url: 'https://aprameyak-jobs.vercel.app',
+    url: 'https://2027techjobs.aprameyakannan.com',
   },
   twitter: {
     card: 'summary',
@@ -42,15 +43,8 @@ export default function RootLayout({
     '@type': 'WebApplication',
     name: '2027 Tech Jobs',
     description: 'Database of 2027 tech internships, off-cycle roles, and new grad positions',
-    url: 'https://aprameyak-jobs.vercel.app',
+    url: 'https://2027techjobs.aprameyakannan.com',
     applicationCategory: 'Productivity',
-    offers: {
-      '@type': 'AggregateOffer',
-      priceCurrency: 'USD',
-      price: '0',
-      priceValidUntil: '2027-12-31',
-      availability: 'https://schema.org/InStock',
-    },
   };
 
   return (
