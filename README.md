@@ -4,9 +4,9 @@ Tech internships, off-cycle roles, and new grad positions for 2027 in the US, Ca
 
 **Browse the searchable site:** [2027techjobs.aprameyakannan.com](https://2027techjobs.aprameyakannan.com/)
 
-- [☀️ Summer 2027 Internships](./SUMMER.md) (8429)
+- [☀️ Summer 2027 Internships](./SUMMER.md) (8432)
 - [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1675)
-- [🎓 New Grad 2027](./NEWGRAD.md) (3579)
+- [🎓 New Grad 2027](./NEWGRAD.md) (3581)
 
 ## Legend
 
@@ -20,14 +20,17 @@ Found a role we're missing? [Open an issue](https://github.com/aprameyak/2027-te
 
 ## ☀️ Summer 2027 Internships
 
-Showing newest **75** of **8429** listings · [View full table](./SUMMER.md)
+Showing newest **75** of **8432** listings · [View full table](./SUMMER.md)
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
+| Blackstone | 2028 Blackstone Investment Data Science Summer Analyst | New York, NY | Undergrad | <a href="https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/New-York/XMLNAME-2028-Blackstone-Investment-Data-Science-Summer-Analyst_46788?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
 | Copart | Software Engineering Intern | Dallas, TX | Undergrad | <a href="https://copart.wd12.myworkdayjobs.com/en-US/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
 | FedEx Freight | Intern-Data Scientist | FXF-US/USA/FXFMHQ/Memphis | Undergrad | <a href="https://freight.wd108.myworkdayjobs.com/en-US/FXF_External_Career_Site/job/FXF-USUSAFXFMHQMemphis-Headquarters/Intern-Data-Scientist_RC5660?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
+| Glydways | Autonomy Software Engineering Intern | Remote (US) | Undergrad | <a href="https://job-boards.greenhouse.io/glydways/jobs/5340331007?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
+| Sharp Electronics | AI & Automation Summer Intern | Montvale, NJ | Undergrad | <a href="https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
 | Bank of Montreal | AI Intern, Summer 2027 (Internship) - 10 weeks | Chicago, IL | Undergrad | <a href="https://bmo.wd3.myworkdayjobs.com/en-US/Campus/job/Chicago-IL-USA/AI-Intern--Summer-2027--Internship----10-weeks_R260032351-2?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
 | CareSource | Workforce Analytics Department Intern | Dayton WFH, United States | Undergrad | <a href="https://caresource.wd1.myworkdayjobs.com/en-US/caresource/job/Dayton-WFH/Workforce-Analytics-Department-Intern_R14766?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
 | Cologix | Data Center AI and Software Development Intern | Columbus, OH | Undergrad | <a href="https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
@@ -98,9 +101,6 @@ Showing newest **75** of **8429** listings · [View full table](./SUMMER.md)
 | ↳ | Strategic Market Analyst Graduate Intern - Summer 2027 | Glenview - 60025 - Corporate, United States | Undergrad | <a href="https://itw.wd5.myworkdayjobs.com/en-US/external/job/Glenview---60025---Corporate/Strategic-Market-Analyst-Graduate-Intern---Summer-2027_JR11645?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | ↳ | Software Consultant- Summer 2027 Intern | Job Posting Location Only, TX | Undergrad | <a href="https://itw.wd5.myworkdayjobs.com/en-US/external/job/Remote-TX---Job-Posting-Location-Only/Software-Consultant--Summer-2027-Intern_JR11778?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 | Intel | Research PhD Intern - AI Systems | Hillsboro, OR | PhD | <a href="https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Research-PhD-Intern---AI-Systems_JR0289305?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
-| ↳ | AI/LLM Engineering PhD Intern | Hillsboro, OR | PhD | <a href="https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/AI-LLM-Engineering-PhD-Intern_JR0290233?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
-| Kensington | Intern - QA & Support | Toronto, ON | Undergrad | <a href="https://job-boards.greenhouse.io/kensingtontours/jobs/5323877007?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
-| Nissan Global 🛂 | Credit Risk Analytics Intern - Summer 2027 - Irving, TX | Irving, TX | Undergrad | <a href="https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Irving-Texas---United-States-of-America/Credit-Risk-Analytics-Intern---Summer-2027---Irving--TX_R00214224?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 25 |
 <!-- TABLE_END summer -->
 
 ## 🔄 Off-Cycle Internships & Co-ops
@@ -190,12 +190,14 @@ Showing newest **75** of **1675** listings · [View full table](./OFFCYCLE.md)
 
 ## 🎓 New Grad 2027
 
-Showing newest **75** of **3579** listings · [View full table](./NEWGRAD.md)
+Showing newest **75** of **3581** listings · [View full table](./NEWGRAD.md)
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| Fireworks AI | Member of Technical Staff, Infra Bets | New York, NY |  | Undergrad | <a href="https://jobs.ashbyhq.com/fireworks/fc3db1f2-3b04-4892-99c7-edb3a1dc1801/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
+| Pylon | Member of Technical Staff, Designer | San Francisco, CA |  | Undergrad | <a href="https://jobs.ashbyhq.com/pylon-labs/c661a9b3-a15a-4992-bfcd-394e010a16dd/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 30 |
 | Esri | Application Developer - JavaScript | Olympia, WA |  | Undergrad | <a href="https://www.esri.com/careers/5317756007?gh_jid=5317756007"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
 | ↳ | Application Developer - JavaScript | Philadelphia, PA |  | Undergrad | <a href="https://www.esri.com/careers/5317757007?gh_jid=5317757007"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
 | ↳ | Application Developer - JavaScript | Redlands, CA |  | Undergrad | <a href="https://www.esri.com/careers/5317760007?gh_jid=5317760007"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 29 |
@@ -269,8 +271,6 @@ Showing newest **75** of **3579** listings · [View full table](./NEWGRAD.md)
 | Weekday AI | Junior Machine Learning Engineer | Remote (US) |  | Undergrad | <a href="https://apply.workable.com/weekday-1/j/D276E439B7/"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 21 |
 | Daimler Truck | Junior Full Stack Developer / BSA - CHEC | Fort Mill, SC |  | Undergrad | <a href="https://dtna.wd5.myworkdayjobs.com/en-US/dtna_external/job/Fort-Mill-SC-US/Junior-Full-Stack-Developer---BSA---CHEC_DT-21129?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 | Foxconn Industrial Internet | Full Stack Web Developer (WI) | Remote (US) |  | Undergrad | <a href="https://foxconnassemblyllc.applytojob.com/apply/1jbDJkV893/Full-Stack-Web-Developer-WI?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
-| JINGDONG | JD Star Graduate Solutions Associate | Los Angeles, CA |  | Undergrad | <a href="https://jd.wd103.myworkdayjobs.com/en-US/Campus_Career_Site/job/USA-California-Los-Angeles/JD-Star-Graduate-Solutions-Associate_JR104968?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
-| Smartodds | Junior / Mid-level Quant Developer - Quant Research & Execution | Remote (US) |  | Undergrad | <a href="https://smartodds.applytojob.com/apply/8PrM0z30YJ/Junior-Midlevel-Quant-Developer-Quant-Research-Execution?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 20 |
 <!-- TABLE_END newgrad -->
 
 ## License

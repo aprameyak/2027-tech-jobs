@@ -1,13 +1,16 @@
 # ☀️ Summer 2027 Internships
 
-8429 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+8432 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
+| Blackstone | 2028 Blackstone Investment Data Science Summer Analyst | New York, NY | Undergrad | [Apply](https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/New-York/XMLNAME-2028-Blackstone-Investment-Data-Science-Summer-Analyst_46788?utm_source=aprameyak) | Dec 30 |
 | Copart | Software Engineering Intern | Dallas, TX | Undergrad | [Apply](https://copart.wd12.myworkdayjobs.com/en-US/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572?utm_source=aprameyak) | Dec 30 |
 | FedEx Freight | Intern-Data Scientist | FXF-US/USA/FXFMHQ/Memphis | Undergrad | [Apply](https://freight.wd108.myworkdayjobs.com/en-US/FXF_External_Career_Site/job/FXF-USUSAFXFMHQMemphis-Headquarters/Intern-Data-Scientist_RC5660?utm_source=aprameyak) | Dec 30 |
+| Glydways | Autonomy Software Engineering Intern | Remote (US) | Undergrad | [Apply](https://job-boards.greenhouse.io/glydways/jobs/5340331007?utm_source=aprameyak) | Dec 30 |
+| Sharp Electronics | AI & Automation Summer Intern | Montvale, NJ | Undergrad | [Apply](https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009?utm_source=aprameyak) | Dec 30 |
 | Bank of Montreal | AI Intern, Summer 2027 (Internship) - 10 weeks | Chicago, IL | Undergrad | [Apply](https://bmo.wd3.myworkdayjobs.com/en-US/Campus/job/Chicago-IL-USA/AI-Intern--Summer-2027--Internship----10-weeks_R260032351-2?utm_source=aprameyak) | Dec 29 |
 | CareSource | Workforce Analytics Department Intern | Dayton WFH, United States | Undergrad | [Apply](https://caresource.wd1.myworkdayjobs.com/en-US/caresource/job/Dayton-WFH/Workforce-Analytics-Department-Intern_R14766?utm_source=aprameyak) | Dec 29 |
 | Cologix | Data Center AI and Software Development Intern | Columbus, OH | Undergrad | [Apply](https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9?utm_source=aprameyak) | Dec 29 |
