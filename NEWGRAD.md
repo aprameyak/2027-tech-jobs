@@ -1,12 +1,14 @@
 # 🎓 New Grad 2027
 
-3581 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+3583 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| Achievers | Junior Software Engineer | Toronto, ON |  | Undergrad | [Apply](https://jobs.lever.co/achievers/fce30ae7-2bfc-4853-862b-fe6ab337feed?utm_source=aprameyak) | Dec 30 |
 | Fireworks AI | Member of Technical Staff, Infra Bets | New York, NY |  | Undergrad | [Apply](https://jobs.ashbyhq.com/fireworks/fc3db1f2-3b04-4892-99c7-edb3a1dc1801/application?utm_source=aprameyak) | Dec 30 |
+| mthree | Junior Developer | Chicago, IL |  | Undergrad | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4739248006?utm_source=aprameyak) | Dec 30 |
 | Pylon | Member of Technical Staff, Designer | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/pylon-labs/c661a9b3-a15a-4992-bfcd-394e010a16dd/application?utm_source=aprameyak) | Dec 30 |
 | Esri | Application Developer - JavaScript | Olympia, WA |  | Undergrad | [Apply](https://www.esri.com/careers/5317756007?gh_jid=5317756007) | Dec 29 |
 | ↳ | Application Developer - JavaScript | Philadelphia, PA |  | Undergrad | [Apply](https://www.esri.com/careers/5317757007?gh_jid=5317757007) | Dec 29 |
