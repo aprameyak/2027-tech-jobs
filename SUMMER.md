@@ -1,11 +1,14 @@
 # ☀️ Summer 2027 Internships
 
-8418 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+8429 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
+| Copart | Software Engineering Intern | Dallas, TX | Undergrad | [Apply](https://copart.wd12.myworkdayjobs.com/en-US/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572?utm_source=aprameyak) | Dec 30 |
+| FedEx Freight | Intern-Data Scientist | FXF-US/USA/FXFMHQ/Memphis | Undergrad | [Apply](https://freight.wd108.myworkdayjobs.com/en-US/FXF_External_Career_Site/job/FXF-USUSAFXFMHQMemphis-Headquarters/Intern-Data-Scientist_RC5660?utm_source=aprameyak) | Dec 30 |
+| Bank of Montreal | AI Intern, Summer 2027 (Internship) - 10 weeks | Chicago, IL | Undergrad | [Apply](https://bmo.wd3.myworkdayjobs.com/en-US/Campus/job/Chicago-IL-USA/AI-Intern--Summer-2027--Internship----10-weeks_R260032351-2?utm_source=aprameyak) | Dec 29 |
 | CareSource | Workforce Analytics Department Intern | Dayton WFH, United States | Undergrad | [Apply](https://caresource.wd1.myworkdayjobs.com/en-US/caresource/job/Dayton-WFH/Workforce-Analytics-Department-Intern_R14766?utm_source=aprameyak) | Dec 29 |
 | Cologix | Data Center AI and Software Development Intern | Columbus, OH | Undergrad | [Apply](https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9?utm_source=aprameyak) | Dec 29 |
 | ↳ | Summer Internship - Billing Financial Systems | Denver, CO | Undergrad | [Apply](https://jobs.lever.co/cologix/696d61e4-09d0-4d9b-9c95-61728d477b50?utm_source=aprameyak) | Dec 29 |
@@ -14,13 +17,21 @@
 | ↳ | Summer Internship: Business Intelligence & Data Analytics | Denver, CO | Undergrad | [Apply](https://jobs.lever.co/cologix/f1f41a6a-05d0-45d2-9c69-a32a69b39ade?utm_source=aprameyak) | Dec 29 |
 | ↳ | Summer Internship: Solutions Engineering | Denver, CO | Undergrad | [Apply](https://jobs.lever.co/cologix/7b42871a-5a97-45da-997e-b42f4e3f1545?utm_source=aprameyak) | Dec 29 |
 | CoxHealth | General Intern – IT Software Engineer | Springfield, MO | Undergrad | [Apply](https://coxhealth.wd5.myworkdayjobs.com/en-US/CoxHealth_External/job/Springfield-MO/General-Intern---IT-Software-Engineer_R21293-1?utm_source=aprameyak) | Dec 29 |
+| CrowdStrike | Information Security Launch Intern (Summer 2027) | Sunnyvale, CA | Undergrad | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Sunnyvale-CA/Information-Security-Launch-Intern--Summer-2027-_R30617?utm_source=aprameyak) | Dec 29 |
 | Draper | UI/UX Design Intern (Summer 2027) | Cambridge, MA | Undergrad | [Apply](https://draper.wd5.myworkdayjobs.com/en-US/draper_careers/job/Cambridge-MA/UI-UX-Design-Intern--Summer-2027-_JR003179-1?utm_source=aprameyak) | Dec 29 |
+| Engineers Gate | Quantitative Researcher Intern | New York, NY | Undergrad | [Apply](https://job-boards.greenhouse.io/engineersgate/jobs/8521152?utm_source=aprameyak) | Dec 29 |
 | Institute for Foundation Models | AI Research Intern - Product | Sunnyvale, CA | Undergrad | [Apply](https://jobs.lever.co/ifm-us/4438cd6d-44cd-4945-a861-311c0b4015b8?utm_source=aprameyak) | Dec 29 |
 | Intuitive | Reinforcement Learning Engineer Intern | Sunnyvale, CA | Undergrad | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000169163197?utm_source=aprameyak) | Dec 29 |
+| Qualcomm 🇺🇸 | Qualcomm Government Technologies (QGOV) Machine Learning & Artificial Intelligence (ML/AI)Internship – Summer 2027 (San Diego or Boulder) \| US CITIZENSHIP REQUIRED | San Diego, CA | Undergrad | [Apply](https://qualcomm.eightfold.ai/careers/job/446723037891) | Dec 29 |
+| Salesforce | Summer 2027 Intern - Product Management, Enterprise Security | <details><summary>**3 locations**</summary>San Francisco, CA</br>Seattle, WA</br>Bellevue, WA</details> | Undergrad | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085?utm_source=aprameyak) | Dec 29 |
+| ↳ | Summer 2027 Intern - Product Management, Enterprise Security | <details><summary>**3 locations**</summary>San Francisco, CA</br>Seattle, WA</br>Bellevue, WA</details> | Undergrad | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085-2?utm_source=aprameyak) | Dec 29 |
 | Sarasota County | Instruments & Control, SCADA Intern - On-Site Summer 2027 Internship | Bob Office & Warehouse, United States | Undergrad | [Apply](https://scgov.wd5.myworkdayjobs.com/en-US/SCGOV/job/Bob-Office--Warehouse/Instruments---Control--SCADA-Intern---On-Site-Summer-2027-Internship_R21192?utm_source=aprameyak) | Dec 29 |
+| Takeda | 2027 Summer Internship Program: AI/ML for Drug Discovery Intern | Cambridge, MA | Undergrad | [Apply](https://takeda.wd502.myworkdayjobs.com/en-US/external/job/Cambridge-MA/XMLNAME-2027-Summer-Internship-Program--AI-ML-for-Drug-Discovery-Intern_R0193718?utm_source=aprameyak) | Dec 29 |
 | Teledyne | College Intern - Technical | Woodridge, IL | Undergrad | [Apply](https://flir.wd1.myworkdayjobs.com/en-US/flircareers/job/US---Woodridge-IL/College-Intern---Technical_REQ38433?utm_source=aprameyak) | Dec 29 |
 | The Aerospace Corporation | 2027 Communication and Signals Processing Undergraduate Intern | Chantilly, VA | Undergrad | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/external/job/Chantilly-VA/XMLNAME-2027-Communication-and-Signals-Processing-Undergraduate-Intern_R017570?utm_source=aprameyak) | Dec 29 |
 | Trinzic | Software Application Developer Intern for GOES-R Series Satellites | Silver Spring, MD | Undergrad | [Apply](https://trinzic.wd115.myworkdayjobs.com/en-US/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002572?utm_source=aprameyak) | Dec 29 |
+| Wellmark | Security Analyst Internship | Des Moines, IA | Undergrad | [Apply](https://jobs.smartrecruiters.com/WellmarkInc/744000169291728?utm_source=aprameyak) | Dec 29 |
+| Woven by Toyota | Software Engineer, Tooling (Internship) | Ann Arbor, MI | Undergrad | [Apply](https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296?utm_source=aprameyak) | Dec 29 |
 | Xpansiv | DevOps Intern (February- April 2027) | New York, NY | Undergrad | [Apply](https://jobs.lever.co/Xpansiv%20/08b36c40-254b-4579-b2f2-19463e6ed2c3?utm_source=aprameyak) | Dec 29 |
 | BMO Financial Group | AI Intern, Summer 2027 (Internship) - 10 weeks | Chicago, IL | Undergrad | [Apply](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Chicago-IL-USA/AI-Intern--Summer-2027--Internship----10-weeks_R260032351-1?utm_source=aprameyak) | Dec 28 |
 | Canadian Tire | Digital Customer Experience Student - Summer 2027 (4 months) | Oakville, ON | Undergrad | [Apply](https://canadiantirecorporation.wd3.myworkdayjobs.com/en-US/Enterprise_External_Careers_Site/job/Oakville-ON/Digital-Customer-Experience-Student---Summer-2027--4-months-_JR168644?utm_source=aprameyak) | Dec 28 |

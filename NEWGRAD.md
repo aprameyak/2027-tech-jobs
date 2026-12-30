@@ -1,13 +1,26 @@
 # 🎓 New Grad 2027
 
-3566 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+3579 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| Esri | Application Developer - JavaScript | Olympia, WA |  | Undergrad | [Apply](https://www.esri.com/careers/5317756007?gh_jid=5317756007) | Dec 29 |
+| ↳ | Application Developer - JavaScript | Philadelphia, PA |  | Undergrad | [Apply](https://www.esri.com/careers/5317757007?gh_jid=5317757007) | Dec 29 |
+| ↳ | Application Developer - JavaScript | Redlands, CA |  | Undergrad | [Apply](https://www.esri.com/careers/5317760007?gh_jid=5317760007) | Dec 29 |
+| ↳ | Application Developer - JavaScript | San Antonio, TX |  | Undergrad | [Apply](https://www.esri.com/careers/5317761007?gh_jid=5317761007) | Dec 29 |
+| ↳ | Application Developer - JavaScript | St. Louis, MO |  | Undergrad | [Apply](https://www.esri.com/careers/5317762007?gh_jid=5317762007) | Dec 29 |
+| ↳ | Application Developer - JavaScript | Vienna, VA |  | Undergrad | [Apply](https://www.esri.com/careers/5317763007?gh_jid=5317763007) | Dec 29 |
+| ↳ | Application Developer - JavaScript | Minneapolis, MN |  | Undergrad | [Apply](https://www.esri.com/careers/5317755007?gh_jid=5317755007) | Dec 29 |
+| ↳ | Application Developer - JavaScript | Denver, CO |  | Undergrad | [Apply](https://www.esri.com/careers/5317754007?gh_jid=5317754007) | Dec 29 |
+| ↳ | Application Developer - JavaScript | Charlotte, NC |  | Undergrad | [Apply](https://www.esri.com/careers/5317732007?gh_jid=5317732007) | Dec 29 |
 | Great Southern Wood Preserving | Developer | Abbeville, AL |  | Undergrad | [Apply](https://recruiting2.ultipro.com/GRE1058GRES/JobBoard/45bb5d77-f6b4-402a-ab83-43464bee8ea0/OpportunityDetail?opportunityId=b5cb4598-ae6c-42e7-8bf5-696b5021697b&utm_source=aprameyak) | Dec 29 |
+| mthree | Junior Developer | Chicago, IL |  | Undergrad | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4739114006?utm_source=aprameyak) | Dec 29 |
 | Nasdaq | UI Developer \| AI Platform | Atlanta, GA |  | Undergrad | [Apply](https://job-boards.greenhouse.io/nasdaq/jobs/4566109009?utm_source=aprameyak) | Dec 29 |
+| Salesforce | Associate Product Designer, Slack (Early Career) | <details><summary>**2 locations**</summary>San Francisco, CA</br>New York, NY</details> |  | Undergrad | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Associate-Product-Designer--Slack--Early-Career-_JR371696?utm_source=aprameyak) | Dec 29 |
+| Slack | Associate Product Designer, Slack (Early Career) | <details><summary>**2 locations**</summary>San Francisco, CA</br>New York, NY</details> |  | Undergrad | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/Slack/job/California---San-Francisco/Associate-Product-Designer--Slack--Early-Career-_JR371696-2?utm_source=aprameyak) | Dec 29 |
+| State of North Carolina | Cloud System Engineer – EHRA – Early Career | Wake County, NC |  | Undergrad | [Apply](https://nc.wd108.myworkdayjobs.com/en-US/NC_Careers/job/Wake-County-NC/Cloud-System-Engineer---EHRA---Early-Career_JR-131116?utm_source=aprameyak) | Dec 29 |
 | Western Alliance Bancorporation | 2027 Commercial Banking Development Program - Credit Analyst - New York City, NY -Technology and Innovation Banking | New York, NY | Spring 2027 | Undergrad | [Apply](https://westernalliancebank.wd5.myworkdayjobs.com/en-US/WAB/job/New-York-NY/XMLNAME-2027-Commercial-Banking-Development-Program---Credit-Analyst---New-York-City--NY--Technology-and-Innovation-Banking_R14294-1?utm_source=aprameyak) | Dec 29 |
 | Accenture Federal Services | Microsoft Power Platform App Maker (Developer/Engineer) | Washington, DC |  | Undergrad | [Apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4738856006?gh_jid=4738856006&utm_source=aprameyak) | Dec 28 |
 | State of Nebraska | Cloud Stack Developer (Azure) - TechArch | Lincoln, NE |  | Undergrad | [Apply](https://son.wd108.myworkdayjobs.com/en-US/NebraskaStateCareers/job/Lincoln-NE/Cloud-Stack-Developer--Azure----TechArch_JR2026-00031370?utm_source=aprameyak) | Dec 28 |
