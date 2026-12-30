@@ -75139,9 +75139,10 @@
     "v": ""
   },
   "plumbing engineering summer intern": {
-    "t": true,
-    "c": "stale",
-    "v": "",
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
     "b": "s"
   },
   "tnc nuclear interns 2027": {
