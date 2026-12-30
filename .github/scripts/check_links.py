@@ -566,6 +566,15 @@ def load_workday_boards():
                 tenant_board[tenant] = board
     return company_board, tenant_board
 
+def is_truncated_workday_url(url):
+    if 'myworkdayjobs.com' not in url or '/job/' not in url:
+        return False
+    path = url.split('?', 1)[0]
+    if path.endswith('/job/') or path.endswith('/job'):
+        return True
+    last_segment = path.rstrip('/').rsplit('/', 1)[-1]
+    return not re.search(r'_[A-Za-z0-9]+$', last_segment)
+
 def fix_workday_url(url, company_board, tenant_board, company=None):
     m = WD_BARE.match(url)
     if not m:
@@ -594,6 +603,10 @@ def resolve_url(url, company_board, tenant_board, company=None, gh_boards=None, 
        
     if is_skipped(url):
         return url, True
+
+    if is_truncated_workday_url(url):
+        print(f'    TRUNCATED Workday URL (missing requisition id): {url}')
+        return url, False
 
     result = check_smartrecruiters(url)
     if result is True:
