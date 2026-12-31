@@ -1,6 +1,6 @@
 # 🎓 New Grad 2027
 
-3583 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+3589 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
@@ -8,8 +8,14 @@
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
 | Achievers | Junior Software Engineer | Toronto, ON |  | Undergrad | [Apply](https://jobs.lever.co/achievers/fce30ae7-2bfc-4853-862b-fe6ab337feed?utm_source=aprameyak) | Dec 30 |
 | Fireworks AI | Member of Technical Staff, Infra Bets | New York, NY |  | Undergrad | [Apply](https://jobs.ashbyhq.com/fireworks/fc3db1f2-3b04-4892-99c7-edb3a1dc1801/application?utm_source=aprameyak) | Dec 30 |
+| JND Inc | [Entry Level] UX/UI Designer 1 - Mobile Device UX & Carrier Requirements (18753-1) | Bellevue, WA |  | Undergrad | [Apply](https://jnd-inc.breezy.hr/p/a1f11bb73d1a-entry-level-ux-ui-designer-1-mobile-device-ux-carrier-requirements-18753-1?utm_source=aprameyak) | Dec 30 |
+| Liquid AI | Member of Technical Staff - Compute Infrastructure & Security | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/liquid-ai/a596c7da-bfbe-4d6e-a469-dc346c977738/application?utm_source=aprameyak) | Dec 30 |
+| ↳ | Member of Technical Staff - Distributed ML Systems & Algorithms | San Francisco, CA |  | Masters | [Apply](https://jobs.ashbyhq.com/liquid-ai/2a3d0db8-e6d3-4f1d-98a3-eb7a8cd4920e/application?utm_source=aprameyak) | Dec 30 |
+| Microsoft | Technology Consultant - CTJ - Poly | Reston, VA |  | Undergrad | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557158994) | Dec 30 |
 | mthree | Junior Developer | Chicago, IL |  | Undergrad | [Apply](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4739248006?utm_source=aprameyak) | Dec 30 |
 | Pylon | Member of Technical Staff, Designer | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/pylon-labs/c661a9b3-a15a-4992-bfcd-394e010a16dd/application?utm_source=aprameyak) | Dec 30 |
+| Raydar | Technical Solutions Consultant | New York, NY |  | Undergrad | [Apply](https://apply.workable.com/raydar/j/9F37DC5353/) | Dec 30 |
+| Sieve | Member of Technical Staff, Internal Platform | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/sieve/e7073694-b2de-4dd1-bcc7-e78ba942d638/application?utm_source=aprameyak) | Dec 30 |
 | Esri | Application Developer - JavaScript | Olympia, WA |  | Undergrad | [Apply](https://www.esri.com/careers/5317756007?gh_jid=5317756007) | Dec 29 |
 | ↳ | Application Developer - JavaScript | Philadelphia, PA |  | Undergrad | [Apply](https://www.esri.com/careers/5317757007?gh_jid=5317757007) | Dec 29 |
 | ↳ | Application Developer - JavaScript | Redlands, CA |  | Undergrad | [Apply](https://www.esri.com/careers/5317760007?gh_jid=5317760007) | Dec 29 |

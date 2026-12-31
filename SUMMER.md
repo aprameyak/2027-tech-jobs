@@ -1,11 +1,16 @@
 # ☀️ Summer 2027 Internships
 
-8439 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+8446 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
+| Brown & Brown Insurance | Technology Solutions Intern | Plano, TX | Undergrad | [Apply](https://bbinsurance.wd1.myworkdayjobs.com/en-US/careers/job/Plano-TX-USA/Technology-Solutions-Intern_R26_0000004530?utm_source=aprameyak) | Dec 31 |
+| ↳ | Technology Solutions Intern | Plano, TX | Undergrad | [Apply](https://bbinsurance.wd1.myworkdayjobs.com/en-US/careers/job/Plano-TX-USA/Technology-Solutions-Intern_R26_0000004531?utm_source=aprameyak) | Dec 31 |
+| Procter & Gamble | Intern, Talent Analytics & Assessment Science | CINCINNATI GENERAL OFFICES, United States | Undergrad | [Apply](https://pg.wd5.myworkdayjobs.com/en-US/1000/job/CINCINNATI-GENERAL-OFFICES/Intern--Talent-Analytics---Assessment-Science_R000162095?utm_source=aprameyak) | Dec 31 |
+| Workday | UX Designer Intern | Pleasanton, CA | Undergrad | [Apply](https://workday.wd5.myworkdayjobs.com/en-US/Workday_Early_Career/job/USA-CA-Pleasanton/UX-Designer-Intern_JR-0112808?utm_source=aprameyak) | Dec 31 |
+| Astera Labs Early Career | MRP Data Analyst Intern | San Jose, CA | Undergrad | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005?utm_source=aprameyak) | Dec 30 |
 | Blackstone | 2028 Blackstone Investment Data Science Summer Analyst | New York, NY | Undergrad | [Apply](https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/New-York/XMLNAME-2028-Blackstone-Investment-Data-Science-Summer-Analyst_46788?utm_source=aprameyak) | Dec 30 |
 | CareSource | 2027 Summer Internship Program - Configuration and Automation | Remote (US) | Undergrad | [Apply](https://caresource.wd1.myworkdayjobs.com/en-US/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Configuration-and-Automation_R14108?utm_source=aprameyak) | Dec 30 |
 | Copart | Software Engineering Intern | Dallas, TX | Undergrad | [Apply](https://copart.wd12.myworkdayjobs.com/en-US/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572?utm_source=aprameyak) | Dec 30 |
@@ -13,11 +18,13 @@
 | Global Partners | IT Networking Intern | Newton Office , United States | Undergrad | [Apply](https://global.wd1.myworkdayjobs.com/en-US/globalpartnerscareers/job/Newton-Office/IT-Networking-Intern_R0032297?utm_source=aprameyak) | Dec 30 |
 | Glydways | Autonomy Software Engineering Intern | Remote (US) | Undergrad | [Apply](https://job-boards.greenhouse.io/glydways/jobs/5340331007?utm_source=aprameyak) | Dec 30 |
 | Moog | Intern, Software Engineering | Torrance, CA | Undergrad | [Apply](https://moog.wd5.myworkdayjobs.com/en-US/MOOG_External_Career_Site/job/Torrance-CA/Intern--Software-Engineering_R-26-22102?utm_source=aprameyak) | Dec 30 |
+| Muon Space | Product Management Intern-Information Systems (Summer 2027) | San Jose, CA | Masters | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5341005007?utm_source=aprameyak) | Dec 30 |
 | PODS | Intern - AI Transformation Office (SUMMER 2027) | Clearwater, FL | Undergrad | [Apply](https://recruiting.ultipro.com/pod1000podse/JobBoard/9d07ea8d-f781-41bb-9e04-740ffea710c1/OpportunityDetail?opportunityId=8bfe33c3-79ce-4a96-9980-c20b6c840fee&utm_source=aprameyak) | Dec 30 |
 | ↳ | Intern - IT Data Analytics & Application Integration (SUMMER 2027) | Clearwater, FL | Undergrad | [Apply](https://recruiting.ultipro.com/pod1000podse/JobBoard/9d07ea8d-f781-41bb-9e04-740ffea710c1/OpportunityDetail?opportunityId=58a16c11-3291-4fe1-9751-949b5cd83b1b&utm_source=aprameyak) | Dec 30 |
 | ↳ | Intern - IT Financial Analyst and Governance (SUMMER 2027) | Clearwater, FL | Undergrad | [Apply](https://recruiting.ultipro.com/pod1000podse/JobBoard/9d07ea8d-f781-41bb-9e04-740ffea710c1/OpportunityDetail?opportunityId=3ebab88b-5cdd-4320-89ad-7c60e7639aae&utm_source=aprameyak) | Dec 30 |
 | ↳ | Intern - Technology Strategy & Business Value Realization (SUMMER 2027) | Clearwater, FL | Undergrad | [Apply](https://recruiting.ultipro.com/pod1000podse/JobBoard/9d07ea8d-f781-41bb-9e04-740ffea710c1/OpportunityDetail?opportunityId=55ac9b75-9778-4431-becc-88d01f6d67fd&utm_source=aprameyak) | Dec 30 |
 | Sharp Electronics | AI & Automation Summer Intern | Montvale, NJ | Undergrad | [Apply](https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009?utm_source=aprameyak) | Dec 30 |
+| Woven by Toyota | Software Engineer, Full Stack (Internship) | Ann Arbor, MI | Undergrad | [Apply](https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd?utm_source=aprameyak) | Dec 30 |
 | Bank of Montreal | AI Intern, Summer 2027 (Internship) - 10 weeks | Chicago, IL | Undergrad | [Apply](https://bmo.wd3.myworkdayjobs.com/en-US/Campus/job/Chicago-IL-USA/AI-Intern--Summer-2027--Internship----10-weeks_R260032351-2?utm_source=aprameyak) | Dec 29 |
 | CareSource | Workforce Analytics Department Intern | Dayton WFH, United States | Undergrad | [Apply](https://caresource.wd1.myworkdayjobs.com/en-US/caresource/job/Dayton-WFH/Workforce-Analytics-Department-Intern_R14766?utm_source=aprameyak) | Dec 29 |
 | Cologix | Data Center AI and Software Development Intern | Columbus, OH | Undergrad | [Apply](https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9?utm_source=aprameyak) | Dec 29 |
