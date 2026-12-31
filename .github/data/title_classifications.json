@@ -74277,8 +74277,10 @@
   },
   "urban design & planning intern": {
     "t": false,
-    "c": "stale",
-    "v": ""
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "s"
   },
   "applications & development intern": {
     "t": false,
@@ -205784,6 +205786,89 @@
   "senior it standardization and evaluation systems analyst": {
     "t": false,
     "c": "medium",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "summer intern, computational genomics & bioinformatics": {
+    "t": true,
+    "c": "medium",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "s"
+  },
+  "student financial services coordinator _ financial aid": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "s"
+  },
+  "returning intern engineer - summer 2027 (for current/former hntb interns only)": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "s"
+  },
+  "it business systems analyst - charts": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "n"
+  },
+  "diagnostic sonographer  - echo/vascular - main campus - full time": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "diagnostic sonographer - echo/vasc - main campus -prn weekend days": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "sterile processing specialist - children's sterile processing - main campus -  full time": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "ft phlebotomist - rotating shift": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "lead cmm programmer": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "director, corporate security": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "hvac mechanic ii \u2013 denver international airport": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "911 systems administrator": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "n"
+  },
+  "environmental public health manager - denver international airport": {
+    "t": false,
+    "c": "high",
     "v": "cs-is-v4",
     "a": 0
   }
