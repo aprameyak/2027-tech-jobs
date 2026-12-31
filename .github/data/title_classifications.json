@@ -205525,5 +205525,40 @@
     "c": "high",
     "v": "cs-is-v4",
     "a": 0
+  },
+  "avanade campus: pr\u00e1cticas en software engineering con tecnolog\u00edas microsoft abril 2027": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "s"
+  },
+  "data science analyst - audit ai & analytics (new or recent graduate opportunity) immediate start date - 1 year contract": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "s"
+  },
+  "governance and controls analyst, summer 2027 (co-op/internship) - 10 weeks": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "o"
+  },
+  "private wealth administrative assistant - regina, sk, summer 2027 (co-op/internship) - 4 months": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "o"
+  },
+  "us corporate audit analyst, summer 2027 (co-op/internship) - 10 weeks": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "o"
   }
 }
