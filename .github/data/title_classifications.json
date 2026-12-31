@@ -205729,5 +205729,62 @@
     "c": "high",
     "v": "cs-is-v4",
     "a": 0
+  },
+  "data analyst 1": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "s"
+  },
+  "2027 risk and compliance services summer intern - cyber risk": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "s"
+  },
+  "vice president - forward deployed engineer": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "investment bank mining, associate": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "environmental services aide i - main campus (dayshift)": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "theatre technology and design affiliate instructor": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "project engineer i - software": {
+    "t": true,
+    "c": "medium",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "n"
+  },
+  "development product owner senior \u2013 grc technology": {
+    "t": false,
+    "c": "medium",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "senior it standardization and evaluation systems analyst": {
+    "t": false,
+    "c": "medium",
+    "v": "cs-is-v4",
+    "a": 0
   }
 }
