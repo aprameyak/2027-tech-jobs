@@ -1,11 +1,12 @@
 # 🎓 New Grad 2027
 
-3589 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+3590 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| Rhoda AI | Research Member of Technical Staff - Efficient Modeling | Sunnyvale, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/rhoda-ai/985ceeb2-1fa7-44ab-b2d4-487c9516970b/application?utm_source=aprameyak) | Dec 31 |
 | Achievers | Junior Software Engineer | Toronto, ON |  | Undergrad | [Apply](https://jobs.lever.co/achievers/fce30ae7-2bfc-4853-862b-fe6ab337feed?utm_source=aprameyak) | Dec 30 |
 | Fireworks AI | Member of Technical Staff, Infra Bets | New York, NY |  | Undergrad | [Apply](https://jobs.ashbyhq.com/fireworks/fc3db1f2-3b04-4892-99c7-edb3a1dc1801/application?utm_source=aprameyak) | Dec 30 |
 | JND Inc | [Entry Level] UX/UI Designer 1 - Mobile Device UX & Carrier Requirements (18753-1) | Bellevue, WA |  | Undergrad | [Apply](https://jnd-inc.breezy.hr/p/a1f11bb73d1a-entry-level-ux-ui-designer-1-mobile-device-ux-carrier-requirements-18753-1?utm_source=aprameyak) | Dec 30 |

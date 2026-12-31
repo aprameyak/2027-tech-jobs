@@ -1,6 +1,6 @@
 # ☀️ Summer 2027 Internships
 
-8446 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+8449 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
@@ -8,7 +8,10 @@
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
 | Brown & Brown Insurance | Technology Solutions Intern | Plano, TX | Undergrad | [Apply](https://bbinsurance.wd1.myworkdayjobs.com/en-US/careers/job/Plano-TX-USA/Technology-Solutions-Intern_R26_0000004530?utm_source=aprameyak) | Dec 31 |
 | ↳ | Technology Solutions Intern | Plano, TX | Undergrad | [Apply](https://bbinsurance.wd1.myworkdayjobs.com/en-US/careers/job/Plano-TX-USA/Technology-Solutions-Intern_R26_0000004531?utm_source=aprameyak) | Dec 31 |
+| Microsoft | Research Intern - Large Language Model Foundations | Redmond, WA | Undergrad | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557168603) | Dec 31 |
 | Procter & Gamble | Intern, Talent Analytics & Assessment Science | CINCINNATI GENERAL OFFICES, United States | Undergrad | [Apply](https://pg.wd5.myworkdayjobs.com/en-US/1000/job/CINCINNATI-GENERAL-OFFICES/Intern--Talent-Analytics---Assessment-Science_R000162095?utm_source=aprameyak) | Dec 31 |
+| Rocket Lab | Information Systems Intern Summer 2027 | Albuquerque, NM | Masters | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8237280003?utm_source=aprameyak) | Dec 31 |
+| The Health Management Academy | Intern, IT Helpdesk | Arlington, VA | Undergrad | [Apply](https://job-boards.greenhouse.io/thehealthmanagementacademy/jobs/5521809008?utm_source=aprameyak) | Dec 31 |
 | Workday | UX Designer Intern | Pleasanton, CA | Undergrad | [Apply](https://workday.wd5.myworkdayjobs.com/en-US/Workday_Early_Career/job/USA-CA-Pleasanton/UX-Designer-Intern_JR-0112808?utm_source=aprameyak) | Dec 31 |
 | Astera Labs Early Career | MRP Data Analyst Intern | San Jose, CA | Undergrad | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005?utm_source=aprameyak) | Dec 30 |
 | Blackstone | 2028 Blackstone Investment Data Science Summer Analyst | New York, NY | Undergrad | [Apply](https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/New-York/XMLNAME-2028-Blackstone-Investment-Data-Science-Summer-Analyst_46788?utm_source=aprameyak) | Dec 30 |
