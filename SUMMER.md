@@ -1,13 +1,15 @@
 # ☀️ Summer 2027 Internships
 
-8449 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+8451 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
+| Bristol Myers Squibb | Summer Intern, Computational Genomics & Bioinformatics | Cambridge Crossing, MA | Undergrad | [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Computational-Genomics---Bioinformatics_R1609292?utm_source=aprameyak) | Dec 31 |
 | Brown & Brown Insurance | Technology Solutions Intern | Plano, TX | Undergrad | [Apply](https://bbinsurance.wd1.myworkdayjobs.com/en-US/careers/job/Plano-TX-USA/Technology-Solutions-Intern_R26_0000004530?utm_source=aprameyak) | Dec 31 |
 | ↳ | Technology Solutions Intern | Plano, TX | Undergrad | [Apply](https://bbinsurance.wd1.myworkdayjobs.com/en-US/careers/job/Plano-TX-USA/Technology-Solutions-Intern_R26_0000004531?utm_source=aprameyak) | Dec 31 |
+| EisnerAmper | 2027 Risk and Compliance Services Summer Intern - Cyber Risk | Philadelphia, PA | Undergrad | [Apply](https://eisneramper.wd1.myworkdayjobs.com/en-US/EisnerAmperEarlyCareers/job/Philadelphia/XMLNAME-2027-Risk-and-Compliance-Services-Summer-Intern---Cyber-Risk_Req-9795?utm_source=aprameyak) | Dec 31 |
 | Microsoft | Research Intern - Large Language Model Foundations | Redmond, WA | Undergrad | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557168603) | Dec 31 |
 | Procter & Gamble | Intern, Talent Analytics & Assessment Science | CINCINNATI GENERAL OFFICES, United States | Undergrad | [Apply](https://pg.wd5.myworkdayjobs.com/en-US/1000/job/CINCINNATI-GENERAL-OFFICES/Intern--Talent-Analytics---Assessment-Science_R000162095?utm_source=aprameyak) | Dec 31 |
 | Rocket Lab | Information Systems Intern Summer 2027 | Albuquerque, NM | Masters | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8237280003?utm_source=aprameyak) | Dec 31 |

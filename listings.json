@@ -237301,5 +237301,81 @@
     "sponsorship": "Unknown",
     "citizenship": "Unknown",
     "date_added": "2026-12-31"
+  },
+  {
+    "company": "Google",
+    "role": "Systems Architecture Engineer, Communication Theory, PhD, Early Career",
+    "location": "Sunnyvale, CA",
+    "type": "newgrad",
+    "season": "2027 (New Grad — no specific season)",
+    "education": "PhD",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/115136473895707334",
+    "sponsorship": "Unknown",
+    "citizenship": "Unknown",
+    "date_added": "2026-12-31",
+    "grad_date": ""
+  },
+  {
+    "company": "Red Hawk Technologies",
+    "role": "Entry Level AI Engineer",
+    "location": "Remote (US)",
+    "type": "newgrad",
+    "season": "2027 (New Grad — no specific season)",
+    "education": "Undergrad",
+    "url": "https://redhawktechnologies.applytojob.com/apply/E2isXl5Fee/Entry-Level-AI-Engineer?utm_source=aprameyak",
+    "sponsorship": "Unknown",
+    "citizenship": "Unknown",
+    "date_added": "2026-12-31",
+    "grad_date": ""
+  },
+  {
+    "company": "EisnerAmper",
+    "role": "2027 Risk and Compliance Services Summer Intern - Cyber Risk",
+    "location": "Philadelphia, PA",
+    "type": "summer",
+    "season": "Summer 2027",
+    "education": "Undergrad",
+    "url": "https://eisneramper.wd1.myworkdayjobs.com/en-US/EisnerAmperEarlyCareers/job/Philadelphia/XMLNAME-2027-Risk-and-Compliance-Services-Summer-Intern---Cyber-Risk_Req-9795?utm_source=aprameyak",
+    "sponsorship": "Unknown",
+    "citizenship": "Unknown",
+    "date_added": "2026-12-31"
+  },
+  {
+    "company": "Sierra Nevada Corp",
+    "role": "Project Engineer I - Software",
+    "location": "Lone Tree, CO",
+    "type": "newgrad",
+    "season": "2027 (New Grad — no specific season)",
+    "education": "Undergrad",
+    "url": "https://snc.wd1.myworkdayjobs.com/en-US/SNC_External_Career_Site/job/Lone-Tree-CO/Project-Engineer-I---Software_R0031562?utm_source=aprameyak",
+    "sponsorship": "Unknown",
+    "citizenship": "Unknown",
+    "date_added": "2026-12-31",
+    "grad_date": ""
+  },
+  {
+    "company": "Bristol Myers Squibb",
+    "role": "Summer Intern, Computational Genomics & Bioinformatics",
+    "location": "Cambridge Crossing, MA",
+    "type": "summer",
+    "season": "Summer 2027",
+    "education": "Undergrad",
+    "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Computational-Genomics---Bioinformatics_R1609292?utm_source=aprameyak",
+    "sponsorship": "Unknown",
+    "citizenship": "Unknown",
+    "date_added": "2026-12-31"
+  },
+  {
+    "company": "Swivel",
+    "role": "Junior Software Engineer",
+    "location": "San Antonio, TX",
+    "type": "newgrad",
+    "season": "2027 (New Grad — no specific season)",
+    "education": "Undergrad",
+    "url": "https://swbc.wd1.myworkdayjobs.com/en-US/swivel/job/San-Antonio-TX/Junior-Software-Engineer_R0015796?utm_source=aprameyak",
+    "sponsorship": "Unknown",
+    "citizenship": "Unknown",
+    "date_added": "2026-12-31",
+    "grad_date": ""
   }
 ]
