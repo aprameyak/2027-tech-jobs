@@ -182,13 +182,7 @@ Review each change before copying any fixes back to your branch. A listing submi
 
 ## Opening an Issue
 
-If you prefer not to submit a PR, [open an issue](https://github.com/aprameyak/2027-tech-jobs/issues/new/choose) using the Add Job template. A maintainer can approve it with the `approved` label, which triggers the automated add workflow.
-
-To approve issues locally:
-
-```bash
-./approve.sh <issue_number>
-```
+If you prefer not to submit a PR, [open an issue](https://github.com/aprameyak/2027-tech-jobs/issues/new/choose) using the Add Job template. A maintainer can approve it with the `approved` label, which triggers the automated add workflow (`.github/workflows/add-listing.yml`) to process it.
 
 ---
 
