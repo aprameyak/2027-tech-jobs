@@ -1,14 +1,18 @@
 # ☀️ Summer 2027 Internships
 
-8455 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+8459 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
+| Altera | Network Architecture Graduate Intern | San Jose, CA | Undergrad | [Apply](https://altera.wd1.myworkdayjobs.com/en-US/altera/job/San-Jose-California-United-States/Network-Architecture--Intern-_R03213?utm_source=aprameyak) | Jan 1 |
+| Blackstone | 2027 Blackstone MINT Program (Military Internship) | <details><summary>**2 locations**</summary>New York, NY</br>Washington, DC</details> | Undergrad | [Apply](https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/New-York/XMLNAME-2027-Blackstone-MINT-Program--Military-Internship-_46750?utm_source=aprameyak) | Jan 1 |
 | Empower | Summer 2027 Intern - Data Scientist | CO Greenwood Village, United States | Undergrad | [Apply](https://empower.wd12.myworkdayjobs.com/en-US/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444?utm_source=aprameyak) | Jan 1 |
+| FHLBank Topeka | Data Management and Analytics Intern | Topeka, KS | Undergrad | [Apply](https://fhlbtopeka.wd1.myworkdayjobs.com/en-US/FHLBT/job/Topeka-Kansas/Data-Management-and-Analytics-Intern_JR100410?utm_source=aprameyak) | Jan 1 |
 | Mayo Clinic | Intern- Computational Pathology and AI | Rochester, MN | Undergrad | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/388028?utm_source=aprameyak) | Jan 1 |
 | Microsoft | Research Intern - Azure Research - Systems | Redmond, WA | Undergrad | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557168499) | Jan 1 |
+| NVIDIA | Technical Program Management Intern - Summer 2027 | Santa Clara, CA | Undergrad | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Program-Management-Intern---Summer-2027_JR2026667?utm_source=aprameyak) | Jan 1 |
 | RosaicLabs | Platforms - Intern | Santa Clara, CA | Masters | [Apply](https://jobs.lever.co/rosaiclabs/ee22c3b4-9a3d-433d-adb2-6bb0affb126c?utm_source=aprameyak) | Jan 1 |
 | Bristol Myers Squibb | Summer Intern, Computational Genomics & Bioinformatics | Cambridge Crossing, MA | Undergrad | [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Computational-Genomics---Bioinformatics_R1609292?utm_source=aprameyak) | Dec 31 |
 | Brown & Brown Insurance | Technology Solutions Intern | Plano, TX | Undergrad | [Apply](https://bbinsurance.wd1.myworkdayjobs.com/en-US/careers/job/Plano-TX-USA/Technology-Solutions-Intern_R26_0000004530?utm_source=aprameyak) | Dec 31 |
