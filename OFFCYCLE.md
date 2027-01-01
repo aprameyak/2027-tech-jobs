@@ -1,11 +1,12 @@
 # 🔄 Off-Cycle Internships & Co-ops
 
-1680 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+1681 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START offcycle -->
 
 | Company | Role | Location | Season / Term | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | ------------- | --------- | ---------------- | ----------- |
+| Loblaw Companies | Master Data Analyst, Co-Op | Toronto, ON | Co-op | Masters | [Apply](https://myview.wd3.myworkdayjobs.com/en-US/paradox_careers/job/2-Fraser-Ave-Toronto-ON/Master-Data-Analyst--Co-Op_R2000745437?utm_source=aprameyak) | Jan 1 |
 | SiTime | Co-op Applications Engineer \| 10105 | Ottawa, ON | Co-op | Undergrad | [Apply](https://job-boards.greenhouse.io/sitimecorporation/jobs/4567390009?utm_source=aprameyak) | Dec 31 |
 | Bank of Montreal | Software Developer, Summer 2027 (Co-op/Internship) - 12 Months | Toronto, ON | Co-op | Undergrad | [Apply](https://bmo.wd3.myworkdayjobs.com/en-US/Campus/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602-2?utm_source=aprameyak) | Dec 30 |
 | ↳ | Software Developer, Summer 2027 (Co-op/Internship) - 8 Months | Toronto, ON | Co-op | Undergrad | [Apply](https://bmo.wd3.myworkdayjobs.com/en-US/Campus/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597-2?utm_source=aprameyak) | Dec 30 |
