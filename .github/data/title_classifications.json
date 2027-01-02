@@ -206794,5 +206794,36 @@
     "v": "cs-is-v4",
     "a": 1,
     "b": "n"
+  },
+  "member of technical staff, staff platform engineer": {
+    "t": true,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 1,
+    "b": "s"
+  },
+  "member of technical staff, ml performance engineer": {
+    "t": false,
+    "c": "low",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "senior robotics software engineer, runtime & reliability": {
+    "t": false,
+    "c": "low",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "simulation engineer, digital twin": {
+    "t": false,
+    "c": "low",
+    "v": "cs-is-v4",
+    "a": 0
+  },
+  "machine safety engineer, robotic systems": {
+    "t": false,
+    "c": "low",
+    "v": "cs-is-v4",
+    "a": 0
   }
 }
