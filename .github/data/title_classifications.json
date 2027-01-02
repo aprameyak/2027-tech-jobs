@@ -206940,5 +206940,25 @@
     "c": "high",
     "v": "cs-is-v4",
     "a": 0
+  },
+  "2027 summer intern - molecular lab research & early development": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "s"
+  },
+  "2027 summer intern - pathology lab research & early development scientist": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0,
+    "b": "s"
+  },
+  "technical specialist \u2013 fuel systems/sp\u00e9cialiste technique \u2013 syst\u00e8mes d\u2019alimentation en carburant": {
+    "t": false,
+    "c": "high",
+    "v": "cs-is-v4",
+    "a": 0
   }
 }
