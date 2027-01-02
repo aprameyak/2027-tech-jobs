@@ -39,7 +39,7 @@ jobs:
         run: |
           git config user.name "baldmeya"
           git config user.email "akannan8@umd.edu"
-          git add listings.json || true
+          git add .github/data/unverified.json listings.json || true
           if ! git diff --staged --quiet; then
             git commit -m "mark closed positions"
             for i in 1 2 3 4 5; do

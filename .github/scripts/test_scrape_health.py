@@ -19,6 +19,22 @@ class CheckTest(unittest.TestCase):
     def test_no_summary_line(self):
         self.assertEqual(check('nothing here'), [])
 
+    def test_history_counts_only_attempted_sources(self):
+        import json
+        from tempfile import TemporaryDirectory
+        from pathlib import Path
+        from check_scrape_health import record_counts
+
+        with TemporaryDirectory() as directory:
+            path = Path(directory) / 'counts.json'
+            record_counts(path, {'quiet': 5})
+            for n in range(9):
+                record_counts(path, {'busy': n})
+            record_counts(path, {'quiet': 0, 'unavailable': -1})
+            self.assertEqual(json.loads(path.read_text()), {
+                'busy': list(range(2, 9)), 'quiet': [5, 0], 'unavailable': [-1],
+            })
+
 
 if __name__ == '__main__':
     unittest.main()

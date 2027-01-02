@@ -1,0 +1,16 @@
+name: Suggest a source
+description: Help keep 2027 Tech Jobs accurate.
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Public source URL
+      description: Use a public link without personal information or access tokens.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What should change?
+    validations:
+      required: true

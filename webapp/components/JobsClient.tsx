@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useMemo, useSyncExternalStore, useCallback, useId, useRef, useEffect } from 'react';
+import { useTracker, ListingTools, ListingActions } from './Tracker';
 import type { ListingsData, ProcessedRow } from '@/lib/listings';
 
 type TabKey = 'summer' | 'offcycle' | 'newgrad';
@@ -128,19 +129,21 @@ function LocationCell({ locations }: { locations: string[] }) {
 }
 
 function JobTable({
+  tracker,
   rows,
   showSeason,
   showGradDate,
   search,
   labelledBy,
 }: {
+  tracker: ReturnType<typeof useTracker>;
   rows: ProcessedRow[];
   showSeason: boolean;
   showGradDate: boolean;
   search: string;
   labelledBy: string;
 }) {
-  const displayRows = useMemo(() => {
+  const matchingRows = useMemo(() => {
     const resolved: (ProcessedRow & { resolvedCompany: string })[] = [];
     let lastCompany = '';
     for (const row of rows) {
@@ -161,6 +164,8 @@ function JobTable({
     );
   }, [rows, search]);
 
+  const [limit, setLimit] = useState(100);
+  const displayRows = matchingRows.filter(tracker.matches);
   if (displayRows.length === 0) {
     return (
       <div className="py-12 text-center text-gray-500" role="status">
@@ -189,10 +194,10 @@ function JobTable({
           </tr>
         </thead>
         <tbody className="divide-y divide-gray-100">
-          {displayRows.map((row, i) => {
+          {displayRows.slice(0, limit).map((row, i) => {
             const resolvedCompany = row.resolvedCompany;
-            const displayCompany = search ? resolvedCompany : row.companyDisplay;
-            const isContinuation = !search && row.isGrouped;
+            const displayCompany = search || tracker.filtering ? resolvedCompany : row.companyDisplay;
+            const isContinuation = !tracker.filtering && !search && row.isGrouped;
             const companyForLabel = resolvedCompany.replace(
               /[🛂🇺🇸]/gu,
               ''
@@ -227,6 +232,8 @@ function JobTable({
                 )}
                 <td className="px-4 py-2.5 align-top">
                   <ApplyButton url={row.url} role={row.role} company={companyForLabel || 'company'} />
+                  {row.unverified && <span className="block text-xs text-amber-800">Link unverified</span>}
+                  <ListingActions state={tracker} url={row.url} title={row.role} />
                 </td>
                 <td className="px-4 py-2.5 align-top text-gray-500 whitespace-nowrap">
                   {row.dateFormatted}
@@ -236,6 +243,12 @@ function JobTable({
           })}
         </tbody>
       </table>
+      {limit < displayRows.length && (
+        <button type="button" className="sticky left-0 p-4 text-sm font-medium text-blue-700 hover:underline"
+          onClick={() => setLimit(limit + 100)}>
+          Show more ({limit} of {displayRows.length})
+        </button>
+      )}
     </div>
   );
 }
@@ -246,6 +259,8 @@ export default function JobsClient({ data }: { data: ListingsData }) {
     getActiveTabSnapshot,
     getActiveTabServerSnapshot
   );
+  const allRows = useMemo(() => [...data.summer, ...data.offcycle, ...data.newgrad], [data]);
+  const tracker = useTracker(allRows);
   const [search, setSearch] = useState('');
   const searchId = useId();
   const tabLabelId = useId();
@@ -260,6 +275,21 @@ export default function JobsClient({ data }: { data: ListingsData }) {
   }, []);
 
   const tabs: TabKey[] = ['summer', 'offcycle', 'newgrad'];
+
+  useEffect(() => {
+    const query = new URLSearchParams(window.location.hash.slice(1));
+    if (!query.has('search')) return;
+    const frame = requestAnimationFrame(() => {
+      setSearch(query.get('search') || '');
+      const selected = query.get('activeTab');
+      if (selected === 'summer' || selected === 'offcycle' || selected === 'newgrad') setActiveTab(selected);
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [setActiveTab]);
+
+  const filters = new URLSearchParams({
+    search, activeTab,
+  }).toString();
 
   return (
     <div className="min-h-screen bg-gray-50">
@@ -365,7 +395,9 @@ export default function JobsClient({ data }: { data: ListingsData }) {
           aria-labelledby={`${tabLabelId}-${activeTab}`}
           className="rounded-b-lg rounded-tr-lg border border-t-0 border-gray-200 bg-white shadow-sm"
         >
+          <ListingTools activity={data.activity} state={tracker} filters={filters} />
           <JobTable
+            tracker={tracker}
             rows={data[activeTab]}
             showSeason={activeTab === 'offcycle'}
             showGradDate={activeTab === 'newgrad'}

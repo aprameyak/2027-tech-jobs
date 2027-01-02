@@ -1,0 +1,16 @@
+name: Report a listing
+description: Help keep 2027 Tech Jobs accurate.
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Listing URL
+      description: Use a public link without personal information or access tokens.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What should change?
+    validations:
+      required: true

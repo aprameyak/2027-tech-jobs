@@ -41,7 +41,7 @@ PLAYWRIGHT_EXTRA_PHRASES = [
 ]
 
 def is_transient(status):
-    return status == 429 or status >= 500
+    return status in (401, 403, 408, 429) or status >= 500
 
 class PlaywrightChecker:
     def __init__(self):
@@ -689,7 +689,7 @@ def resolve_url(url, company_board, tenant_board, company=None, gh_boards=None, 
         if result is False:
             return url, False
 
-    return url, True
+    return url, None
 
 LINK_CHECK_WORKERS = int(os.environ.get('LINK_CHECK_WORKERS', '16'))
 
@@ -710,6 +710,7 @@ def mark_listing_closed(entry):
     entry['url'] = ''
 
 def main():
+    unverified = set()
     company_board, tenant_board = load_workday_boards()
     gh_boards = load_greenhouse_boards()
 
@@ -735,7 +736,9 @@ def main():
     def apply_result(entry, resolved, alive):
         nonlocal dead_count, fixed_count
         url = entry['url']
-        if not alive:
+        if alive is None:
+            unverified.add(url)
+        elif not alive:
             print(f'  DEAD: {entry.get("company")} — {entry["role"][:50]} — {url}')
             mark_listing_closed(entry)
             dead_count += 1
@@ -777,6 +780,7 @@ def main():
     finally:
         pw.stop()
 
+    Path('.github/data/unverified.json').write_text(json.dumps(sorted(unverified), indent=2) + '\n')
     if dead_count or fixed_count:
         if len(listings) != initial_count:
             raise SystemExit(
@@ -798,7 +802,7 @@ def main():
         else:
             print(result.stdout.strip())
     else:
-        print('\nAll checked links are active')
+        print('\nNo confirmed closures or URL changes')
 
 if __name__ == '__main__':
     main()

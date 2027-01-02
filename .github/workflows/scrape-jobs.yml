@@ -49,6 +49,7 @@ jobs:
           git config user.name "baldmeya"
           git config user.email "akannan8@umd.edu"
           for f in \
+            .github/data/counts_greenhouse.json \
             .github/data/seen_jobs_greenhouse.json \
             .github/data/title_classifications.json \
             .github/data/claude_usage_greenhouse.json \
@@ -92,6 +93,7 @@ jobs:
           git config user.name "baldmeya"
           git config user.email "akannan8@umd.edu"
           for f in \
+            .github/data/counts_ashby.json \
             .github/data/seen_jobs_ashby.json \
             .github/data/title_classifications.json \
             .github/data/claude_usage_ashby.json \
@@ -149,7 +151,9 @@ jobs:
           git config user.email "akannan8@umd.edu"
           shopt -s nullglob
           for f in \
+            .github/data/counts_workday.json \
             .github/data/seen_jobs_workday.json \
+            .github/data/counts_workday_*.json \
             .github/data/seen_jobs_workday_*.json \
             .github/data/title_classifications.json \
             .github/data/claude_usage_workday.json \
@@ -195,6 +199,7 @@ jobs:
           git config user.name "baldmeya"
           git config user.email "akannan8@umd.edu"
           for f in \
+            .github/data/counts_linkedin_amazon.json \
             .github/data/seen_jobs_linkedin_amazon.json \
             .github/data/title_classifications.json \
             .github/data/claude_usage_linkedin_amazon.json \
@@ -237,6 +242,7 @@ jobs:
           git config user.name "baldmeya"
           git config user.email "akannan8@umd.edu"
           for f in \
+            .github/data/counts_oracle.json \
             .github/data/seen_jobs_oracle.json \
             .github/data/title_classifications.json \
             .github/data/claude_usage_oracle.json \
@@ -282,6 +288,7 @@ jobs:
           git config user.name "baldmeya"
           git config user.email "akannan8@umd.edu"
           for f in \
+            .github/data/counts_other.json \
             .github/data/seen_jobs_other.json \
             .github/data/title_classifications.json \
             .github/data/claude_usage_other.json \
@@ -328,6 +335,7 @@ jobs:
           git config user.name "baldmeya"
           git config user.email "akannan8@umd.edu"
           for f in \
+            .github/data/counts_ukg.json \
             .github/data/seen_jobs_ukg.json \
             .github/data/title_classifications.json \
             .github/data/claude_usage_ukg.json \
@@ -374,6 +382,7 @@ jobs:
           git config user.name "baldmeya"
           git config user.email "akannan8@umd.edu"
           for f in \
+            .github/data/counts_bamboohr.json \
             .github/data/seen_jobs_bamboohr.json \
             .github/data/title_classifications.json \
             .github/data/claude_usage_bamboohr.json \

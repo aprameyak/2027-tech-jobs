@@ -16,6 +16,7 @@ export interface Listing {
 }
 
 export interface ProcessedRow {
+  unverified: boolean;
   companyDisplay: string;
   role: string;
   location: string;
@@ -30,6 +31,7 @@ export interface ProcessedRow {
 }
 
 export interface ListingsData {
+  activity: { day: string; count: number }[];
   summer: ProcessedRow[];
   offcycle: ProcessedRow[];
   newgrad: ProcessedRow[];
@@ -75,6 +77,8 @@ function processTable(
   listings: Listing[],
   type: 'summer' | 'offcycle' | 'newgrad'
 ): ProcessedRow[] {
+  const report = path.resolve(process.cwd(), '..', '.github/data/unverified.json');
+  const unverified = new Set<string>(fs.existsSync(report) ? JSON.parse(fs.readFileSync(report, 'utf8')) : []);
   const filtered = listings.filter((e) => e.type === type && e.url);
 
   const sorted = [...filtered].sort((a, b) => {
@@ -111,6 +115,7 @@ function processTable(
       season: (entry.season || '').trim(),
       education: (entry.education || 'Undergrad').trim(),
       url: (entry.url || '').trim(),
+      unverified: unverified.has(entry.url),
       dateFormatted: formatDate(entry.date_added),
       gradDate: (entry.grad_date || '').trim(),
       isGrouped,
@@ -125,7 +130,17 @@ export function getAllListingsData(): ListingsData {
   const summer = processTable(listings, 'summer');
   const offcycle = processTable(listings, 'offcycle');
   const newgrad = processTable(listings, 'newgrad');
+  const totals = new Map<string, number>();
+  for (const { date_added } of listings) {
+    totals.set(date_added, (totals.get(date_added) ?? 0) + 1);
+  }
+  const now = Date.now();
+  const activity = Array.from({ length: 14 }, (_, index) => {
+    const day = new Date(now - (13 - index) * 86400000).toISOString().slice(0, 10);
+    return { day, count: totals.get(day) ?? 0 };
+  });
   return {
+    activity,
     summer,
     offcycle,
     newgrad,

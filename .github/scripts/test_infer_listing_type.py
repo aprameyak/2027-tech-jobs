@@ -57,6 +57,12 @@ class InferListingTypeTests(unittest.TestCase):
             NEWGRAD,
         )
 
+    def test_graduate_internships_are_not_full_time_roles(self):
+        for title in ('Graduate Data Science Intern', 'Summer 2027 Graduate Software Engineering Internship',
+                      'Machine Learning Intern - Graduate Students'):
+            with self.subTest(title=title):
+                self.assert_type(title, INTERNSHIP)
+
     def test_true_interns_stay_internship(self):
         cases = [
             'Software Engineer Intern (Fall 2026)',

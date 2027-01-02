@@ -3508,7 +3508,7 @@ def main():
             return fn(*scraper_args)
         except Exception as e:
             print(f'  [{company}] Scraper crashed: {e}')
-            return []
+            return None
 
     candidate_jobs = []
     max_workers = WORKDAY_MAX_WORKERS if BOARD_GROUP == 'workday' else SCRAPER_MAX_WORKERS
@@ -3527,7 +3527,7 @@ def main():
             return scrape_workday(company, tenant, instance, board_name)
         except Exception as e:
             print(f'  [{company}] Scraper crashed: {e}')
-            return []
+            return None
 
     def _run_oracle_task(task):
         _, company, host, site_number, keywords, _label = task
@@ -3536,7 +3536,7 @@ def main():
             return scrape_oracle(company, host, site_number, keywords)
         except Exception as e:
             print(f'  [{company}] Scraper crashed: {e}')
-            return []
+            return None
 
     def _run_amazon_task():
         print('Checking Amazon (amazon.jobs)...')
@@ -3544,7 +3544,7 @@ def main():
             return scrape_amazon()
         except Exception as e:
             print(f'  [Amazon] Scraper crashed: {e}')
-            return []
+            return None
 
     def _run_google_task():
         print('Checking Google (careers.google.com)...')
@@ -3552,10 +3552,23 @@ def main():
             return scrape_google_careers()
         except Exception as e:
             print(f'  [Google] Scraper crashed: {e}')
-            return []
+            return None
 
-    def _consume_result(result):
-        nonlocal scrape_ok, scrape_empty
+    counts = {}
+
+    def _consume_result(task, result):
+        nonlocal scrape_ok, scrape_empty, scrape_fail
+        if isinstance(task[0], str):
+            source = task[0]
+        else:
+            source = f'{task[-1]}:{task[1]}:{task[2]}'
+            if task[0] is scrape_workday:
+                source += f':{task[4]}'
+        if result is None:
+            counts[source] = -1
+            scrape_fail += 1
+            return
+        counts[source] = len(result)
         if not result:
             scrape_empty += 1
             return
@@ -3616,9 +3629,9 @@ def main():
                     if not done:
                         continue
                     for future in done:
-                        futures.pop(future, None)
+                        task = futures.pop(future)
                         try:
-                            _consume_result(future.result())
+                            _consume_result(task, future.result())
                         except Exception as e:
                             scrape_fail += 1
                             print(f'  [task] Future error: {e}')
@@ -3650,10 +3663,13 @@ def main():
                 futures[_submit(task)] = task
             for future in as_completed(futures):
                 try:
-                    _consume_result(future.result())
+                    _consume_result(futures[future], future.result())
                 except Exception as e:
                     scrape_fail += 1
                     print(f'  [task] Future error: {e}')
+
+    from check_scrape_health import record_counts
+    record_counts(SEEN_JOBS_FILE.with_name(_seen_jobs_filename.replace('seen_jobs', 'counts')), counts)
 
     if BOARD_GROUP == 'workday' and workday_total:
         completed = workday_first_pass_done or (scrape_ok + scrape_empty + scrape_fail)

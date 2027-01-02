@@ -1,0 +1,44 @@
+name: Listing digest
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 10 * * *'
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    if: vars.LISTING_RELEASES == 'true' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Count yesterday's listings
+        id: digest
+        run: |
+          python3 - <<'PYTHON'
+          import datetime, json, os
+          day = (datetime.datetime.now(datetime.timezone.utc).date() - datetime.timedelta(days=1)).isoformat()
+          with open("listings.json") as source:
+              rows = json.load(source)
+          count = len({row["url"] for row in rows if row["date_added"] == day and row["url"]})
+          with open(os.environ["GITHUB_OUTPUT"], "a") as output:
+              print(f"day={day}", file=output)
+              print(f"count={count}", file=output)
+          PYTHON
+      - name: Publish daily digest
+        if: steps.digest.outputs.count != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DAY: ${{ steps.digest.outputs.day }}
+          COUNT: ${{ steps.digest.outputs.count }}
+        run: |
+          tag="listings-$DAY"
+          if ! gh release view "$tag" >/dev/null 2>&1; then
+            gh release create "$tag" --target "$GITHUB_SHA" --latest=false \
+              --title "$DAY · $COUNT new listings" \
+              --notes "Browse the [board](https://2027techjobs.aprameyakannan.com/) or subscribe to the [feed](https://2027techjobs.aprameyakannan.com/feed.xml)."
+          fi
