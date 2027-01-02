@@ -1,14 +1,17 @@
 # 🎓 New Grad 2027
 
-3598 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+3601 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
 | Clera | Member of Technical Staff, Computer Vision | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/Clera/60320c53-234a-49d6-8a65-e5a3658c7872/application?utm_source=aprameyak) | Jan 1 |
+| ↳ | Member of Technical Staff, Applied AI | New York, NY |  | Undergrad | [Apply](https://jobs.ashbyhq.com/Clera/5f1142ee-b957-460c-adf5-aa93c308335b/application?utm_source=aprameyak) | Jan 1 |
+| ↳ | Member of Technical Staff, Security | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/Clera/104b3302-8cf6-4cd5-b3d5-a0ba2dba6e63/application?utm_source=aprameyak) | Jan 1 |
 | Fortinet | Early Careers: Applied AI Engineer | Sunnyvale, CA |  | Undergrad | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587?utm_source=aprameyak) | Jan 1 |
 | Manulife | Associate Data Scientist | <details><summary>**2 locations**</summary>Boston, MA</br>Toronto, ON</details> |  | Undergrad | [Apply](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Boston-Massachusetts/Associate-Data-Scientist_JR26110981-2?utm_source=aprameyak) | Jan 1 |
+| Nasdaq | Back End Connector Java Developer in Toronto | Toronto, ON |  | Undergrad | [Apply](https://job-boards.greenhouse.io/nasdaq/jobs/4555818009?utm_source=aprameyak) | Jan 1 |
 | SAIC | Software Engineer Associate | Houston, TX |  | Undergrad | [Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620255?utm_source=aprameyak) | Jan 1 |
 | Google | Systems Architecture Engineer, Communication Theory, PhD, Early Career | Sunnyvale, CA |  | PhD | [Apply](https://www.google.com/about/careers/applications/jobs/results/115136473895707334) | Dec 31 |
 | Red Hawk Technologies | Entry Level AI Engineer | Remote (US) |  | Undergrad | [Apply](https://redhawktechnologies.applytojob.com/apply/E2isXl5Fee/Entry-Level-AI-Engineer?utm_source=aprameyak) | Dec 31 |

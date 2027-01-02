@@ -6,7 +6,7 @@ Tech internships, off-cycle roles, and new grad positions for 2027 in the US, Ca
 
 - [☀️ Summer 2027 Internships](./SUMMER.md) (8459)
 - [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1682)
-- [🎓 New Grad 2027](./NEWGRAD.md) (3598)
+- [🎓 New Grad 2027](./NEWGRAD.md) (3601)
 
 ## Legend
 
@@ -190,15 +190,18 @@ Showing newest **75** of **1682** listings · [View full table](./OFFCYCLE.md)
 
 ## 🎓 New Grad 2027
 
-Showing newest **75** of **3598** listings · [View full table](./NEWGRAD.md)
+Showing newest **75** of **3601** listings · [View full table](./NEWGRAD.md)
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
 | Clera | Member of Technical Staff, Computer Vision | San Francisco, CA |  | Undergrad | <a href="https://jobs.ashbyhq.com/Clera/60320c53-234a-49d6-8a65-e5a3658c7872/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Jan 1 |
+| ↳ | Member of Technical Staff, Applied AI | New York, NY |  | Undergrad | <a href="https://jobs.ashbyhq.com/Clera/5f1142ee-b957-460c-adf5-aa93c308335b/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Jan 1 |
+| ↳ | Member of Technical Staff, Security | San Francisco, CA |  | Undergrad | <a href="https://jobs.ashbyhq.com/Clera/104b3302-8cf6-4cd5-b3d5-a0ba2dba6e63/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Jan 1 |
 | Fortinet | Early Careers: Applied AI Engineer | Sunnyvale, CA |  | Undergrad | <a href="https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Jan 1 |
 | Manulife | Associate Data Scientist | <details><summary>**2 locations**</summary>Boston, MA</br>Toronto, ON</details> |  | Undergrad | <a href="https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Boston-Massachusetts/Associate-Data-Scientist_JR26110981-2?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Jan 1 |
+| Nasdaq | Back End Connector Java Developer in Toronto | Toronto, ON |  | Undergrad | <a href="https://job-boards.greenhouse.io/nasdaq/jobs/4555818009?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Jan 1 |
 | SAIC | Software Engineer Associate | Houston, TX |  | Undergrad | <a href="https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620255?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Jan 1 |
 | Google | Systems Architecture Engineer, Communication Theory, PhD, Early Career | Sunnyvale, CA |  | PhD | <a href="https://www.google.com/about/careers/applications/jobs/results/115136473895707334"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 31 |
 | Red Hawk Technologies | Entry Level AI Engineer | Remote (US) |  | Undergrad | <a href="https://redhawktechnologies.applytojob.com/apply/E2isXl5Fee/Entry-Level-AI-Engineer?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 31 |
@@ -268,9 +271,6 @@ Showing newest **75** of **3598** listings · [View full table](./NEWGRAD.md)
 | Vantor 🛂 🇺🇸 | Junior DevSecOps Engineer (TS/SCI) | Herndon, VA |  | Undergrad | <a href="https://maxar.wd1.myworkdayjobs.com/en-US/Vantor/job/Herndon-VA/Junior-DevSecOps-Engineer--TS-SCI-_R25037-3?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | AbbVie | Stage d’été 2027 pour nouveaux diplômés | Montreal, QC |  | Undergrad | <a href="https://jobs.smartrecruiters.com/AbbVie/3743990017595064?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 | Avery Dennison | Associate Product Manager, Media Solutions | Remote (US) |  | Undergrad | <a href="https://jobs.smartrecruiters.com/AveryDennison/744000168625859?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
-| CACI 🛂 | Junior Cyber Security Engineer | Colorado Springs, CO |  | Undergrad | <a href="https://caci.wd1.myworkdayjobs.com/en-US/external/job/Colorado-Springs-CO-US/Junior-Cyber-Security-Engineer_336420?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
-| CapTech Consulting 🛂 | Data Engineering Associate Consultant (Graduating Dec 2026 - Summer 2027) | Richmond, VA | Summer 2027 | Undergrad | <a href="https://jobs.smartrecruiters.com/CapTechConsulting/744000168303097?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
-| Clera | Member of Technical Staff, Computer Vision | San Francisco, CA |  | Undergrad | <a href="https://jobs.ashbyhq.com/Clera/368e4aec-3e09-4648-91b9-d0888320e32b/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 <!-- TABLE_END newgrad -->
 
 ## License
