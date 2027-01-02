@@ -1,11 +1,13 @@
 # ☀️ Summer 2027 Internships
 
-8459 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+8461 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
+| Genentech | 2027 Summer Intern - Public Affairs & Access: Evidence for Access, Technical Institute | South San Francisco, CA | Undergrad | [Apply](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Public-Affairs---Access--Evidence-for-Access--Technical-Institute_202612-131036?utm_source=aprameyak) | Jan 2 |
+| ↳ | 2027 Summer Intern - Applied AI for In Vivo Scientific Workflows | South San Francisco, CA | Undergrad | [Apply](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Applied-AI-for-In-Vivo-Scientific-Workflows_202612-133248?utm_source=aprameyak) | Jan 2 |
 | Altera | Network Architecture Graduate Intern | San Jose, CA | Undergrad | [Apply](https://altera.wd1.myworkdayjobs.com/en-US/altera/job/San-Jose-California-United-States/Network-Architecture--Intern-_R03213?utm_source=aprameyak) | Jan 1 |
 | Blackstone | 2027 Blackstone MINT Program (Military Internship) | <details><summary>**2 locations**</summary>New York, NY</br>Washington, DC</details> | Undergrad | [Apply](https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/New-York/XMLNAME-2027-Blackstone-MINT-Program--Military-Internship-_46750?utm_source=aprameyak) | Jan 1 |
 | Empower | Summer 2027 Intern - Data Scientist | CO Greenwood Village, United States | Undergrad | [Apply](https://empower.wd12.myworkdayjobs.com/en-US/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444?utm_source=aprameyak) | Jan 1 |

@@ -4,9 +4,9 @@ Tech internships, off-cycle roles, and new grad positions for 2027 in the US, Ca
 
 **Browse the searchable site:** [2027techjobs.aprameyakannan.com](https://2027techjobs.aprameyakannan.com/)
 
-- [☀️ Summer 2027 Internships](./SUMMER.md) (8459)
+- [☀️ Summer 2027 Internships](./SUMMER.md) (8461)
 - [🔄 Off-Cycle Internships & Co-ops](./OFFCYCLE.md) (1682)
-- [🎓 New Grad 2027](./NEWGRAD.md) (3601)
+- [🎓 New Grad 2027](./NEWGRAD.md) (3603)
 
 ## Legend
 
@@ -20,12 +20,14 @@ Found a role we're missing? [Open an issue](https://github.com/aprameyak/2027-te
 
 ## ☀️ Summer 2027 Internships
 
-Showing newest **75** of **8459** listings · [View full table](./SUMMER.md)
+Showing newest **75** of **8461** listings · [View full table](./SUMMER.md)
 
 <!-- TABLE_START summer -->
 
 | Company | Role | Location | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | ---------------- | ----------- |
+| Genentech | 2027 Summer Intern - Public Affairs & Access: Evidence for Access, Technical Institute | South San Francisco, CA | Undergrad | <a href="https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Public-Affairs---Access--Evidence-for-Access--Technical-Institute_202612-131036?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Jan 2 |
+| ↳ | 2027 Summer Intern - Applied AI for In Vivo Scientific Workflows | South San Francisco, CA | Undergrad | <a href="https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Applied-AI-for-In-Vivo-Scientific-Workflows_202612-133248?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Jan 2 |
 | Altera | Network Architecture Graduate Intern | San Jose, CA | Undergrad | <a href="https://altera.wd1.myworkdayjobs.com/en-US/altera/job/San-Jose-California-United-States/Network-Architecture--Intern-_R03213?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Jan 1 |
 | Blackstone | 2027 Blackstone MINT Program (Military Internship) | <details><summary>**2 locations**</summary>New York, NY</br>Washington, DC</details> | Undergrad | <a href="https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/New-York/XMLNAME-2027-Blackstone-MINT-Program--Military-Internship-_46750?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Jan 1 |
 | Empower | Summer 2027 Intern - Data Scientist | CO Greenwood Village, United States | Undergrad | <a href="https://empower.wd12.myworkdayjobs.com/en-US/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Jan 1 |
@@ -99,8 +101,6 @@ Showing newest **75** of **8459** listings · [View full table](./SUMMER.md)
 | ↳ | Software Application Developer Intern for GOES-R Series Satellites | Silver Spring, MD | Undergrad | <a href="https://trinzic.wd115.myworkdayjobs.com/en-US/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002571?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 28 |
 | CLEAR | Brand Protection & Security Intelligence Intern | New York, NY | Undergrad | <a href="https://job-boards.greenhouse.io/clear/jobs/8506274?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 27 |
 | ↳ | Conversational AI & Member Experience Intern | New York, NY | Undergrad | <a href="https://job-boards.greenhouse.io/clear/jobs/8507036?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 27 |
-| ↳ | Product Intern, C1 | New York, NY | Undergrad | <a href="https://job-boards.greenhouse.io/clear/jobs/8507034?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 27 |
-| ↳ | Product Intern, Travel | New York, NY | Undergrad | <a href="https://job-boards.greenhouse.io/clear/jobs/8507148?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 27 |
 <!-- TABLE_END summer -->
 
 ## 🔄 Off-Cycle Internships & Co-ops
@@ -190,12 +190,14 @@ Showing newest **75** of **1682** listings · [View full table](./OFFCYCLE.md)
 
 ## 🎓 New Grad 2027
 
-Showing newest **75** of **3601** listings · [View full table](./NEWGRAD.md)
+Showing newest **75** of **3603** listings · [View full table](./NEWGRAD.md)
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| EliseAI | Associate Product Manager \| Housing | New York, NY |  | Undergrad | <a href="https://jobs.ashbyhq.com/EliseAI/be621d3f-b466-4167-b547-6e70168a706c/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Jan 2 |
+| ↳ | Associate Product Manager \| Housing | San Francisco, CA |  | Undergrad | <a href="https://jobs.ashbyhq.com/EliseAI/06e6947f-5336-40ed-bd61-fd1d035171e4/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Jan 2 |
 | Clera | Member of Technical Staff, Computer Vision | San Francisco, CA |  | Undergrad | <a href="https://jobs.ashbyhq.com/Clera/60320c53-234a-49d6-8a65-e5a3658c7872/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Jan 1 |
 | ↳ | Member of Technical Staff, Applied AI | New York, NY |  | Undergrad | <a href="https://jobs.ashbyhq.com/Clera/5f1142ee-b957-460c-adf5-aa93c308335b/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Jan 1 |
 | ↳ | Member of Technical Staff, Security | San Francisco, CA |  | Undergrad | <a href="https://jobs.ashbyhq.com/Clera/104b3302-8cf6-4cd5-b3d5-a0ba2dba6e63/application?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Jan 1 |
@@ -269,8 +271,6 @@ Showing newest **75** of **3601** listings · [View full table](./NEWGRAD.md)
 | SHI International | Associate Solutions Engineer - AI | Piscataway, NJ |  | Undergrad | <a href="https://shi.wd12.myworkdayjobs.com/en-US/shicareers/job/Piscataway-NJ-USA/Associate-Solutions-Engineer---AI_JR4065?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | Smiths Detection Group | Customer Reliability Engineer or Technical Specialist (Entry-Level) | Pasadena, TX |  | Undergrad | <a href="https://jobs.smartrecruiters.com/SmithsGroup2/744000168798308?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | Vantor 🛂 🇺🇸 | Junior DevSecOps Engineer (TS/SCI) | Herndon, VA |  | Undergrad | <a href="https://maxar.wd1.myworkdayjobs.com/en-US/Vantor/job/Herndon-VA/Junior-DevSecOps-Engineer--TS-SCI-_R25037-3?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
-| AbbVie | Stage d’été 2027 pour nouveaux diplômés | Montreal, QC |  | Undergrad | <a href="https://jobs.smartrecruiters.com/AbbVie/3743990017595064?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
-| Avery Dennison | Associate Product Manager, Media Solutions | Remote (US) |  | Undergrad | <a href="https://jobs.smartrecruiters.com/AveryDennison/744000168625859?utm_source=aprameyak"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
 <!-- TABLE_END newgrad -->
 
 ## License

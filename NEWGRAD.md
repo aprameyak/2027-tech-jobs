@@ -1,11 +1,13 @@
 # 🎓 New Grad 2027
 
-3601 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
+3603 listing(s). Canonical data lives in [`listings.json`](./listings.json). Back to [`README`](./README.md).
 
 <!-- TABLE_START newgrad -->
 
 | Company | Role | Location | Grad Date | Education | Application/Link | Date Added |
 | ------- | ---- | -------- | --------- | --------- | ---------------- | ----------- |
+| EliseAI | Associate Product Manager \| Housing | New York, NY |  | Undergrad | [Apply](https://jobs.ashbyhq.com/EliseAI/be621d3f-b466-4167-b547-6e70168a706c/application?utm_source=aprameyak) | Jan 2 |
+| ↳ | Associate Product Manager \| Housing | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/EliseAI/06e6947f-5336-40ed-bd61-fd1d035171e4/application?utm_source=aprameyak) | Jan 2 |
 | Clera | Member of Technical Staff, Computer Vision | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/Clera/60320c53-234a-49d6-8a65-e5a3658c7872/application?utm_source=aprameyak) | Jan 1 |
 | ↳ | Member of Technical Staff, Applied AI | New York, NY |  | Undergrad | [Apply](https://jobs.ashbyhq.com/Clera/5f1142ee-b957-460c-adf5-aa93c308335b/application?utm_source=aprameyak) | Jan 1 |
 | ↳ | Member of Technical Staff, Security | San Francisco, CA |  | Undergrad | [Apply](https://jobs.ashbyhq.com/Clera/104b3302-8cf6-4cd5-b3d5-a0ba2dba6e63/application?utm_source=aprameyak) | Jan 1 |
