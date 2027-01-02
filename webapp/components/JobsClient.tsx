@@ -215,7 +215,10 @@ function JobTable({
                     displayCompany
                   )}
                 </td>
-                <td className="px-4 py-2.5 align-top text-gray-700">{row.role}</td>
+                <td className="px-4 py-2.5 align-top text-gray-700">
+                  {row.role}
+                  {row.sponsorshipNote && <span className="block text-xs text-gray-500">{row.sponsorshipNote}</span>}
+                </td>
                 <td className="px-4 py-2.5 align-top text-gray-600">
                   <LocationCell locations={row.locations} />
                 </td>

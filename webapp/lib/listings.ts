@@ -10,6 +10,7 @@ export interface Listing {
   education: string;
   url: string;
   sponsorship: string;
+  sponsorship_note?: string;
   citizenship: string;
   date_added: string;
   grad_date?: string;
@@ -17,6 +18,7 @@ export interface Listing {
 
 export interface ProcessedRow {
   unverified: boolean;
+  sponsorshipNote?: string;
   companyDisplay: string;
   role: string;
   location: string;
@@ -116,6 +118,7 @@ function processTable(
       education: (entry.education || 'Undergrad').trim(),
       url: (entry.url || '').trim(),
       unverified: unverified.has(entry.url),
+      sponsorshipNote: entry.sponsorship_note,
       dateFormatted: formatDate(entry.date_added),
       gradDate: (entry.grad_date || '').trim(),
       isGrouped,
